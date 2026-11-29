@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "sbi-research-50bps-december-november-2026",
+    title: "SBI’s research desk now expects a 50 basis point RBI hike in December",
+    summary:
+      "State Bank of India research reversed its December call on 29 November 2026, saying the Reserve Bank of India is more likely to raise the repo rate by 50 basis points to 6% at the 2–4 December Monetary Policy Committee meeting after retail inflation hit 6.09% in October, above the upper tolerance band.",
+    category: "industry",
+    companyOrSector: "Monetary policy",
+    publishedAt: "2026-11-29T23:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sbi-research-50bps-december-november-2026"),
+    keyTakeaways: [
+      "SBI Research’s 29 November pre-policy note lifted its December hike forecast to 50 basis points from 25 basis points, citing October inflation at 6.09% and a risk that prices stay above the 6% ceiling for three straight quarters.",
+      "The authors argue delaying action to April would clash with the Union Budget and state elections, and that the repo rate may peak at 6% before a long pause through fiscal 2028.",
+      "Nomura matched the 50 basis point call while Bank of Baroda still sees a 25 basis point move; official Q2 GDP data is due 30 November ahead of the MPC decision on 4 December.",
+    ],
+    body: [
+      "What's going on here?",
+      "Borrowing costs for homes and small businesses in India still track the repo rate with a lag. When inflation prints breach the Reserve Bank of India’s comfort zone, large banks rewrite their policy forecasts for clients and for their own loan pricing teams. On 29 November 2026, State Bank of India’s research unit published a pre-monetary policy report that doubled its expected December tightening to 50 basis points, up from 25 basis points earlier in November. The authors pointed to October retail inflation at 6.09%, above the 6% upper tolerance limit, and warned that sustained breaches could force a sharper response. The Monetary Policy Committee meets from 2 to 4 December, with the decision due 4 December. Nomura moved to the same 50 basis point view after food prices surprised on the upside. Bank of Baroda still expects a quarter-point move. India’s July-September GDP print is scheduled for release on 30 November, giving the committee one more growth datapoint before it votes.",
+      "What does this mean?",
+      "A half-point hike at the start of a tightening cycle, without a crisis shock, would be unusual for the RBI, which typically moves in smaller steps. SBI Research nonetheless argues that waiting until the April 2027 review would be harder once budget season and state elections crowd the calendar. The note expects any December increase to mark the terminal repo rate near 6%, followed by an extended hold while inflation drifts toward the 4% target by March 2028. Home loans tied to external benchmarks would see higher equated monthly instalments or longer tenors within a few weeks of a policy move. Companies relying on working-capital lines would face higher rollover costs, though the note does not expect the RBI to lean only on liquidity squeezes instead of a rate change. Bond yields, on SBI’s read, could initially push toward 7.4–7.5% before easing if the hike is treated as the last of the cycle.",
+      "Why should I care?",
+      "If you plan to buy a house soon, compare loan quotes from more than one bank and ask whether the lender has already priced in a December hike. Floating-rate borrowers should budget for a modest EMI step-up even if your bank has not repriced yet. Fixed-income investors should watch whether the RBI pairs a 50 basis point move with an unchanged calibrated tightening stance, which would signal a pause afterward. Corporate treasurers with unhedged commercial paper stacks should stress-test refi costs at 6% policy rates. Watch the 30 November GDP release, the 4 December MPC statement, and whether Bank of Baroda revises its call after the data.",
+    ],
+  },
+  {
+    slug: "hindustan-copper-triple-output-november-2026",
+    title: "Hindustan Copper plans to triple mine output within three years",
+    summary:
+      "State-run Hindustan Copper Ltd chairman Anupam Misra said on the company’s foundation day on 29 November 2026 that output could rise from about 40 lakh tonnes to 120 lakh tonnes over three years through brownfield expansion, reopened mines and new projects, as India imported more than ₹50,000 crore of copper in 2025-26.",
+    category: "industry",
+    companyOrSector: "Metals / mining",
+    publishedAt: "2026-11-29T22:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("hindustan-copper-triple-output-november-2026"),
+    keyTakeaways: [
+      "Misra outlined a target to lift Hindustan Copper’s production from roughly 40 lakh tonnes to 120 lakh tonnes in three years, citing copper’s role in electric vehicles, grids and defence supply chains.",
+      "India imported copper worth more than ₹50,000 crore in 2025-26; domestic refining capacity is about 12 lakh tonnes but only around 8 lakh tonnes operates, with HCL supplying a small share through concentrate.",
+      "Site-level goals include doubling Khetri and Malanjkhand output and a tenfold lift at the Indian Copper Complex in Ghatsila from about 4 lakh tonnes toward 40 lakh tonnes.",
+    ],
+    body: [
+      "What's going on here?",
+      "India’s wiring, vehicles and renewable projects all need copper, yet the country buys a large share from abroad. State-owned Hindustan Copper Ltd runs legacy pits in Rajasthan, Madhya Pradesh and Jharkhand plus assets in Gujarat and Maharashtra. On 29 November 2026, chairman and managing director Anupam Misra told a foundation-day gathering that the miner aims to triple production from about 40 lakh tonnes to 120 lakh tonnes within three years. He linked the push to mineral security after imports exceeded ₹50,000 crore in 2025-26. National refining capacity is near 12 lakh tonnes, with only about 8 lakh tonnes running today. Hindustan Copper’s concentrate supplies a single-digit share of that pool. Misra said success depends on scaling existing pits, reopening closed mines, developing greenfield deposits that can take five to ten years, and scouting overseas ore. He also named unit targets: Khetri and Malanjkhand could each roughly double output, while the Ghatsila Indian Copper Complex could jump tenfold from about 4 lakh tonnes.",
+      "What does this mean?",
+      "Tripling state-miner output would not by itself erase import bills, because smelters and wire-makers still need concentrate quality and logistics that match plant specs. It would, however, give policymakers more domestic ore when global copper prices spike or shipping lanes tighten. Brownfield expansions are the fastest lever because permits and community ties already exist. Greenfield pits and overseas bets are backup options with longer payback. Execution risk sits in project delays: Misra acknowledged schedule slips raise costs and can stall the whole plan. Exploration spending does not lift output next quarter but feeds the pipeline for the late 2020s. Cable makers, transformer suppliers and EV battery integrators would benefit if concentrate availability loosens even slightly.",
+      "Why should I care?",
+      "If you buy electrical gear or follow building-material costs, watch whether domestic copper premiums to import parity narrow after major mine ramp-ups. Investors in Hindustan Copper should track capex approvals, per-mine production disclosures and any joint ventures on overseas assets. Policymakers focused on critical minerals will compare this plan with private smelter expansions and scrap-recycling policy. Contractors near Khetri, Malanjkhand and Ghatsila should expect local hiring and equipment orders if timelines hold. Watch quarterly production releases, mine reopening announcements and import statistics in the coming fiscal year.",
+    ],
+  },
+  {
+    slug: "bajaj-finance-emtn-programme-november-2026",
+    title: "Bajaj Finance set up a $5 billion medium-term note programme offshore",
+    summary:
+      "Bajaj Finance Ltd said on 29 November 2026 that its bond issuance committee approved a $5 billion Euro medium-term note programme and draft offering documents, allowing future drawdowns in dollars alongside a recent ₹11,700 crore qualified institutional placement.",
+    category: "industry",
+    companyOrSector: "NBFC / funding",
+    publishedAt: "2026-11-29T22:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bajaj-finance-emtn-programme-november-2026"),
+    keyTakeaways: [
+      "The company’s bond committee met on 28 November 2026 and approved establishing a $5 billion EMTN shelf with related offering circulars, with drawdowns subject to market conditions.",
+      "Earlier in November Bajaj Finance closed an QIP that allotted about 11.41 crore shares at ₹1,025 each, raising roughly ₹11,700 crore.",
+      "For the September 2026 quarter the lender reported consolidated profit up 28.8% year on year to ₹6,367 crore and assets under management of about ₹5.85 lakh crore.",
+    ],
+    body: [
+      "What's going on here?",
+      "Non-bank lenders in India fund long consumer and SME books with a mix of bank lines, bonds and equity. Bajaj Finance Ltd, among the largest of the group, filed on 29 November 2026 that its bond issuance committee approved a $5 billion Euro medium-term note programme on 28 November, along with draft offering circulars. The approval lets the company tap offshore debt markets when conditions suit, without issuing the full amount at once. It follows a qualified institutional placement this month that raised about ₹11,700 crore via 11.41 crore shares priced at ₹1,025 apiece, with a floor near ₹992. Institutional buyers named in market reports included ICICI Prudential Mutual Fund and Norway’s Government Pension Fund Global. In the September 2026 quarter Bajaj Finance posted consolidated net profit of about ₹6,367 crore on 28.8% growth, with assets under management near ₹5.85 lakh crore after adding ₹37,680 crore in the period.",
+      "What does this mean?",
+      "A dollar note shelf diversifies funding away from rupee deposits and domestic bond sales alone. For a lender growing books at mid-twenties percentages, offshore tranches can extend average maturity and bring in investors who do not buy local paper. Currency risk still matters: Bajaj Finance would typically hedge or match dollar liabilities against eligible assets or swaps, though terms appear only when a tranche prices. The QIP already bolstered tier-one buffers this month; the EMTN line adds optionality rather than immediate leverage. Rivals such as HDFC Bank’s former NBFC peers and other consumer lenders also blend equity raises with overseas bonds when spreads tighten.",
+      "Why should I care?",
+      "If you hold Bajaj Finance shares or bonds, watch the first EMTN tranche for coupon, tenor and use of proceeds language. Borrowers in its franchise may see steadier credit availability when funding costs diversify, though loan rates still track RBI policy and competition. Mutual fund holders with NBFC exposure should compare leverage and liquidity coverage across names after this dual equity and shelf-debt move. Track exchange filings for actual drawdowns, rating agency comments on foreign-currency exposure, and whether growth in assets under management stays aligned with the new capital.",
+    ],
+  },
+  {
+    slug: "gail-chhainsa-datacentre-jv-november-2026",
+    title: "GAIL is hunting a partner for its first 5 megawatt data centre",
+    summary:
+      "GAIL (India) Ltd invited expressions of interest for a 50:50 joint venture to build at least a 5 megawatt data centre at Chhainsa in Faridabad, Haryana, offering land and fibre along its pipeline network while the partner brings operating know-how.",
+    category: "industry",
+    companyOrSector: "Energy / digital infra",
+    publishedAt: "2026-11-29T21:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("gail-chhainsa-datacentre-jv-november-2026"),
+    keyTakeaways: [
+      "GAIL Tel issued an EOI for a joint venture with an experienced operator to develop, run and sell services from a Chhainsa site with initial capacity of at least 5 MW on about 2,100 square metres.",
+      "The state gas marketer would contribute land and access to part of its roughly 15,800 km optical-fibre network strung along gas pipelines; the partner would supply technical and commercial operations.",
+      "Evaluation criteria weight customer offtake commitments at 30 marks, financial strength at 25, and operating track record on owned and managed facilities.",
+    ],
+    body: [
+      "What's going on here?",
+      "Pipeline companies lay fibre when they trench gas lines, creating latent digital infrastructure miles from typical metro data hub clusters. GAIL (India) Ltd, best known for gas transmission and marketing, moved on 29 November 2026 to enter the data-centre business through a proposed 50:50 joint venture. Its telecom arm GAIL Tel invited expressions of interest from operators to build at least a 5 megawatt facility at Chhainsa in Faridabad, Haryana, on about 2,100 square metres the parent earmarked. GAIL would inject land and connectivity from a slice of its roughly 15,800 kilometre optical-fibre network that runs beside gas and LPG pipelines across more than 100 towns. The chosen partner must bring design, operations and customer contracts. The tender says both sides may later consider additional sites in Gujarat, Uttar Pradesh, Rajasthan and Maharashtra if economics work. Power and water arrangements for Chhainsa sit with the venture, though the document does not specify sources.",
+      "What does this mean?",
+      "A 5 MW first step is modest next to hyperscale campuses, but it lets GAIL monetise rights of way it already owns. Partner selection heavily rewards offtake pledges, favouring incumbents who can book capacity early. Cloud demand, AI training clusters and enterprise storage are pushing Indian operators to scout land near power and fibre. For GAIL shareholders, the bet is incremental return on buried assets without turning the company into a full-time tech vendor. Electricity availability and renewable sourcing will drive operating margin as much as rent per rack. If Chhainsa works, the listed parent could replicate the template along other pipeline nodes.",
+      "Why should I care?",
+      "If you lease colocation or cloud capacity, a GAIL-backed site adds a supplier outside the usual Mumbai and NCR incumbents, though scale starts small. Investors in GAIL should treat the EOI as option value until a partner and customer contracts are signed. Tenants in Faridabad and Gurugram may see shorter fibre paths if the venture leverages existing pipeline routes. Policy readers tracking digital infrastructure should compare this model with other utililty fibre plays such as telecom towers on power corridors. Watch the partner shortlist, power purchase terms and any follow-on announcements on additional locations.",
+    ],
+  },
+  {
+    slug: "sp-group-tata-sons-buyback-letter-november-2026",
+    title: "The SP Group asked Tata Sons to buy back shares so it can sell its stake",
+    summary:
+      "Shapoorji Pallonji Group chairman Shapoorji P Mistry wrote to Tata Sons chairman N Chandrasekaran asking the board to consider a share buyback rather than a lengthy selective capital reduction so the SP Group can sell part of its 18.4% holding and raise about ₹25,000 crore to repay debt, Reuters reported on 29 November 2026.",
+    category: "industry",
+    companyOrSector: "Conglomerates / governance",
+    publishedAt: "2026-11-29T21:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sp-group-tata-sons-buyback-letter-november-2026"),
+    keyTakeaways: [
+      "Mistry’s letter, seen by Reuters, requested the Tata Sons board discuss a buyback when it meets on 30 November 2026, instead of a selective capital reduction that could need National Company Law Tribunal approval.",
+      "The SP Group wants to raise about ₹25,000 crore by selling part of its 18.4% stake in the unlisted holding company; Tata Trusts own about 66% and the fight over listing rules continues after RBI pushed Tata Sons toward compliance.",
+      "Mistry asked that any sale be paid upfront or largely in a first tranche, with proceeds used to cut debt secured against the shares, and that governance disputes stay separate from the exit transaction.",
+    ],
+    body: [
+      "What's going on here?",
+      "Tata Sons sits at the centre of the Tata group, holding large stakes in listed firms from Tata Consultancy Services to Tata Motors while itself remaining closely held. The Shapoorji Pallonji Group owns about 18.4% of Tata Sons and has heavy debt secured against those shares. On 29 November 2026, Reuters cited a letter from SP chairman Shapoorji P Mistry to Tata Sons chairman N Chandrasekaran asking the board, due to meet on 30 November, to favour a share buyback over a selective capital reduction rumoured in media reports. Mistry argued a reduction could drag through the National Company Law Tribunal for years. He seeks roughly ₹25,000 crore from selling part of the stake, with payment upfront or mostly in a first tranche to retire secured loans. Tata Trusts, which hold about 66%, and Tata Sons management have been locked in litigation over governance and listing obligations after the Reserve Bank of India declined to let Tata Sons exit core-investment-company rules and pressed listing compliance.",
+      "What does this mean?",
+      "A buyback would let Tata Sons use balance-sheet cash to retire a large shareholder without a public market trade, though pricing and board consent from Tata Trusts remain hurdles. A direct block sale to another investor is Mistry’s fallback. Either route could reshape the cap table of India’s most closely watched holding company without immediately listing the stock. For lenders to the SP Group, a clean exit reduces collateral risk on the pledged Tata Sons shares. For minority investors in Tata group listed firms, the fight matters because holding-company governance feeds dividend and capital-allocation decisions downstream.",
+      "Why should I care?",
+      "If you hold Tata group equities, monitor 30 November board outcomes and any RBI or court filings on Tata Sons’ listing path. Creditors to SP Group construction and real-estate arms should watch whether stake-sale proceeds actually retire secured debt. Family-office and sovereign investors sometimes circle large unlisted stakes, so rumoured buyer lists can move related stocks on sentiment alone. Watch Tata Sons disclosures after the board meeting, SP Group loan repayment updates, and further court hearings involving Tata Trusts.",
+    ],
+  },
+  {
     slug: "bajaj-auto-chakan-wage-stalemate-november-2026",
     title: "Bajaj Auto workers staged a hunger strike over leave and bonus rules",
     summary:
@@ -16656,6 +16776,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "sbi-research-50bps-december-november-2026": "policy",
+  "hindustan-copper-triple-output-november-2026": "policy",
+  "bajaj-finance-emtn-programme-november-2026": "markets",
+  "gail-chhainsa-datacentre-jv-november-2026": "companies",
+  "sp-group-tata-sons-buyback-letter-november-2026": "policy",
   "bajaj-auto-chakan-wage-stalemate-november-2026": "companies",
   "bat-itc-hotels-block-sale-november-2026": "markets",
   "india-q2-gdp-preview-monday-november-2026": "policy",

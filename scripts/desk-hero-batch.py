@@ -3435,6 +3435,58 @@ def india_q2_gdp_preview_monday(d: ImageDraw.ImageDraw) -> None:
     d.line([(980, 240), (1140, 240)], fill=GOLD, width=3)
 
 
+def sbi_research_50bps_december(d: ImageDraw.ImageDraw) -> None:
+    """Rising policy steps beside household EMI gauge."""
+    for i, h in enumerate([100, 180, 260, 340, 420]):
+        x = 120 + i * 70
+        d.rectangle([x, 560 - h, x + 50, 560], fill=[BLUE, YELLOW, RED, BLUE, YELLOW][i])
+    d.polygon([(420, 200), (520, 160), (520, 240)], fill=GOLD)
+    d.ellipse([720, 280, 1080, 560], outline=BLUE, width=8)
+    d.arc([760, 320, 1040, 520], 200, 340, fill=RED, width=12)
+    d.line([(900, 520), (900, 380)], fill=YELLOW, width=6)
+
+
+def hindustan_copper_triple_output(d: ImageDraw.ImageDraw) -> None:
+    """Ore body beside tripling stack."""
+    d.rounded_rectangle([100, 220, 460, 560], radius=20, fill=BLUE)
+    d.ellipse([200, 320, 360, 480], fill=YELLOW)
+    for i, h in enumerate([120, 240, 360]):
+        x = 640 + i * 100
+        d.rectangle([x, 560 - h, x + 70, 560], fill=[RED, BLUE, YELLOW][i])
+    d.line([(620, 560), (1180, 560)], fill=INK, width=2)
+    d.polygon([(1000, 200), (1080, 260), (1000, 320)], fill=GOLD)
+
+
+def bajaj_finance_emtn_programme(d: ImageDraw.ImageDraw) -> None:
+    """Global note arcs into rupee lending shelf."""
+    d.arc([100, 200, 480, 560], 45, 270, fill=BLUE, width=12)
+    d.arc([140, 240, 440, 520], 90, 220, fill=GOLD, width=4)
+    for i in range(4):
+        y = 280 + i * 70
+        d.rectangle([680, y, 1120, y + 40], fill=[RED, BLUE, YELLOW, RED][i])
+    d.polygon([(600, 400), (680, 360), (680, 440)], fill=YELLOW)
+
+
+def gail_chhainsa_datacentre_jv(d: ImageDraw.ImageDraw) -> None:
+    """Pipeline fibre meets server rack blocks."""
+    d.rectangle([100, 300, 500, 360], fill=BLUE)
+    d.rectangle([100, 400, 500, 460], fill=GOLD)
+    d.rectangle([120, 200, 220, 560], fill=RED)
+    for i in range(5):
+        d.rectangle([700 + i * 70, 240, 750 + i * 70, 520], fill=[YELLOW, BLUE, RED, BLUE, YELLOW][i])
+    d.ellipse([1040, 360, 1160, 480], outline=GOLD, width=4)
+
+
+def sp_group_tata_sons_buyback_letter(d: ImageDraw.ImageDraw) -> None:
+    """Stake block seeking exit valve."""
+    d.rectangle([120, 200, 440, 520], fill=BLUE)
+    d.rectangle([160, 280, 400, 440], fill=CREAM)
+    d.rectangle([180, 300, 380, 340], fill=YELLOW)
+    d.rectangle([680, 260, 860, 520], fill=RED)
+    d.polygon([(900, 360), (1100, 300), (1100, 420)], fill=GOLD)
+    d.line([(860, 390), (900, 390)], fill=INK, width=3)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -3489,3 +3541,8 @@ if __name__ == "__main__":
     save("bajaj-auto-chakan-wage-stalemate-november-2026", bajaj_auto_chakan_wage_stalemate)
     save("bat-itc-hotels-block-sale-november-2026", bat_itc_hotels_block_sale)
     save("india-q2-gdp-preview-monday-november-2026", india_q2_gdp_preview_monday)
+    save("sbi-research-50bps-december-november-2026", sbi_research_50bps_december)
+    save("hindustan-copper-triple-output-november-2026", hindustan_copper_triple_output)
+    save("bajaj-finance-emtn-programme-november-2026", bajaj_finance_emtn_programme)
+    save("gail-chhainsa-datacentre-jv-november-2026", gail_chhainsa_datacentre_jv)
+    save("sp-group-tata-sons-buyback-letter-november-2026", sp_group_tata_sons_buyback_letter)
