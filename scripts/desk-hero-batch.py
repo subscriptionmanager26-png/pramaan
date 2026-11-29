@@ -3398,6 +3398,43 @@ def indigo_saudi_partial_resume(d: ImageDraw.ImageDraw) -> None:
     d.polygon([(200, 480), (360, 420), (400, 520)], fill=YELLOW)
 
 
+def bajaj_auto_chakan_wage_stalemate(d: ImageDraw.ImageDraw) -> None:
+    """Motorcycle wheel meets calendar blocks for leave."""
+    d.ellipse([120, 280, 440, 600], outline=RED, width=10)
+    d.ellipse([220, 380, 340, 500], fill=CREAM)
+    for i in range(6):
+        x = 700 + (i % 3) * 100
+        y = 260 + (i // 3) * 120
+        d.rectangle([x, y, x + 70, y + 90], fill=BLUE if i % 2 else YELLOW)
+        d.line([(x, y + 45), (x + 70, y + 45)], fill=GOLD, width=2)
+    d.rectangle([980, 300, 1160, 380], fill=RED)
+    d.polygon([(900, 480), (1020, 420), (1140, 500)], fill=GOLD)
+
+
+def bat_itc_hotels_block_sale(d: ImageDraw.ImageDraw) -> None:
+    """Hotel key shape beside descending block stacks."""
+    d.rounded_rectangle([140, 220, 420, 560], radius=16, fill=BLUE)
+    d.ellipse([240, 320, 320, 400], fill=YELLOW)
+    d.rectangle([260, 400, 300, 520], fill=GOLD)
+    for i, h in enumerate([140, 200, 260, 320]):
+        x = 640 + i * 110
+        d.rectangle([x, 560 - h, x + 80, 560], fill=[RED, BLUE, YELLOW, RED][i])
+    d.line([(620, 560), (1180, 560)], fill=INK, width=2)
+    d.polygon([(1100, 200), (1160, 240), (1100, 280)], fill=GOLD)
+
+
+def india_q2_gdp_preview_monday(d: ImageDraw.ImageDraw) -> None:
+    """Growing bars with farm wedge muted."""
+    d.rectangle([100, 180, 480, 560], fill=CREAM)
+    for i, h in enumerate([80, 160, 220, 280, 340]):
+        x = 140 + i * 70
+        d.rectangle([x, 560 - h, x + 50, 560], fill=BLUE)
+    d.polygon([(700, 500), (820, 380), (940, 420), (1060, 300)], fill=YELLOW)
+    d.rectangle([700, 520, 1060, 560], fill=RED)
+    d.ellipse([980, 200, 1140, 280], fill=RED)
+    d.line([(980, 240), (1140, 240)], fill=GOLD, width=3)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -3449,3 +3486,6 @@ if __name__ == "__main__":
     save("india-deepwater-oil-blocks-oalp-november-2026", india_deepwater_oil_blocks_oalp)
     save("tata-steel-apl-apollo-open-offer-november-2026", tata_steel_apl_apollo_open_offer)
     save("indigo-saudi-partial-resume-november-2026", indigo_saudi_partial_resume)
+    save("bajaj-auto-chakan-wage-stalemate-november-2026", bajaj_auto_chakan_wage_stalemate)
+    save("bat-itc-hotels-block-sale-november-2026", bat_itc_hotels_block_sale)
+    save("india-q2-gdp-preview-monday-november-2026", india_q2_gdp_preview_monday)

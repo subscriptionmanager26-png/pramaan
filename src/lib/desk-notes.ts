@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "bajaj-auto-chakan-wage-stalemate-november-2026",
+    title: "Bajaj Auto workers staged a hunger strike over leave and bonus rules",
+    summary:
+      "Wage talks at Bajaj Auto’s Chakan plant that builds Pulsar and Avenger motorcycles stalled on 29 November 2026 as the union held an eight-hour hunger strike, resisting a settlement that ties higher pay to freezing variable dearness allowance and bonuses while management refuses to match 42 days of annual leave offered to other grades.",
+    category: "industry",
+    companyOrSector: "Automobiles / labour",
+    publishedAt: "2026-11-29T14:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bajaj-auto-chakan-wage-stalemate-november-2026"),
+    keyTakeaways: [
+      "Vishwa Kalyan Kamgar Sanghatana called an eight-hour symbolic hunger strike on 29 November 2026 after wage negotiations for about 600 Plant 1 workers deadlocked on annual leave and pay terms.",
+      "The union wants 42 annual leave days for L5 workers on par with lower grades; management offered two extra exigency leave days with a 12-day cap and said it held 34 meetings since May 2026 without conceding more leave.",
+      "Workers fear a proposed wage hike could come with frozen variable dearness allowance and bonus, which would blunt the cash benefit of any headline increase.",
+    ],
+    body: [
+      "What's going on here?",
+      "Two-wheeler plants in Maharashtra run tight shifts, and wage rounds decide how much of profit shows up in take-home pay versus management flexibility on allowances. At Bajaj Auto Ltd’s Chakan Plant 1, which assembles Pulsar and Avenger models, the recognised union Vishwa Kalyan Kamgar Sanghatana represents roughly 600 workers. It filed a charter in April 2026 seeking a new settlement from 1 July 2026. Negotiations since 19 May 2026 have stalled on annual leave and on conditions attached to a wage increase. On 29 November 2026 the union staged an eight-hour symbolic hunger strike near the Akurdi gate while keeping production running for now. The union wants L5 production staff to receive 42 days of annual leave, matching grades it says already enjoy that entitlement across the company. Management counters that business stability rules out more leave and has offered two additional exigency leave days a year, capped at 12 accumulated days, plus better group insurance. Union leaders also object that management’s wage proposal could freeze variable dearness allowance and bonus payments, shrinking the real gain from any percentage hike.",
+      "What does this mean?",
+      "Automakers in India negotiate three-year wage deals while inflation and festival spending keep dearness allowance politically sensitive. Tying a raise to a VDA freeze shifts cost risk to workers if living costs climb again. Leave days matter on six-day production weeks because they are the only buffer for burnout and travel home. Bajaj’s union argues profitability per employee sits well above some peers but leave stays shorter than at rival plants workers cite in the belt. Management says the union is making leave a precondition, which blocks wage math. If talks fail, the union warns production could be hit, though that remains a last step. A prolonged dispute would pressure dispatch schedules on popular motorcycle lines just as the industry watches festive demand and export orders.",
+      "Why should I care?",
+      "If you are waiting on a booked Bajaj motorcycle, track whether Chakan output stays smooth and delivery commitments slip after year-end. Investors in Bajaj Auto should read annual reports for contingent labour provisions and any disclosure on Chakan in coming quarters. Workers in Pune’s automotive cluster should compare leave and VDA clauses in their own pending settlements. Policy readers watching industrial relations need to see whether conciliation is invoked after the symbolic strike. Watch the next management-union meeting calendar, any labour department filing, and whether production loss figures appear in monthly wholesale data.",
+    ],
+  },
+  {
+    slug: "bat-itc-hotels-block-sale-november-2026",
+    title: "British American Tobacco’s India arm will sell its entire ITC Hotels stake at a discount",
+    summary:
+      "Tobacco Manufacturers (India) Limited, a unit of British American Tobacco, is set to sell its full 6.28% holding in ITC Hotels Ltd via a block trade worth about ₹2,288 crore at a floor price of ₹175 per share, roughly 5.2% below the previous close, according to people cited by CNBC-TV18 on 29 November 2026.",
+    category: "industry",
+    companyOrSector: "Hospitality / tobacco divestment",
+    publishedAt: "2026-11-29T13:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bat-itc-hotels-block-sale-november-2026"),
+    keyTakeaways: [
+      "BAT’s India vehicle Tobacco Manufacturers (India) Limited held 6.28% of ITC Hotels as of the September 2026 quarter and is lining up a clean-out block sale of the entire stake.",
+      "The reported floor price of ₹175 per share implies about ₹2,288 crore of stock changing hands at a discount to the 28 November NSE close near ₹184.6.",
+      "ITC Hotels posted strong September-quarter results with net profit up 52% year on year, while promoter entities still own nearly 40% of the listed hospitality arm post demerger.",
+    ],
+    body: [
+      "What's going on here?",
+      "Global tobacco groups often trim equity ties to consumer and hospitality arms when strategy shifts toward nicotine alternatives and capital returns at the parent. ITC Hotels Ltd listed separately after the demerger from the wider ITC group, leaving legacy shareholders such as BAT’s Indian entity Tobacco Manufacturers (India) Limited with a minority listed stake. On 29 November 2026, CNBC-TV18 cited people familiar with the plan saying the BAT unit will sell its entire 6.28% block in a market trade. The reported floor price is ₹175 per share, about 5.2% under the prior session close, valuing the line at roughly ₹2,288 crore. Exchange disclosures for the September 2026 quarter showed promoters holding about 39.85% of ITC Hotels, with public investors owning the rest. ITC Hotels itself reported September-quarter net profit of about ₹201 crore, up 52% year on year, on revenue of ₹1,054 crore.",
+      "What does this mean?",
+      "A block sale at a modest discount is how large legacy holders exit without waiting for weeks of open-market selling. BAT crystallises cash and simplifies a portfolio that no longer maps to hotel management. For ITC Hotels, the trade changes the public float mix but not hotel operations. Buyers are typically institutions that accept a small price give-up for instant size. If the block clears at the floor, it signals demand for Indian hospitality equity even after a strong run in the stock over the past six months. A failed or heavily down-sized book would hint that investors want a deeper discount after recent gains.",
+      "Why should I care?",
+      "If you hold ITC Hotels shares, watch the block window for volume spikes and whether the stock trades through the reported floor. Hospitality competitors should note how much global tobacco capital still sits in listed Indian assets. Investors tracking corporate demergers can compare how quickly former parents monetise residual stakes. Bondholders in the ITC group care more about cash upstream from demerged arms than about this block itself. Watch the executed block price and size, shareholding filings after settlement, and any comment from ITC Hotels on strategic investors.",
+    ],
+  },
+  {
+    slug: "india-q2-gdp-preview-monday-november-2026",
+    title: "Official Q2 growth data arrives Monday while banks expect a figure near 7.5%",
+    summary:
+      "Ahead of the government’s 1 December 2026 release of July-September GDP, State Bank of India, ICRA and Bank of Baroda models point to growth between roughly 7.4% and 7.8%, with agriculture slowing on weak monsoon sowing while industry and services stay firm.",
+    category: "industry",
+    companyOrSector: "Macroeconomy / national accounts",
+    publishedAt: "2026-11-29T12:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-q2-gdp-preview-monday-november-2026"),
+    keyTakeaways: [
+      "The statistics ministry is scheduled to publish Q2 FY27 GDP growth on 1 December 2026; private estimates released 29 November cluster between about 7.4% and 7.8%, above the Reserve Bank of India’s 7.2% forecast.",
+      "ICRA expects agriculture gross value added may ease sharply to around 0.2% from 3.6% in the prior quarter on sub-par monsoon and lower kharif sowing, while industry and services remain robust.",
+      "State Bank of India’s models flag a negative manufacturing deflator, meaning some factories grew in real terms faster than nominal sales, pointing to incomplete pass-through of input costs in several electrical and metal sectors.",
+    ],
+    body: [
+      "What's going on here?",
+      "India’s official growth print sets the tone for budget assumptions, rate expectations and sector commentary for the quarter. The government will release July-September 2026 gross domestic product data on Monday, 1 December 2026. Ahead of that, research desks published preview estimates on 29 November 2026. State Bank of India’s dynamic factor model, tracking dozens of high-frequency indicators, points to GDP growth around 7.8% for the quarter. ICRA expects about 7.5%, a five-quarter low but still fast by global standards. Bank of Baroda sees 7.4% with a possible upside tick. All three are above the Reserve Bank of India’s 7.2% projection. The spread of estimates hinges on agriculture: ICRA warns kharif sowing and patchy monsoon rains may drag farm gross value added to nearly flat growth, while mining, manufacturing, finance and public administration look healthier in the tracking data.",
+      "What does this mean?",
+      "A headline near 7.5% would confirm domestic demand held up even with West Asia oil scares and a slower central government capital spend in the quarter. Weak farm output matters for rural incomes and FMCG volumes into the harvest months, even if services and urban consumption carry the aggregate number. SBI’s note on negative manufacturing deflators is the subtler signal: factories in electrical equipment, electronics and fabricated metals may be absorbing input costs instead of raising finished-goods prices, which squeezes margins until pass-through catches up. That pattern affects listed industrials more than the single GDP percentage does. RBI watchers will compare the print to the 7.2% forecast to judge whether policy commentary shifts.",
+      "Why should I care?",
+      "If you sell into rural India, treat a soft farm print as a volume risk into early 2027 even if GDP looks fine on paper. Home loan and SME borrowers should not expect instant rate moves from one GDP release, but a surprise upside could harden expectations for longer tight liquidity. Investors in consumer and ag-input names should cross-check Monday’s sectoral gross value added breakdown, not only the headline. Track the 1 December official release, any RBI commentary in December, and corporate guidance on rural versus urban demand in upcoming earnings calls.",
+    ],
+  },
+  {
     slug: "india-deepwater-oil-blocks-oalp-november-2026",
     title: "India stopped asking bidders for revenue share on deepwater oil blocks",
     summary:
@@ -16584,6 +16656,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "bajaj-auto-chakan-wage-stalemate-november-2026": "companies",
+  "bat-itc-hotels-block-sale-november-2026": "markets",
+  "india-q2-gdp-preview-monday-november-2026": "policy",
   "india-deepwater-oil-blocks-oalp-november-2026": "policy",
   "tata-steel-apl-apollo-open-offer-november-2026": "markets",
   "indigo-saudi-partial-resume-november-2026": "markets",
