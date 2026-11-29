@@ -3366,6 +3366,38 @@ def swiggy_instamart_layoffs(d: ImageDraw.ImageDraw) -> None:
     d.ellipse([1040, 240, 1120, 320], fill=RED)
 
 
+def india_deepwater_oil_blocks_oalp(d: ImageDraw.ImageDraw) -> None:
+    """Offshore rig stack; seismic wave over abyss."""
+    d.rectangle([80, 360, 200, 560], fill=BLUE)
+    d.polygon([(140, 200), (220, 280), (220, 360), (60, 360)], fill=RED)
+    d.line([(100, 420), (500, 420)], fill=GOLD, width=3)
+    for i in range(5):
+        y = 440 + i * 24
+        d.arc([520, y, 1120, y + 80], 0, 180, fill=YELLOW if i % 2 else BLUE, width=3)
+    d.ellipse([900, 180, 1100, 320], outline=RED, width=5)
+
+
+def tata_steel_apl_apollo_open_offer(d: ImageDraw.ImageDraw) -> None:
+    """Hollow tube cross-section meets offer envelope."""
+    d.ellipse([120, 260, 420, 560], outline=BLUE, width=10)
+    d.ellipse([200, 340, 340, 480], fill=CREAM)
+    d.rounded_rectangle([560, 200, 900, 520], radius=20, fill=YELLOW)
+    d.rectangle([600, 280, 860, 340], fill=RED)
+    d.rectangle([600, 380, 780, 440], fill=BLUE)
+    d.polygon([(980, 300), (1140, 360), (980, 420)], fill=GOLD)
+
+
+def indigo_saudi_partial_resume(d: ImageDraw.ImageDraw) -> None:
+    """Two gates open on route arc; two blocked."""
+    d.arc([100, 200, 500, 600], 300, 30, fill=GOLD, width=5)
+    d.rectangle([620, 280, 720, 520], fill=BLUE)
+    d.rectangle([800, 280, 900, 520], fill=BLUE)
+    d.line([(740, 400), (860, 400)], fill=RED, width=10)
+    d.rectangle([980, 280, 1080, 520], fill=YELLOW)
+    d.line([(1050, 350), (1110, 450)], fill=RED, width=8)
+    d.polygon([(200, 480), (360, 420), (400, 520)], fill=YELLOW)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -3414,3 +3446,6 @@ if __name__ == "__main__":
     save("eighth-pay-commission-fiscal-cost-november-2026", eighth_pay_commission_fiscal_cost)
     save("gail-gnfc-petrochemical-mou-november-2026", gail_gnfc_petrochemical_mou)
     save("shriram-msme-credit-risk-november-2026", shriram_msme_credit_risk)
+    save("india-deepwater-oil-blocks-oalp-november-2026", india_deepwater_oil_blocks_oalp)
+    save("tata-steel-apl-apollo-open-offer-november-2026", tata_steel_apl_apollo_open_offer)
+    save("indigo-saudi-partial-resume-november-2026", indigo_saudi_partial_resume)

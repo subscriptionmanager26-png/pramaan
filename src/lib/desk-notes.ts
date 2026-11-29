@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-deepwater-oil-blocks-oalp-november-2026",
+    title: "India stopped asking bidders for revenue share on deepwater oil blocks",
+    summary:
+      "The Directorate General of Hydrocarbons said on 26 November 2026 that 18 deepwater and ultra-deepwater blocks still open under OALP rounds X and XI will be awarded on exploration work programmes, not revenue-share quotes, with bids due 17 December and eased partner norms for foreign tie-ups with ONGC.",
+    category: "industry",
+    companyOrSector: "Oil & gas / offshore licensing",
+    publishedAt: "2026-11-29T10:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-deepwater-oil-blocks-oalp-november-2026"),
+    keyTakeaways: [
+      "DGH scrapped mandatory revenue-share bidding for Category-I deepwater and ultra-deepwater blocks; scoring now weights proposed seismic work at 80%, with 10% each for originator incentive and deepwater drilling experience.",
+      "Government revenue from Category-I deepwater blocks is tied to windfall gains above $2.5 billion in annual contract revenue for the first five production years, then the higher of 5% of revenue or the windfall slab.",
+      "Eight prior deadline extensions had left 18 blocks covering about 162,000 sq km open; the latest amendment pushed the bid close to 17 December 2026 and relaxed financial qualification for foreign partners of state explorers.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian deep offshore basins need foreign rigs and three-dimensional seismic budgets that domestic explorers rarely fund alone. Eighteen deepwater and ultra-deepwater blocks across OALP Bid Round X and OALP-XI stayed unsold after repeated bid extensions, so the Directorate General of Hydrocarbons issued an amended notice on 26 November 2026. For Category-I producing basins, bidders will no longer quote a revenue share to the government on those blocks. Competition shifts to committed exploration work programmes, scored on a 100-point scale with 80 marks for the seismic programme, 10 for an originator incentive and 10 for deepwater drilling experience. Fiscal terms say Delhi collects only when annual revenue from a contract area exceeds $2.5 billion in the first five production years; from year six, operators pay the greater of 5% of revenue or the applicable windfall slab. The notice also eases financial qualification for foreign partners teaming with Oil and Natural Gas Corporation Ltd or Oil India Ltd and sets a fresh bid deadline of 17 December 2026.",
+      "What does this mean?",
+      "Revenue-share auctions let the government bank a fixed slice of future output upfront, but they also ask explorers to guess oil prices decades ahead before drilling a single well. Moving to work-programme bids rewards operators willing to shoot wide 3D seismic and drill high-cost wells, which is how global majors typically enter frontier acreage. Relaxing partner norms for PSU tie-ups lowers the compliance hurdle for international firms that bring technology but not local balance-sheet scale. The trade-off is that Delhi's cash flow from a field now depends on success and price cycles rather than a signed percentage at award. Blocks that failed under the old scoring had 30 of 100 marks tied to revenue share; removing that may unlock bids on seven Category-I deepwater blocks across the two rounds that were stuck in extension loops.",
+      "Why should I care?",
+      "If you supply offshore services, rig days or seismic crews, watch tender calendars after the 17 December close and whether global majors file consortium papers with ONGC. Gas buyers and refiners should track whether new discoveries eventually diversify import dependence, even though first oil sits years out. Policy readers should compare this template with the monthly deepwater window DGH previewed earlier in November. Investors in ONGC or Oil India should read how partner stakes and work commitments affect capital calls on their balance sheets. Watch bid submissions on 17 December 2026, block-wise award lists, and any competing bids from majors that sat out prior rounds.",
+    ],
+  },
+  {
+    slug: "tata-steel-apl-apollo-open-offer-november-2026",
+    title: "Tata Steel won an extra week to file its APL Apollo takeover papers",
+    summary:
+      "APL Apollo Tubes Ltd said on 27 November 2026 that the Securities and Exchange Board of India extended until 8 December the deadline for Tata Steel Ltd to publish its detailed public statement for a mandatory 26% open offer, alongside Tata's ₹15,510 crore agreement to buy a 26.38% promoter stake from Sanjay Gupta's holding company.",
+    category: "industry",
+    companyOrSector: "Steel / tubes / takeovers",
+    publishedAt: "2026-11-29T08:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("tata-steel-apl-apollo-open-offer-november-2026"),
+    keyTakeaways: [
+      "Tata Steel's public announcement on 23 November 2026 covers a ₹15,510 crore purchase of 26.38% from S Gupta Holding Private Ltd and a separate mandatory open offer for up to 26% of expanded voting capital at ₹2,301.40 per share.",
+      "Full acceptance of the open offer would cost up to about ₹16,756 crore in cash, on top of the promoter block purchase, under the takeover rules.",
+      "Kotak Mahindra Capital, manager to the offer, said SEBI granted a seven-day extension to 8 December 2026 for the detailed public statement after Tata Steel's request; the draft letter-of-offer filing deadline also sits on 8 December.",
+    ],
+    body: [
+      "What's going on here?",
+      "When an acquirer crosses takeover thresholds, Indian law forces a cash open offer to minority shareholders before control can consolidate. Tata Steel Ltd's push to pair with APL Apollo Tubes Ltd moved from asset sales announced earlier in November 2026 to equity papers filed on 23 November. The steelmaker agreed to buy 26.38% from promoter vehicle S Gupta Holding Private Ltd for about ₹15,510 crore and simultaneously launched an open offer for up to 26% of APL Apollo's expanded voting share capital at ₹2,301.40 per share. If every eligible shareholder tenders, that leg could require up to roughly ₹16,756 crore in cash. Kotak Mahindra Capital Company Ltd is running the offer process. APL Apollo told exchanges on 27 November 2026 that SEBI extended the deadline to publish the detailed public statement to 8 December 2026 from 1 December, following Tata Steel's request. The draft letter of offer must also reach SEBI by 8 December.",
+      "What does this mean?",
+      "The extension does not change the offer price or size, but it gives lawyers and bankers another week to stitch the promoter purchase, the open offer and the earlier slump-sale of tube assets into one regulatory narrative. Minority investors will read the detailed statement for funding sources, competition clearance timing and how Tata Steel plans to run a tubes-and-coated-steel platform with the Gupta family still involved operationally. SEBI scrutiny of linked deals has been in the news, so disclosure quality matters as much as headline price. A cash-only offer structure keeps leverage visible on Tata Steel's balance sheet rather than hiding consideration in paper. Traders should not confuse filing delays with withdrawal; the clock simply shifted to 8 December for the next mandatory document.",
+      "Why should I care?",
+      "If you hold APL Apollo shares, decide early whether you might tender into the open offer and watch for the detailed statement on funding and timelines. Tata Steel shareholders should model combined equity and asset payouts against debt and rating guidance. Competitors in structural tubes need to assess whether a Tata-controlled APL Apollo changes contract bidding on infrastructure projects. Bond investors should track how much cash leaves the acquirer before asset-sale proceeds arrive. Watch the 8 December detailed public statement, Competition Commission filings on both the equity and asset legs, and any SEBI comments on related-party sequencing.",
+    ],
+  },
+  {
+    slug: "indigo-saudi-partial-resume-november-2026",
+    title: "IndiGo put Jeddah and Madinah back on the map but kept Riyadh paused",
+    summary:
+      "InterGlobe Aviation Ltd said on 27 November 2026 that IndiGo resumed selected India–Saudi flights to Jeddah and Madinah after a security review while keeping Riyadh and Dammam suspended through 7 December 2026.",
+    category: "industry",
+    companyOrSector: "Aviation / Middle East routes",
+    publishedAt: "2026-11-29T07:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("indigo-saudi-partial-resume-november-2026"),
+    keyTakeaways: [
+      "A 27 November travel advisory on X said IndiGo restarted some Jeddah and Madinah services after assessing operational conditions; Riyadh and Dammam stay off the schedule until 7 December 2026 inclusive.",
+      "Earlier in November the carrier had paused all four Saudi cities as regional security concerns rose after hostilities near Gulf aviation hubs intensified.",
+      "Customers with active bookings continue to receive alerts, with rebooking or refund options on still-cancelled sectors, per the airline's posts.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian leisure and pilgrimage traffic to Saudi Arabia usually rides on stable narrow-body schedules from metros and tier-two cities. When missile and drone incidents near airports pick up, carriers must choose city by city whether seats are safe to sell. IndiGo, India's largest airline by domestic share, had halted flights to Jeddah, Madinah, Riyadh and Dammam earlier in November 2026 while it reviewed security. On 27 November 2026 it posted an updated advisory saying selected operations to Jeddah and Madinah would resume after a careful assessment of conditions and crew considerations. Services to Riyadh and Dammam remain suspended until 7 December 2026. The split schedule means umrah and Red Sea gateway demand can move again on two city pairs while capital and eastern province links stay grounded.",
+      "What does this mean?",
+      "Partial restarts let an airline redeploy aircraft and cabin crew without betting that every Saudi airport faces the same risk profile on the same day. Jeddah and Madinah carry heavy seasonal and religious flows, so reopening them first limits refund churn on the most price-sensitive routes. Keeping Riyadh and Dammam dark preserves option value if security near those hubs worsens again. Corporate travellers may still route through Gulf hubs or competitors for Saudi capital meetings. Yield management teams must sell seats knowing the backlog can close again with little notice.",
+      "Why should I care?",
+      "If you booked Saudi travel for early December, confirm which leg is active before non-refundable hotel or visa steps. Travel desks should maintain alternate routing rules for Riyadh and Dammam through at least 7 December. Investors in InterGlobe Aviation should read international capacity comments alongside domestic load factors, because pauses erase international available seat kilometres even when India stays strong. Watch whether the 7 December date holds for Riyadh and Dammam, peer moves from Air India or Akasa on the same city pairs, and weekly passenger traffic filings once the partial network stabilises.",
+    ],
+  },
+  {
     slug: "honda-alpha-ev-charging-network-november-2026",
     title: "Honda will let Alpha buyers pay at rival chargers from one app",
     summary:
@@ -16512,6 +16584,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-deepwater-oil-blocks-oalp-november-2026": "policy",
+  "tata-steel-apl-apollo-open-offer-november-2026": "markets",
+  "indigo-saudi-partial-resume-november-2026": "markets",
   "honda-alpha-ev-charging-network-november-2026": "companies",
   "india-aluminium-scrap-duty-eu-november-2026": "policy",
   "infosys-h1b-approvals-texas-november-2026": "companies",
