@@ -3435,6 +3435,31 @@ def india_q2_gdp_preview_monday(d: ImageDraw.ImageDraw) -> None:
     d.line([(980, 240), (1140, 240)], fill=GOLD, width=3)
 
 
+def adani_embraer_dholera_aircraft(d: ImageDraw.ImageDraw) -> None:
+    """Regional jet silhouette beside assembly hall blocks."""
+    d.polygon([(180, 520), (320, 440), (520, 420), (720, 380), (900, 360)], fill=BLUE)
+    d.ellipse([820, 340, 920, 400], fill=YELLOW)
+    d.polygon([(280, 400), (360, 360), (400, 440)], fill=RED)
+    for i, h in enumerate([180, 260, 340]):
+        x = 100 + i * 100
+        d.rectangle([x, 560 - h, x + 70, 560], fill=[RED, GOLD, BLUE][i])
+    d.rectangle([640, 180, 1160, 560], fill=BLUE)
+    d.rectangle([680, 220, 1120, 520], fill=CREAM)
+    for y in range(260, 500, 50):
+        d.rectangle([700, y, 1100, y + 24], fill=YELLOW if y % 100 else RED)
+
+
+def adani_nuclear_shanti_roadmap(d: ImageDraw.ImageDraw) -> None:
+    """Reactor dome beside rulebook / policy steps."""
+    d.ellipse([120, 200, 480, 560], outline=BLUE, width=10)
+    d.rectangle([240, 280, 360, 480], fill=YELLOW)
+    d.polygon([(300, 200), (360, 140), (420, 200)], fill=RED)
+    for i, w in enumerate([700, 820, 940, 1060]):
+        d.rectangle([w, 400 - i * 40, w + 80, 520], fill=[BLUE, RED, YELLOW, GOLD][i])
+    d.line([(680, 560), (1180, 560)], fill=INK, width=3)
+    d.polygon([(900, 220), (980, 180), (1060, 220), (980, 260)], fill=GOLD)
+
+
 def sbi_research_50bps_december(d: ImageDraw.ImageDraw) -> None:
     """Rising policy steps beside household EMI gauge."""
     for i, h in enumerate([100, 180, 260, 340, 420]):
@@ -3541,6 +3566,8 @@ if __name__ == "__main__":
     save("bajaj-auto-chakan-wage-stalemate-november-2026", bajaj_auto_chakan_wage_stalemate)
     save("bat-itc-hotels-block-sale-november-2026", bat_itc_hotels_block_sale)
     save("india-q2-gdp-preview-monday-november-2026", india_q2_gdp_preview_monday)
+    save("adani-embraer-dholera-aircraft-november-2026", adani_embraer_dholera_aircraft)
+    save("adani-nuclear-shanti-roadmap-november-2026", adani_nuclear_shanti_roadmap)
     save("sbi-research-50bps-december-november-2026", sbi_research_50bps_december)
     save("hindustan-copper-triple-output-november-2026", hindustan_copper_triple_output)
     save("bajaj-finance-emtn-programme-november-2026", bajaj_finance_emtn_programme)

@@ -26,6 +26,54 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "adani-embraer-dholera-aircraft-november-2026",
+    title: "Adani plans to build Embraer 140-seat jets at Dholera",
+    summary:
+      "In a 29 November 2026 interview, Gautam Adani said the group will sign with Brazil’s Embraer to assemble short-haul commercial aircraft at Dholera in Gujarat, targeting the domestic market with planes suited to routes of about six hours.",
+    category: "industry",
+    companyOrSector: "Aerospace / manufacturing",
+    publishedAt: "2026-11-30T05:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("adani-embraer-dholera-aircraft-november-2026"),
+    keyTakeaways: [
+      "Adani told businessline on 29 November 2026 that a deal with Embraer will cover 140-seat commercial aircraft built at the Dholera special investment region in Gujarat.",
+      "The chairman said output will focus on India’s domestic network, with aircraft suited to roughly six to six-and-a-half hours of flying, not long-haul routes.",
+      "He reiterated that the group has not decided whether to run an airline itself, while aircraft manufacturing moves ahead as part of a stated ₹12-lakh-crore capex pipeline over five to six years.",
+    ],
+    body: [
+      "What's going on here?",
+      "India still imports nearly all of its commercial jets, even as airlines add narrow-body capacity every year. Making shorter-range aircraft closer to home would change how lessors, airlines and state planners think about fleet plans. Speaking to businessline at the group’s Ahmedabad headquarters on 29 November 2026, Gautam Adani said Adani will sign with Brazilian aerospace firm Embraer to build 140-seat commercial aircraft at Dholera in Gujarat. He described the jets as suited to domestic routes with total flying time of about six to six-and-a-half hours, not intercontinental legs. Adani said output will largely serve the Indian market. The comments land as the group also outlines a heavy multi-year capital spend pipeline, including nuclear and eastern-state infrastructure, but the aircraft plan is a distinct manufacturing bet inside that agenda. Adani stressed the group has not settled whether it will operate an airline, though it is pushing ahead on production.",
+      "What does this mean?",
+      "Passenger jets are among the hardest industrial products to certify and finance. A greenfield plant at Dholera would need federal approvals, supply chains for avionics and engines, and airline purchase commitments before metal cuts. Embraer brings airframe know-how; local integration still depends on policy support, skilled labour and testing infrastructure. If the plant scales, domestic carriers could shorten delivery lead times versus importing every frame from Airbus or Boeing lines abroad. Lessors might still price Indian-assembled jets against global residual values until a track record builds. State governments often bundle land, power and tax breaks for such projects, so execution timelines matter as much as the headline partnership. Rivals in aerospace and defence will watch whether this is final assembly or deeper indigenisation.",
+      "Why should I care?",
+      "If you work in aviation, procurement or industrial policy, track the Embraer term sheet, Directorate General of Civil Aviation factory approvals and any airline letters of intent that anchor the first production slots. Travellers will not see new cabins tomorrow, but a credible local line could eventually change how aggressively Indian carriers negotiate narrow-body leases. Suppliers of composites, wiring and MRO services in Gujarat and Maharashtra should watch hiring and vendor lists from Dholera. Investors in airport and airline stocks should read Adani’s aircraft push alongside its airport concessions, without assuming the group will cross-subsidise fares. Watch ministry statements on aerospace manufacturing zones, Embraer filing disclosures, and whether listed Adani entities capitalise the plant or keep it in unlisted vehicles.",
+    ],
+  },
+  {
+    slug: "adani-nuclear-shanti-roadmap-november-2026",
+    title: "Adani is lining up nuclear sites while SHANTI rules are still pending",
+    summary:
+      "Gautam Adani said on 29 November 2026 that the group targets 10,000 megawatts of nuclear capacity by 2035 across five or six projects worth more than ₹2.5 lakh crore, with land work underway but final investments waiting on rules under the SHANTI nuclear law.",
+    category: "industry",
+    companyOrSector: "Energy / nuclear",
+    publishedAt: "2026-11-30T05:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("adani-nuclear-shanti-roadmap-november-2026"),
+    keyTakeaways: [
+      "Adani told businessline the group has formally announced a 10,000 MW nuclear goal by 2035, spread across roughly five or six projects with combined investment above ₹2.5 lakh crore.",
+      "Land acquisition is active in Rajasthan, Maharashtra, Madhya Pradesh and Gujarat while the group evaluates Indian and foreign reactor technologies.",
+      "He said spending will accelerate once final rules under the SHANTI Bill are published; until then the programme stays in preparation mode.",
+    ],
+    body: [
+      "What's going on here?",
+      "India wants baseload clean power beyond coal and intermittent renewables, but private capital in nuclear has moved slowly because liability, site approvals and fuel rules sat in grey zones for years. Parliament passed the SHANTI nuclear energy bill to open the door to wider participation, yet project economics depend on the implementing rules. In the 29 November 2026 businessline interview, Gautam Adani said Adani has committed publicly to reach 10,000 megawatts of nuclear capacity by 2035. He put land acquisition work in motion across Rajasthan, Maharashtra, Madhya Pradesh and Gujarat. The chairman framed five or six projects with cumulative investment of more than ₹2.5 lakh crore. Adani said the group is comparing Indian and foreign reactor designs, but the next capital surge waits for final SHANTI rules. Until those land, the roadmap is preparatory rather than fully funded construction.",
+      "What does this mean?",
+      "Nuclear plants take a decade or more from site work to grid sync. Early land banking and technology choices matter because transmission corridors and water access get locked in years before generation. A conglomerate best known for ports, power transmission and renewables entering nuclear would diversify India's private energy mix if regulators allow equity and operating models that banks can underwrite. The SHANTI rulebook will spell out safety oversight, fuel sourcing and who bears accident liability. Clear rules could pull in more bidders; vague ones leave only state-owned Nuclear Power Corporation of India and a handful of risks-tolerant players. Adani’s eastern-state infrastructure push runs on a parallel track; nuclear spending would strain balance sheets unless phased and ring-fenced in listed units with their own covenants.",
+      "Why should I care?",
+      "If you buy power from discoms or run energy-intensive factories, watch whether new nuclear capacity actually lowers evening peak prices in the 2030s or simply replaces retiring coal. Lenders and bondholders in Adani Group paper should model nuclear equity cheques against the ₹12-lakh-crore multi-sector capex figure Adani cited in the same interview. Communities near shortlisted sites should track environmental hearings and employment promises before land transfers close. Policy watchers should read SHANTI rules alongside Rajasthan and Gujarat site notifications. Track atomic energy department gazette releases, Adani exchange disclosures on nuclear subsidiaries, and whether other private groups file comparable site plans after rules publish.",
+    ],
+  },
+  {
     slug: "sbi-research-50bps-december-november-2026",
     title: "SBI’s research desk now expects a 50 basis point RBI hike in December",
     summary:
@@ -16776,6 +16824,8 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "adani-embraer-dholera-aircraft-november-2026": "companies",
+  "adani-nuclear-shanti-roadmap-november-2026": "policy",
   "sbi-research-50bps-december-november-2026": "policy",
   "hindustan-copper-triple-output-november-2026": "policy",
   "bajaj-finance-emtn-programme-november-2026": "markets",
