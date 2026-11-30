@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "ownly-food-delivery-fee-bengaluru-november-2026",
+    title: "Ownly will charge for short food orders in Bengaluru",
+    summary:
+      "Rapido-owned food delivery app Ownly introduced distance-based delivery fees in Bengaluru from 30 November 2026, including ₹25 on orders below ₹99, while Swiggy and Eternal's Zomato leaned on loyalty programmes to keep frequent diners on free or discounted delivery.",
+    category: "industry",
+    companyOrSector: "Food delivery / quick commerce",
+    publishedAt: "2026-11-30T21:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("ownly-food-delivery-fee-bengaluru-november-2026"),
+    keyTakeaways: [
+      "Ownly ended its blanket zero-delivery-fee pitch on 30 November 2026 in Bengaluru, charging ₹25 when the basket falls below ₹99 and adding distance-based surcharges on longer runs.",
+      "Swiggy One and Zomato Gold-style memberships continue to offer free or discounted delivery on qualifying orders, including Zomato waiving delivery fees above ₹49 for loyalty members during the festive season.",
+      "Restaurant groups cited in industry commentary say high commissions on incumbent platforms are pushing operators to trial lower-fee entrants such as Ownly and Toing, though unit economics for the newcomers remain unproven.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's food delivery market still fights for habitual users through the total checkout price, not just restaurant choice. Rapido's Ownly, which entered Bengaluru with free delivery as a hook, said on 30 November 2026 it will charge distance-based fees citywide. Orders under ₹99 now carry a ₹25 delivery line, while larger baskets stay free at the base tier. Longer routes can attract extra charges. The move breaks from the zero-fee model Ownly used to win trials against Swiggy and Eternal-controlled Zomato. Meanwhile incumbents are leaning on subscription perks. Swiggy One bundles free delivery on selected orders with promotions. Zomato has offered zero delivery above ₹49 for loyalty members and held back platform-fee increases through the festive weeks. Industry analysts quoted in trade media say some restaurants hope newer apps with lower commission quotes will offset incumbent charges, though both Ownly and Toing are still testing whether thinner commissions can fund riders and marketing.",
+      "What does this mean?",
+      "Delivery fee is where apps convert trial users into profitable orders. Subsidising every run bought market share but burned cash; charging on small baskets nudges diners toward higher ticket sizes or membership tiers. Ownly's shift signals Rapido wants contribution margin even if growth slows. Zomato and Swiggy can still undercut on headline fees for members, which matters because frequent urban diners skew toward subscriptions during price wars. Restaurants sit in the middle: lower commission rates only help if volumes stay steady after fee changes. Datum's Satish Meena noted in press coverage that eateries remain uncomfortable with 20%-plus commissions on legacy apps, so they are willing to list on alternatives, but profitability at those alternatives is not yet established.",
+      "Why should I care?",
+      "If you order meals in Bengaluru, compare the delivery line and any membership break-even before you default to one app. A ₹99 threshold matters on solo lunches. Restaurant owners should track whether Ownly orders hold up after the fee switch and whether riders still show on time. Investors in listed Eternal or Swiggy should read this as continued checkout competition, not a profit turn for the sector. Watch Ownly's fee table in other cities, Swiggy and Zomato membership uptake data in quarterly results, and any commission renegotiations after the festive spike.",
+    ],
+  },
+  {
+    slug: "gst-portal-cancellation-refund-december-2026",
+    title: "The GST portal will auto-cancel idle registrations from December",
+    summary:
+      "From 1 December 2026 India's GST Network is rolling out automatic online cancellation for certain compliant taxpayers who stop filing, alongside a revised refund application in FORM GST RFD-01 with new categories and validation rules.",
+    category: "industry",
+    companyOrSector: "Tax compliance / indirect tax",
+    publishedAt: "2026-11-30T20:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("gst-portal-cancellation-refund-december-2026"),
+    keyTakeaways: [
+      "The GST portal's 1 December 2026 update adds automatic online registration cancellation for eligible taxpayers who meet compliance thresholds but remain inactive, reducing manual follow-ups by tax officers.",
+      "FORM GST RFD-01, used to claim refunds of accumulated input tax credit or tax paid, is being revised with additional refund categories and stricter validation before submission.",
+      "The changes land the same week as other compliance tweaks, so finance teams must reconcile master data before filing December returns.",
+    ],
+    body: [
+      "What's going on here?",
+      "Goods and services tax registration ties every invoicing business into monthly or quarterly returns on the GST Network portal. Idle registrations clog enforcement databases and make revenue leakage harder to spot. From 1 December 2026 the portal will start automatically cancelling registrations online for taxpayers who qualify under the new compliant-taxpayer pathway when they stop filing and trading. Officials framed the tool as reducing manual scrutiny for honest dormant entities while keeping the register accurate. The same release window updates FORM GST RFD-01, the standard refund application for excess input tax credit or tax paid on exports. The form adds refund categories and validation checks that reject incomplete claims before they enter the processing queue.",
+      "What does this mean?",
+      "Automatic cancellation shifts risk to businesses that pause operations but forget to formally surrender GSTINs. A dormant registration can disappear without a field visit, which helps revenue officers but can surprise owners who plan to restart trading later. Revised refund rules aim to cut rework on export and inverted-duty claims, where mismatched invoice data often delays disbursement for months. Validations at filing time should surface errors earlier, though first-time users may need sandbox testing. Chartered accountants typically batch December changes; this one arrives alongside RBI liquidity tweaks and RBI policy anticipation, so smaller firms with thin finance teams face a crowded compliance calendar.",
+      "Why should I care?",
+      "If you run a shop, franchise or services firm registered for GST, confirm whether any registration is truly idle before 1 December and file for surrender proactively if you intend to stop. Restarting later requires a fresh registration path. Export houses and manufacturers claiming refunds should walk one November invoice through the updated RFD-01 workflow in the portal sandbox to catch validation errors. Investors rarely trade on GST IT releases, but delayed refunds show up in working-capital commentary on consumer and industrial earnings calls. Watch GSTN advisories, state commercial tax circulars, and December GSTR-1/GSTR-3B error rates for signs the validations are blocking legitimate claims.",
+    ],
+  },
+  {
+    slug: "powergrid-fy27-borrowing-ecb-november-2026",
+    title: "Power Grid approved ₹45,000 crore of borrowing for next year",
+    summary:
+      "Power Grid Corporation of India's board on 30 November 2026 cleared raising up to ₹45,000 crore in FY27 through bonds and other domestic sources and unsecured external commercial borrowing facilities of $800 million from Export Development Canada and the Asian Development Bank.",
+    category: "industry",
+    companyOrSector: "Power transmission / utilities",
+    publishedAt: "2026-11-30T22:40:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("powergrid-fy27-borrowing-ecb-november-2026"),
+    keyTakeaways: [
+      "The board authorised up to ₹45,000 crore of fundraising for FY27 via domestic bonds and related instruments, with terms to be set at issuance.",
+      "It also approved $600 million of unsecured ECB from Export Development Canada and $200 million from the Asian Development Bank.",
+      "Power Grid separately named Pankaj Pandey as additional director for operations effective 1 December 2026, highlighting execution focus on high-voltage networks and battery storage bids.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's interstate transmission utility builds and maintains the high-voltage lines that move electricity from generators to state grids. Capital spend runs into tens of thousands of crores each year as renewable parks connect and old corridors get upgraded. On 30 November 2026 Power Grid Corporation of India Ltd said its board approved a borrowing plan of up to ₹45,000 crore for financial year 2026-27. Funds may come through taxable or tax-free domestic bonds, including private placements, as well as other permitted sources. The same meeting cleared $600 million of unsecured external commercial borrowing from Export Development Canada and $200 million from the Asian Development Bank. Regulatory filings did not attach a project-wise split to the headline number. The board also appointed executive director Pankaj Pandey as director (operations) from 1 December 2026. Pandey has led tariff-based competitive transmission bidding, including large high-voltage direct current lines and early battery storage projects.",
+      "What does this mean?",
+      "A ₹45,000 crore envelope signals the central transmission company expects another heavy capex year even as borrowing costs stay elevated ahead of the Reserve Bank of India's December policy review. Domestic bonds remain the core funding tool; the ECB tranche diversifies currency and investor base for specific corridors where multilateral lenders are comfortable. For state discoms and generators, timely line commissioning determines whether new solar and wind capacity can flow without congestion charges. Higher utility debt at the transmission layer does not automatically raise household tariffs, but it feeds into regulated asset bases and future tariff petitions. Named leadership on operations underscores execution risk on complex HVDC and storage packages, not just financial approvals.",
+      "Why should I care?",
+      "If you bid on transmission equipment, insulation, or substation contracts, board-level fundraising is the green light that purchase committees will draw down over the year. Corporate treasurers holding Power Grid bonds should watch issuance calendars and spread moves against other AAA PSU paper. Renewable developers should map which corridors the fresh ECB might fund versus domestically financed lines. Retail investors in the listed stock care more about commissioning milestones than the borrowing headline alone. Watch subsequent exchange disclosures on bond tranches, central electricity regulatory commission tariff orders, and Pandey's first public comments on storage and HVDC awards.",
+    ],
+  },
+  {
     slug: "india-q2-gdp-7-9-print-november-2026",
     title: "India's economy grew 7.9% in the July-September quarter",
     summary:
@@ -16968,6 +17040,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "ownly-food-delivery-fee-bengaluru-november-2026": "companies",
+  "gst-portal-cancellation-refund-december-2026": "policy",
+  "powergrid-fy27-borrowing-ecb-november-2026": "policy",
   "india-q2-gdp-7-9-print-november-2026": "policy",
   "india-october-iip-surge-november-2026": "companies",
   "tata-sons-board-listing-approval-november-2026": "markets",

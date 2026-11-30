@@ -3580,6 +3580,43 @@ def sp_group_tata_sons_buyback_letter(d: ImageDraw.ImageDraw) -> None:
     d.line([(860, 390), (900, 390)], fill=INK, width=3)
 
 
+def ownly_food_delivery_fee(d: ImageDraw.ImageDraw) -> None:
+    """Checkout total vs loyalty shield."""
+    d.rounded_rectangle([100, 260, 440, 520], radius=24, fill=BLUE)
+    d.rectangle([140, 320, 400, 360], fill=CREAM)
+    d.rectangle([140, 380, 320, 420], fill=RED)
+    d.rectangle([140, 440, 280, 480], fill=YELLOW)
+    d.rounded_rectangle([680, 200, 880, 560], radius=20, fill=RED)
+    d.ellipse([720, 240, 840, 360], fill=GOLD)
+    for i, h in enumerate([80, 140, 200]):
+        d.rectangle([940 + i * 70, 560 - h, 990 + i * 70, 560], fill=[YELLOW, BLUE, RED][i])
+    d.polygon([(600, 400), (680, 360), (680, 440)], fill=GOLD)
+
+
+def gst_portal_cancellation_refund(d: ImageDraw.ImageDraw) -> None:
+    """Dormant registration door vs refund pipeline."""
+    d.rectangle([120, 180, 320, 560], fill=BLUE)
+    d.rectangle([160, 220, 280, 500], fill=CREAM)
+    d.polygon([(200, 500), (240, 540), (200, 580), (160, 540)], fill=RED)
+    d.rectangle([480, 260, 1180, 320], fill=GOLD)
+    d.rectangle([480, 360, 1100, 420], fill=BLUE)
+    d.rectangle([480, 460, 1050, 520], fill=YELLOW)
+    for x in range(720, 1160, 80):
+        d.polygon([(x, 340), (x + 20, 320), (x + 40, 340)], fill=RED)
+
+
+def powergrid_fy27_borrowing_ecb(d: ImageDraw.ImageDraw) -> None:
+    """Transmission towers fed by dual funding pipes."""
+    d.line([(200, 560), (200, 200)], fill=BLUE, width=14)
+    d.line([(320, 560), (320, 240)], fill=BLUE, width=10)
+    d.polygon([(160, 200), (360, 200), (260, 120)], fill=RED)
+    d.line([(160, 200), (360, 200)], fill=GOLD, width=3)
+    d.rectangle([640, 280, 1180, 340], fill=YELLOW)
+    d.rectangle([640, 380, 1080, 440], fill=BLUE)
+    d.arc([700, 160, 1100, 520], 270, 90, fill=RED, width=8)
+    d.ellipse([1020, 420, 1140, 540], fill=GOLD)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -3647,3 +3684,6 @@ if __name__ == "__main__":
     save("bajaj-finance-emtn-programme-november-2026", bajaj_finance_emtn_programme)
     save("gail-chhainsa-datacentre-jv-november-2026", gail_chhainsa_datacentre_jv)
     save("sp-group-tata-sons-buyback-letter-november-2026", sp_group_tata_sons_buyback_letter)
+    save("ownly-food-delivery-fee-bengaluru-november-2026", ownly_food_delivery_fee)
+    save("gst-portal-cancellation-refund-december-2026", gst_portal_cancellation_refund)
+    save("powergrid-fy27-borrowing-ecb-november-2026", powergrid_fy27_borrowing_ecb)
