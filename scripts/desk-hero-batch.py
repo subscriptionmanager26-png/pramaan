@@ -3435,6 +3435,42 @@ def india_q2_gdp_preview_monday(d: ImageDraw.ImageDraw) -> None:
     d.line([(980, 240), (1140, 240)], fill=GOLD, width=3)
 
 
+def msedcl_billion_dollar_ipo(d: ImageDraw.ImageDraw) -> None:
+    """Discom tower beside capital inflow steps."""
+    d.rectangle([140, 200, 520, 560], fill=BLUE)
+    for y in range(240, 520, 60):
+        d.line([(180, y), (480, y)], fill=GOLD, width=2)
+    d.polygon([(300, 160), (360, 120), (420, 160)], fill=RED)
+    for i, h in enumerate([120, 200, 280, 360]):
+        x = 680 + i * 90
+        d.rectangle([x, 560 - h, x + 60, 560], fill=[RED, YELLOW, BLUE, GOLD][i])
+    d.line([(660, 560), (1180, 560)], fill=INK, width=2)
+
+
+def jindal_drilling_ongc_rig_contracts(d: ImageDraw.ImageDraw) -> None:
+    """Jack-up rig silhouette with stacked contract bars."""
+    d.rectangle([280, 380, 320, 560], fill=GOLD)
+    d.rectangle([200, 520, 400, 560], fill=BLUE)
+    d.polygon([(220, 380), (300, 280), (380, 380)], fill=RED)
+    d.ellipse([260, 200, 340, 280], fill=YELLOW)
+    for i, h in enumerate([140, 220, 300]):
+        x = 700 + i * 110
+        d.rectangle([x, 560 - h, x + 80, 560], fill=[BLUE, RED, YELLOW][i])
+    d.arc([640, 180, 1160, 400], 20, 160, fill=GOLD, width=4)
+
+
+def msci_india_standard_rebalance(d: ImageDraw.ImageDraw) -> None:
+    """Index tiles with capital flow chevrons."""
+    for i in range(4):
+        x = 120 + i * 110
+        d.rectangle([x, 220, x + 90, 320], fill=[RED, BLUE, YELLOW, GOLD][i])
+    d.polygon([(720, 500), (860, 420), (1000, 460), (1120, 380), (1160, 400)], fill=BLUE)
+    for i, h in enumerate([80, 140, 200, 260]):
+        x = 720 + i * 100
+        d.rectangle([x, 560 - h, x + 50, 560], fill=[YELLOW, RED, BLUE, GOLD][i])
+    d.polygon([(900, 200), (980, 160), (1060, 200)], fill=RED)
+
+
 def adani_embraer_dholera_aircraft(d: ImageDraw.ImageDraw) -> None:
     """Regional jet silhouette beside assembly hall blocks."""
     d.polygon([(180, 520), (320, 440), (520, 420), (720, 380), (900, 360)], fill=BLUE)
@@ -3566,6 +3602,9 @@ if __name__ == "__main__":
     save("bajaj-auto-chakan-wage-stalemate-november-2026", bajaj_auto_chakan_wage_stalemate)
     save("bat-itc-hotels-block-sale-november-2026", bat_itc_hotels_block_sale)
     save("india-q2-gdp-preview-monday-november-2026", india_q2_gdp_preview_monday)
+    save("msedcl-billion-dollar-ipo-november-2026", msedcl_billion_dollar_ipo)
+    save("jindal-drilling-ongc-rig-contracts-november-2026", jindal_drilling_ongc_rig_contracts)
+    save("msci-india-standard-rebalance-november-2026", msci_india_standard_rebalance)
     save("adani-embraer-dholera-aircraft-november-2026", adani_embraer_dholera_aircraft)
     save("adani-nuclear-shanti-roadmap-november-2026", adani_nuclear_shanti_roadmap)
     save("sbi-research-50bps-december-november-2026", sbi_research_50bps_december)

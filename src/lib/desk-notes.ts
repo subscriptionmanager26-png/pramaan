@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "msedcl-billion-dollar-ipo-november-2026",
+    title: "Maharashtra's state power distributor is lining up a billion-dollar listing",
+    summary:
+      "Bloomberg reported on 30 November 2026 that Maharashtra State Electricity Distribution Co could file draft papers this week for an IPO of up to about $1 billion, with parent MSEB Holding expected to sell roughly a 10% stake in India's largest customer-facing utility.",
+    category: "industry",
+    companyOrSector: "Power / privatisation",
+    publishedAt: "2026-11-30T11:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("msedcl-billion-dollar-ipo-november-2026"),
+    keyTakeaways: [
+      "MSEDCL serves millions of homes and factories across Maharashtra; a partial listing would be among the largest utility floats attempted in India.",
+      "Bloomberg cited people familiar with the plan saying MSEB Holding may offer about 10% of the company, with draft filing possible in the week of 30 November 2026.",
+      "State discom listings test whether investors will fund grid upgrades and loss reduction when tariffs and politics still sit partly outside boardrooms.",
+    ],
+    body: [
+      "What's going on here?",
+      "Electricity bills in Maharashtra still flow through a state-owned distribution company that buys power from generators and collects from households, shops and factories. Maharashtra State Electricity Distribution Co Ltd, known as MSEDCL, is the customer-facing arm of the sector. Bloomberg reported on 30 November 2026 that the company could file draft offer papers as early as that week for an initial public offering sized at up to about $1 billion. People cited in the report said parent MSEB Holding is likely to sell roughly a 10% stake. Nothing is final until regulators clear a red herring prospectus and the state signs off on timing, but the signal is clear: Delhi and Mumbai want private capital to help fund wires, billing systems and renewable integration without leaning only on state budgets.",
+      "What does this mean?",
+      "Distribution companies in India carry legacy losses, delayed subsidy payments and political pressure on tariffs. A listed minority stake does not erase those issues, but it can force quarterly disclosure, independent directors and a market price for equity used in refinancing. Investors will ask how much tariff true-up is allowed, what agricultural cross-subsidy remains and whether smart metering contracts actually cut theft. A $1 billion book would also test appetite at a time when long-bond yields are rising on Reserve Bank of India hike fears. If the issue prices, other large state discoms may study the template; if it slips, blame may land on valuation or regulatory uncertainty rather than weak power demand.",
+      "Why should I care?",
+      "If you live in Maharashtra, watch whether listing plans come with a clearer roadmap for daytime power and fewer billing disputes, not just a stock market event. Industrial buyers should track whether equity capital eases delayed upgrades to feeders that matter for factories. Policy readers should compare this route with the Union government’s broader discom reform grants and payment security funds. Investors should wait for filed financials and tariff orders before sizing the opportunity. Track draft papers on the Securities and Exchange Board of India site, Maharashtra cabinet notes on divestment, and any employee union responses before the roadshow.",
+    ],
+  },
+  {
+    slug: "jindal-drilling-ongc-rig-contracts-november-2026",
+    title: "ONGC signed two jack-up rig deals with Jindal Drilling worth more than ₹1,100 crore",
+    summary:
+      "Oil and Natural Gas Corporation awarded Jindal Drilling and Industries Ltd three-year contracts on 29 November 2026 for rigs Jindal Star and Virtue-I, with combined estimated revenue above ₹1,143 crore at effective day rates near ₹52 lakh each.",
+    category: "industry",
+    companyOrSector: "Oil services / offshore",
+    publishedAt: "2026-11-30T11:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("jindal-drilling-ongc-rig-contracts-november-2026"),
+    keyTakeaways: [
+      "Jindal Drilling informed exchanges on 29 November 2026 that ONGC issued notifications of award for both rigs, each for 36 months.",
+      "The Jindal Star contract carries an effective day rate of about ₹52.5 lakh, implying revenue above ₹574 crore over the term; Virtue-I is priced near ₹52 lakh for roughly ₹569 crore.",
+      "The awards extend offshore drilling work for a mid-cap services firm even as its September-quarter profit fell year on year on lower other income.",
+    ],
+    body: [
+      "What's going on here?",
+      "India’s largest oil producer still hires private jack-up rigs to drill and work over offshore wells when its own fleet is booked. Oil and Natural Gas Corporation Ltd issued two notifications of award to Jindal Drilling and Industries Ltd on 29 November 2026, according to an exchange filing that day. Rig Jindal Star is contracted for three years at an effective day rate of about ₹52.50 lakh, with estimated cumulative revenue above ₹574 crore. Rig Virtue-I runs at roughly ₹51.99 lakh per day for a similar term, worth nearly ₹569 crore. Together the deals exceed ₹1,143 crore of contracted work. Jindal Drilling, part of the DP Jindal Group, supplies offshore rigs plus directional drilling and mud logging. The news landed as markets opened on 30 November and the stock rallied sharply in early trade.",
+      "What does this mean?",
+      "Multi-year rig awards give services companies revenue visibility that quarterly spot charters do not. Day rates in the low ₹50-lakh band signal ONGC is paying for utilisation rather than bargain hunting, which helps contractors cover rig mobilisation and crew costs. The contracts do not by themselves reverse a weaker September quarter, when profit fell after a slump in other income, but they backfill the order book through 2029. For ONGC, locked rigs reduce downtime risk on mature western offshore fields. Broader energy security debates still depend on exploration success, yet keeping rigs warm matters when import bills stay sensitive to crude volatility.",
+      "Why should I care?",
+      "If you invest in oilfield services, compare day rates and tenure against peers with overlapping ONGC exposure. Oil ministry officials tracking domestic output should watch whether rig availability improves well completion schedules. Coastal employment hubs benefit when three-year contracts keep crews on payroll. Do not treat a one-day share spike as proof of earnings recovery until operating margins in the December and March quarters confirm execution. Watch rig utilisation disclosures, any amendments to contract schedules, and ONGC’s own capex bulletin for additional jack-up tenders.",
+    ],
+  },
+  {
+    slug: "msci-india-standard-rebalance-november-2026",
+    title: "Today's MSCI rebalance may send up to $2 billion into Indian shares",
+    summary:
+      "MSCI's 30 November 2026 index rebalance takes effect 1 December 2026; Nuvama estimates fresh demand of about $1.5–2 billion, led by Coforge, LIC, Adani Green Energy and Meesho entering the global standard index while PI Industries faces exclusion.",
+    category: "industry",
+    companyOrSector: "Markets / passive flows",
+    publishedAt: "2026-11-30T10:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("msci-india-standard-rebalance-november-2026"),
+    keyTakeaways: [
+      "Index changes are scheduled at Monday's close with effect from Tuesday, 1 December 2026, after MSCI's November review.",
+      "Nuvama Alternative and Quantitative Research estimated potential inflows of $616 million for Coforge, $472 million for LIC, $330 million for Adani Green and $307 million for Meesho among the headline additions.",
+      "MSCI dropped planned inclusions of SG Mart and E2E Networks from its small-cap index after India's surveillance measures flagged them ineligible.",
+    ],
+    body: [
+      "What's going on here?",
+      "Global funds that hug MSCI benchmarks must buy and sell on preset dates, even when headlines are busy with rate meetings and takeover drama. The index provider's semi-annual rebalance for India is set for the close of trade on Monday, 30 November 2026, with changes effective from Tuesday, 1 December 2026. Research from Nuvama Alternative and Quantitative Research, cited in market coverage that morning, put potential aggregate inflows into Indian equities at about $1.5 billion to $2 billion. Coforge leads the addition estimates at roughly $616 million, followed by Life Insurance Corporation of India, Adani Green Energy and Meesho among names entering the MSCI Global Standard Index. PI Industries is slated for exclusion with an estimated $106 million of outflows. Separately, MSCI halted small-cap additions for SG Mart and E2E Networks after India's Additional Surveillance Measure list made them ineligible under index methodology.",
+      "What does this mean?",
+      "Passive and closet-index funds buy at the close on rebalance day, which can widen volumes on a handful of lines regardless of that day's earnings news. Inclusions are not a judgment on fair value; they are a liquidity event. Stocks with limited public float sometimes jump into the close and mean-revert once forced buying ends. Surveillance-based exclusions show Indian regulators can keep speculative small caps out of global indices even when free float looks large enough on paper. Active investors often fade the close if they believe prices overshoot fundamentals.",
+      "Why should I care?",
+      "If you own Coforge, LIC, Adani Green or Meesho, expect heavier volume and possible volatility around the closing auction on 30 November 2026. Traders should not chase illiquid derivatives on rebalance names without checking index weight caps. Long-term holders can mostly ignore one-day flows unless corporate action changes free float. Watch executed closing prices, foreign portfolio investor data for the first week of December, and whether PI Industries stabilises after passive selling. Future index reviews will again interact with India's surveillance rules, so read eligibility before treating small-cap rips as durable trends.",
+    ],
+  },
+  {
     slug: "adani-embraer-dholera-aircraft-november-2026",
     title: "Adani plans to build Embraer 140-seat jets at Dholera",
     summary:
@@ -16824,6 +16896,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "msedcl-billion-dollar-ipo-november-2026": "policy",
+  "jindal-drilling-ongc-rig-contracts-november-2026": "companies",
+  "msci-india-standard-rebalance-november-2026": "markets",
   "adani-embraer-dholera-aircraft-november-2026": "companies",
   "adani-nuclear-shanti-roadmap-november-2026": "policy",
   "sbi-research-50bps-december-november-2026": "policy",
