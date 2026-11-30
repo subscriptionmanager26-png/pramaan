@@ -3435,6 +3435,38 @@ def india_q2_gdp_preview_monday(d: ImageDraw.ImageDraw) -> None:
     d.line([(980, 240), (1140, 240)], fill=GOLD, width=3)
 
 
+def india_q2_gdp_7_9_print(d: ImageDraw.ImageDraw) -> None:
+    """National accounts bars with confirmed milestone marker."""
+    for i, h in enumerate([100, 180, 260, 320]):
+        x = 120 + i * 80
+        d.rectangle([x, 560 - h, x + 55, 560], fill=[BLUE, YELLOW, RED, BLUE][i])
+    d.ellipse([720, 200, 880, 360], fill=YELLOW)
+    d.polygon([(800, 180), (840, 220), (760, 220)], fill=GOLD)
+    d.line([(700, 560), (1180, 560)], fill=INK, width=2)
+    d.rectangle([980, 400, 1140, 560], fill=RED)
+
+
+def india_october_iip_surge(d: ImageDraw.ImageDraw) -> None:
+    """Factory stack and climbing output curve."""
+    d.rectangle([140, 280, 480, 560], fill=BLUE)
+    for y in range(320, 520, 50):
+        d.line([(180, y), (440, y)], fill=GOLD, width=2)
+    d.polygon([(700, 520), (850, 380), (1000, 420), (1150, 260)], fill=RED)
+    for i, h in enumerate([140, 220, 300, 380]):
+        x = 700 + i * 80
+        d.rectangle([x, 560 - h, x + 50, 560], fill=[YELLOW, BLUE, RED, YELLOW][i])
+
+
+def tata_sons_board_listing_approval(d: ImageDraw.ImageDraw) -> None:
+    """Holding-company pillar with market arch gateway."""
+    d.rectangle([200, 180, 360, 560], fill=BLUE)
+    d.rectangle([240, 220, 320, 520], fill=CREAM)
+    d.polygon([(280, 140), (340, 180), (220, 180)], fill=GOLD)
+    d.arc([680, 200, 1100, 560], 200, 340, fill=RED, width=12)
+    d.rectangle([740, 420, 1040, 560], fill=YELLOW)
+    d.line([(680, 560), (1180, 560)], fill=INK, width=2)
+
+
 def msedcl_billion_dollar_ipo(d: ImageDraw.ImageDraw) -> None:
     """Discom tower beside capital inflow steps."""
     d.rectangle([140, 200, 520, 560], fill=BLUE)
@@ -3602,6 +3634,9 @@ if __name__ == "__main__":
     save("bajaj-auto-chakan-wage-stalemate-november-2026", bajaj_auto_chakan_wage_stalemate)
     save("bat-itc-hotels-block-sale-november-2026", bat_itc_hotels_block_sale)
     save("india-q2-gdp-preview-monday-november-2026", india_q2_gdp_preview_monday)
+    save("india-q2-gdp-7-9-print-november-2026", india_q2_gdp_7_9_print)
+    save("india-october-iip-surge-november-2026", india_october_iip_surge)
+    save("tata-sons-board-listing-approval-november-2026", tata_sons_board_listing_approval)
     save("msedcl-billion-dollar-ipo-november-2026", msedcl_billion_dollar_ipo)
     save("jindal-drilling-ongc-rig-contracts-november-2026", jindal_drilling_ongc_rig_contracts)
     save("msci-india-standard-rebalance-november-2026", msci_india_standard_rebalance)

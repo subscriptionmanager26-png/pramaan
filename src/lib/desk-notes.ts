@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-q2-gdp-7-9-print-november-2026",
+    title: "India's economy grew 7.9% in the July-September quarter",
+    summary:
+      "Government data released on 30 November 2026 put July-September gross domestic product growth at 7.9% year on year, above the 7.6% Reuters poll median, with private consumption up 7.1% and manufacturing gross value added rising 9.3% ahead of the Reserve Bank of India's 2-4 December policy meeting.",
+    category: "industry",
+    companyOrSector: "Macroeconomy / national accounts",
+    publishedAt: "2026-11-30T17:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-q2-gdp-7-9-print-november-2026"),
+    keyTakeaways: [
+      "The statistics ministry published Q2 FY27 GDP growth at 7.9% on 30 November 2026, compared with 7.8% in the April-June quarter and above most economist forecasts.",
+      "Private consumption expanded 7.1% year on year while gross fixed capital formation rose 10.4%, signalling firm domestic demand even as farm output slowed to 2.1%.",
+      "Manufacturing gross value added grew 9.3%; the print lands days before the Reserve Bank of India monetary policy committee votes on whether to raise rates again on 4 December 2026.",
+    ],
+    body: [
+      "What's going on here?",
+      "India measures economic momentum each quarter through gross domestic product accounts that split farm, industry and services activity. On Monday, 30 November 2026, the statistics ministry said the economy grew 7.9% in the July-September period from a year earlier. That beat the 7.6% median forecast in a Reuters poll and edged up from 7.8% in the prior quarter. Private consumption, which covers household spending on goods and services, rose 7.1%. Investment through gross fixed capital formation climbed 10.4% as firms spent on factories, equipment and longer projects. Manufacturing gross value added increased 9.3%. Farm output slowed to 2.1% from 3.6% in the previous quarter as uneven monsoon rains weighed on sowing. Government consumption slipped 0.9% year on year in the quarter. The release comes three days before the Reserve Bank of India's rate decision on 4 December 2026, when several banks expect another hike to counter food-led inflation.",
+      "What does this mean?",
+      "A sub-8% but still fast headline supports the central bank's view that growth can tolerate tighter policy if prices run hot. Strong investment and manufacturing suggest factories and builders kept spending despite higher borrowing costs and volatile crude. Weak farm growth is the rural risk: it can soften village incomes even when urban services hold up. Chief economic adviser V. Anantha Nageswaran said on 30 November that full-year growth can still reach about 7% even if the second half slows modestly. Economists in the Reuters story argued the firm print may give the monetary policy committee room to tighten again without fearing a sudden growth collapse. The number is backward-looking; October's 13.2% industrial production surge, released the same morning, hints that factory momentum carried into autumn.",
+      "Why should I care?",
+      "If you borrow for a home or small business, solid growth makes additional rate hikes more likely before banks finish repricing loans. Rural-facing businesses should plan for softer farm incomes even if the national headline looks strong. Investors should read sectoral gross value added lines in the official release, not only the top percentage. Exporters gain little direct help from GDP data, but the consumption and investment mix confirms domestic demand-led earnings drivers for many Nifty names. Watch the 4 December RBI statement, December inflation prints, and corporate commentary on rural versus urban volumes in upcoming results.",
+    ],
+  },
+  {
+    slug: "india-october-iip-surge-november-2026",
+    title: "Factory output jumped 13.2% in October on cars and capital goods",
+    summary:
+      "India's Index of Industrial Production rose 13.2% year on year in October 2026, government data on 30 November showed, with manufacturing up 14.3%, electricity generation up 21%, and consumer durables output up 21.4%, well above economist expectations near 8.8%.",
+    category: "industry",
+    companyOrSector: "Manufacturing / industrial production",
+    publishedAt: "2026-11-30T16:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-october-iip-surge-november-2026"),
+    keyTakeaways: [
+      "The October 2026 Index of Industrial Production print of 13.2% beat a Reuters poll median near 8.8% and compared with a revised 6.3% rise in September.",
+      "Manufacturing rose 14.3%, electricity climbed 21%, capital goods output gained 22.5%, and consumer durables grew 21.4% year on year.",
+      "Mining contracted 0.6% in October after a sharper fall in September, keeping the headline strength concentrated in factory floors and power plants.",
+    ],
+    body: [
+      "What's going on here?",
+      "The Index of Industrial Production tracks physical output across factories, mines and power stations each month. On 30 November 2026 the government said industrial production grew 13.2% in October from a year earlier. Economists polled by Reuters had expected about 8.8%; September's figure was revised to 6.3%. Manufacturing, the largest segment, rose 14.3%. Electricity generation jumped 21% as grids met festive-season demand. Capital goods, a proxy for investment goods such as machinery, surged 22.5%. Consumer durables, which include vehicles and appliances, climbed 21.4%. Non-durable consumer goods rose 11.4%. Mining shrank 0.6%, a milder decline than September's drop. The data arrived the same morning as July-September GDP figures that also showed firm manufacturing gross value added.",
+      "What does this mean?",
+      "October's spike is partly base effects and partly genuine festival-season production, but the breadth across durables and capital goods suggests factories ran harder, not only on one product line. Power output at 21% hints at both industrial load and residential cooling or lighting demand. Weak mining keeps input costs for metals and coal on a separate track from finished-goods strength. For policy makers, strong industry alongside hot inflation complicates the Reserve Bank of India's December choice: growth signals remain healthy even as price indices breach tolerance bands. Auto and appliance makers often see IIP durables lines move before quarterly revenue reports, so investors use the print as an early check on urban consumption.",
+      "Why should I care?",
+      "If you supply components to vehicle or appliance makers, October's durables surge is a near-term volume indicator worth matching to your order book. Power-sector contractors should note electricity's outsized gain when bidding maintenance work. Commodity investors should not equate mining weakness with weak steel demand; finished-goods lines matter more for downstream names. Home buyers and borrowers should treat strong industrial prints as one more reason banks may keep loan rates elevated after the RBI meeting. Watch November IIP in a month, auto monthly sales releases, and capital goods import data for confirmation that the investment cycle is broadening.",
+    ],
+  },
+  {
+    slug: "tata-sons-board-listing-approval-november-2026",
+    title: "Tata Sons' board approved a proposal to list the holding company",
+    summary:
+      "Bloomberg reported on 30 November 2026 that Tata Sons' board approved a proposal to list the unlisted parent of the Tata group, citing a person familiar with the matter, as the Shapoorji Pallonji Group pushed for liquidity the same day and Reserve Bank of India listing rules for upper-layer non-bank financial companies remain in force.",
+    category: "industry",
+    companyOrSector: "Conglomerates / markets",
+    publishedAt: "2026-11-30T16:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("tata-sons-board-listing-approval-november-2026"),
+    keyTakeaways: [
+      "Bloomberg on 30 November 2026 said Tata Sons' board approved a listing proposal for the century-old holding company, without detailing size or timing.",
+      "The meeting followed a public letter from Shapoorji Pallonji Group chairman Shapoorji P Mistry urging a share buyback to help the SP Group exit part of its roughly 18.4% stake.",
+      "Tata Sons remains classified as an upper-layer non-banking financial company; the Reserve Bank of India has insisted listing requirements still apply after rejecting deregistration in September 2026.",
+    ],
+    body: [
+      "What's going on here?",
+      "Tata Sons sits atop the Tata group, owning major stakes in listed firms from Tata Consultancy Services to Tata Motors while itself remaining private. On 30 November 2026 Bloomberg reported that the Tata Sons board approved a proposal to list the holding company, citing a person familiar with the deliberations. The article did not specify offer size, valuation or a filing timeline. The board session was closely watched after Shapoorji Pallonji Group chairman Shapoorji P Mistry wrote to chairman N Chandrasekaran asking the board to favour a large share buyback that could raise about ₹25,000 crore for the SP Group's pledged stake. Tata Trusts, which hold about two-thirds of Tata Sons, and management have been debating how to meet Reserve Bank of India demands that upper-layer non-banking financial companies list after a 2022 classification. Trust factions have split over whether a public market float threatens philanthropic control.",
+      "What does this mean?",
+      "Board approval of a listing plan is a governance step, not a public offering. Merchant bankers, Securities and Exchange Board of India filings and trust votes would still be needed before retail investors could buy shares. A listing would force quarterly disclosure on dividends, leverage and related-party flows across the group, which could change how capital moves to newer bets in aviation, chips and batteries. It may also offer a market-priced route for large minority holders such as the SP Group to sell without a bespoke buyback, though pricing and trust consent remain hurdles. Parallel litigation over Chandrasekaran's reappointment and trust voting rules adds legal noise that bankers will price into any timetable.",
+      "Why should I care?",
+      "If you own listed Tata operating companies, parent-level transparency could eventually clarify surplus cash movement across the group, though timing remains uncertain. Lenders to Tata Sons or unlisted arms should stress-test covenants against a possible prospectus filing. Family offices watching India's largest unlisted stake should follow whether the board pursues initial public offering mechanics, buybacks, or both. Employees should assume strategy continues while lawyers and trustees argue process. Watch exchange filings after the meeting, trust statements on listing, RBI correspondence, and any merchant banker appointment announcements.",
+    ],
+  },
+  {
     slug: "msedcl-billion-dollar-ipo-november-2026",
     title: "Maharashtra's state power distributor is lining up a billion-dollar listing",
     summary:
@@ -16896,6 +16968,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-q2-gdp-7-9-print-november-2026": "policy",
+  "india-october-iip-surge-november-2026": "companies",
+  "tata-sons-board-listing-approval-november-2026": "markets",
   "msedcl-billion-dollar-ipo-november-2026": "policy",
   "jindal-drilling-ongc-rig-contracts-november-2026": "companies",
   "msci-india-standard-rebalance-november-2026": "markets",
