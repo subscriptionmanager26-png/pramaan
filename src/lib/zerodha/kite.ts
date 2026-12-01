@@ -161,9 +161,10 @@ async function fetchEquityHoldingRows(userId: string): Promise<Record<string, un
       payload && typeof payload === "object"
         ? (payload as { pagination?: { has_more?: boolean; returned?: number } }).pagination
         : undefined;
+    const returned = pagination?.returned;
     if (!pagination?.has_more) break;
-    if (!Number.isInteger(pagination.returned) || pagination.returned <= 0) break;
-    from += pagination.returned;
+    if (!Number.isInteger(returned) || !returned || returned <= 0) break;
+    from += returned;
   }
   return rows;
 }
