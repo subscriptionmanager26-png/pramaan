@@ -3630,6 +3630,55 @@ def pc_jeweller_qip_floor_price(d: ImageDraw.ImageDraw) -> None:
     d.rectangle([680, 260, 840, 300], fill=BLUE)
 
 
+def morth_ambulance_kit_mandate(d: ImageDraw.ImageDraw) -> None:
+    """Ambulance silhouette plus standardized rescue-kit icons."""
+    d.rounded_rectangle([120, 280, 520, 560], radius=24, fill=RED)
+    d.rectangle([180, 200, 460, 280], fill=BLUE)
+    d.rectangle([220, 320, 420, 360], fill=CREAM)
+    for i, shape in enumerate([(140, 180, 200, 240), (240, 160, 300, 220), (340, 180, 400, 240)]):
+        d.rectangle(shape, fill=[YELLOW, GOLD, BLUE][i])
+    d.rectangle([640, 220, 720, 320], fill=RED)
+    d.polygon([(760, 520), (820, 420), (880, 520)], fill=YELLOW)
+    d.ellipse([980, 380, 1120, 520], outline=GOLD, width=6)
+    d.line([(640, 360), (1180, 360)], fill=GOLD, width=2)
+
+
+def coal_india_seci_blupine_bid(d: ImageDraw.ImageDraw) -> None:
+    """Coal stack morphing into solar panel array."""
+    d.rectangle([120, 200, 220, 560], fill=INK)
+    d.rectangle([240, 260, 340, 560], fill=INK)
+    d.ellipse([150, 120, 310, 220], fill=RED)
+    for row in range(3):
+        for col in range(4):
+            x = 640 + col * 120
+            y = 280 + row * 90
+            d.rectangle([x, y, x + 100, y + 70], fill=BLUE if (row + col) % 2 else YELLOW)
+    d.line([(600, 430), (1180, 430)], fill=GOLD, width=3)
+    d.polygon([(560, 430), (600, 410), (600, 450)], fill=GOLD)
+
+
+def gujarat_energy_qatar_lng(d: ImageDraw.ImageDraw) -> None:
+    """LNG carrier and city-gas pipeline handshake."""
+    d.polygon([(100, 400), (380, 320), (420, 520), (140, 560)], fill=BLUE)
+    d.ellipse([200, 360, 320, 440], fill=YELLOW)
+    d.rectangle([640, 300, 1180, 360], fill=RED)
+    d.rectangle([640, 400, 1100, 460], fill=BLUE)
+    d.rectangle([640, 500, 1050, 560], fill=YELLOW)
+    d.arc([700, 180, 1100, 520], 270, 90, fill=GOLD, width=6)
+
+
+def sebi_reits_invits_monetisation(d: ImageDraw.ImageDraw) -> None:
+    """Office tower blocks feeding dividend flow bars."""
+    for i, h in enumerate([320, 380, 280, 360]):
+        x = 120 + i * 90
+        d.rectangle([x, 560 - h, x + 70, 560], fill=[BLUE, RED, YELLOW, BLUE][i])
+    d.line([(100, 560), (520, 560)], fill=INK, width=2)
+    for i, h in enumerate([140, 200, 260, 220]):
+        x = 700 + i * 100
+        d.rectangle([x, 560 - h, x + 72, 560], fill=[RED, BLUE, YELLOW, GOLD][i])
+    d.polygon([(640, 300), (720, 240), (720, 360)], fill=GOLD)
+
+
 def powergrid_fy27_borrowing_ecb(d: ImageDraw.ImageDraw) -> None:
     """Transmission towers fed by dual funding pipes."""
     d.line([(200, 560), (200, 200)], fill=BLUE, width=14)
@@ -3714,3 +3763,7 @@ if __name__ == "__main__":
     save("ownly-food-delivery-fee-bengaluru-november-2026", ownly_food_delivery_fee)
     save("gst-portal-cancellation-refund-december-2026", gst_portal_cancellation_refund)
     save("powergrid-fy27-borrowing-ecb-november-2026", powergrid_fy27_borrowing_ecb)
+    save("morth-ambulance-kit-mandate-december-2026", morth_ambulance_kit_mandate)
+    save("coal-india-seci-blupine-bid-december-2026", coal_india_seci_blupine_bid)
+    save("gujarat-energy-qatar-lng-december-2026", gujarat_energy_qatar_lng)
+    save("sebi-reits-invits-monetisation-december-2026", sebi_reits_invits_monetisation)

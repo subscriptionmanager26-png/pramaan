@@ -26,6 +26,102 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "morth-ambulance-kit-mandate-december-2026",
+    title: "New ambulances must carry a standard rescue kit from July 2027",
+    summary:
+      "The Ministry of Road Transport and Highways notified rules on 1 December 2026 requiring Type B, C and D road ambulances built from 1 July 2027 to ship with fire extinguishers, glass breakers, reflective triangles and other rescue gear, and pure-electric ambulances to carry spare batteries for onboard medical devices.",
+    category: "industry",
+    companyOrSector: "Road transport / healthcare logistics",
+    publishedAt: "2026-12-01T17:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("morth-ambulance-kit-mandate-december-2026"),
+    keyTakeaways: [
+      "MoRTH published the Central Motor Vehicles (Seventeenth Amendment) Rules, 2026 on 1 December, mandating rescue and safety equipment on ambulances manufactured from 1 July 2027.",
+      "The kit spans fire extinguishers, smoke masks, glass breakers, tow ropes, wheel chocks, torches and at least two reflective triangles plus crew safety jackets.",
+      "Electric ambulances must also carry additional batteries sized to power onboard medical equipment under the same effective date.",
+    ],
+    body: [
+      "What's going on here?",
+      "Ambulance makers in India sell everything from basic transport vans to neonatal and multi-stretcher rigs, often with uneven onboard safety gear. The Ministry of Road Transport and Highways moved on 1 December 2026 to standardise what leaves the factory. Its notification, called the Central Motor Vehicles (Seventeenth Amendment) Rules, 2026, says road ambulances in categories M Type B, C and D built on or after 1 July 2027 must carry specified emergency and rescue equipment. The list includes fire extinguishers, respiratory or smoke masks, sand buckets or fire blankets, glass breakers, bolt cutters, rescue axes, tow ropes, hydraulic jacks, wheel chocks, basic tool kits, LED torches, at least two reflective warning triangles and reflective jackets for every crew member. Pure electric ambulances manufactured from the same date must include additional batteries dedicated to medical devices, with specifications to follow in the rules as amended. Reporting tied the change to Force Motors preparing an electric ambulance and to incentives under the PM E-DRIVE scheme for e-ambulances.",
+      "What does this mean?",
+      "For fleet buyers, the ambulance purchase price will embed gear that operators today sometimes buy separately or skip. That raises upfront bill of materials but can cut variance during roadside emergencies. OEMs such as Force Motors, Maruti Suzuki and Tata Motors, who dominate the ambulance market on platforms like the Eeco and Winger, will need engineering and sourcing work before the July 2027 cutoff. Electric variants face a second layer of compliance around auxiliary power, which matters when stationary clinics draw current for ventilators and monitors. State health departments that float tenders will likely copy the central kit list into specifications, accelerating adoption even before the legal date.",
+      "Why should I care?",
+      "If you operate a hospital fleet or emergency service, budget tender documents for 2027 deliveries with the full kit line item rather than assuming vendor discretion. Ambulance bodybuilders should audit supplier lists now because retrofitting late adds downtime. Investors in listed auto firms with ambulance lines should watch whether management discusses incremental cost per unit on the next call. Watch follow-on MoRTH clarifications on electric ambulance battery specs, state tender updates, and whether PM E-DRIVE subsidy claims require pre-certified compliant models.",
+    ],
+  },
+  {
+    slug: "coal-india-seci-blupine-bid-december-2026",
+    title: "Coal India and SECI are sizing up a joint bid for BluPine Energy",
+    summary:
+      "People familiar with the talks told reporters on 1 December 2026 that Coal India Ltd and Solar Energy Corp. of India Ltd have appointed SBI Capital Markets to study a joint acquisition of Actis-backed renewable platform BluPine Energy, which runs more than 2 gigawatts of clean power assets and could be valued near $1.8 billion.",
+    category: "industry",
+    companyOrSector: "Coal / renewables",
+    publishedAt: "2026-12-01T17:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("coal-india-seci-blupine-bid-december-2026"),
+    keyTakeaways: [
+      "Coal India and SECI are exploring a joint venture bid for BluPine Energy Pvt., a platform backed by Actis LLP, according to people cited on 1 December 2026.",
+      "SBI Capital Markets is conducting technical and financial assessment work; BluPine operates more than 2 gigawatts of renewable capacity.",
+      "Mint had earlier cited suitors for a transaction that could be valued around $1.8 billion, though talks remain early and Coal India declined to comment.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's largest coal miner has spent years talking about diversified energy even as most revenue still comes from pithead production. On 1 December 2026, wire copy citing people familiar with the matter said Coal India Ltd and Solar Energy Corp. of India Ltd are weighing a joint bid for BluPine Energy Pvt., a renewable portfolio owned by private equity firm Actis LLP. The two central public sector enterprises reportedly hired SBI Capital Markets Ltd to run technical and financial diligence. BluPine holds more than 2 gigawatts of operating clean power assets. The people said the buyer would likely form a joint venture between Coal India and SECI to pursue the acquisition. Earlier reporting in Mint had listed interest in the platform with a possible valuation of about $1.8 billion. Coal India declined comment when asked. Sources cautioned that discussions are at an initial stage with no fixed timeline or certainty of a deal.",
+      "What does this mean?",
+      "When a coal monopoly and the government renewables aggregator shop together, the signal is capital recycling from fossil cash flows into operational wind and solar. That differs from greenfield auctions alone, because listed platforms bundle cash-yielding assets Actis wants to exit. A joint venture structure splits execution risk: Coal India brings balance sheet depth, SECI brings power procurement relationships. Competing global funds still price Indian operational renewables at a premium to new builds because offtake is already contracted. If a deal closes, Coal India's minority shareholders would watch how much equity the miner commits and whether mining capex plans change.",
+      "Why should I care?",
+      "Renewable developers competing for institutional capital should track whether central PSUs start bidding aggressively for secondary platforms, which can crowd out private funds on price. Coal India equity holders should monitor any special dividend or capex trade-offs if cash shifts to BluPine. Power buyers expecting SECI tenders need clarity that core mandate is not distracted. Watch SBI Caps final diligence report, BluPine portfolio quality by state, regulatory approvals for a JV, and competing bids from other utilities or funds.",
+    ],
+  },
+  {
+    slug: "gujarat-energy-qatar-lng-december-2026",
+    title: "Gujarat Energy locked in ten years of LNG starting 2028",
+    summary:
+      "Gujarat Energy Ltd, India's largest city gas distributor, said on 1 December 2026 it signed a ten-year supply deal with QatarEnergy Trading for 400,000 tonnes of liquefied natural gas annually, equal to about six cargoes a year from 2028, for industrial customers and CNG users on the west coast.",
+    category: "industry",
+    companyOrSector: "City gas / LNG",
+    publishedAt: "2026-12-01T18:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("gujarat-energy-qatar-lng-december-2026"),
+    keyTakeaways: [
+      "GEL announced a ten-year LNG supply agreement with QatarEnergy Trading on 1 December 2026 for 400,000 tonnes per year from 2028.",
+      "QatarEnergy Trading will source volumes from its global portfolio and deliver to west coast terminals for GEL industrial and city gas demand.",
+      "Managing director Avantika Singh said the tie-up pairs GEL's distribution network across 44 districts in six states with QatarEnergy's diversified LNG portfolio.",
+    ],
+    body: [
+      "What's going on here?",
+      "City gas distributors live or die on predictable molecules at regulated spreads. Gujarat Energy Ltd, marketed as GEL and among India's largest piped gas and CNG players, said on 1 December 2026 it signed a ten-year liquefied natural gas supply agreement with QatarEnergy Trading LLC, a wholly owned trading arm of QatarEnergy. The contract covers 400,000 tonnes of LNG each year, described as roughly six standard cargoes, with deliveries set to begin in 2028. QatarEnergy Trading will pull volumes from its global portfolio and land them at terminals on India's west coast. GEL said supplies will mainly serve industrial accounts and support household, commercial and transport demand including compressed natural gas vehicles. In a released statement, managing director Avantika Singh framed the deal as combining GEL's integrated gas trading, city gas, exploration, power and regasification footprint with QatarEnergy's export book.",
+      "What does this mean?",
+      "Long-dated LNG offtake at fixed annual tonnage gives GEL a hedge against spot price spikes that have whipsawed city gas economics when Brent or Asian LNG benchmarks jump. Industrial customers gain visibility for furnace and process gas costs into the late 2020s. The start date in 2028 leaves room to align with regas capacity and pipeline expansions GEL cited across six states. For QatarEnergy Trading, India remains a core demand sink as Europe rotates suppliers. Rivals such as GAIL and IOC also chase term contracts, so landing six cargoes annually is modest nationally but meaningful for a single city gas licence holder.",
+      "Why should I care?",
+      "Factories on GEL's network should model 2028 fuel costs with this volume in mind when negotiating multi-year contracts. CNG fleet operators in GEL districts can treat the deal as one more sign that transport gas supply is being locked rather than left to spot markets alone. Investors in GEL or peer city gas stocks should compare tenure and pricing mechanics when the company files fuller terms. Watch regulatory pass-through of import costs to domestic tariffs, west coast terminal slot availability, and whether GEL layers similar deals with other portfolios before 2028.",
+    ],
+  },
+  {
+    slug: "sebi-reits-invits-monetisation-december-2026",
+    title: "SEBI wants more government assets to list as REITs and InvITs",
+    summary:
+      "Speaking in Mumbai on 1 December 2026, SEBI chairman Tuhin Kanta Pandey said six listed REITs and 26 InvITs now manage about ₹10.5 lakh crore of assets, and the regulator is shortening IPO timelines and pressing ministries to use the structures for monetisation.",
+    category: "industry",
+    companyOrSector: "Capital markets / infrastructure",
+    publishedAt: "2026-12-01T18:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sebi-reits-invits-monetisation-december-2026"),
+    keyTakeaways: [
+      "Pandey told a Mumbai conclave on 1 December that India has six REITs and 26 InvITs with combined assets under management of about ₹10.5 lakh crore and market capitalisation above ₹5 lakh crore.",
+      "The trusts have distributed roughly ₹1.35 lakh crore to unitholders, according to his remarks at the National Conclave on REITs and InvITs 2026.",
+      "SEBI is working to cut public issue listing timelines from T+6 to T+3 working days and engaging government bodies on wider adoption for asset recycling.",
+    ],
+    body: [
+      "What's going on here?",
+      "When roads, warehouses and office parks list through trust structures, the government can raise cash without selling land outright. Securities and Exchange Board of India chairman Tuhin Kanta Pandey addressed the National Conclave on REITs and InvITs 2026 in Mumbai on 1 December 2026 with fresh statistics on the market. He said India now has six listed real estate investment trusts and 26 infrastructure investment trusts, with combined assets under management of about ₹10.5 lakh crore and market capitalisation exceeding ₹5 lakh crore. Pandey said the vehicles have returned roughly ₹1.35 lakh crore to unitholders cumulatively. He listed recent rule tweaks, including allowing mutual funds to treat REIT units as equity-related instruments, more flexibility for InvIT borrowing, and proposals to compress public issue listing timelines from six working days after pricing to three. He added that SEBI is talking to government departments and public sector enterprises to encourage wider use of the formats for monetisation.",
+      "What does this mean?",
+      "Faster IPO timelines reduce cash trapped between pricing and listing, which matters when sponsors recycle proceeds into new highways or transmission lines. Pandey's push for central ministries matters because the largest idle pools of toll roads, pipelines and railway sidings still sit on public sector balance sheets. DIPAM secretary Arunish Chawla, speaking at the same event, framed REITs and InvITs as tools for capital recycling under the Viksit Bharat agenda rather than one-off privatisation. Industry speakers cited ambitions such as doubling listed REIT assets by FY30 and growing InvIT assets toward ₹42 lakh crore by 2030, though those targets depend on sponsor willingness and investor depth.",
+      "Why should I care?",
+      "If you buy listed REIT or InvIT units for yield, watch whether faster listings bring more supply and how distribution coverage holds. Developers with operational assets should compare InvIT sponsorship to outright sales as the government nudges CPSEs. Pension and insurance allocators may see more IG-quality paper if ministries comply. Watch consultation papers on T+3 listings, first large CPSE InvIT filings after SEBI outreach, and secondary market liquidity when new sponsors list.",
+    ],
+  },
+  {
     slug: "india-november-gst-collections-december-2026",
     title: "India collected ₹2.17 lakh crore in GST for November",
     summary:
@@ -17160,6 +17256,10 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "morth-ambulance-kit-mandate-december-2026": "policy",
+  "coal-india-seci-blupine-bid-december-2026": "companies",
+  "gujarat-energy-qatar-lng-december-2026": "companies",
+  "sebi-reits-invits-monetisation-december-2026": "policy",
   "india-november-gst-collections-december-2026": "policy",
   "fedfina-gold-loan-auctions-december-2026": "markets",
   "hyundai-november-wholesales-rural-december-2026": "companies",
