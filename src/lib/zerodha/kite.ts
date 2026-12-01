@@ -1,4 +1,4 @@
-import { kiteMcpBearer } from "@/lib/zerodha/kite-mcp-oauth";
+import { kiteMcpBearer, KiteMcpUnauthorized } from "@/lib/zerodha/kite-mcp-oauth";
 import { clearKiteSession, kiteHttpCall, kiteHttpLoginTool, type ToolResult } from "@/lib/zerodha/kite-mcp-http";
 import {
   connectKite,
@@ -51,16 +51,27 @@ export async function kiteLogin(
   opts?: { skipProfileCheck?: boolean },
 ): Promise<{ loggedInAs: string } | { url: string }> {
   if (!opts?.skipProfileCheck) {
-    const loggedIn = await kiteLoggedInAs(userId).catch(() => undefined);
+    const loggedIn = await kiteLoggedInAs(userId).catch((err) => {
+      if (err instanceof KiteMcpUnauthorized) throw err;
+      return undefined;
+    });
     if (loggedIn) return { loggedInAs: loggedIn };
   }
 
   const result = await kiteHttpLoginTool(userId);
+  if ("skipped" in result) {
+    const loggedIn = await kiteLoggedInAs(userId).catch((err) => {
+      if (err instanceof KiteMcpUnauthorized) throw err;
+      return undefined;
+    });
+    if (loggedIn) return { loggedInAs: loggedIn };
+    throw new KiteMcpUnauthorized();
+  }
   const text = toolResultText(result);
   const already = text.match(/already logged in as (.+)$/im);
   if (already) return { loggedInAs: already[1].trim() };
   const url = extractKiteLoginUrl(text);
-  if (!url) throw new Error("Zerodha did not return a login link. Try again in a minute.");
+  if (!url) throw new KiteMcpUnauthorized();
   return { url };
 }
 
@@ -196,7 +207,7 @@ export async function kiteHoldings(
 export async function disconnectKiteWithSession(userId: string) {
   const sessionId = await readKiteSessionEnc(userId).catch(() => undefined);
   if (sessionId) {
-    const bearer = await kiteMcpBearer().catch(() => undefined);
+    const bearer = await kiteMcpBearer(userId).catch(() => undefined);
     await fetch(kiteUrl(), {
       method: "DELETE",
       headers: {

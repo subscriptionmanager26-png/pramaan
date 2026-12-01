@@ -3,11 +3,16 @@ import { getZerodhaSupabaseAdmin, zerodhaStoreConfigured, ZERODHA_STORE_TABLE } 
 
 const SESSION_PURPOSE = "kite-mcp-session";
 
+const TOKEN_PURPOSE = "kite-mcp-oauth";
+
 export type PeZerodhaConnection = {
   kind: "pe_zerodha";
   connId: string;
   sessionEnc?: string;
   sessionStartedAt?: string;
+  /** Hosted mcp.kite.trade OAuth access token (this is the user's Kite login). */
+  accessTokenEnc?: string;
+  expiresAt?: number;
   createdAt: string;
 };
 
@@ -83,6 +88,38 @@ export async function readKiteSessionEnc(userId: string) {
 export async function clearKiteSession(userId: string) {
   const conn = await readConn(userId);
   if (!conn) return;
+  delete conn.sessionEnc;
+  delete conn.sessionStartedAt;
+  await writeConn(userId, conn);
+}
+
+export async function saveKiteAccessToken(userId: string, accessToken: string, expiresAt: number) {
+  const conn = (await readConn(userId)) ?? {
+    kind: "pe_zerodha" as const,
+    connId: randomId("conn"),
+    createdAt: new Date().toISOString(),
+  };
+  conn.accessTokenEnc = encryptSecret(accessToken, TOKEN_PURPOSE, userId);
+  conn.expiresAt = expiresAt;
+  await writeConn(userId, conn);
+}
+
+export async function readKiteAccessToken(userId: string): Promise<string | undefined> {
+  const conn = await readConn(userId);
+  if (!conn?.accessTokenEnc) return undefined;
+  if (conn.expiresAt && conn.expiresAt <= Date.now() + 60_000) return undefined;
+  try {
+    return decryptSecret(conn.accessTokenEnc, TOKEN_PURPOSE, userId);
+  } catch {
+    return undefined;
+  }
+}
+
+export async function clearKiteAccessToken(userId: string) {
+  const conn = await readConn(userId);
+  if (!conn) return;
+  delete conn.accessTokenEnc;
+  delete conn.expiresAt;
   delete conn.sessionEnc;
   delete conn.sessionStartedAt;
   await writeConn(userId, conn);

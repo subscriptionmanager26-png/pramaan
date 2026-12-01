@@ -1,4 +1,4 @@
-import { kiteMcpBearer } from "@/lib/zerodha/kite-mcp-oauth";
+import { kiteMcpBearer, KiteMcpUnauthorized } from "@/lib/zerodha/kite-mcp-oauth";
 import { clearKiteSession, getKiteConnection, readKiteSession, saveKiteSession } from "@/lib/zerodha/user-store";
 
 export type ToolResult = { content?: { text?: string }[]; isError?: boolean };
@@ -14,10 +14,15 @@ function kiteUrl() {
 
 type RpcReply = { result?: unknown; error?: { code: number; message: string } };
 
-async function post(sessionId: string | undefined, payload: Record<string, unknown>, timeoutMs = POST_MS) {
-  const bearer = await kiteMcpBearer().catch(() => undefined);
+async function post(
+  userId: string,
+  sessionId: string | undefined,
+  payload: Record<string, unknown>,
+  timeoutMs = POST_MS,
+) {
+  const bearer = await kiteMcpBearer(userId).catch(() => undefined);
   if (!bearer && kiteUrl().includes("mcp.kite.trade")) {
-    throw new Error("Complete Connect Zerodha to allow PocketEdge to reach Kite.");
+    throw new KiteMcpUnauthorized();
   }
   const res = await fetch(kiteUrl(), {
     method: "POST",
@@ -48,13 +53,14 @@ async function post(sessionId: string | undefined, payload: Record<string, unkno
     body = undefined;
   }
   if (res.status === 401) {
-    throw new Error("Kite rejected the request. Disconnect, then Connect Zerodha again.");
+    throw new KiteMcpUnauthorized();
   }
   return { status: res.status, body, sessionId: res.headers.get("mcp-session-id") ?? undefined };
 }
 
-async function openSession() {
+async function openSession(userId: string) {
   const init = await post(
+    userId,
     undefined,
     {
       jsonrpc: "2.0",
@@ -73,6 +79,7 @@ async function openSession() {
   }
   const sessionId = init.sessionId;
   const ack = await post(
+    userId,
     sessionId,
     { jsonrpc: "2.0", method: "notifications/initialized" },
     SESSION_POST_MS,
@@ -90,7 +97,7 @@ async function sessionFor(userId: string, fresh: boolean) {
     if (cached) return cached;
   }
   if (fresh) await clearKiteSession(userId);
-  const sessionId = await openSession();
+  const sessionId = await openSession(userId);
   await saveKiteSession(userId, sessionId);
   return sessionId;
 }
@@ -103,6 +110,7 @@ async function kiteRequest(
 ) {
   const sessionId = await sessionFor(userId, Boolean(opts?.preferFresh));
   const res = await post(
+    userId,
     sessionId,
     { jsonrpc: "2.0", id: 1, method, params },
     opts?.timeoutMs ?? POST_MS,
@@ -128,14 +136,17 @@ export async function kiteHttpCall(
   )) ?? { content: [] }) as ToolResult;
 }
 
-/** One Kite MCP session for login: list tools + call `login` on the same session id (required by Kite). */
-export async function kiteHttpLoginTool(userId: string): Promise<ToolResult> {
+/**
+ * Hosted mcp.kite.trade logs the user in via OAuth, so `login` is often not a tool.
+ * If it is present, call it on the same session. Otherwise skip — caller should use get_profile.
+ */
+export async function kiteHttpLoginTool(userId: string): Promise<ToolResult | { skipped: true }> {
   if (!(await getKiteConnection(userId))) throw new Error("Zerodha is not connected.");
   await clearKiteSession(userId);
-  const sessionId = await openSession();
+  const sessionId = await openSession(userId);
   await saveKiteSession(userId, sessionId);
 
-  const listRes = await post(sessionId, { jsonrpc: "2.0", id: 2, method: "tools/list", params: {} }, POST_MS);
+  const listRes = await post(userId, sessionId, { jsonrpc: "2.0", id: 2, method: "tools/list", params: {} }, POST_MS);
   if (listRes.body?.error) throw new Error(`Zerodha: ${listRes.body.error.message}`);
   const tools = new Set(
     ((listRes.body?.result as { tools?: { name?: string }[] } | undefined)?.tools ?? [])
@@ -143,13 +154,11 @@ export async function kiteHttpLoginTool(userId: string): Promise<ToolResult> {
       .filter((n): n is string => Boolean(n)),
   );
   if (!tools.has("login")) {
-    const preview = [...tools].slice(0, 12).join(", ") || "none";
-    throw new Error(
-      `Kite did not expose login on this session (tools: ${preview}). Disconnect, then Connect Zerodha again.`,
-    );
+    return { skipped: true };
   }
 
   const callRes = await post(
+    userId,
     sessionId,
     { jsonrpc: "2.0", id: 3, method: "tools/call", params: { name: "login", arguments: {} } },
     SESSION_POST_MS,

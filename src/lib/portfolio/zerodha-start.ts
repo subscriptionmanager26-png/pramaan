@@ -52,17 +52,24 @@ export async function openZerodhaLoginTab(action: "connect" | "login"): Promise<
  * Direct Kite MCP holdings pull (same connection as Connect Zerodha).
  * Avoids the portfolio chat agent, which often never called propose_portfolio_holdings.
  */
+function currentReturnTo() {
+  if (typeof window === "undefined") return "/ai/connections";
+  return `${window.location.pathname}${window.location.search}` || "/ai/connections";
+}
+
 export async function fetchZerodhaHoldings(): Promise<ZerodhaHoldingsResult> {
   try {
     const headers = await pocketedgeAuthHeaders();
     const res = await fetch("/api/agent/zerodha", {
       method: "POST",
       headers: { ...headers, "Content-Type": "application/json" },
-      body: JSON.stringify({ action: "holdings" }),
+      body: JSON.stringify({ action: "holdings", returnTo: currentReturnTo() }),
       signal: AbortSignal.timeout(55_000),
     });
     const json = (await res.json().catch(() => ({}))) as {
       ok?: boolean;
+      url?: string;
+      consentRequired?: boolean;
       holdings?: PortfolioHoldingDraft[];
       needsLogin?: boolean;
       error?: { code?: string; message?: string } | string;
@@ -76,6 +83,10 @@ export async function fetchZerodhaHoldings(): Promise<ZerodhaHoldingsResult> {
 
     if (res.status === 404 || code === "zerodha_not_connected") {
       return { ok: false, needsConnect: true, error: "Connect Zerodha first." };
+    }
+    if (json.consentRequired && typeof json.url === "string" && /^https:\/\//i.test(json.url)) {
+      if (typeof window !== "undefined") window.location.assign(json.url);
+      return { ok: false, needsLogin: true, error: "Finish Zerodha login in the tab that opened, then import again." };
     }
     if (res.status === 401 || json.needsLogin || code === "zerodha_login_required") {
       return {
@@ -131,12 +142,13 @@ export async function requestZerodhaLogin(action: "connect" | "login"): Promise<
     const res = await fetch("/api/agent/zerodha", {
       method: "POST",
       headers: { ...headers, "Content-Type": "application/json" },
-      body: JSON.stringify({ action }),
+      body: JSON.stringify({ action, returnTo: currentReturnTo() }),
       signal: AbortSignal.timeout(55_000),
     });
     const json = (await res.json().catch(() => ({}))) as {
       url?: string;
       loggedInAs?: string;
+      consentRequired?: boolean;
       error?: { message?: string } | string;
     };
     if (!res.ok) {
@@ -150,6 +162,10 @@ export async function requestZerodhaLogin(action: "connect" | "login"): Promise<
       };
     }
     if (typeof json.url === "string" && /^https:\/\//i.test(json.url)) {
+      if (json.consentRequired && typeof window !== "undefined") {
+        window.location.assign(json.url);
+        return { ok: true, url: json.url };
+      }
       return { ok: true, url: json.url };
     }
     if (typeof json.loggedInAs === "string" && json.loggedInAs) {

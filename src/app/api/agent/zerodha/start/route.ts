@@ -57,7 +57,7 @@ a{color:#0b6e4f}#err{display:none;color:#a11}
       method: "POST",
       headers,
       credentials: "same-origin",
-      body: JSON.stringify({ action: cfg.action }),
+      body: JSON.stringify({ action: cfg.action, returnTo: cfg.returnTo }),
     });
     const body = await res.json().catch(() => ({}));
     if (!res.ok) {

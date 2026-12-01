@@ -36,7 +36,7 @@ export function AgentConnections() {
   const [view, setView] = useState<ConnectionsView | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
-  const [kiteConsentDone, setKiteConsentDone] = useState(false);
+  const [kiteJustConnected, setKiteJustConnected] = useState(false);
 
   const load = useCallback(async () => {
     setError(null);
@@ -66,7 +66,7 @@ export function AgentConnections() {
       }
       const next = json as ConnectionsView;
       setView(next);
-      if (next.zerodha?.sessionActive) setKiteConsentDone(false);
+      if (next.zerodha?.sessionActive) setKiteJustConnected(false);
     } catch {
       setError("Could not load connections. Check your network and try again.");
     }
@@ -75,15 +75,16 @@ export function AgentConnections() {
   useEffect(() => {
     void load();
     const params = new URLSearchParams(window.location.search);
-    const kiteMcp = params.get("kiteMcp");
-    if (kiteMcp === "error") {
-      const msg = params.get("msg") || "Kite permission could not be completed.";
+    const kiteFlag = params.get("zerodha") || params.get("kiteMcp");
+    if (kiteFlag === "error") {
+      const msg = params.get("msg") || "Zerodha login could not be completed.";
       setError(msg);
     }
-    if (kiteMcp === "ready") {
-      setKiteConsentDone(true);
+    if (kiteFlag === "ready") {
+      setKiteJustConnected(true);
     }
-    if (kiteMcp) {
+    if (kiteFlag) {
+      params.delete("zerodha");
       params.delete("kiteMcp");
       params.delete("msg");
       const path = `${window.location.pathname}${params.toString() ? `?${params}` : ""}`;
@@ -166,8 +167,8 @@ export function AgentConnections() {
                 {z?.sessionActive
                   ? "Your Zerodha session is active. Portfolio import and agent queries can use live data."
                   : z?.connected
-                    ? "Account linked — log in on Zerodha to refresh today’s session."
-                    : "Not linked yet. Connect once, then log in when prompted."}
+                    ? "Account linked — log in on Zerodha again if today’s session expired."
+                    : "Not linked yet. Connect opens Kite: allow PocketEdge, then sign in with your User ID."}
               </p>
             </div>
             {z?.connected && (
@@ -183,12 +184,10 @@ export function AgentConnections() {
           {z?.connected && z.loggedInAs && (
             <p className="mt-3 text-sm text-ink">Logged in as {z.loggedInAs}</p>
           )}
-          {kiteConsentDone && !z?.sessionActive ? (
+          {kiteJustConnected && z?.sessionActive ? (
             <div className="mt-4 rounded-xl border border-accent-2 bg-accent-2/40 px-4 py-3 text-sm text-ink">
-              <p className="font-medium">PocketEdge can reach Kite.</p>
-              <p className="mt-1 text-[13px] text-ink-2">
-                Tap <strong>{primaryLabel}</strong> below (opens a new tab). Finish Zerodha login, then return here.
-              </p>
+              <p className="font-medium">Zerodha is connected.</p>
+              <p className="mt-1 text-[13px] text-ink-2">You can import holdings or ask the agent about your portfolio.</p>
             </div>
           ) : null}
           <div className="mt-4 flex flex-wrap gap-2">
@@ -212,7 +211,7 @@ export function AgentConnections() {
             ) : null}
           </div>
           <p className="mt-3 text-xs text-ink-3">
-            Finish steps in the Zerodha tab, then come back. Status updates when this window is focused.
+            Allow PocketEdge, then log in to Kite in that tab. This page updates when you come back.
           </p>
         </section>
 

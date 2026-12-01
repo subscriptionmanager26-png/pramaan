@@ -8,11 +8,22 @@ import {
   kiteHoldings,
   kiteLogin,
 } from "@/lib/zerodha/kite";
-import { assertKiteMcpBearerOrConsent, KiteMcpConsentRequired } from "@/lib/zerodha/kite-mcp-oauth";
+import {
+  assertKiteMcpBearerOrConsent,
+  KiteMcpConsentRequired,
+  KiteMcpUnauthorized,
+  restartKiteMcpOAuth,
+} from "@/lib/zerodha/kite-mcp-oauth";
 import { zerodhaStoreConfigured } from "@/lib/zerodha/supabase";
 
 function kiteConsentResponse(url: string) {
   return NextResponse.json({ ok: true, url, consentRequired: true });
+}
+
+function safeReturnTo(raw: unknown) {
+  const t = typeof raw === "string" ? raw.trim() : "";
+  if (!t.startsWith("/") || t.startsWith("//")) return "/ai/connections";
+  return t;
 }
 
 export const dynamic = "force-dynamic";
@@ -29,19 +40,20 @@ export async function POST(request: Request) {
   const auth = await requirePocketedgeAgentUser(request);
   if ("response" in auth) return auth.response;
   const userId = auth.user.id;
-  const payload = (await request.json().catch(() => ({}))) as { action?: string };
+  const payload = (await request.json().catch(() => ({}))) as { action?: string; returnTo?: string };
   const action = typeof payload.action === "string" ? payload.action : "";
+  const returnTo = safeReturnTo(payload.returnTo);
 
   try {
     if (action === "connect") {
       try {
-        await assertKiteMcpBearerOrConsent(request);
+        await assertKiteMcpBearerOrConsent(request, userId, returnTo);
       } catch (err) {
         if (err instanceof KiteMcpConsentRequired) return kiteConsentResponse(err.url);
         throw err;
       }
       await connectKite(userId);
-      const login = await kiteLogin(userId, { skipProfileCheck: true });
+      const login = await kiteLogin(userId);
       if ("url" in login) return NextResponse.json({ ok: true, url: login.url });
       return NextResponse.json({ ok: true, loggedInAs: login.loggedInAs });
     }
@@ -51,7 +63,7 @@ export async function POST(request: Request) {
     }
     if (action === "login") {
       try {
-        await assertKiteMcpBearerOrConsent(request);
+        await assertKiteMcpBearerOrConsent(request, userId, returnTo);
       } catch (err) {
         if (err instanceof KiteMcpConsentRequired) return kiteConsentResponse(err.url);
         throw err;
@@ -68,17 +80,21 @@ export async function POST(request: Request) {
         );
       }
       try {
-        await assertKiteMcpBearerOrConsent(request);
+        await assertKiteMcpBearerOrConsent(request, userId, returnTo);
       } catch (err) {
         if (err instanceof KiteMcpConsentRequired) return kiteConsentResponse(err.url);
         throw err;
       }
       const result = await kiteHoldings(userId);
       if ("needsLogin" in result) {
-        return NextResponse.json(
-          { needsLogin: true, error: { code: "zerodha_login_required", message: result.message } },
-          { status: 401 },
-        );
+        const url = await restartKiteMcpOAuth(request, userId, returnTo);
+        return NextResponse.json({
+          ok: true,
+          url,
+          consentRequired: true,
+          needsLogin: true,
+          error: { code: "zerodha_login_required", message: result.message },
+        });
       }
       return NextResponse.json({ ok: true, holdings: result.holdings });
     }
@@ -87,6 +103,11 @@ export async function POST(request: Request) {
       { status: 400 },
     );
   } catch (err) {
+    if (err instanceof KiteMcpConsentRequired) return kiteConsentResponse(err.url);
+    if (err instanceof KiteMcpUnauthorized) {
+      const url = await restartKiteMcpOAuth(request, userId, returnTo);
+      return kiteConsentResponse(url);
+    }
     const message = err instanceof Error ? err.message : "Zerodha action failed.";
     return NextResponse.json({ error: { code: "zerodha_failed", message } }, { status: 502 });
   }

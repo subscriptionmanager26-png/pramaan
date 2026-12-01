@@ -1,11 +1,14 @@
 import crypto from "node:crypto";
 
-import { decryptSecret, encryptSecret } from "@/lib/zerodha/crypto";
 import { getZerodhaSupabaseAdmin, zerodhaStoreConfigured, ZERODHA_STORE_TABLE } from "@/lib/zerodha/supabase";
+import {
+  clearKiteAccessToken,
+  readKiteAccessToken,
+  saveKiteAccessToken,
+} from "@/lib/zerodha/user-store";
 
-/** Shared config row (same as legacy PA) so existing Kite registration tokens keep working. */
+/** Shared DCR client_id only. User tokens live on pe:zerodha:{userId}. */
 const CONFIG_ROW = "pa:config:kite-mcp-oauth";
-const PURPOSE = "kite-mcp-oauth";
 const AUTHORITY = "https://mcp.kite.trade";
 const MCP_RESOURCE = "https://mcp.kite.trade/mcp";
 const POCKETEDGE_CALLBACK_PATH = "/api/agent/kite-mcp/oauth-callback";
@@ -14,10 +17,15 @@ type StoredKiteMcpOAuth = {
   kind: "kite_mcp_oauth";
   clientId?: string;
   registeredRedirectUris?: string;
-  accessTokenEnc?: string;
-  refreshTokenEnc?: string;
-  expiresAt?: number;
-  pending?: { state: string; codeVerifier: string; at: number; redirectUri: string };
+};
+
+type PendingKiteOAuth = {
+  kind: "kite_oauth_pending";
+  userId: string;
+  codeVerifier: string;
+  redirectUri: string;
+  returnTo: string;
+  at: number;
 };
 
 function trimUrl(base: string) {
@@ -81,7 +89,17 @@ function pkcePair() {
   return { codeVerifier, codeChallenge };
 }
 
-async function readRow(): Promise<StoredKiteMcpOAuth | null> {
+function pendingRowId(state: string) {
+  return `pe:kite-oauth-pending:${state}`;
+}
+
+function safeReturnTo(raw: string | undefined) {
+  const t = raw?.trim() || "/ai/connections";
+  if (!t.startsWith("/") || t.startsWith("//")) return "/ai/connections";
+  return t;
+}
+
+async function readConfig(): Promise<StoredKiteMcpOAuth | null> {
   if (!zerodhaStoreConfigured()) return null;
   const supabase = getZerodhaSupabaseAdmin();
   const { data, error } = await supabase.from(ZERODHA_STORE_TABLE).select("data").eq("id", CONFIG_ROW).maybeSingle();
@@ -90,7 +108,7 @@ async function readRow(): Promise<StoredKiteMcpOAuth | null> {
   return row?.kind === "kite_mcp_oauth" ? row : null;
 }
 
-async function writeRow(row: StoredKiteMcpOAuth) {
+async function writeConfig(row: StoredKiteMcpOAuth) {
   if (!zerodhaStoreConfigured()) throw new Error("Supabase store is required for Kite MCP OAuth.");
   const supabase = getZerodhaSupabaseAdmin();
   const { error } = await supabase.from(ZERODHA_STORE_TABLE).upsert({
@@ -101,12 +119,35 @@ async function writeRow(row: StoredKiteMcpOAuth) {
   if (error) throw error;
 }
 
+async function writePending(state: string, pending: PendingKiteOAuth) {
+  const supabase = getZerodhaSupabaseAdmin();
+  const { error } = await supabase.from(ZERODHA_STORE_TABLE).upsert({
+    id: pendingRowId(state),
+    data: pending,
+    updated_at: new Date().toISOString(),
+  });
+  if (error) throw error;
+}
+
+async function readPending(state: string): Promise<PendingKiteOAuth | null> {
+  const supabase = getZerodhaSupabaseAdmin();
+  const { data, error } = await supabase.from(ZERODHA_STORE_TABLE).select("data").eq("id", pendingRowId(state)).maybeSingle();
+  if (error) throw error;
+  const row = data?.data as PendingKiteOAuth | undefined;
+  return row?.kind === "kite_oauth_pending" ? row : null;
+}
+
+async function deletePending(state: string) {
+  const supabase = getZerodhaSupabaseAdmin();
+  await supabase.from(ZERODHA_STORE_TABLE).delete().eq("id", pendingRowId(state));
+}
+
 async function clientId(extraRedirect?: string): Promise<string> {
   const env = process.env.KITE_MCP_OAUTH_CLIENT_ID?.trim();
   if (env) return env;
   const redirectUris = kiteMcpRedirectUris(extraRedirect ? [extraRedirect] : undefined);
   const redirectKey = redirectUris.slice().sort().join("|");
-  const row = await readRow();
+  const row = await readConfig();
   if (row?.clientId && row.registeredRedirectUris === redirectKey) return row.clientId;
   const res = await fetch(`${AUTHORITY}/register`, {
     method: "POST",
@@ -115,7 +156,7 @@ async function clientId(extraRedirect?: string): Promise<string> {
       client_name: "PocketEdge",
       redirect_uris: redirectUris,
       token_endpoint_auth_method: "none",
-      grant_types: ["authorization_code", "refresh_token"],
+      grant_types: ["authorization_code"],
       response_types: ["code"],
     }),
     signal: AbortSignal.timeout(15_000),
@@ -124,75 +165,27 @@ async function clientId(extraRedirect?: string): Promise<string> {
   if (!res.ok || !body.client_id) {
     throw new Error(body.error || `Kite MCP client registration failed (HTTP ${res.status}).`);
   }
-  await writeRow({
+  await writeConfig({
     kind: "kite_mcp_oauth",
     clientId: body.client_id,
     registeredRedirectUris: redirectKey,
-    ...(row?.accessTokenEnc ? { accessTokenEnc: row.accessTokenEnc, expiresAt: row.expiresAt } : {}),
-    ...(row?.refreshTokenEnc ? { refreshTokenEnc: row.refreshTokenEnc } : {}),
   });
   return body.client_id;
 }
 
-async function refreshKiteMcpAccessToken(): Promise<string | undefined> {
-  const row = await readRow();
-  if (!row?.refreshTokenEnc || !row.clientId) return undefined;
-  let refreshToken: string;
-  try {
-    refreshToken = decryptSecret(row.refreshTokenEnc, PURPOSE, "global");
-  } catch {
-    return undefined;
-  }
-  const body = new URLSearchParams({
-    grant_type: "refresh_token",
-    client_id: row.clientId,
-    refresh_token: refreshToken,
-    resource: MCP_RESOURCE,
-  });
-  const res = await fetch(`${AUTHORITY}/token`, {
-    method: "POST",
-    headers: { "Content-Type": "application/x-www-form-urlencoded", Accept: "application/json" },
-    body,
-    signal: AbortSignal.timeout(20_000),
-  });
-  const json = (await res.json().catch(() => ({}))) as {
-    access_token?: string;
-    refresh_token?: string;
-    expires_in?: number;
-    error?: string;
-  };
-  if (!res.ok || !json.access_token) return undefined;
-  const expiresIn = Number(json.expires_in);
-  const expiresAt = Date.now() + (Number.isFinite(expiresIn) && expiresIn > 0 ? expiresIn * 1000 : 23 * 3600_000);
-  await writeRow({
-    kind: "kite_mcp_oauth",
-    clientId: row.clientId,
-    accessTokenEnc: encryptSecret(json.access_token, PURPOSE, "global"),
-    refreshTokenEnc: json.refresh_token
-      ? encryptSecret(json.refresh_token, PURPOSE, "global")
-      : row.refreshTokenEnc,
-    expiresAt,
-  });
-  return json.access_token;
-}
-
-export async function kiteMcpBearer(): Promise<string | undefined> {
+export async function kiteMcpBearer(userId?: string): Promise<string | undefined> {
   const env = process.env.KITE_MCP_BEARER?.trim();
   if (env) return env;
-  const row = await readRow();
-  if (row?.accessTokenEnc && row.expiresAt && row.expiresAt > Date.now() + 60_000) {
-    try {
-      return decryptSecret(row.accessTokenEnc, PURPOSE, "global");
-    } catch {
-      // refresh below
-    }
-  }
-  if (row?.refreshTokenEnc) return refreshKiteMcpAccessToken();
-  return undefined;
+  if (!userId) return undefined;
+  return readKiteAccessToken(userId);
 }
 
-export async function beginKiteMcpOAuth(opts?: { redirectUri?: string }): Promise<{ url: string }> {
-  const preferred = opts?.redirectUri?.trim();
+export async function beginKiteMcpOAuth(opts: {
+  userId: string;
+  redirectUri?: string;
+  returnTo?: string;
+}): Promise<{ url: string }> {
+  const preferred = opts.redirectUri?.trim();
   const id = await clientId(preferred);
   const registered = kiteMcpRedirectUris(preferred ? [preferred] : undefined);
   const redirectUri = pickRedirectUri(preferred, registered);
@@ -209,32 +202,35 @@ export async function beginKiteMcpOAuth(opts?: { redirectUri?: string }): Promis
     scope: "default",
     resource: MCP_RESOURCE,
   });
-  const row = (await readRow()) ?? { kind: "kite_mcp_oauth" as const };
-  await writeRow({
-    ...row,
-    kind: "kite_mcp_oauth",
-    clientId: id,
-    pending: { state, codeVerifier, at: Date.now(), redirectUri },
+  await writePending(state, {
+    kind: "kite_oauth_pending",
+    userId: opts.userId,
+    codeVerifier,
+    redirectUri,
+    returnTo: safeReturnTo(opts.returnTo),
+    at: Date.now(),
   });
   return { url: `${AUTHORITY}/authorize?${params.toString()}` };
 }
 
-export async function completeKiteMcpOAuth(input: { code: string; state: string }) {
-  const row = await readRow();
-  const pending = row?.pending;
-  if (!pending || pending.state !== input.state) {
+export async function completeKiteMcpOAuth(input: { code: string; state: string }): Promise<{
+  userId: string;
+  returnTo: string;
+}> {
+  const pending = await readPending(input.state);
+  if (!pending) {
     throw new Error("OAuth state mismatch — start login again.");
   }
   if (Date.now() - pending.at > 15 * 60_000) {
+    await deletePending(input.state);
     throw new Error("OAuth session expired — start login again.");
   }
-  const id = row?.clientId || (await clientId());
-  const redirectUri = pending.redirectUri;
+  const id = (await readConfig())?.clientId || (await clientId());
   const body = new URLSearchParams({
     grant_type: "authorization_code",
     client_id: id,
     code: input.code,
-    redirect_uri: redirectUri,
+    redirect_uri: pending.redirectUri,
     code_verifier: pending.codeVerifier,
     resource: MCP_RESOURCE,
   });
@@ -246,7 +242,6 @@ export async function completeKiteMcpOAuth(input: { code: string; state: string 
   });
   const json = (await res.json().catch(() => ({}))) as {
     access_token?: string;
-    refresh_token?: string;
     expires_in?: number;
     error?: string;
     error_description?: string;
@@ -256,18 +251,10 @@ export async function completeKiteMcpOAuth(input: { code: string; state: string 
     throw new Error(`Kite MCP token exchange failed: ${detail}`);
   }
   const expiresIn = Number(json.expires_in);
-  const expiresAt = Date.now() + (Number.isFinite(expiresIn) && expiresIn > 0 ? expiresIn * 1000 : 23 * 3600_000);
-  await writeRow({
-    ...row,
-    kind: "kite_mcp_oauth",
-    clientId: id,
-    accessTokenEnc: encryptSecret(json.access_token, PURPOSE, "global"),
-    refreshTokenEnc: json.refresh_token
-      ? encryptSecret(json.refresh_token, PURPOSE, "global")
-      : row?.refreshTokenEnc,
-    expiresAt,
-    pending: undefined,
-  });
+  const expiresAt = Date.now() + (Number.isFinite(expiresIn) && expiresIn > 0 ? expiresIn * 1000 : 12 * 3600_000);
+  await saveKiteAccessToken(pending.userId, json.access_token, expiresAt);
+  await deletePending(input.state);
+  return { userId: pending.userId, returnTo: pending.returnTo };
 }
 
 export async function kiteMcpAuthErrorMessage() {
@@ -277,7 +264,7 @@ export async function kiteMcpAuthErrorMessage() {
   return undefined;
 }
 
-/** Thrown when mcp.kite.trade needs one-time app consent — handler should return `url` to the client. */
+/** Thrown when mcp.kite.trade needs the user to complete hosted OAuth (Allow + Kite login). */
 export class KiteMcpConsentRequired extends Error {
   readonly code = "kite_mcp_consent_required" as const;
 
@@ -287,12 +274,40 @@ export class KiteMcpConsentRequired extends Error {
   }
 }
 
+/** Bearer missing or rejected (401). Caller should restart OAuth. */
+export class KiteMcpUnauthorized extends Error {
+  readonly code = "kite_mcp_unauthorized" as const;
+
+  constructor() {
+    super("Kite MCP authorization expired");
+    this.name = "KiteMcpUnauthorized";
+  }
+}
+
 export function kiteMcpOAuthCallbackUrl(request: Request) {
   return new URL("/api/agent/kite-mcp/oauth-callback", request.url).toString();
 }
 
-export async function assertKiteMcpBearerOrConsent(request: Request): Promise<void> {
-  if (await kiteMcpBearer()) return;
-  const { url } = await beginKiteMcpOAuth({ redirectUri: kiteMcpOAuthCallbackUrl(request) });
+export async function assertKiteMcpBearerOrConsent(
+  request: Request,
+  userId: string,
+  returnTo?: string,
+): Promise<void> {
+  if (await kiteMcpBearer(userId)) return;
+  const { url } = await beginKiteMcpOAuth({
+    userId,
+    redirectUri: kiteMcpOAuthCallbackUrl(request),
+    returnTo,
+  });
   throw new KiteMcpConsentRequired(url);
+}
+
+export async function restartKiteMcpOAuth(request: Request, userId: string, returnTo?: string): Promise<string> {
+  await clearKiteAccessToken(userId);
+  const { url } = await beginKiteMcpOAuth({
+    userId,
+    redirectUri: kiteMcpOAuthCallbackUrl(request),
+    returnTo,
+  });
+  return url;
 }

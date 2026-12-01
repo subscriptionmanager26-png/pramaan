@@ -517,7 +517,7 @@ export function PortfolioEditor({ portfolio, onSaved, onCancel, preview = false 
         {zerodhaGate === "need_connect" ? (
           <div className="space-y-3 rounded-2xl border border-line bg-white p-5">
             <p className="text-[14px] text-ink-2">
-              Link Zerodha once. We open Kite in a new tab — finish login there, then return here to import.
+              Link Zerodha once. We open Kite — allow PocketEdge, sign in with your User ID, then return here to import.
             </p>
             <div className="flex flex-wrap gap-2">
               <button
