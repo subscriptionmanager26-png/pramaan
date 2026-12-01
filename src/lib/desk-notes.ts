@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-november-gst-collections-december-2026",
+    title: "India collected ₹2.17 lakh crore in GST for November",
+    summary:
+      "The finance ministry said on 1 December 2026 that goods and services tax receipts for November totalled about ₹2.17 trillion, up 27.2% from a year earlier, giving policymakers a fresh read on post-festival domestic spending before December return filings close.",
+    category: "industry",
+    companyOrSector: "Indirect tax / fiscal",
+    publishedAt: "2026-12-01T10:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-november-gst-collections-december-2026"),
+    keyTakeaways: [
+      "India's gross GST intake for November 2026 was about ₹2.17 trillion, a 27.2% year-on-year increase according to the statement released on Tuesday, 1 December.",
+      "The headline is gross collections before settlement between Centre and states; analysts typically cross-check it with e-way bill volumes and corporate commentary on festive demand.",
+      "The print lands after a strong October festival stretch and ahead of the 4 December Reserve Bank policy meeting, when officials will weigh growth signals against food inflation.",
+    ],
+    body: [
+      "What's going on here?",
+      "Goods and services tax is the broad indirect levy on most sales and services in India. The monthly gross collection number is one of the fastest public gauges of how much taxable commerce moved through the economy. On Tuesday, 1 December 2026, the government said November GST receipts totalled about ₹2.17 trillion, equivalent to roughly $23.3 billion at prevailing exchange rates. That was 27.2% higher than November 2025. Officials release the figure in the first days of the following month, before the full breakdown by state or sector is published and before every registered business finishes its return. The jump lands after dealerships and retailers reported heavy festive footfall in October, and while wedding-season demand was still showing up in auto and consumer goods commentary for November.",
+      "What does this mean?",
+      "A double-digit rise in gross GST does not, by itself, prove every household felt richer. It can mix higher prices, better compliance, and a calendar that still carried pent-up consumption after the festival cluster. Still, revenue officers watch it because weak collections often show up weeks before slower industrial production prints. For states, strong gross inflows improve the pool they share with the Centre under the current settlement formula, even though the exact split arrives later. For the Reserve Bank of India, a firm tax month can sit alongside survey data that factories hired faster in November, complicating the case that growth is fading before the early-December rate decision. Traders should remember the number is not seasonally adjusted; year-on-year comparisons matter more than month-on-month swings.",
+      "Why should I care?",
+      "If you run a registered business, your own return still matters for the detailed picture; the headline is economy-wide, not a scorecard for one firm. Households planning large purchases can read the release as one more sign that post-festival spending did not collapse immediately after discounts ended. Investors in consumption-linked names should pair the print with company wholesale updates rather than treating it as a stock signal. Finance teams in multistate chains should watch whether December collections hold once the wedding calendar thins. Watch the sectoral splits when they appear, e-way bill trends for December, and whether March-quarter guidance from large retailers still cites rural demand.",
+    ],
+  },
+  {
+    slug: "fedfina-gold-loan-auctions-december-2026",
+    title: "Fedfina will auction pledged gold on 24 December",
+    summary:
+      "Fedbank Financial Services, marketed as Fedfina, published newspaper notices on 1 December 2026 scheduling auctions of pledged gold ornaments on 24 December for accounts in default, margin breach or recall, mostly in Maharashtra, as volatile bullion prices trigger more lender recovery steps industry sources expect to spread.",
+    category: "industry",
+    companyOrSector: "Gold loans / NBFCs",
+    publishedAt: "2026-12-01T10:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("fedfina-gold-loan-auctions-december-2026"),
+    keyTakeaways: [
+      "Fedfina placed an eight-page public notice listing gold loan accounts headed for auction on 24 December 2026, covering non-performing assets, margin-shortfall cases and recall situations.",
+      "Reporting on 1 December said most listed accounts were in Maharashtra and did not yet disclose aggregate outstanding amounts or the weight of gold involved.",
+      "NBFC sources told reporters that more auctions may follow while gold prices swing, because lenders issue margin calls when pledged jewellery no longer covers outstanding balances.",
+    ],
+    body: [
+      "What's going on here?",
+      "Gold loans let households borrow against family jewellery with quick documentation, and non-bank lenders grew the product aggressively as bullion prices climbed. Lenders cap how much they will lend against each gram, and they can demand extra collateral or repayment when gold falls and the loan-to-value cushion shrinks. Fedbank Financial Services Ltd, which markets itself as Fedfina, published newspaper notices on 1 December 2026 saying it will auction pledged ornaments on 24 December. The notices cover accounts treated as non-performing assets, cases where margins were breached, and loans recalled under contract terms. Trade reporting said the public notice ran eight pages and mostly listed Maharashtra accounts. Fedfina had not yet shared the full count of borrowers or total bullion weight slated for sale when the story moved on Tuesday morning. The step comes during a stretch of gold price volatility that has already pushed other lenders to tighten monitoring.",
+      "What does this mean?",
+      "Auctions are the last resort after reminders and top-up requests fail. For borrowers, losing pledged ornaments is more painful than paying a higher personal loan EMI because the collateral often carries sentimental value. For NBFCs, recovering through sale limits credit losses but also signals that some portfolios built at peak loan-to-value ratios are under pressure. Industry sources quoted on 1 December said peers may run similar sales if margin calls keep rising, especially where ticket sizes are small and monitoring is thin. Regulators have long watched gold loan concentration at finance companies because rapid price moves can turn a secured product into a fire sale. Maharashtra's heavy share in this notice may reflect branch density rather than statewide stress, but it is where analysts will look first for any pattern.",
+      "Why should I care?",
+      "If you have a gold loan, check your lender's latest loan-to-value rules and whether your account still meets them after recent price swings; do not wait for an auction date in the press. Families considering new jewellery-backed credit should compare banks and NBFCs on margin call policies, not just headline interest rates. Investors in listed finance names should read Fedfina's next exchange update for provision trends rather than extrapolating from one auction list. Policymakers tracking household stress should cross-check gold loan auctions with microfinance delinquency data from the same quarter. Watch Fedfina's response on total exposure, bullion price moves into December, and whether other NBFCs publish similar auction calendars before year-end.",
+    ],
+  },
+  {
+    slug: "hyundai-november-wholesales-rural-december-2026",
+    title: "Hyundai India's November wholesales rose on rural and wedding demand",
+    summary:
+      "Hyundai Motor India said on 1 December 2026 it dispatched 70,550 vehicles in November, up 5.6% year on year, with domestic wholesales of 51,850 units aided by wedding purchases and rural traction after the festive season, while exports grew 13.3% to 18,700 units.",
+    category: "industry",
+    companyOrSector: "Passenger vehicles / autos",
+    publishedAt: "2026-12-01T10:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("hyundai-november-wholesales-rural-december-2026"),
+    keyTakeaways: [
+      "Hyundai Motor India reported 70,550 wholesale units in November 2026, a 5.6% year-on-year increase, including 51,850 domestic units and 18,700 exports.",
+      "Domestic dispatches grew about 3% year on year; management cited wedding-linked buying and meaningful rural contribution alongside continued post-festival momentum.",
+      "The update lands days before December list-price increases of up to ₹8,000 on select trims take effect, following similar moves from rival carmakers.",
+    ],
+    body: [
+      "What's going on here?",
+      "Carmakers measure wholesale dispatches from factory to dealers, which can run ahead of or behind final retail bills depending on inventory and financing. Hyundai Motor India Ltd, the country's second-largest passenger vehicle seller, said on Tuesday, 1 December 2026 that November wholesales reached 70,550 units, up 5.6% from November 2025. Domestic dispatches were 51,850 units, about 3% higher year on year, while exports climbed 13.3% to 18,700 units. Chief executive Tarun Garg said customer traction stayed broad-based, with wedding-season purchases and rural markets supporting domestic numbers even after the main festival window. The statement framed demand as extending beyond the festival peak rather than collapsing once showroom discounts tightened. Hyundai had already flagged modest December price increases on select models, following similar notices from Tata Motors and others coping with input costs.",
+      "What does this mean?",
+      "Modest high-single-digit wholesale growth is not a boom, but it contradicts fears that buyers would vanish the moment festive schemes ended. Rural and wedding demand matters because finance companies have been picky on unsecured credit; secured auto loans still clear when family events require a new car. Export growth adds a second leg, helping plants keep lines running when domestic inventory is balanced. The upcoming December price hikes may pull some demand forward into late November registrations, so December wholesales deserve a sceptical read. For the wider auto chain, Hyundai's mix suggests SUVs and compact cars in non-metro districts held up better than headlines about urban discretionary cuts implied.",
+      "Why should I care?",
+      "If you are buying a Hyundai in December, compare on-road quotes against last week's festival deals and factor in the trim-specific price changes effective from 1 December. Dealers in rural districts should watch loan approval rates from local NBFC partners, not just OEM discounts. Investors should treat one month's wholesales as a pulse check alongside November GST collections and PMI hiring data, not a stand-alone bull case. Fleet buyers exporting through Hyundai should note the stronger overseas dispatch number when planning production slots. Watch December wholesale disclosures from Maruti Suzuki and Tata Motors, retail registration data, and whether rural finance schemes tighten after the wedding calendar.",
+    ],
+  },
+  {
     slug: "dr-reddys-semaglutide-commercial-resume-november-2026",
     title: "Dr Reddy's has resumed selling semaglutide again",
     summary:
@@ -17088,6 +17160,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-november-gst-collections-december-2026": "policy",
+  "fedfina-gold-loan-auctions-december-2026": "markets",
+  "hyundai-november-wholesales-rural-december-2026": "companies",
   "dr-reddys-semaglutide-commercial-resume-november-2026": "companies",
   "pc-jeweller-qip-floor-price-november-2026": "markets",
   "ownly-food-delivery-fee-bengaluru-november-2026": "companies",
