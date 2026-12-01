@@ -3605,6 +3605,31 @@ def gst_portal_cancellation_refund(d: ImageDraw.ImageDraw) -> None:
         d.polygon([(x, 340), (x + 20, 320), (x + 40, 340)], fill=RED)
 
 
+def dr_reddys_semaglutide_commercial_resume(d: ImageDraw.ImageDraw) -> None:
+    """Paused vial line restarting into patient-ready dose."""
+    d.rounded_rectangle([120, 220, 260, 520], radius=36, fill=RED)
+    d.line([(190, 260), (190, 480)], fill=CREAM, width=18)
+    d.rectangle([340, 300, 520, 340], fill=BLUE)
+    d.rectangle([340, 380, 480, 420], fill=GOLD)
+    for i, h in enumerate([60, 120, 200, 280]):
+        d.rectangle([700 + i * 80, 560 - h, 750 + i * 80, 560], fill=[YELLOW, BLUE, RED, YELLOW][i])
+    d.polygon([(660, 400), (720, 360), (720, 440)], fill=GOLD)
+    d.ellipse([980, 280, 1140, 440], fill=BLUE)
+    d.ellipse([1010, 310, 1110, 410], fill=YELLOW)
+
+
+def pc_jeweller_qip_floor_price(d: ImageDraw.ImageDraw) -> None:
+    """Gold band versus institutional bid stack."""
+    d.arc([100, 240, 460, 600], 200, 340, fill=GOLD, width=12)
+    d.arc([140, 280, 420, 560], 200, 340, fill=RED, width=6)
+    for i, h in enumerate([100, 160, 220, 300]):
+        x = 700 + i * 90
+        d.rectangle([x, 560 - h, x + 64, 560], fill=[BLUE, RED, YELLOW, BLUE][i])
+    d.line([(680, 560), (1180, 560)], fill=INK, width=2)
+    d.rectangle([680, 180, 900, 240], fill=RED)
+    d.rectangle([680, 260, 840, 300], fill=BLUE)
+
+
 def powergrid_fy27_borrowing_ecb(d: ImageDraw.ImageDraw) -> None:
     """Transmission towers fed by dual funding pipes."""
     d.line([(200, 560), (200, 200)], fill=BLUE, width=14)
@@ -3684,6 +3709,8 @@ if __name__ == "__main__":
     save("bajaj-finance-emtn-programme-november-2026", bajaj_finance_emtn_programme)
     save("gail-chhainsa-datacentre-jv-november-2026", gail_chhainsa_datacentre_jv)
     save("sp-group-tata-sons-buyback-letter-november-2026", sp_group_tata_sons_buyback_letter)
+    save("dr-reddys-semaglutide-commercial-resume-november-2026", dr_reddys_semaglutide_commercial_resume)
+    save("pc-jeweller-qip-floor-price-november-2026", pc_jeweller_qip_floor_price)
     save("ownly-food-delivery-fee-bengaluru-november-2026", ownly_food_delivery_fee)
     save("gst-portal-cancellation-refund-december-2026", gst_portal_cancellation_refund)
     save("powergrid-fy27-borrowing-ecb-november-2026", powergrid_fy27_borrowing_ecb)

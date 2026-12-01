@@ -26,6 +26,54 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "dr-reddys-semaglutide-commercial-resume-november-2026",
+    title: "Dr Reddy's has resumed selling semaglutide again",
+    summary:
+      "Dr Reddy's Laboratories said on 30 November 2026 that commercial semaglutide supplies are back on after roughly five months of disruption tied to active-ingredient quality work, with Canada among the first markets expecting stock while India and other regions follow as validation finishes.",
+    category: "industry",
+    companyOrSector: "Pharmaceuticals / GLP-1 generics",
+    publishedAt: "2026-12-01T04:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("dr-reddys-semaglutide-commercial-resume-november-2026"),
+    keyTakeaways: [
+      "The drugmaker said on 30 November 2026 that it completed validation and restarted commercial semaglutide shipments after an API-related halt that began in July 2026.",
+      "Canada is slated to see product return this quarter after batch recalls in August 2026; management flagged further launches in Latin America and Africa in coming months.",
+      "The disruption clipped revenue by about ₹710 crore in the September quarter from the Canada recall alone, on top of ₹2.4 billion in provisions booked earlier for quality issues on the molecule.",
+    ],
+    body: [
+      "What's going on here?",
+      "Semaglutide is the active ingredient behind widely used GLP-1 injections for diabetes and, where regulators allow, obesity care. India's Dr Reddy's Laboratories Ltd built a growth plan around generic versions after key patents expired in 2026. In July the company paused production when impurity checks flagged problems in the API plant, which kept Indian shelves thin and interrupted Canadian supplies. On Monday, 30 November 2026, Dr Reddy's told exchanges it has finished the required validation work and resumed commercial supplies. The statement said product should reach individual markets in due course. Management had already expanded the Indian brand family beyond the first Obeda launch and was preparing a Canadian relaunch this quarter when recalls hit in August. Reuters reporting from earlier in the quarter put the Canada recall revenue hit at about ₹710 crore for the period ended 30 September, after ₹2.4 billion in prior provisions tied to the same quality line.",
+      "What does this mean?",
+      "GLP-1 demand stayed high even while Dr Reddy's factory was quiet, so the restart is a capacity story more than a demand story. Fixing API quality gates is table stakes before a listed Indian firm can chase obesity-care margins abroad. Canada is the natural first stop because filings and partnerships were furthest along before the halt. Latin America and Africa launches mentioned in recent commentary still depend on country filings and distributor readiness, not just Indian production lines. Rivals such as Torrent Pharmaceuticals have talked up their own semaglutide export timelines, so shelf space will not wait indefinitely if supplies slip again. For patients and chemists, availability should improve gradually rather than overnight as batches clear release testing and logistics.",
+      "Why should I care?",
+      "If you use or dispense GLP-1 therapies, watch distributor advisories in your market rather than headlines alone. Investors in Indian pharma should read the restart alongside gross margin guidance on the next earnings call, because recall costs already dented the September quarter. Healthcare administrators abroad may compare landed prices once Dr Reddy's volumes steady. Competitors and API suppliers should track whether Dr Reddy's can run multiple brands without another impurity flag. Watch Canadian relaunch timing, any fresh exchange disclosures on Latin America filings, and management comments on India pricing after the Obeda portfolio expansion.",
+    ],
+  },
+  {
+    slug: "pc-jeweller-qip-floor-price-november-2026",
+    title: "PC Jeweller opened a QIP at a ₹14.33 floor price",
+    summary:
+      "PC Jeweller Ltd opened a qualified institutions placement on 30 November 2026 with a SEBI-mandated floor price of ₹14.33 per share, keeping its insider trading window shut until 48 hours after the final allotment price is set.",
+    category: "industry",
+    companyOrSector: "Jewellery retail / capital markets",
+    publishedAt: "2026-11-30T23:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("pc-jeweller-qip-floor-price-november-2026"),
+    keyTakeaways: [
+      "The company's QIP committee set 30 November 2026 as the relevant date and fixed the floor price at ₹14.33 per equity share under SEBI QIP rules.",
+      "Board and shareholder approval for the placement date to July and August 2026; the committee may offer up to a 5% discount on the floor subject to approvals.",
+      "The trading window for insiders has stayed closed since 1 October 2026 and will not reopen until 48 hours after the final issue price is announced.",
+    ],
+    body: [
+      "What's going on here?",
+      "Qualified institutional placements let listed Indian retailers raise equity quickly from mutual funds, insurers and other QIBs without a full public offer roadshow. PC Jeweller Ltd, a mid-sized jewellery chain, opened its QIP on Sunday, 30 November 2026, according to an exchange filing. The QIP committee set the floor price at ₹14.33 per share, calculated using 30 November as the pricing reference date under Securities and Exchange Board of India regulations. That floor is the minimum the company can offer stock; the final price may be higher after book building with the lead manager. PC Jeweller can also apply a discount of up to 5% on the floor if its governance approvals allow. The board had cleared the framework in mid-July 2026 and shareholders backed it through a postal ballot in August. Until the final price is set, insiders and their relatives cannot trade under an extended window that has been shut since 1 October 2026.",
+      "What does this mean?",
+      "Jewellery retailers fund working capital for gold inventory, store refits and wedding-season inventory spikes. Equity raises in a QIP dilute existing holders but avoid the immediate debt burden of gold leases and bank limits. A floor near the recent market price signals management wants institutional capital without a deep concession, though the optional 5% discount leaves room to fill the book if demand is soft. Institutional buyers will judge festive sales traction, store count and working-capital cycles more than one-day stock moves. For family-promoter jewellers, keeping the trading window tight limits rumours while the book is open. Success depends on whether funds see PC Jeweller's store economics differently from larger listed peers.",
+      "Why should I care?",
+      "If you hold PC Jeweller shares, expect dilution once allotments finalize and read the eventual pricing disclosure for demand signal. Other jewellery retailers weighing equity taps will watch how quickly this book closes. Fund investors should review the preliminary placement document for use of proceeds and promoter participation rules. Lenders to the sector may tighten covenants if equity markets absorb more mid-cap jewellery names. Watch the final issue price announcement, share allotment exchange filings, and wedding-season revenue commentary in the next quarterly results.",
+    ],
+  },
+  {
     slug: "ownly-food-delivery-fee-bengaluru-november-2026",
     title: "Ownly will charge for short food orders in Bengaluru",
     summary:
@@ -17040,6 +17088,8 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "dr-reddys-semaglutide-commercial-resume-november-2026": "companies",
+  "pc-jeweller-qip-floor-price-november-2026": "markets",
   "ownly-food-delivery-fee-bengaluru-november-2026": "companies",
   "gst-portal-cancellation-refund-december-2026": "policy",
   "powergrid-fy27-borrowing-ecb-november-2026": "policy",
