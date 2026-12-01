@@ -85,8 +85,11 @@ export async function fetchZerodhaHoldings(): Promise<ZerodhaHoldingsResult> {
       return { ok: false, needsConnect: true, error: "Connect Zerodha first." };
     }
     if (json.consentRequired && typeof json.url === "string" && /^https:\/\//i.test(json.url)) {
-      if (typeof window !== "undefined") window.location.assign(json.url);
-      return { ok: false, needsLogin: true, error: "Finish Zerodha login in the tab that opened, then import again." };
+      return {
+        ok: false,
+        needsLogin: true,
+        error: "Zerodha login expired. Use Connect Zerodha, then import again.",
+      };
     }
     if (res.status === 401 || json.needsLogin || code === "zerodha_login_required") {
       return {

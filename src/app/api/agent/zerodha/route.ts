@@ -87,14 +87,14 @@ export async function POST(request: Request) {
       }
       const result = await kiteHoldings(userId);
       if ("needsLogin" in result) {
-        const url = await restartKiteMcpOAuth(request, userId, returnTo);
-        return NextResponse.json({
-          ok: true,
-          url,
-          consentRequired: true,
-          needsLogin: true,
-          error: { code: "zerodha_login_required", message: result.message },
-        });
+        return NextResponse.json(
+          {
+            ok: false,
+            needsLogin: true,
+            error: { code: "zerodha_login_required", message: result.message },
+          },
+          { status: 401 },
+        );
       }
       return NextResponse.json({ ok: true, holdings: result.holdings });
     }

@@ -1,7 +1,7 @@
 /** Shared client prompts for empty-book setup paths. */
 
 export const ZERODHA_IMPORT_PROMPT =
-  "Import my Zerodha holdings into my portfolio book. Use Zerodha MCP tools (get_holdings / related) to fetch my CURRENT holdings and average cost where available, then call propose_portfolio_holdings with mode=replace. Do not invent positions.";
+  "Import my Zerodha holdings into my portfolio book. Use Kite MCP tools: session(mode=status), portfolio(mode=holdings, type=full) paging while has_more, and mutual_funds(mode=holdings). Then call propose_portfolio_holdings with mode=replace. Do not invent positions.";
 
 export const FILE_PARSE_PROMPT =
   "Parse the attached holdings file(s) or screenshot and propose my CURRENT portfolio book. " +

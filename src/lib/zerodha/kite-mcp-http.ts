@@ -1,9 +1,14 @@
 import { kiteMcpBearer, KiteMcpUnauthorized } from "@/lib/zerodha/kite-mcp-oauth";
 import { clearKiteSession, getKiteConnection, readKiteSession, saveKiteSession } from "@/lib/zerodha/user-store";
 
-export type ToolResult = { content?: { text?: string }[]; isError?: boolean };
+export type ToolResult = {
+  content?: { type?: string; text?: string }[];
+  structuredContent?: unknown;
+  isError?: boolean;
+};
 
-const PROTOCOL = "2025-03-26";
+/** Match the protocol Cursor's mcp-remote uses against mcp.kite.trade. */
+const PROTOCOL = "2025-11-25";
 const SESSION_MAX_MS = 11 * 3600_000;
 const POST_MS = 30_000;
 const SESSION_POST_MS = 12_000;
@@ -134,37 +139,6 @@ export async function kiteHttpCall(
     { name, arguments: args },
     opts,
   )) ?? { content: [] }) as ToolResult;
-}
-
-/**
- * Hosted mcp.kite.trade logs the user in via OAuth, so `login` is often not a tool.
- * If it is present, call it on the same session. Otherwise skip — caller should use get_profile.
- */
-export async function kiteHttpLoginTool(userId: string): Promise<ToolResult | { skipped: true }> {
-  if (!(await getKiteConnection(userId))) throw new Error("Zerodha is not connected.");
-  await clearKiteSession(userId);
-  const sessionId = await openSession(userId);
-  await saveKiteSession(userId, sessionId);
-
-  const listRes = await post(userId, sessionId, { jsonrpc: "2.0", id: 2, method: "tools/list", params: {} }, POST_MS);
-  if (listRes.body?.error) throw new Error(`Zerodha: ${listRes.body.error.message}`);
-  const tools = new Set(
-    ((listRes.body?.result as { tools?: { name?: string }[] } | undefined)?.tools ?? [])
-      .map((t) => t.name)
-      .filter((n): n is string => Boolean(n)),
-  );
-  if (!tools.has("login")) {
-    return { skipped: true };
-  }
-
-  const callRes = await post(
-    userId,
-    sessionId,
-    { jsonrpc: "2.0", id: 3, method: "tools/call", params: { name: "login", arguments: {} } },
-    SESSION_POST_MS,
-  );
-  if (callRes.body?.error) throw new Error(`Zerodha: ${callRes.body.error.message}`);
-  return (callRes.body?.result ?? { content: [] }) as ToolResult;
 }
 
 export { clearKiteSession };

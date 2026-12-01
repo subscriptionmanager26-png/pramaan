@@ -251,7 +251,8 @@ export async function completeKiteMcpOAuth(input: { code: string; state: string 
     throw new Error(`Kite MCP token exchange failed: ${detail}`);
   }
   const expiresIn = Number(json.expires_in);
-  const expiresAt = Date.now() + (Number.isFinite(expiresIn) && expiresIn > 0 ? expiresIn * 1000 : 12 * 3600_000);
+  const expiresAt =
+    Date.now() + (Number.isFinite(expiresIn) && expiresIn > 0 ? expiresIn * 1000 : 7 * 24 * 3600_000);
   await saveKiteAccessToken(pending.userId, json.access_token, expiresAt);
   await deletePending(input.state);
   return { userId: pending.userId, returnTo: pending.returnTo };

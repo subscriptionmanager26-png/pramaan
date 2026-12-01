@@ -270,7 +270,7 @@ export function PortfolioEditor({
     setError(null);
     setParseStatus("Fetching holdings from Zerodha…");
     try {
-      // Same MCP Kite session as Connections — direct get_holdings, not the chat agent.
+      // Same hosted Kite MCP session as Connections — portfolio/mutual_funds tools, not chat.
       const result = await fetchZerodhaHoldings();
       if (!result.ok) {
         if (result.needsConnect) {
