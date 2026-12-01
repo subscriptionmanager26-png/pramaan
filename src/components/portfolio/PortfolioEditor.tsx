@@ -2,7 +2,7 @@
 
 import { Download, PenLine, Upload } from "lucide-react";
 import Link from "next/link";
-import { useCallback, useMemo, useRef, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 
 import { PortfolioUploadPanel } from "@/components/portfolio/PortfolioUploadPanel";
 import type { PortfolioHoldingDraft } from "@/lib/agent/types";
@@ -172,9 +172,17 @@ type Props = {
   onCancel?: () => void;
   /** Local UI preview — no API writes / agent imports. */
   preview?: boolean;
+  /** Landed here after Kite OAuth (`?zerodha=ready`) — start import immediately. */
+  resumeZerodha?: boolean;
 };
 
-export function PortfolioEditor({ portfolio, onSaved, onCancel, preview = false }: Props) {
+export function PortfolioEditor({
+  portfolio,
+  onSaved,
+  onCancel,
+  preview = false,
+  resumeZerodha = false,
+}: Props) {
   const holdings = portfolio?.holdings ?? [];
   const empty = !holdings.length;
   const [step, setStep] = useState<Step>("choose");
@@ -279,16 +287,25 @@ export function PortfolioEditor({ portfolio, onSaved, onCancel, preview = false 
         setError(result.error);
         return;
       }
+      if (!result.holdings.length) {
+        setZerodhaGate("error");
+        setError("Zerodha returned no holdings to import.");
+        return;
+      }
       setRows(rowsFromProposal(result.holdings, "zerodha"));
-      setStep("edit");
       setParseStatus(null);
+      if (resumeZerodha) {
+        setStep("verify");
+        return;
+      }
+      setStep("edit");
     } catch {
       setZerodhaGate("error");
       setError("Could not import from Zerodha.");
     } finally {
       setBusy(false);
     }
-  }, [preview]);
+  }, [preview, resumeZerodha]);
 
   const startZerodhaLogin = useCallback(async (action: "connect" | "login") => {
     setZerodhaBusy(true);
@@ -413,6 +430,16 @@ export function PortfolioEditor({ portfolio, onSaved, onCancel, preview = false 
     void refreshZerodhaGate({ autoImport: true });
   };
 
+  const resumedZerodha = useRef(false);
+  useEffect(() => {
+    if (!resumeZerodha || preview || resumedZerodha.current) return;
+    resumedZerodha.current = true;
+    setSetupPath("zerodha");
+    setError(null);
+    setStep("zerodha");
+    void refreshZerodhaGate({ autoImport: true });
+  }, [preview, resumeZerodha, refreshZerodhaGate]);
+
   const continueToVerify = () => {
     if (!parsed.length) {
       setError("Add at least one holding with ticker and quantity.");
@@ -498,7 +525,11 @@ export function PortfolioEditor({ portfolio, onSaved, onCancel, preview = false 
         <div className="flex flex-wrap items-start justify-between gap-2">
           <div>
             <h2 className="text-headline text-ink">Fetch from Zerodha</h2>
-            <p className="mt-1 text-[14px] text-ink-2">Connect once, then import live holdings.</p>
+            <p className="mt-1 text-[14px] text-ink-2">
+              {resumeZerodha
+                ? "Zerodha is connected. Importing holdings into your book."
+                : "Connect once, then import live holdings."}
+            </p>
           </div>
           <button type="button" className="text-[13px] font-semibold text-accent hover:underline" onClick={goChoose}>
             ← All options
@@ -619,6 +650,11 @@ export function PortfolioEditor({ portfolio, onSaved, onCancel, preview = false 
         </div>
 
         {error ? <p className="text-[13px] text-rose-700">{error}</p> : null}
+        {resumeZerodha ? (
+          <p className="rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2 text-[13px] text-emerald-900">
+            Zerodha connected. Confirm to save these holdings to your book.
+          </p>
+        ) : null}
 
         <div className="grid grid-cols-3 gap-2 sm:gap-3">
           <div className="rounded-xl border border-line bg-white px-3 py-3 shadow-[2px_2px_0_#0b0b0b] sm:px-4 sm:py-4">

@@ -27,6 +27,19 @@ import {
 
 type PortfolioMode = "review" | "update";
 
+function consumeZerodhaResumeFlag() {
+  if (typeof window === "undefined") return false;
+  const params = new URLSearchParams(window.location.search);
+  const flag = params.get("zerodha") || params.get("kiteMcp");
+  if (flag !== "ready") return false;
+  params.delete("zerodha");
+  params.delete("kiteMcp");
+  params.delete("msg");
+  const next = `${window.location.pathname}${params.toString() ? `?${params}` : ""}`;
+  window.history.replaceState({}, "", next);
+  return true;
+}
+
 function SignInGate() {
   return (
     <div className="rounded-2xl border border-line bg-white px-5 py-8 text-center">
@@ -385,6 +398,7 @@ export function PortfolioDashboard() {
   const [mode, setMode] = useState<PortfolioMode>("review");
   const [showReviewAi, setShowReviewAi] = useState(false);
   const [justSaved, setJustSaved] = useState(false);
+  const [resumeZerodha, setResumeZerodha] = useState(false);
 
   const applyPreviewUi = useCallback((next: PreviewUiState) => {
     setPreviewUi(next);
@@ -439,6 +453,12 @@ export function PortfolioDashboard() {
       setReady(true);
     }
   }, [preview]);
+
+  useEffect(() => {
+    if (!consumeZerodhaResumeFlag()) return;
+    setResumeZerodha(true);
+    setMode("update");
+  }, []);
 
   useEffect(() => {
     if (preview) {
@@ -543,6 +563,7 @@ export function PortfolioDashboard() {
         <PortfolioEditor
           portfolio={portfolio}
           preview={preview}
+          resumeZerodha={resumeZerodha}
           onSaved={onPortfolioSaved}
           onCancel={empty ? undefined : () => setMode("review")}
         />
