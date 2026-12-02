@@ -156,7 +156,9 @@ export function runAgent({ messages, ctx, route }: RunAgentParams): Response {
           const context = [systemParts.context, adviceBlock].filter((b) => b.trim()).join("\n\n");
           systemParts = { ...systemParts, context };
         }
-        const numberContext = [clockLine, portfolioSnapshot].filter((s) => s.trim());
+        // Figures the user typed (e.g. "12-month", "₹1,00,000") are legitimately repeated in answers.
+        const userTexts = messages.filter((m) => m.role === "user").map((m) => textFromUiMessage(m));
+        const numberContext = [clockLine, portfolioSnapshot, ...userTexts].filter((s) => s.trim());
         const modelMessages = await convertToModelMessages(messages, { tools: aiTools });
         const complianceKind = adviceRequest.asksForRecommendation ? adviceRequest.kind : undefined;
 

@@ -130,7 +130,8 @@ test("run pass decision: pass1 requires both checks", () => {
 test("compliance fallback after failed pass 2", () => {
   assert.equal(shouldUseComplianceFallbackAfterPass2(true, false), true);
   assert.equal(shouldUseComplianceFallbackAfterPass2(true, true), false);
-  assert.equal(shouldUseComplianceFallbackAfterPass2(false, false), false);
+  assert.equal(shouldUseComplianceFallbackAfterPass2(false, false), true);
+  assert.equal(shouldUseComplianceFallbackAfterPass2(false, true), false);
   assert.match(complianceSafeFallbackText(), /Educational information, not investment advice/);
 });
 

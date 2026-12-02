@@ -314,9 +314,14 @@ export function pass1ReadyToEmit(numberOk: boolean, complianceOk: boolean): bool
   return numberOk && complianceOk;
 }
 
+/**
+ * A non-compliant answer is never shown, whether or not the question was classified as
+ * asking for advice: recommendation language can appear unprompted.
+ */
 export function shouldUseComplianceFallbackAfterPass2(
   askedForRecommendation: boolean,
   complianceOk: boolean,
 ): boolean {
-  return askedForRecommendation && !complianceOk;
+  void askedForRecommendation;
+  return !complianceOk;
 }
