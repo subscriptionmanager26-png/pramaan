@@ -13,6 +13,8 @@ type ExtractedNumber = {
   decimals: number;
   start: number;
   end: number;
+  /** When set, `value` is absolute; match tool figures at this unit’s display precision too. */
+  scaleMult?: number;
 };
 
 const MONTH_NAMES =
@@ -84,12 +86,29 @@ function extractFromAnswer(answer: string): ExtractedNumber[] {
   const found: ExtractedNumber[] = [];
   const seen = new Set<string>();
 
-  const push = (text: string, value: number, isPercent: boolean, start: number, end: number) => {
+  const push = (
+    text: string,
+    value: number,
+    isPercent: boolean,
+    start: number,
+    end: number,
+    scaleMult?: number,
+  ) => {
     if (!maskedSlice(answer, mask, start, end)) return;
     const key = `${start}:${text}`;
     if (seen.has(key)) return;
     seen.add(key);
-    found.push({ text, value, isPercent, decimals: countDecimals(text), start, end });
+    const numericPart =
+      /(-?\d[\d,]*(?:\.\d+)?)/.exec(text.replace(/^[₹$Rs.\s]+/i, ""))?.[1] ?? text;
+    found.push({
+      text,
+      value,
+      isPercent,
+      decimals: countDecimals(numericPart),
+      start,
+      end,
+      scaleMult,
+    });
   };
 
   const moneyRe =
@@ -102,7 +121,8 @@ function extractFromAnswer(answer: string): ExtractedNumber[] {
     const mult = scaleWordMultiplier(scale);
     if (base == null || mult == null) continue;
     const value = base * mult;
-    push(m[0], value, false, m.index, m.index + m[0].length);
+    const unitMult = scale ? mult : undefined;
+    push(m[0], value, false, m.index, m.index + m[0].length, unitMult);
   }
 
   const pctRe = /(-?\d[\d,]*(?:\.\d+)?)\s*%/g;
@@ -132,6 +152,7 @@ function extractFromAnswer(answer: string): ExtractedNumber[] {
 }
 
 function isYearStandalone(text: string, value: number, answer: string, start: number): boolean {
+  if (text.includes(",")) return false;
   if (value < 1900 || value > 2100 || !Number.isInteger(value)) return false;
   const before = answer[start - 1] ?? " ";
   const after = answer[start + text.length] ?? " ";
@@ -201,7 +222,12 @@ function collectToolNumbers(value: unknown, out: number[]): void {
   }
 }
 
-function valuesMatch(answerVal: number, toolVal: number, decimals: number, isPercent: boolean): boolean {
+function valuesMatchNumeric(
+  answerVal: number,
+  toolVal: number,
+  decimals: number,
+  isPercent: boolean,
+): boolean {
   const factor = 10 ** decimals;
   const roundedTool = Math.round(toolVal * factor) / factor;
   const roundedAnswer = Math.round(answerVal * factor) / factor;
@@ -213,15 +239,26 @@ function valuesMatch(answerVal: number, toolVal: number, decimals: number, isPer
     const asFrac = Math.round((answerVal / 100) * (factor * 100)) / (factor * 100);
     if (Math.abs(asFrac - toolVal) < 1e-9) return true;
   } else {
-    const pctCandidate = Math.round((toolVal * 100) * factor) / factor;
+    const pctCandidate = Math.round(toolVal * 100 * factor) / factor;
     if (pctCandidate === roundedAnswer && Math.abs(toolVal) <= 1) return true;
   }
   return false;
 }
 
+function valuesMatch(ex: ExtractedNumber, toolVal: number): boolean {
+  const { value: answerVal, decimals, isPercent, scaleMult } = ex;
+  if (scaleMult != null && scaleMult > 1) {
+    const answerUnit = answerVal / scaleMult;
+    const toolAsUnit = toolVal / scaleMult;
+    if (valuesMatchNumeric(answerUnit, toolAsUnit, decimals, false)) return true;
+    if (valuesMatchNumeric(answerUnit, toolVal, decimals, false)) return true;
+  }
+  return valuesMatchNumeric(answerVal, toolVal, decimals, isPercent);
+}
+
 function isSourced(ex: ExtractedNumber, toolNumbers: number[]): boolean {
   for (const t of toolNumbers) {
-    if (valuesMatch(ex.value, t, ex.decimals, ex.isPercent)) return true;
+    if (valuesMatch(ex, t)) return true;
   }
   return false;
 }
