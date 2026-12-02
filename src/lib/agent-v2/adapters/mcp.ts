@@ -94,13 +94,18 @@ export async function handlePocketedgeDataMcpRequest(
     import("@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js"),
     buildPocketedgeDataMcpServer(ctx, tools),
   ]);
+  // JSON responses (not SSE): every tool here is a short request/response call, and a fully
+  // materialised body lets us close the per-request server without cutting off the reply.
   const transport = new WebStandardStreamableHTTPServerTransport({
     sessionIdGenerator: undefined,
     maxRequestBodySize: MCP_MAX_REQUEST_BODY_BYTES,
+    enableJsonResponse: true,
   });
   await server.connect(transport);
   try {
-    return await transport.handleRequest(request);
+    const response = await transport.handleRequest(request);
+    const body = await response.text();
+    return new Response(body, { status: response.status, headers: response.headers });
   } finally {
     await server.close().catch(() => undefined);
     await transport.close().catch(() => undefined);
