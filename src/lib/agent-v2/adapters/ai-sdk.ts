@@ -21,7 +21,14 @@ export function toAiSdkTools(
         try {
           const parsed = agentTool.input.safeParse(rawInput);
           if (!parsed.success) {
-            const result = fail("Invalid tool input.");
+            const summary = parsed.error.issues
+              .slice(0, 3)
+              .map((issue) => {
+                const path = issue.path.length > 0 ? issue.path.map(String).join(".") : "(root)";
+                return `${path}: ${issue.message}`;
+              })
+              .join("; ");
+            const result = fail(`Invalid tool input: ${summary}`);
             onResult(result);
             return result;
           }

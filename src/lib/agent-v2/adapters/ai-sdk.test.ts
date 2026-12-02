@@ -33,5 +33,9 @@ test("adapter validates input, records result, returns ToolResult", async () => 
 
   const bad = (await toolDef.execute!({ value: "nope" }, {} as never)) as ToolResult;
   assert.equal(bad.ok, false);
+  if (!bad.ok) {
+    assert.match(bad.error, /^Invalid tool input: /);
+    assert.match(bad.error, /value/);
+  }
   assert.equal(recorded.length, 2);
 });

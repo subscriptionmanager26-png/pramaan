@@ -1,3 +1,7 @@
+import type { SystemModelMessage } from "ai";
+
+import type { AgentV2Provider } from "@/lib/agent-v2/models";
+
 const STABLE_SYSTEM_PROMPT = `You are PocketEdge's investing analyst for Indian markets (NSE/BSE and related assets).
 
 ## Data and tools
@@ -22,12 +26,48 @@ export type BuildSystemPromptArgs = {
   portfolioSnapshot: string;
 };
 
+export type SystemPromptParts = {
+  stable: string;
+  /** Per-turn clock and portfolio lines (no compliance content). */
+  context: string;
+};
+
 /** Stable cacheable system prompt plus per-turn context (no timestamps in the stable block). */
-export function buildSystemPrompt({ clockLine, portfolioSnapshot }: BuildSystemPromptArgs): string {
-  const trailing: string[] = ["## Current context"];
+export function buildSystemPrompt({ clockLine, portfolioSnapshot }: BuildSystemPromptArgs): SystemPromptParts {
+  const trailing: string[] = [];
   if (clockLine.trim()) trailing.push(clockLine.trim());
   if (portfolioSnapshot.trim()) trailing.push(portfolioSnapshot.trim());
-  return trailing.length > 1 ? `${STABLE_SYSTEM_PROMPT}\n\n${trailing.join("\n\n")}` : STABLE_SYSTEM_PROMPT;
+  const context = trailing.length > 0 ? `## Current context\n\n${trailing.join("\n\n")}` : "";
+  return { stable: STABLE_SYSTEM_PROMPT, context };
+}
+
+/** Format system instructions for `streamText`, with Anthropic cache on the stable block only. */
+export function composeAgentSystem(
+  parts: SystemPromptParts,
+  provider: AgentV2Provider,
+  extraSystem?: string,
+): string | SystemModelMessage[] {
+  if (provider !== "anthropic") {
+    const blocks = [parts.stable, parts.context, extraSystem].filter((b) => b && b.trim());
+    return blocks.join("\n\n");
+  }
+
+  const messages: SystemModelMessage[] = [
+    {
+      role: "system",
+      content: parts.stable,
+      providerOptions: {
+        anthropic: { cacheControl: { type: "ephemeral" as const } },
+      },
+    },
+  ];
+  if (parts.context.trim()) {
+    messages.push({ role: "system", content: parts.context });
+  }
+  if (extraSystem?.trim()) {
+    messages.push({ role: "system", content: extraSystem.trim() });
+  }
+  return messages;
 }
 
 /** Exported for tests — compliance lines that must stay in the stable prompt. */
