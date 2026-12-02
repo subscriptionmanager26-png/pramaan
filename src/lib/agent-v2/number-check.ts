@@ -230,10 +230,15 @@ function isSourced(ex: ExtractedNumber, toolNumbers: number[]): boolean {
  * Owned by the number-checker task.
  * @param answer the model's final answer text (markdown)
  * @param toolOutputs every successful tool result `data` (and calculator outputs) from this conversation
+ * @param systemContext text the model was given directly (market clock line, portfolio snapshot); its figures count as sourced
  */
-export function checkNumbers(answer: string, toolOutputs: unknown[]): NumberCheckResult {
+export function checkNumbers(
+  answer: string,
+  toolOutputs: unknown[],
+  systemContext: string[] = [],
+): NumberCheckResult {
   const toolNumbers: number[] = [];
-  for (const out of toolOutputs) collectToolNumbers(out, toolNumbers);
+  for (const out of [...toolOutputs, ...systemContext]) collectToolNumbers(out, toolNumbers);
 
   const extracted = extractFromAnswer(answer);
   const unsourced: string[] = [];
