@@ -56,8 +56,20 @@ test("excerpt280 uses title and caps body", () => {
   assert.ok(excerpt280(null, long).endsWith("..."));
 });
 
-test("newsDedupeKey prefers url", () => {
-  assert.equal(newsDedupeKey({ id: "1", url: "https://a", title: "T" }), "url:https://a");
+test("newsDedupeKey prefers external_id then title and date", () => {
+  assert.equal(
+    newsDedupeKey({
+      id: "1",
+      external_id: "wire-99",
+      title: "T",
+      published_at: "2026-12-02T08:00:00.000Z",
+    }),
+    "ext:wire-99",
+  );
+  assert.equal(
+    newsDedupeKey({ id: "1", title: "Same", published_at: "2026-12-02T08:00:00.000Z" }),
+    "title:same|2026-12-02",
+  );
   assert.equal(newsDedupeKey({ id: "1", title: "Same" }), "title:same");
 });
 
@@ -90,7 +102,8 @@ test("runGetNews dedupes articles across tickers", async () => {
           first_seen_at: "2026-12-02T08:00:00.000Z",
           source: "Mint",
           ticker: "RELIANCE",
-          url: "https://news.example/a",
+          company_name: "Reliance Industries",
+          external_id: "story-abc",
         },
         {
           id: "n2",
@@ -100,7 +113,8 @@ test("runGetNews dedupes articles across tickers", async () => {
           first_seen_at: "2026-12-02T07:00:00.000Z",
           source: "Mint",
           ticker: "ONGC",
-          url: "https://news.example/a",
+          company_name: "ONGC",
+          external_id: "story-abc",
         },
       ],
       error: null,
@@ -122,6 +136,7 @@ test("runGetNews dedupes articles across tickers", async () => {
   if (!result.ok) return;
   assert.equal(result.data.items.length, 1);
   assert.deepEqual(result.data.items[0].tickers.sort(), ["ONGC", "RELIANCE"]);
+  assert.equal(result.data.items[0].company_name, "Reliance Industries");
   assert.deepEqual(result.data.items[0].summary_bullets, ["Bullet one", "Bullet two"]);
   assert.equal(result.asOf, "2026-12-02T08:00:00.000Z");
 });
@@ -135,7 +150,8 @@ test("runGetNews respects limit cap", async () => {
     first_seen_at: null,
     source: "Wire",
     ticker: "TCS",
-    url: `https://news.example/${i}`,
+    company_name: null,
+    external_id: `ext-${i}`,
   }));
 
   const sb = makeClient({
@@ -163,7 +179,7 @@ test("runGetAdvisorPosts caps excerpt and skips retweets", async () => {
           url: "https://x.com/u/status/1",
           platform: "twitter",
           is_retweet: false,
-          af_sources: { handle_or_url: "@advisor", advisor_name: "Advisor One" },
+          advisor_name: "Advisor One",
         },
         {
           id: "c2",
@@ -174,7 +190,7 @@ test("runGetAdvisorPosts caps excerpt and skips retweets", async () => {
           url: "https://x.com/u/status/2",
           platform: "twitter",
           is_retweet: false,
-          af_sources: { handle_or_url: "@advisor", advisor_name: "Advisor One" },
+          advisor_name: "Advisor One",
         },
       ],
       error: null,
@@ -193,6 +209,7 @@ test("runGetAdvisorPosts caps excerpt and skips retweets", async () => {
   assert.equal(result.ok, true);
   if (!result.ok) return;
   assert.equal(result.data.items.length, 1);
+  assert.equal(result.data.items[0].advisor_name, "Advisor One");
   assert.equal(result.data.items[0].excerpt.length, 280);
   assert.ok(result.data.items[0].excerpt.endsWith("..."));
 });
@@ -207,7 +224,7 @@ test("runGetAdvisorPosts respects limit", async () => {
     url: `https://x.com/u/status/${i}`,
     platform: "twitter" as const,
     is_retweet: false,
-    af_sources: { handle_or_url: "@a", advisor_name: "A" },
+    advisor_name: "A",
   }));
 
   const sb = makeClient({

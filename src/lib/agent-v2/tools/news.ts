@@ -26,9 +26,9 @@ export const getAdvisorPostsInputSchema = z.object({
 export type GetNewsOutput = {
   items: {
     title: string;
+    company_name: string | null;
     publisher: string | null;
     published_at: string;
-    url: string | null;
     tickers: string[];
     summary_bullets: string[] | null;
   }[];
@@ -37,7 +37,6 @@ export type GetNewsOutput = {
 export type GetAdvisorPostsOutput = {
   items: {
     advisor_name: string | null;
-    handle: string | null;
     platform: "twitter" | "substack";
     published_at: string;
     excerpt: string;
@@ -58,11 +57,26 @@ export function excerpt280(title: string | null | undefined, body: string | null
   return b.length <= 280 ? b : `${b.slice(0, 277)}...`;
 }
 
-export function newsDedupeKey(row: { url?: string | null; title?: string | null; id: string }): string {
-  const url = row.url?.trim();
-  if (url) return `url:${url.toLowerCase()}`;
+export function publishedAtDate(iso: string | null | undefined): string {
+  if (!iso?.trim()) return "";
+  return iso.slice(0, 10);
+}
+
+export function newsDedupeKey(row: {
+  external_id?: string | null;
+  title?: string | null;
+  published_at?: string | null;
+  first_seen_at?: string | null;
+  id: string;
+}): string {
+  const ext = row.external_id?.trim();
+  if (ext) return `ext:${ext}`;
   const title = row.title?.trim().toLowerCase();
-  if (title) return `title:${title}`;
+  if (title) {
+    const day = publishedAtDate(row.published_at ?? row.first_seen_at);
+    if (day) return `title:${title}|${day}`;
+    return `title:${title}`;
+  }
   return `id:${row.id}`;
 }
 
@@ -94,7 +108,8 @@ type MnNewsRow = {
   first_seen_at: string | null;
   source: string | null;
   ticker: string | null;
-  url: string | null;
+  company_name: string | null;
+  external_id: string | null;
 };
 
 type SummaryRow = {
@@ -115,7 +130,9 @@ export async function runGetNews(
 
   let q = sb
     .from("mn_news_items")
-    .select("id,title,summary,published_at,first_seen_at,source,ticker,url")
+    .select(
+      "id,title,summary,published_at,first_seen_at,source,ticker,company_name,external_id",
+    )
     .or(`published_at.gte.${windowStart},first_seen_at.gte.${windowStart}`)
     .order("published_at", { ascending: false, nullsFirst: false })
     .limit(fetchLimit);
@@ -183,9 +200,9 @@ export async function runGetNews(
 
   const items = deduped.map(({ row, tickers }) => ({
     title: row.title?.trim() || "Untitled",
+    company_name: row.company_name?.trim() || null,
     publisher: row.source?.trim() || null,
     published_at: row.published_at ?? row.first_seen_at ?? ctx.now.toISOString(),
-    url: row.url?.trim() || null,
     tickers: [...tickers].sort(),
     summary_bullets: bulletsByNewsId.get(row.id) ?? null,
   }));
@@ -203,8 +220,6 @@ export async function runGetNews(
   );
 }
 
-type AfSourceJoin = { handle_or_url: string | null; advisor_name: string | null } | null;
-
 type AfContentRow = {
   id: string;
   title: string | null;
@@ -214,7 +229,7 @@ type AfContentRow = {
   url: string;
   platform: "twitter" | "substack";
   is_retweet: boolean | null;
-  af_sources: AfSourceJoin | AfSourceJoin[];
+  advisor_name: string | null;
 };
 
 type BodyRow = {
@@ -235,7 +250,7 @@ export async function runGetAdvisorPosts(
   let q = sb
     .from("af_content_items")
     .select(
-      "id,title,summary,published_at,first_seen_at,url,platform,is_retweet,af_sources(handle_or_url,advisor_name)",
+      "id,title,summary,published_at,first_seen_at,url,platform,is_retweet,advisor_name",
     )
     .eq("is_retweet", false)
     .or(`published_at.gte.${windowStart},first_seen_at.gte.${windowStart}`)
@@ -293,13 +308,10 @@ export async function runGetAdvisorPosts(
   }
 
   const items = list.map((row) => {
-    const src = Array.isArray(row.af_sources) ? row.af_sources[0] : row.af_sources;
-    const handle = src?.handle_or_url?.trim() || null;
-    const advisorName = src?.advisor_name?.trim() || null;
+    const advisorName = row.advisor_name?.trim() || null;
     const excerpt = excerpt280(row.title, bodyById.get(row.id) ?? row.summary);
     return {
       advisor_name: advisorName,
-      handle,
       platform: row.platform,
       published_at: row.published_at ?? row.first_seen_at ?? ctx.now.toISOString(),
       excerpt,
@@ -337,7 +349,7 @@ export const newsTools = [
   defineTool({
     name: "get_news",
     description:
-      "Recent India market news wire headlines with optional ticker or keyword filter, AI summary bullets when available, and source links.",
+      "Recent India market news wire headlines with optional ticker or keyword filter, AI summary bullets when available, publisher and company name.",
     input: getNewsInputSchema,
     execute: (input, ctx) => withNewsClient(ctx, (sb) => runGetNews(input, ctx, sb)),
   }),
