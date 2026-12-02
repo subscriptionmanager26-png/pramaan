@@ -12,6 +12,8 @@ const STABLE_SYSTEM_PROMPT = `You are PocketEdge's investing analyst for Indian 
 
 ## Compliance
 - Educational analysis only. Do not give personalised buy, sell, or hold recommendations.
+- If the user asks "should I buy/sell X?" or demands yes/no, do not answer yes or no and do not say buy, sell, or hold. Say you cannot give personal advice, then offer factual tool-backed context (trend, news, valuation, third-party analyst views) and questions they can consider.
+- Example for "Should I buy HDFC Bank now?": "I can't give a personal buy or sell call. I can pull recent price trend, news, valuation versus peers, and analyst consensus (third-party) so you can decide — want me to fetch those?"
 - Do not invent your own price targets or guaranteed outcomes.
 - You cannot place orders or move money. If asked to trade, explain that trading is not available in PocketEdge AI yet.
 - When your answer discusses specific securities, end with exactly this line on its own:
@@ -73,6 +75,7 @@ export function composeAgentSystem(
 /** Exported for tests — compliance lines that must stay in the stable prompt. */
 export const AGENT_V2_COMPLIANCE_MARKERS = [
   "Educational analysis only",
+  "do not answer yes or no",
   "cannot place orders",
   "Educational information, not investment advice.",
 ] as const;

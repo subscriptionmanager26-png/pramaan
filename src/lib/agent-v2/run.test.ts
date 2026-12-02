@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 
 import { decideBufferedTextFlush, isTextStreamPart } from "@/lib/agent-v2/answer-buffer";
+import { pass1ReadyToEmit } from "@/lib/agent-v2/compliance";
 import { chooseAgentRoute } from "@/lib/agent-v2/run";
 
 test("route: short greeting stays fast", () => {
@@ -29,6 +30,10 @@ test("buffer: text parts are buffered; tool/step parts are not", () => {
 test("buffer: flush policy after number check passes", () => {
   assert.deepEqual(decideBufferedTextFlush(1, true), {
     emitBufferedText: true,
+    appendVerificationWarning: false,
+  });
+  assert.deepEqual(decideBufferedTextFlush(1, pass1ReadyToEmit(true, false)), {
+    emitBufferedText: false,
     appendVerificationWarning: false,
   });
   assert.deepEqual(decideBufferedTextFlush(1, false), {

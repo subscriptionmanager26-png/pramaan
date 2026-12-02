@@ -17,6 +17,15 @@ import {
 } from "@/lib/agent-v2/answer-buffer";
 import { toAiSdkTools } from "@/lib/agent-v2/adapters/ai-sdk";
 import { marketClockLine } from "@/lib/agent-v2/clock";
+import {
+  adviceNote,
+  buildSecondPassSystemNote,
+  checkAnswerCompliance,
+  classifyAdviceRequest,
+  complianceSafeFallbackText,
+  pass1ReadyToEmit,
+  shouldUseComplianceFallbackAfterPass2,
+} from "@/lib/agent-v2/compliance";
 import { describeModel, getModel, resolveAgentV2Provider, type AgentModelRoute } from "@/lib/agent-v2/models";
 import { checkNumbers } from "@/lib/agent-v2/number-check";
 import { buildSystemPrompt, composeAgentSystem } from "@/lib/agent-v2/prompt";
@@ -90,6 +99,24 @@ function flushBufferedText(writer: { write: (part: UIMessageChunk) => void }, pa
   for (const part of parts) writer.write(part);
 }
 
+function complianceFallbackTextParts(id: string): UIMessageChunk[] {
+  const text = complianceSafeFallbackText();
+  return [
+    { type: "text-start", id },
+    { type: "text-delta", id, delta: text },
+    { type: "text-end", id },
+  ];
+}
+
+function fallbackTextPartId(bufferedText: UIMessageChunk[]): string {
+  for (const part of bufferedText) {
+    if (part.type === "text-start" || part.type === "text-delta") {
+      return part.id;
+    }
+  }
+  return "compliance-fallback";
+}
+
 type RunAgentParams = {
   messages: UIMessage[];
   ctx: ToolContext;
@@ -121,9 +148,17 @@ export function runAgent({ messages, ctx, route }: RunAgentParams): Response {
       execute: async ({ writer }) => {
         const clockLine = marketClockLine(ctx.now);
         const portfolioSnapshot = await portfolioSnapshotText(ctx);
-        const systemParts = buildSystemPrompt({ clockLine, portfolioSnapshot });
+        const lastUserText = lastUserMessageText(messages);
+        const adviceRequest = classifyAdviceRequest(lastUserText);
+        let systemParts = buildSystemPrompt({ clockLine, portfolioSnapshot });
+        if (adviceRequest.asksForRecommendation && adviceRequest.kind) {
+          const adviceBlock = adviceNote(adviceRequest.kind);
+          const context = [systemParts.context, adviceBlock].filter((b) => b.trim()).join("\n\n");
+          systemParts = { ...systemParts, context };
+        }
         const numberContext = [clockLine, portfolioSnapshot].filter((s) => s.trim());
         const modelMessages = await convertToModelMessages(messages, { tools: aiTools });
+        const complianceKind = adviceRequest.asksForRecommendation ? adviceRequest.kind : undefined;
 
         const runStream = async (opts: {
           extraSystem?: string;
@@ -160,7 +195,8 @@ export function runAgent({ messages, ctx, route }: RunAgentParams): Response {
 
         const first = await runStream({ sendStart: true });
         const firstCheck = checkNumbers(first.text, toolDataOutputs, numberContext);
-        const afterFirst = decideBufferedTextFlush(1, firstCheck.ok);
+        const firstCompliance = checkAnswerCompliance(first.text, complianceKind);
+        const afterFirst = decideBufferedTextFlush(1, pass1ReadyToEmit(firstCheck.ok, firstCompliance.ok));
 
         if (afterFirst.emitBufferedText) {
           flushBufferedText(writer, first.bufferedText);
@@ -172,28 +208,38 @@ export function runAgent({ messages, ctx, route }: RunAgentParams): Response {
             tools: [...toolsCalled],
             usage: first.usage,
             numberCheck: firstCheck,
+            compliance: firstCompliance,
           });
           return;
         }
 
         const responseMessages = await first.result.responseMessages;
-        const note = [
-          "## Number check (required)",
-          `Your previous answer included figures not found in tool outputs: ${firstCheck.unsourced.join(", ")}.`,
-          "Provide a corrected answer that removes them or replaces them using only tool-sourced figures.",
-        ].join("\n");
+        const note = buildSecondPassSystemNote({
+          numberUnsourced: firstCheck.ok ? undefined : firstCheck.unsourced,
+          complianceReasons: firstCompliance.ok ? undefined : firstCompliance.reasons,
+        });
         const second = await runStream({
           extraSystem: note,
           priorMessages: [...modelMessages, ...responseMessages],
           sendStart: false,
         });
         const secondCheck = checkNumbers(second.text, toolDataOutputs, numberContext);
-        const afterSecond = decideBufferedTextFlush(2, secondCheck.ok);
-        if (afterSecond.emitBufferedText) {
-          flushBufferedText(writer, second.bufferedText);
-        }
-        if (afterSecond.appendVerificationWarning) {
-          flushBufferedText(writer, verificationWarningTextParts("number-check-warning"));
+        const secondCompliance = checkAnswerCompliance(second.text, complianceKind);
+        const useComplianceFallback = shouldUseComplianceFallbackAfterPass2(
+          adviceRequest.asksForRecommendation,
+          secondCompliance.ok,
+        );
+
+        if (useComplianceFallback) {
+          flushBufferedText(writer, complianceFallbackTextParts(fallbackTextPartId(second.bufferedText)));
+        } else {
+          const afterSecond = decideBufferedTextFlush(2, secondCheck.ok);
+          if (afterSecond.emitBufferedText) {
+            flushBufferedText(writer, second.bufferedText);
+          }
+          if (afterSecond.appendVerificationWarning) {
+            flushBufferedText(writer, verificationWarningTextParts("number-check-warning"));
+          }
         }
         writer.write({ type: "finish" });
 
@@ -204,6 +250,7 @@ export function runAgent({ messages, ctx, route }: RunAgentParams): Response {
           tools: [...toolsCalled],
           usage: second.usage,
           numberCheck: secondCheck,
+          compliance: secondCompliance,
         });
       },
     }),
@@ -217,6 +264,7 @@ type AgentV2RequestLog = {
   tools: string[];
   usage: { inputTokens?: number; outputTokens?: number; totalTokens?: number };
   numberCheck: { ok: boolean; unsourced: string[]; checked: number };
+  compliance: { ok: boolean; reasons: string[] };
 };
 
 function logAgentV2Request(line: AgentV2RequestLog): void {
@@ -236,6 +284,10 @@ function logAgentV2Request(line: AgentV2RequestLog): void {
         ok: line.numberCheck.ok,
         unsourcedCount: line.numberCheck.unsourced.length,
         checked: line.numberCheck.checked,
+      },
+      compliance: {
+        ok: line.compliance.ok,
+        reasonCount: line.compliance.reasons.length,
       },
     }),
   );

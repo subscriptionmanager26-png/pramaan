@@ -12,6 +12,7 @@ test("prompt includes compliance markers in stable section", () => {
   for (const marker of AGENT_V2_COMPLIANCE_MARKERS) {
     assert.match(stable, new RegExp(marker.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
   }
+  assert.match(stable, /Should I buy HDFC Bank/);
 });
 
 test("prompt puts clock and portfolio in trailing context", () => {
