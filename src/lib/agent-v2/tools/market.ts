@@ -2,11 +2,12 @@
  * Market read tools (pocketedge Supabase, RLS as signed-in user).
  *
  * Asset identity (from legacy `marketDataApi`, portfolio holdings, and ETF/SGB RPCs):
- * - `asset_key` is the primary ticker key (usually uppercase NSE symbol, e.g. RELIANCE; specials like IBJA-GOLD-999).
- * - `exchange_symbol` often mirrors the NSE trading symbol for listed equities/ETFs.
- * - `asset_type` values seen in app code: equity (portfolio), etf, bond, commodity, fund; sync tables also use etf/bond/commodity for SGB/gold.
- * - Price history and quotes are keyed by (`asset_type`, `asset_key`); DMA signals use NSE `symbol` (same as `asset_key` for cash equities).
+ * - `asset_key` is the primary ticker key (NSE symbol for stocks e.g. INFY; AMFI scheme code for funds).
+ * - `exchange_symbol` mirrors the NSE trading symbol for listed stocks/ETFs.
+ * - `asset_type` in DB: stock, fund, etf, index, bond, commodity, fx.
+ * - Price history and quotes are keyed by (`asset_type`, `asset_key`); DMA signals use NSE `symbol` (same as `asset_key` for stocks).
  * - Analyst consensus rows use `asset_key` (TradingView).
+ * - Price history for stocks/ETF/index starts 2026-07-12; funds go back to ~2008.
  */
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { z } from "zod";
@@ -45,6 +46,26 @@ const SOURCE_CONSENSUS = {
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
+const HISTORY_FETCH_CAP = 4000;
+const HISTORY_PAGE_SIZE = 1000;
+
+/** Earliest synced history for listed equities (stocks/ETF/index). */
+export const LISTED_HISTORY_START = "2026-07-12";
+
+const ASSET_TYPE_RANK: Record<string, number> = {
+  stock: 0,
+  etf: 1,
+  index: 2,
+  fund: 3,
+  bond: 4,
+  commodity: 5,
+  fx: 6,
+};
+
+const optionalAssetType = z
+  .enum(["stock", "fund", "etf", "index", "bond", "commodity", "fx"])
+  .optional();
+
 type ResolvedAsset = {
   asset_type: string;
   asset_key: string;
@@ -73,9 +94,71 @@ function oldestSyncedAt(synced: (string | null | undefined)[]): string | null {
   return oldest;
 }
 
+function parseAssetRow(row: Record<string, unknown>): ResolvedAsset {
+  return {
+    asset_type: String(row.asset_type ?? ""),
+    asset_key: String(row.asset_key ?? ""),
+    name: String(row.name ?? row.asset_key ?? ""),
+    exchange_symbol: row.exchange_symbol != null ? String(row.exchange_symbol) : null,
+  };
+}
+
+/** Prefer exact symbol match, then asset_type priority; optional filter by asset_type. */
+export function pickBestAsset(
+  candidates: ResolvedAsset[],
+  symbolKey: string,
+  assetTypeFilter?: string,
+): ResolvedAsset | null {
+  let pool = candidates;
+  if (assetTypeFilter) {
+    pool = pool.filter((c) => c.asset_type === assetTypeFilter);
+    if (!pool.length) return null;
+  }
+  const ranked = [...pool].sort((a, b) => {
+    const aExact =
+      a.asset_key === symbolKey || a.exchange_symbol === symbolKey ? 0 : 1;
+    const bExact =
+      b.asset_key === symbolKey || b.exchange_symbol === symbolKey ? 0 : 1;
+    if (aExact !== bExact) return aExact - bExact;
+    const ar = ASSET_TYPE_RANK[a.asset_type] ?? 99;
+    const br = ASSET_TYPE_RANK[b.asset_type] ?? 99;
+    if (ar !== br) return ar - br;
+    return a.asset_key.localeCompare(b.asset_key);
+  });
+  return ranked[0] ?? null;
+}
+
+export function sortFindAssetMatches(
+  items: {
+    asset_type: string;
+    asset_key: string;
+    name: string;
+    exchange_symbol: string | null;
+    isin: string | null;
+  }[],
+  query: string,
+): typeof items {
+  const key = normalizeSymbol(query);
+  const lowerQ = query.trim().toLowerCase();
+  return [...items].sort((a, b) => {
+    const score = (row: typeof a) => {
+      if (key && (row.asset_key === key || row.exchange_symbol === key)) return 0;
+      if (key && row.asset_key.startsWith(key)) return 1;
+      if (lowerQ && row.name.toLowerCase() === lowerQ) return 2;
+      if (lowerQ && row.name.toLowerCase().includes(lowerQ)) return 3;
+      return 4;
+    };
+    const sa = score(a);
+    const sb = score(b);
+    if (sa !== sb) return sa - sb;
+    return a.asset_key.localeCompare(b.asset_key);
+  });
+}
+
 async function resolveAsset(
   client: SupabaseClient,
   symbol: string,
+  assetType?: string,
 ): Promise<ResolvedAsset | null> {
   const key = normalizeSymbol(symbol);
   if (!key) return null;
@@ -83,16 +166,10 @@ async function resolveAsset(
     const { data, error } = await client
       .from("social_market_assets")
       .select("asset_type,asset_key,name,exchange_symbol")
-      .or(`asset_key.eq.${key},exchange_symbol.eq.${key}`)
-      .limit(1);
+      .or(`asset_key.eq.${key},exchange_symbol.eq.${key}`);
     if (error || !data?.length) return null;
-    const row = data[0] as Record<string, unknown>;
-    return {
-      asset_type: String(row.asset_type ?? ""),
-      asset_key: String(row.asset_key ?? ""),
-      name: String(row.name ?? row.asset_key ?? key),
-      exchange_symbol: row.exchange_symbol != null ? String(row.exchange_symbol) : null,
-    };
+    const candidates = (data as Record<string, unknown>[]).map(parseAssetRow);
+    return pickBestAsset(candidates, key, assetType);
   } catch {
     return null;
   }
@@ -130,6 +207,68 @@ export function downsamplePriceHistory(
     .map(([, r]) => ({ date: r.as_of_date, close: r.close_price }));
 }
 
+/** Pick coarsest interval so down-sampled series fits MAX_ROWS (daily → weekly → monthly). */
+export function pickAutoInterval(
+  rowCount: number,
+  requested?: "daily" | "weekly" | "monthly",
+): "daily" | "weekly" | "monthly" {
+  if (requested) return requested;
+  const tryIntervals: Array<"daily" | "weekly" | "monthly"> = ["daily", "weekly", "monthly"];
+  for (const interval of tryIntervals) {
+    // weekly ≈ rowCount/5, monthly ≈ rowCount/22 — conservative caps:
+    const approxBuckets =
+      interval === "daily"
+        ? rowCount
+        : interval === "weekly"
+          ? Math.ceil(rowCount / 5)
+          : Math.ceil(rowCount / 22);
+    if (approxBuckets <= MAX_ROWS) return interval;
+  }
+  return "monthly";
+}
+
+export function historyCoverageNote(assetType: string, actualFrom: string | null, requestedFrom: string): string | null {
+  if (!actualFrom || actualFrom <= requestedFrom) return null;
+  if (assetType === "stock" || assetType === "etf" || assetType === "index") {
+    return `History for ${assetType}s in this dataset starts ${LISTED_HISTORY_START}; earliest row returned is ${actualFrom}.`;
+  }
+  return `Earliest price row in range is ${actualFrom} (requested from ${requestedFrom}).`;
+}
+
+async function fetchPriceHistoryRange(
+  client: SupabaseClient,
+  assetType: string,
+  assetKey: string,
+  from: string,
+  to: string,
+): Promise<HistoryRow[]> {
+  const all: HistoryRow[] = [];
+  let offset = 0;
+  while (all.length < HISTORY_FETCH_CAP) {
+    const pageSize = Math.min(HISTORY_PAGE_SIZE, HISTORY_FETCH_CAP - all.length);
+    const fromIdx = offset;
+    const toIdx = offset + pageSize - 1;
+    const { data, error } = await client
+      .from("social_market_price_history")
+      .select("as_of_date,close_price")
+      .eq("asset_type", assetType)
+      .eq("asset_key", assetKey)
+      .gte("as_of_date", from)
+      .lte("as_of_date", to)
+      .order("as_of_date", { ascending: true })
+      .range(fromIdx, toIdx);
+    if (error) break;
+    const batch = (data ?? []).map((row: Record<string, unknown>) => ({
+      as_of_date: String(row.as_of_date),
+      close_price: Number(row.close_price),
+    }));
+    all.push(...batch);
+    if (batch.length < pageSize) break;
+    offset += pageSize;
+  }
+  return all;
+}
+
 /** ISO week bucket key (year-Www) from YYYY-MM-DD. */
 export function isoWeekKey(dateStr: string): string {
   const [y, m, d] = dateStr.split("-").map(Number);
@@ -149,7 +288,7 @@ export function rangePctChange(first: number | undefined, last: number | undefin
 const findAsset = defineTool({
   name: "find_asset",
   description:
-    "Search listed assets by symbol, name, exchange symbol, or ISIN. Use when the user mentions a company and you need the correct NSE symbol.",
+    "Search listed assets by symbol, name, exchange symbol, or ISIN. Returns up to 10 matches; exact symbol hits first. Use when the user mentions a company and you need the correct NSE symbol or fund scheme code.",
   input: z.object({
     query: z.string().min(1).max(128),
   }),
@@ -166,8 +305,7 @@ const findAsset = defineTool({
         .or(
           `asset_key.ilike.${pattern},name.ilike.${pattern},exchange_symbol.ilike.${pattern},isin.ilike.${pattern}`,
         )
-        .order("asset_key")
-        .limit(10);
+        .limit(50);
       if (error) return fail("Could not search assets.");
       const items =
         (data ?? []).map((row: Record<string, unknown>) => ({
@@ -177,8 +315,9 @@ const findAsset = defineTool({
           exchange_symbol: row.exchange_symbol != null ? String(row.exchange_symbol) : null,
           isin: row.isin != null ? String(row.isin) : null,
         })) ?? [];
+      const matches = sortFindAssetMatches(items, q).slice(0, 10);
       const asOf = ctx.now.toISOString();
-      return ok({ matches: items }, asOf, SOURCE_ASSETS);
+      return ok({ matches }, asOf, SOURCE_ASSETS);
     } catch {
       return fail("Could not search assets.");
     }
@@ -188,9 +327,10 @@ const findAsset = defineTool({
 const getQuotes = defineTool({
   name: "get_quotes",
   description:
-    "Latest price, change %, sector, and market cap for up to 25 symbols. Symbols are NSE-style tickers (resolve with find_asset if unsure).",
+    "Latest price, change %, sector, and market cap for up to 25 symbols. Symbols are NSE-style tickers (resolve with find_asset if unsure). Optional asset_type disambiguates when several assets share a key.",
   input: z.object({
     symbols: z.array(z.string().min(1).max(64)).min(1).max(25),
+    asset_type: optionalAssetType,
   }),
   async execute(input, ctx) {
     const client = getClient(ctx);
@@ -198,7 +338,7 @@ const getQuotes = defineTool({
     try {
       const resolved: ResolvedAsset[] = [];
       for (const sym of input.symbols) {
-        const asset = await resolveAsset(client, sym);
+        const asset = await resolveAsset(client, sym, input.asset_type);
         if (!asset) return unknownAsset(sym);
         resolved.push(asset);
       }
@@ -249,53 +389,58 @@ const getQuotes = defineTool({
 const getPriceHistory = defineTool({
   name: "get_price_history",
   description:
-    "Historical closing prices for one symbol between dates. Supports daily rows or weekly/monthly last-close buckets.",
+    "Historical closing prices for one symbol between dates. Fetches the full requested window (paginated), then returns daily or auto weekly/monthly buckets capped at tool row limit.",
   input: z.object({
     symbol: z.string().min(1).max(64),
     from: z.string().regex(DATE_RE),
     to: z.string().regex(DATE_RE).optional(),
     interval: z.enum(["daily", "weekly", "monthly"]).optional(),
+    asset_type: optionalAssetType,
   }),
   async execute(input, ctx) {
     const client = getClient(ctx);
     if (!client) return fail("Market data is not available right now.");
-    const interval = input.interval ?? "daily";
     const to = input.to ?? istCalendarDate(ctx.now);
     if (input.from > to) return fail("Start date must be on or before end date.");
     try {
-      const asset = await resolveAsset(client, input.symbol);
+      const asset = await resolveAsset(client, input.symbol, input.asset_type);
       if (!asset) return unknownAsset(input.symbol);
-      const { data, error } = await client
-        .from("social_market_price_history")
-        .select("as_of_date,close_price")
-        .eq("asset_type", asset.asset_type)
-        .eq("asset_key", asset.asset_key)
-        .gte("as_of_date", input.from)
-        .lte("as_of_date", to)
-        .order("as_of_date", { ascending: false })
-        .limit(MAX_ROWS);
-      if (error) return fail("Could not load price history.");
-      const raw: HistoryRow[] = (data ?? [])
-        .map((row: Record<string, unknown>) => ({
-          as_of_date: String(row.as_of_date),
-          close_price: Number(row.close_price),
-        }))
-        .reverse();
+      const raw = await fetchPriceHistoryRange(
+        client,
+        asset.asset_type,
+        asset.asset_key,
+        input.from,
+        to,
+      );
+      if (!raw.length) {
+        return fail(`No price history for ${asset.asset_key} between ${input.from} and ${to}.`);
+      }
+      const actualFrom = raw[0].as_of_date;
+      const actualTo = raw[raw.length - 1].as_of_date;
+      const interval = pickAutoInterval(raw.length, input.interval);
       let points = downsamplePriceHistory(raw, interval);
-      if (points.length > MAX_ROWS) points = points.slice(points.length - MAX_ROWS);
+      if (points.length > MAX_ROWS) {
+        points = points.slice(points.length - MAX_ROWS);
+      }
       const firstClose = points[0]?.close;
       const lastClose = points[points.length - 1]?.close;
       const pctChange = rangePctChange(firstClose, lastClose);
+      const note = historyCoverageNote(asset.asset_type, actualFrom, input.from);
       const asOf = points.length ? points[points.length - 1].date : null;
       return ok(
         {
           symbol: asset.asset_key,
+          asset_type: asset.asset_type,
           from: input.from,
           to,
+          actualFrom,
+          actualTo,
           interval,
+          interval_auto: input.interval == null,
           first_close: firstClose ?? null,
           last_close: lastClose ?? null,
           pct_change: pctChange,
+          note,
           rows: points,
         },
         asOf,
@@ -312,12 +457,13 @@ const getTrendSignal = defineTool({
   description: "Latest 50/200 DMA trend signal for an NSE equity symbol (regime and distance vs moving averages).",
   input: z.object({
     symbol: z.string().min(1).max(64),
+    asset_type: optionalAssetType,
   }),
   async execute(input, ctx) {
     const client = getClient(ctx);
     if (!client) return fail("Market data is not available right now.");
     try {
-      const asset = await resolveAsset(client, input.symbol);
+      const asset = await resolveAsset(client, input.symbol, input.asset_type);
       if (!asset) return unknownAsset(input.symbol);
       const nseSymbol = asset.exchange_symbol ?? asset.asset_key;
       const { data, error } = await client

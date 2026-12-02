@@ -7,7 +7,10 @@ import {
   escapeIlike,
   isoWeekKey,
   marketTools,
+  pickAutoInterval,
+  pickBestAsset,
   setUserClientFactoryForTests,
+  sortFindAssetMatches,
 } from "@/lib/agent-v2/tools/market";
 import type { ToolContext } from "@/lib/agent-v2/types";
 import { MAX_ROWS } from "@/lib/agent-v2/types";
@@ -19,7 +22,7 @@ const ctx: ToolContext = {
 };
 
 const assetRow = {
-  asset_type: "equity",
+  asset_type: "stock",
   asset_key: "RELIANCE",
   name: "Reliance Industries",
   exchange_symbol: "RELIANCE",
@@ -38,6 +41,7 @@ type Filter = { op: string; col: string; val: string };
 function makeMockClient(handlers: {
   assets?: unknown[];
   assetsByKey?: Record<string, unknown>;
+  assetsByOrKey?: Record<string, unknown[]>;
   history?: { as_of_date: string; close_price: number }[];
   dma?: unknown[];
   consensus?: unknown[];
@@ -48,13 +52,10 @@ function makeMockClient(handlers: {
       let orderCol: string | null = null;
       let orderAsc = true;
       let limitN: number | undefined;
-      const state = {
-        select(cols: string) {
-          return terminal;
-        },
-      };
-      const terminal = {
-        select(cols: string) {
+      let rangeFrom: number | undefined;
+      let rangeTo: number | undefined;
+      const chain = {
+        select(_cols: string) {
           return chain;
         },
         eq(col: string, val: string) {
@@ -86,16 +87,15 @@ function makeMockClient(handlers: {
           limitN = n;
           return chain;
         },
-        then(onFulfilled: (v: unknown) => unknown) {
-          return Promise.resolve(run()).then(onFulfilled);
-        },
-      };
-      const chain = {
-        ...terminal,
-        select(cols: string) {
+        range(from: number, to: number) {
+          rangeFrom = from;
+          rangeTo = to;
           return chain;
         },
-        then(onFulfilled: (v: { data: unknown; error: null }) => unknown, onRejected?: (e: unknown) => unknown) {
+        then(
+          onFulfilled: (v: { data: unknown; error: null }) => unknown,
+          onRejected?: (e: unknown) => unknown,
+        ) {
           return Promise.resolve(run()).then(onFulfilled, onRejected);
         },
       };
@@ -111,12 +111,17 @@ function makeMockClient(handlers: {
           }
           if (orFilter?.val.includes(".eq.")) {
             const key = orFilter.val.match(/asset_key\.eq\.([^,]+)/)?.[1];
+            if (key && handlers.assetsByOrKey?.[key]) {
+              return { data: handlers.assetsByOrKey[key], error: null };
+            }
             if (key && handlers.assetsByKey?.[key]) {
               return { data: [handlers.assetsByKey[key]], error: null };
             }
             return { data: [], error: null };
           }
-          return { data: handlers.assets ?? [], error: null };
+          let rows = [...(handlers.assets ?? [])];
+          if (limitN != null) rows = rows.slice(0, limitN);
+          return { data: rows, error: null };
         }
         if (table === "social_market_price_history") {
           let rows = [...(handlers.history ?? [])];
@@ -128,7 +133,11 @@ function makeMockClient(handlers: {
           if (orderCol === "as_of_date" && orderAsc === false) {
             rows.sort((a, b) => b.as_of_date.localeCompare(a.as_of_date));
           }
-          if (limitN != null) rows = rows.slice(0, limitN);
+          if (rangeFrom != null && rangeTo != null) {
+            rows = rows.slice(rangeFrom, rangeTo + 1);
+          } else if (limitN != null) {
+            rows = rows.slice(0, limitN);
+          }
           return { data: rows, error: null };
         }
         if (table === "nse_dma_signals") {
@@ -172,6 +181,67 @@ test("downsample weekly keeps last close in each week", () => {
   assert.ok(isoWeekKey("2026-01-07"));
 });
 
+test("pickBestAsset prefers stock over fund on same symbol", () => {
+  const chosen = pickBestAsset(
+    [
+      {
+        asset_type: "fund",
+        asset_key: "100033",
+        name: "Fund",
+        exchange_symbol: null,
+      },
+      {
+        asset_type: "stock",
+        asset_key: "INFY",
+        name: "Infosys",
+        exchange_symbol: "INFY",
+      },
+    ],
+    "INFY",
+  );
+  assert.equal(chosen?.asset_type, "stock");
+});
+
+test("pickBestAsset respects asset_type filter", () => {
+  const chosen = pickBestAsset(
+    [
+      { asset_type: "stock", asset_key: "GOLD", name: "S", exchange_symbol: "GOLD" },
+      { asset_type: "commodity", asset_key: "GOLD", name: "C", exchange_symbol: null },
+    ],
+    "GOLD",
+    "commodity",
+  );
+  assert.equal(chosen?.asset_type, "commodity");
+});
+
+test("pickAutoInterval upgrades to weekly when daily exceeds MAX_ROWS", () => {
+  assert.equal(pickAutoInterval(MAX_ROWS + 1), "weekly");
+  assert.equal(pickAutoInterval(50), "daily");
+});
+
+test("sortFindAssetMatches puts exact symbol first", () => {
+  const sorted = sortFindAssetMatches(
+    [
+      {
+        asset_type: "fund",
+        asset_key: "100033",
+        name: "Other",
+        exchange_symbol: null,
+        isin: null,
+      },
+      {
+        asset_type: "stock",
+        asset_key: "INFY",
+        name: "Infosys",
+        exchange_symbol: "INFY",
+        isin: null,
+      },
+    ],
+    "INFY",
+  );
+  assert.equal(sorted[0].asset_key, "INFY");
+});
+
 test("get_quotes resolves via exchange_symbol and returns quote fields", async () => {
   setUserClientFactoryForTests(() =>
     makeMockClient({
@@ -186,6 +256,52 @@ test("get_quotes resolves via exchange_symbol and returns quote fields", async (
   assert.equal(quotes.quotes[0].symbol, "RELIANCE");
   assert.equal(quotes.quotes[0].price, 2500);
   assert.equal(res.asOf, "2026-06-14T18:00:00.000Z");
+});
+
+test("get_quotes picks stock when INFY matches stock and fund rows", async () => {
+  setUserClientFactoryForTests(() =>
+    makeMockClient({
+      assetsByOrKey: {
+        INFY: [
+          { asset_type: "fund", asset_key: "999", name: "Fund INFY", exchange_symbol: null },
+          {
+            asset_type: "stock",
+            asset_key: "INFY",
+            name: "Infosys",
+            exchange_symbol: "INFY",
+            price: 1800,
+            change_pct: 0.5,
+            previous_close: 1790,
+            as_of_date: "2026-06-14",
+            synced_at: "2026-06-14T12:00:00.000Z",
+            screener_sector: "IT",
+            market_cap_cr: 700000,
+          },
+        ],
+      },
+      assetsByKey: {
+        INFY: {
+          asset_type: "stock",
+          asset_key: "INFY",
+          name: "Infosys",
+          exchange_symbol: "INFY",
+          price: 1800,
+          change_pct: 0.5,
+          previous_close: 1790,
+          as_of_date: "2026-06-14",
+          synced_at: "2026-06-14T12:00:00.000Z",
+          screener_sector: "IT",
+          market_cap_cr: 700000,
+        },
+      },
+    }),
+  );
+  const res = await toolByName("get_quotes").execute({ symbols: ["INFY"] }, ctx);
+  assert.equal(res.ok, true);
+  if (!res.ok) return;
+  const quotes = res.data as { quotes: { symbol: string; price: number | null }[] };
+  assert.equal(quotes.quotes[0].symbol, "INFY");
+  assert.equal(quotes.quotes[0].price, 1800);
 });
 
 test("unknown symbol fails with find_asset hint", async () => {
@@ -225,14 +341,42 @@ test("get_price_history monthly down-sample and pct change", async () => {
     first_close: number | null;
     last_close: number | null;
     pct_change: number | null;
+    actualFrom: string;
+    actualTo: string;
   };
   assert.equal(hist.rows.length, 2);
   assert.equal(hist.first_close, 110);
   assert.equal(hist.last_close, 130);
   assert.equal(hist.pct_change, 200 / 11);
+  assert.equal(hist.actualFrom, "2026-01-10");
+  assert.equal(hist.actualTo, "2026-02-15");
 });
 
-test("get_price_history caps rows at MAX_ROWS", async () => {
+test("get_price_history spans full range pct from first to last in series", async () => {
+  const history = [
+    { as_of_date: "2026-01-01", close_price: 100 },
+    { as_of_date: "2026-01-02", close_price: 110 },
+    { as_of_date: "2026-01-03", close_price: 120 },
+  ];
+  setUserClientFactoryForTests(() =>
+    makeMockClient({
+      assetsByKey: { RELIANCE: assetRow },
+      history,
+    }),
+  );
+  const res = await toolByName("get_price_history").execute(
+    { symbol: "RELIANCE", from: "2026-01-01", to: "2026-01-03", interval: "daily" },
+    ctx,
+  );
+  assert.equal(res.ok, true);
+  if (!res.ok) return;
+  const hist = res.data as { first_close: number; last_close: number; pct_change: number };
+  assert.equal(hist.first_close, 100);
+  assert.equal(hist.last_close, 120);
+  assert.equal(hist.pct_change, 20);
+});
+
+test("get_price_history auto interval weekly when many daily rows", async () => {
   const daily: { as_of_date: string; close_price: number }[] = [];
   for (let i = 0; i < MAX_ROWS + 50; i++) {
     const d = new Date(Date.UTC(2025, 0, 1 + i));
@@ -250,12 +394,41 @@ test("get_price_history caps rows at MAX_ROWS", async () => {
   const from = daily[0].as_of_date;
   const to = daily[daily.length - 1].as_of_date;
   const res = await toolByName("get_price_history").execute(
-    { symbol: "RELIANCE", from, to, interval: "daily" },
+    { symbol: "RELIANCE", from, to },
     ctx,
   );
   assert.equal(res.ok, true);
   if (!res.ok) return;
-  const capped = res.data as { rows: { close: number }[] };
-  assert.equal(capped.rows.length, MAX_ROWS);
-  assert.equal(capped.rows[0].close, daily[daily.length - MAX_ROWS].close_price);
+  const capped = res.data as {
+    rows: { close: number }[];
+    interval: string;
+    interval_auto: boolean;
+    first_close: number;
+    last_close: number;
+  };
+  assert.equal(capped.interval, "weekly");
+  assert.equal(capped.interval_auto, true);
+  assert.ok(capped.rows.length <= MAX_ROWS);
+  assert.equal(capped.first_close, capped.rows[0]?.close);
+  assert.equal(capped.last_close, capped.rows[capped.rows.length - 1]?.close);
+  assert.equal(capped.last_close, 100 + daily.length - 1);
+});
+
+test("get_price_history note when data starts after requested from", async () => {
+  const history = [{ as_of_date: "2026-08-01", close_price: 200 }];
+  setUserClientFactoryForTests(() =>
+    makeMockClient({
+      assetsByKey: { RELIANCE: assetRow },
+      history,
+    }),
+  );
+  const res = await toolByName("get_price_history").execute(
+    { symbol: "RELIANCE", from: "2026-01-01", to: "2026-08-31", interval: "daily" },
+    ctx,
+  );
+  assert.equal(res.ok, true);
+  if (!res.ok) return;
+  const hist = res.data as { note: string | null; actualFrom: string };
+  assert.equal(hist.actualFrom, "2026-08-01");
+  assert.match(hist.note ?? "", /2026-07-12/);
 });
