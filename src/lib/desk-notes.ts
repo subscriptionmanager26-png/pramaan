@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "pnb-rllr-885-december-2026",
+    title: "PNB raised its repo-linked lending rate to 8.85% from 5 December",
+    summary:
+      "Punjab National Bank said on 5 December 2026 it lifted its Repo Linked Lending Rate by 50 basis points to 8.85%, effective the same day, passing through the Reserve Bank of India's half-point repo hike while keeping marginal cost and base rates unchanged.",
+    category: "industry",
+    companyOrSector: "Banking / household credit",
+    publishedAt: "2026-12-05T16:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("pnb-rllr-885-december-2026"),
+    keyTakeaways: [
+      "PNB's RLLR moved to 8.85% from 8.35% on 5 December 2026, a 50 basis point step that mirrors the RBI's repo increase to 6%.",
+      "The revised schedule includes a 0.35% Business Strategy Premium on top of the repo-linked benchmark.",
+      "MCLR and base rate were left unchanged in the same review, so only floating loans tied to RLLR reset immediately.",
+    ],
+    body: [
+      "What's going on here?",
+      "When the Reserve Bank lifts its policy repo rate, the bill for new floating home and personal loans does not move on its own. Lenders publish fresh external benchmark rates that feed directly into loan contracts. On 5 December 2026, a day after the Monetary Policy Committee raised the repo to 6%, Punjab National Bank told customers its Repo Linked Lending Rate rises 50 basis points to 8.85% from 8.35%, effective immediately. The bank's published table includes a Business Strategy Premium of 0.35% on the linked benchmark. Marginal Cost of Funds based Lending Rate slabs and the base rate stay as they were, which matters because many older retail loans still price off MCLR rather than RLLR.",
+      "What does this mean?",
+      "Repo-linked floating loans typically reprice on preset reset dates written into the sanction letter. Borrowers on PNB's RLLR may see higher equated monthly instalments or a longer remaining tenure once the next reset hits, depending on whether they chose to keep EMI size fixed. A 50 basis point move on a large outstanding home loan can add thousands of rupees to annual interest even before fees. Because MCLR did not move in this announcement, customers cannot assume every PNB floating product reprices at once. If you took a loan in the last few years and picked RLLR for transparency to RBI moves, this is the transmission you signed up for. Fixed-rate borrowers sit outside this channel until renewal.",
+      "Why should I care?",
+      "If you have a PNB floating home or personal loan, pull your sanction letter and check whether it is RLLR-linked and when the reset date falls. Compare quotes from at least one other lender before prepaying, because transfer costs and spread differences still matter after a policy hike. Savers should not read a lending rate hike as an automatic deposit sweetener; banks often adjust term deposit rates on a separate timetable. Watch whether other public sector banks publish similar RLLR steps this week, how PNB adjusts its 400-day or senior citizen deposit schemes, and RBI commentary on how fast the rest of the system passes the December hike through.",
+    ],
+  },
+  {
+    slug: "lt-usn-kattupalli-msra-december-2026",
+    title: "A US Navy supply ship left L&T's Kattupalli yard after Indian repairs",
+    summary:
+      "The United States Naval Ship Wally Schirra completed small voyage repairs at Larsen & Toubro's Kattupalli shipyard near Chennai and sailed on 5 December 2026, the fourth US Military Sealift Command vessel to use the facility under the US-India Master Ship Repair Agreement in four years.",
+    category: "industry",
+    companyOrSector: "Shipbuilding / defence services",
+    publishedAt: "2026-12-05T17:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("lt-usn-kattupalli-msra-december-2026"),
+    keyTakeaways: [
+      "USNS Wally Schirra, a 689-foot Lewis and Clark-class logistics ship, departed L&T's Kattupalli yard on 5 December after voyage repairs under the bilateral Master Ship Repair Agreement.",
+      "US Ambassador Sergio Gor said the visit showed trust in Indian yards for US naval sustainment work in the Indo-Pacific.",
+      "L&T sources said USNS Charles Drew in 2022 was the first US Navy vessel refitted at an Indian shipyard; Salvor and Matthew Perry followed before Wally Schirra.",
+    ],
+    body: [
+      "What's going on here?",
+      "Warships and replenishment vessels need quick turnaround maintenance when they rotate through busy sea lanes. India has been trying to turn private shipyards into that kind of regional service hub rather than only building new hulls. On 5 December 2026, the United States Naval Ship Wally Schirra left Larsen & Toubro Ltd's Kattupalli facility near Chennai after completing what both sides described as small voyage repairs under Maintenance, Repair, and Overhaul services tied to the US-India Master Ship Repair Agreement. The 689-foot Lewis and Clark-class vessel ferries ammunition, fuel and supplies to deployed US Navy units. US Ambassador to India Sergio Gor framed the visit as practical defence partnership, noting it was the fourth Military Sealift Command ship L&T has hosted in four years after USNS Charles Drew in August 2022, USNS Matthew Perry in March 2023 and USNS Salvor in July 2023.",
+      "What does this mean?",
+      "Repair work is lower glamour than frigate orders but steadier revenue for yards that invest in dry docks, cranes and clearance procedures. Each US Navy visit forces Indian engineers and American crews to work side by side, which builds the certification trail foreign navies demand before trusting a yard with more complex jobs. For L&T's shipbuilding segment, MRO under MSRA diversifies beyond commercial tonnage and domestic naval programmes. The agreement does not by itself guarantee a pipeline of large construction contracts, but repeat customers signal that Kattupalli meets turnaround and quality checks. Competing Indian yards will watch whether Washington expands the roster of approved facilities.",
+      "Why should I care?",
+      "If you follow industrial policy, treat repeat US Navy dockings as evidence that India's ship-repair rules and security clearances can satisfy a major ally customer. Suppliers of marine steel, paints, valves and diagnostics near Tamil Nadu may see follow-on orders even when the hull owner is foreign. Investors in L&T should read management commentary on shipbuilding margins, separating one-off commercial launches from recurring MRO revenue. Watch whether MSRA adds more Indian yards, if the Indian Navy routes its own auxiliary vessels through private MRO slots, and how Ministry of Defence indigenisation targets align with allied sustainment work at the same berths.",
+    ],
+  },
+  {
+    slug: "spicejet-six-day-suspension-december-2026",
+    title: "SpiceJet halted scheduled flights for six days starting 5 December",
+    summary:
+      "SpiceJet Ltd paused all scheduled operations from 5 through 10 December 2026 while it reorganises, days after a UK High Court ruling backed lessors in a dispute over seven Boeing jets and trade groups asked the government to police refunds and fresh ticket sales.",
+    category: "industry",
+    companyOrSector: "Aviation / SpiceJet",
+    publishedAt: "2026-12-05T16:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("spicejet-six-day-suspension-december-2026"),
+    keyTakeaways: [
+      "SpiceJet said scheduled flights are suspended from 5 December to 10 December, with a revised timetable promised from 11 December and charters continuing where possible.",
+      "A UK High Court judgment backed ICBC-linked lessors on key claims over unpaid rent and maintenance on three Boeing 737-800 and four 737 MAX aircraft tied to roughly $129 million of demands.",
+      "The Chamber of Trade and Industry asked Civil Aviation Minister K. Ram Mohan Naidu on 5 December for escrowed ticket money, seven-day refunds and a pause on new sales until the airline can fly the restored schedule.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian budget carriers can only sell tickets if crews, fuel vendors and lessors believe they will be paid. SpiceJet Ltd entered December under cash stress, unpaid salary complaints and a winter schedule already pared by regulators. On 5 December 2026 the airline said it will suspend every scheduled flight through 10 December while it resets operations, promising a new timetable from 11 December and keeping charter flying where aircraft and crew are available. The pause follows a week of mass cancellations, including a day with no scheduled service on 3 December. Separately, a UK High Court ruling backed aircraft lessor entities linked to ICBC Leasing on major parts of claims tied to seven Boeing jets, including unpaid basic rent and maintenance stretching back years; the court rejected several pandemic-era defences and still must fix final interest amounts. The Chamber of Trade and Industry wrote to the civil aviation minister the same day seeking government-monitored escrow for ticket money, full refunds within seven days for cancelled 5-10 December bookings, and a halt to fresh sales until SpiceJet proves it can operate the 11 December plan.",
+      "What does this mean?",
+      "A formal six-day shutdown is different from ad hoc cancellations because it tells passengers and travel agents to stop treating the schedule as reliable even if a capital raise is on the board. The UK judgment adds enforceable overseas liabilities while the airline is not flying revenue legs domestically. Escrow and refund demands from trade bodies raise political pressure on regulators to protect consumer cash ahead of any ₹5,500 crore fundraising plan shareholders already approved in principle. Rivals will absorb traffic on routes SpiceJet once served with a shrunk fleet; agents face stranded remittances if refunds lag. None of this resolves the core gap between filed winter movements and aircraft actually available on the ramp.",
+      "Why should I care?",
+      "If you hold SpiceJet tickets dated through 10 December, assume cancellation and push for cash refunds rather than credit shells unless the airline offers terms you can enforce. For travel after 11 December, wait until the published schedule flies cleanly for several days before booking connections. Investors should treat the fundraising plan and the legal judgment as parallel risks to valuation. Policy watchers should track Directorate General of Civil Aviation responses to CTI's letter, ministry statements on passenger refunds, and whether regulators cap new ticket sales. Follow exchange filings on the capital raise, UK court orders setting final lessor payouts, and weekly data on flown versus filed departures once service restarts.",
+    ],
+  },
+  {
+    slug: "idfc-first-7500-crore-capital-december-2026",
+    title: "IDFC FIRST Bank lined up ₹7,500 crore from ADIA, CPPIB and LIC",
+    summary:
+      "IDFC FIRST Bank Ltd's board approved a preferential issue on 5 December 2026 to raise up to ₹7,500 crore at ₹84.09 per share and warrant, with Abu Dhabi Investment Authority committing ₹3,160 crore and pro forma capital adequacy expected at 16.68% after full conversion.",
+    category: "industry",
+    companyOrSector: "Private banking",
+    publishedAt: "2026-12-05T14:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("idfc-first-7500-crore-capital-december-2026"),
+    keyTakeaways: [
+      "The package combines ₹3,600 crore of equity shares and ₹3,900 crore of warrants, with about 61% of the money due at allotment and the rest on warrant exercise.",
+      "Platinum Invictus B 2025 RSC Ltd, an ADIA unit, is the largest investor at ₹3,160 crore; CPPIB affiliates put in ₹1,810 crore and Warburg Pincus affiliate Currant Sea ₹1,030 crore.",
+      "LIC committed ₹1,000 crore and SBI Pension Funds ₹500 crore through the NPS Trust; exchange and shareholder approvals are still required.",
+    ],
+    body: [
+      "What's going on here?",
+      "Private banks that grow loans near 20% a year eventually need fresh capital even when deposits keep pace, because risk weights and branch investment eat into buffers. On 5 December 2026 IDFC FIRST Bank Ltd said its board cleared a preferential issue of up to ₹7,500 crore priced at ₹84.09 per equity share and per warrant. The structure splits ₹3,600 crore into straight equity and ₹3,900 crore into warrants convertible one-for-one, with roughly 61% of the total payable at allotment and the remainder when warrants are exercised. Abu Dhabi Investment Authority, through Platinum Invictus B 2025 RSC Ltd, is the anchor at ₹3,160 crore. Canada Pension Plan Investment Board and Warburg Pincus affiliates add ₹1,810 crore and ₹1,030 crore respectively, while Life Insurance Corporation of India and SBI Pension Funds bring domestic long-term money at ₹1,000 crore and ₹500 crore. Management said pro forma capital adequacy would reach 16.68% as of 30 September 2026 once the raise and warrant conversion complete, versus levels that already supported about ₹6.88 lakh crore of customer business.",
+      "What does this mean?",
+      "Large cornerstone cheques from sovereign and pension funds signal confidence in the lender's deposit franchise and technology spend rather than a one-quarter trading punt. Warrants let new investors pay part of the ticket later, which can smooth near-term dilution but leaves overhang until conversion. For competing private banks, the pricing sets a reference when they chase their own growth capital. Retail shareholders will still vote on the preferential structure under takeover and listing rules. The bank's stated goal is to keep expanding branches and analytics while holding operating expense growth about five percentage points below income growth, a test that only works if credit costs stay disciplined.",
+      "Why should I care?",
+      "If you bank with IDFC FIRST, the deal does not change day-to-day products until it closes, but a thicker capital cushion supports continued digital onboarding and branch rollout. Investors should read the circular for warrant tenure, conversion triggers and dilution math once exchange approval lands. Depositors weighing safety versus rate should still compare insurance limits and financials, not headline investor names. Watch shareholder meeting outcomes, Competition Commission or regulatory nods if required, how the stock trades relative to the ₹84.09 price, and whether loan growth moderates after the money arrives.",
+    ],
+  },
+  {
+    slug: "bank-of-maharashtra-fd-rates-december-2026",
+    title: "Bank of Maharashtra lifted select fixed deposit rates by up to 125 bps",
+    summary:
+      "Bank of Maharashtra revised term deposit returns effective 5 December 2026, lifting its 400-day special scheme to 6.85% for general customers and 7.6% for depositors aged 80 and above, shortly after the RBI raised the policy repo rate.",
+    category: "industry",
+    companyOrSector: "Banking / savers",
+    publishedAt: "2026-12-05T14:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bank-of-maharashtra-fd-rates-december-2026"),
+    keyTakeaways: [
+      "Revised deposit rates take effect 5 December, with the steepest increases reaching 125 basis points on chosen maturities.",
+      "The 400-day special pays 6.85% to general customers, 7.35% to senior citizens, and 7.6% to a new super-senior band for depositors aged 80 and above.",
+      "The bank described itself as among the first public sector lenders to recalibrate deposits after the RBI's 50 basis point repo hike.",
+    ],
+    body: [
+      "What's going on here?",
+      "Savers feel monetary tightening when banks reprice term deposits, often days after borrowers see lending benchmarks move. On 5 December 2026 Bank of Maharashtra said it raised fixed deposit interest on selected tenures by as much as 125 basis points, with changes effective the same day. The flagship 400-day special scheme now pays 6.85% to general customers and 7.35% to senior citizens. The lender added a super-senior tier for depositors aged 80 and above that earns an extra 75 basis points over the general rate, lifting the 400-day yield to 7.6% for that group. Customers can open fresh deposits or renew maturities through branches and digital channels. The announcement followed the Reserve Bank of India's decision to increase the repo rate to 6% at its December policy review.",
+      "What does this mean?",
+      "Banks raise deposit rates when they need stable funding to support loan growth or when competition for household savings intensifies after a policy hike. A 125 basis point jump on a targeted tenure is a marketing signal as much as a balance-sheet adjustment: it steers new money into a maturity bucket the treasury wants. Super-senior pricing recognises that older depositors often keep larger, stickier balances. The move does not automatically apply to every existing FD until renewal; check whether your account reprices on maturity or qualifies for a top-up offer. Other public sector banks may publish their own hikes on similar tenures within days.",
+      "Why should I care?",
+      "If you rely on FD income, compare the 400-day special against what your current bank pays on the same tenure before rolling maturing deposits. Senior and super-senior households should bring age proofs when opening the higher-yield bucket. Borrowers should not assume deposit hikes mean lending rates will pause; transmission is rarely symmetric week to week. Watch whether larger PSU and private banks match Maharashtra's 400-day table, how system deposit growth prints in the next fortnight, and RBI liquidity operations that might ease or tighten competition for funds.",
+    ],
+  },
+  {
     slug: "morth-ambulance-kit-mandate-december-2026",
     title: "New ambulances must carry a standard rescue kit from July 2027",
     summary:
@@ -17256,6 +17376,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "pnb-rllr-885-december-2026": "policy",
+  "lt-usn-kattupalli-msra-december-2026": "companies",
+  "spicejet-six-day-suspension-december-2026": "markets",
+  "idfc-first-7500-crore-capital-december-2026": "companies",
+  "bank-of-maharashtra-fd-rates-december-2026": "policy",
   "morth-ambulance-kit-mandate-december-2026": "policy",
   "coal-india-seci-blupine-bid-december-2026": "companies",
   "gujarat-energy-qatar-lng-december-2026": "companies",

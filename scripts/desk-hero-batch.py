@@ -3667,6 +3667,57 @@ def gujarat_energy_qatar_lng(d: ImageDraw.ImageDraw) -> None:
     d.arc([700, 180, 1100, 520], 270, 90, fill=GOLD, width=6)
 
 
+def pnb_rllr_885_december(d: ImageDraw.ImageDraw) -> None:
+    """PSU bank facade with stepped EMI bars."""
+    d.rectangle([120, 180, 480, 560], fill=BLUE)
+    d.rectangle([200, 220, 400, 280], fill=YELLOW)
+    for i, h in enumerate([120, 180, 240, 320]):
+        x = 700 + i * 90
+        d.rectangle([x, 560 - h, x + 64, 560], fill=[RED, BLUE, YELLOW, RED][i])
+    d.line([(680, 560), (1180, 560)], fill=INK, width=2)
+    d.polygon([(900, 200), (980, 260), (900, 320)], fill=GOLD)
+
+
+def lt_usn_kattupalli_msra_december(d: ImageDraw.ImageDraw) -> None:
+    """Shipyard silhouette with allied repair handshake arc."""
+    d.polygon([(100, 520), (360, 380), (420, 540)], fill=BLUE)
+    d.rectangle([180, 420, 340, 480], fill=YELLOW)
+    d.line([(460, 300), (460, 560)], fill=GOLD, width=4)
+    d.polygon([(640, 500), (1100, 420), (1120, 520), (680, 560)], fill=RED)
+    d.arc([700, 200, 1100, 480], 200, 340, fill=GOLD, width=6)
+
+
+def spicejet_six_day_suspension_december(d: ImageDraw.ImageDraw) -> None:
+    """Grounded jet with pause gate over calendar blocks."""
+    d.polygon([(140, 380), (420, 320), (460, 480), (180, 520)], fill=BLUE)
+    d.ellipse([240, 360, 360, 420], fill=YELLOW)
+    for i in range(6):
+        d.rectangle([700 + i * 70, 400, 750 + i * 70, 480], fill=[RED, GOLD, BLUE][i % 3])
+    d.line([(680, 500), (1180, 500)], fill=INK, width=3)
+    d.rectangle([840, 260, 1020, 340], fill=RED)
+
+
+def idfc_first_7500_crore_capital_december(d: ImageDraw.ImageDraw) -> None:
+    """Capital pipes into a growing bank vault stack."""
+    d.rounded_rectangle([120, 240, 460, 560], radius=24, fill=BLUE)
+    d.rectangle([180, 300, 400, 500], fill=CREAM)
+    d.rectangle([640, 320, 720, 560], fill=RED)
+    d.rectangle([780, 280, 860, 560], fill=YELLOW)
+    d.rectangle([920, 240, 1000, 560], fill=BLUE)
+    d.arc([600, 160, 1180, 400], 200, 340, fill=GOLD, width=8)
+
+
+def bank_of_maharashtra_fd_rates_december(d: ImageDraw.ImageDraw) -> None:
+    """Rising FD term bars with senior-citizen dial."""
+    for i, h in enumerate([140, 220, 300, 380]):
+        x = 140 + i * 100
+        d.rectangle([x, 560 - h, x + 72, 560], fill=[BLUE, RED, YELLOW, GOLD][i])
+    d.line([(120, 560), (560, 560)], fill=INK, width=2)
+    d.ellipse([900, 280, 1080, 460], outline=RED, width=8)
+    d.line([(990, 320), (990, 420)], fill=GOLD, width=6)
+    d.polygon([(990, 300), (1020, 340), (960, 340)], fill=GOLD)
+
+
 def sebi_reits_invits_monetisation(d: ImageDraw.ImageDraw) -> None:
     """Office tower blocks feeding dividend flow bars."""
     for i, h in enumerate([320, 380, 280, 360]):
@@ -3763,6 +3814,11 @@ if __name__ == "__main__":
     save("ownly-food-delivery-fee-bengaluru-november-2026", ownly_food_delivery_fee)
     save("gst-portal-cancellation-refund-december-2026", gst_portal_cancellation_refund)
     save("powergrid-fy27-borrowing-ecb-november-2026", powergrid_fy27_borrowing_ecb)
+    save("pnb-rllr-885-december-2026", pnb_rllr_885_december)
+    save("lt-usn-kattupalli-msra-december-2026", lt_usn_kattupalli_msra_december)
+    save("spicejet-six-day-suspension-december-2026", spicejet_six_day_suspension_december)
+    save("idfc-first-7500-crore-capital-december-2026", idfc_first_7500_crore_capital_december)
+    save("bank-of-maharashtra-fd-rates-december-2026", bank_of_maharashtra_fd_rates_december)
     save("morth-ambulance-kit-mandate-december-2026", morth_ambulance_kit_mandate)
     save("coal-india-seci-blupine-bid-december-2026", coal_india_seci_blupine_bid)
     save("gujarat-energy-qatar-lng-december-2026", gujarat_energy_qatar_lng)
