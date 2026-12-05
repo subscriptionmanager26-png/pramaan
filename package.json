@@ -10,18 +10,25 @@
     "ingest": "tsx scripts/ingest-creator.ts",
     "feed-monitor:test": "tsx scripts/feed-monitor-test.ts",
     "af:sync-sources": "tsx scripts/af-sync-sources.ts",
-    "af:ingest": "tsx scripts/af-ingest.ts"
+    "af:ingest": "tsx scripts/af-ingest.ts",
+    "test:agent": "tsx --test \"src/lib/agent-v2/**/*.test.ts\""
   },
   "dependencies": {
+    "@ai-sdk/anthropic": "4.0.106",
+    "@ai-sdk/react": "4.0.180",
+    "@ai-sdk/xai": "5.0.47",
+    "@modelcontextprotocol/sdk": "1.32.2",
     "@supabase/ssr": "^0.8.0",
     "@supabase/supabase-js": "^2.117.2",
+    "ai": "7.0.176",
     "lucide-react": "^1.61.0",
     "next": "16.3.2",
     "posthog-js": "^1.447.12",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "react-markdown": "^10.1.0",
-    "remark-gfm": "^4.0.1"
+    "remark-gfm": "^4.0.1",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
