@@ -3730,6 +3730,51 @@ def sebi_reits_invits_monetisation(d: ImageDraw.ImageDraw) -> None:
     d.polygon([(640, 300), (720, 240), (720, 360)], fill=GOLD)
 
 
+def rbi_gold_loan_auction_relief_december(d: ImageDraw.ImageDraw) -> None:
+    """Gold stack with pause gate before auction block."""
+    d.rectangle([140, 280, 420, 540], fill=YELLOW)
+    d.rectangle([180, 320, 380, 400], fill=GOLD)
+    d.rectangle([180, 420, 380, 500], fill=GOLD)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rectangle([700, 360, 880, 560], fill=RED)
+    d.line([(780, 360), (780, 220)], fill=BLUE, width=12)
+    d.polygon([(720, 260), (840, 220), (840, 300)], fill=GOLD)
+
+
+def ioc_green_ammonia_petrochemical_capex_december(d: ImageDraw.ImageDraw) -> None:
+    """Refinery stack with green NH3 molecule overlay."""
+    d.rectangle([120, 200, 480, 560], fill=BLUE)
+    for y in range(240, 520, 80):
+        d.rectangle([160, y, 440, y + 40], fill=CREAM)
+    d.line([(540, 180), (540, 580)], fill=GOLD, width=2)
+    d.ellipse([700, 260, 860, 420], fill=YELLOW)
+    d.line([(780, 300), (780, 380)], fill=RED, width=10)
+    d.line([(740, 340), (820, 340)], fill=RED, width=10)
+    d.rectangle([920, 320, 1120, 520], fill=RED)
+
+
+def coal_india_gasification_sponsor_support_december(d: ImageDraw.ImageDraw) -> None:
+    """Mine headframe feeding debt blocks via sponsor pipe."""
+    d.polygon([(160, 560), (300, 200), (440, 560)], fill=BLUE)
+    d.rectangle([240, 360, 360, 560], fill=RED)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rectangle([620, 400, 700, 560], fill=YELLOW)
+    d.rectangle([760, 320, 840, 560], fill=BLUE)
+    d.rectangle([900, 280, 980, 560], fill=RED)
+    d.arc([580, 160, 1180, 420], 210, 330, fill=GOLD, width=8)
+
+
+def poonawalla_fincorp_qip_december(d: ImageDraw.ImageDraw) -> None:
+    """Capital flow into stacked NBFC vault bars."""
+    d.rounded_rectangle([120, 280, 440, 560], radius=20, fill=BLUE)
+    d.rectangle([180, 340, 380, 500], fill=CREAM)
+    for i, h in enumerate([180, 260, 340, 420]):
+        x = 640 + i * 95
+        d.rectangle([x, 560 - h, x + 70, 560], fill=[RED, BLUE, YELLOW, GOLD][i])
+    d.polygon([(580, 240), (1180, 180), (1180, 300)], fill=RED)
+    d.ellipse([1080, 220, 1160, 300], fill=YELLOW)
+
+
 def powergrid_fy27_borrowing_ecb(d: ImageDraw.ImageDraw) -> None:
     """Transmission towers fed by dual funding pipes."""
     d.line([(200, 560), (200, 200)], fill=BLUE, width=14)
@@ -3823,3 +3868,7 @@ if __name__ == "__main__":
     save("coal-india-seci-blupine-bid-december-2026", coal_india_seci_blupine_bid)
     save("gujarat-energy-qatar-lng-december-2026", gujarat_energy_qatar_lng)
     save("sebi-reits-invits-monetisation-december-2026", sebi_reits_invits_monetisation)
+    save("rbi-gold-loan-auction-relief-december-2026", rbi_gold_loan_auction_relief_december)
+    save("ioc-green-ammonia-petrochemical-capex-december-2026", ioc_green_ammonia_petrochemical_capex_december)
+    save("coal-india-gasification-sponsor-support-december-2026", coal_india_gasification_sponsor_support_december)
+    save("poonawalla-fincorp-qip-december-2026", poonawalla_fincorp_qip_december)

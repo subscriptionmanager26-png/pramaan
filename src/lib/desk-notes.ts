@@ -26,6 +26,102 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "rbi-gold-loan-auction-relief-december-2026",
+    title: "RBI asked gold lenders to auction pledged jewellery only as a last step",
+    summary:
+      "After sharp bullion price falls pushed loan-to-value ratios higher, the Reserve Bank of India said on 5 December 2026 that gold finance firms should talk to borrowers and offer time to top up collateral before selling pledged ornaments, while flagging asset quality stress at a handful of non-bank lenders rather than the wider market.",
+    category: "industry",
+    companyOrSector: "Gold loans / regulation",
+    publishedAt: "2026-12-05T19:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("rbi-gold-loan-auction-relief-december-2026"),
+    keyTakeaways: [
+      "Governor Sanjay Malhotra said the central bank sees no system-wide stress in the roughly ₹23.3 lakh crore gold loan market despite monitoring individual lenders.",
+      "Deputy Governor J Swaminathan cited aggressive growth and EMI-style gold loans to borrowers without steady monthly income as pressure points at select NBFCs.",
+      "Reporting tied the guidance to a near 9% domestic gold price fall over the month and auction notices from lenders including Fedbank Financial Services.",
+    ],
+    body: [
+      "What's going on here?",
+      "Gold loans look safe when bullion rises because the collateral cushion widens. When prices fall quickly, the same gram of jewellery covers less of the outstanding balance and lenders issue margin calls or move toward auction. Domestic gold prices fell nearly 9% over the month through early December 2026, according to reporting on the RBI's comments. In that setting, Reserve Bank of India Governor Sanjay Malhotra said lenders should treat auction of pledged jewellery as a last resort, engage borrowers first, and follow fair-practice codes on recovery. He added the central bank does not see system-level stress in a market the RBI sized at about ₹23.3 lakh crore, citing adequate loan-to-value buffers at the industry level. Deputy Governor J Swaminathan said a few non-banking finance companies that grew fast may have diluted underwriting, including by offering equated monthly instalment structures to customers without regular monthly income where bullet repayment might fit better. The RBI is speaking to those lenders bilaterally and wants proactive portfolio reviews when LTV limits break.",
+      "What does this mean?",
+      "Regulators are drawing a line between collateral stress at aggressive NBFCs and the broader bank-led market. Banks still hold the majority of gold loans and, in the RBI's account, maintain strong asset quality. NBFCs that chased market share during the rally now face borrowers who cannot top up quickly when prices slip, which is when public auction notices appear in newspapers. The RBI's message does not ban auctions, but it raises the bar on documentation and borrower contact before sales proceed. For households, the practical risk is sentimental jewellery locked in pledge, not an abstract bullion chart. Lenders may still demand partial repayment or extra gold when ratios breach contract terms.",
+      "Why should I care?",
+      "If you have a gold loan, read your agreement on LTV resets and how many days you get to pay down principal or add collateral before auction steps begin. Prefer lenders that spell out margin-call rules in writing. If you are comparing NBFC and bank products, ask whether repayment is bullet or EMI and whether that matches your income pattern. Investors in listed gold financiers should separate portfolio growth from provision trends in the December quarter. Watch further RBI speeches or circulars on gold lending, auction calendar filings from NBFCs, and whether bullion prices stabilise enough to reduce fresh margin calls.",
+    ],
+  },
+  {
+    slug: "ioc-green-ammonia-petrochemical-capex-december-2026",
+    title: "Indian Oil's board cleared ₹16,649 crore for green ammonia and petrochemical upgrades",
+    summary:
+      "At a meeting on 5 December 2026, Indian Oil Corporation Ltd approved four projects including a ₹10,071 crore stage-one green ammonia plant at Nagapattinam in Tamil Nadu and ₹6,578 crore of refining and petrochemical work at Paradip, Gujarat and Haldia.",
+    category: "industry",
+    companyOrSector: "Oil and gas / chemicals",
+    publishedAt: "2026-12-05T18:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("ioc-green-ammonia-petrochemical-capex-december-2026"),
+    keyTakeaways: [
+      "The Nagapattinam green ammonia project targets 5 lakh metric tonnes per year and received Stage-I board approval on 5 December 2026.",
+      "Paradip will add a 2.6 lakh tonne linear alkyl benzene unit; Gujarat gets an aromatics recovery block for toluene and benzene; Haldia's sulphuric acid plant gains a second 375 tonne-per-day train.",
+      "IOC linked the bundle to import substitution, refining-petrochemical integration and its green energy portfolio.",
+    ],
+    body: [
+      "What's going on here?",
+      "State-run refiners are under pressure to earn more from molecules than from simple fuel cracks alone, and to line up low-carbon products financiers can underwrite. Indian Oil Corporation Ltd told exchanges on 5 December 2026 that its board approved ₹16,649 crore across four projects. The largest slice, ₹10,071 crore, is Stage-I approval for a 5 lakh metric tonne per year green ammonia plant at Nagapattinam in Tamil Nadu on land tied to the old IBP acquisition. The remaining ₹6,578 crore spreads across three conventional upgrades: a 2.6 lakh tonne linear alkyl benzene plant at Paradip in Odisha, an aromatics recovery unit at Gujarat Refinery sized to extract 2.5 lakh tonnes of toluene and 28,000 tonnes of benzene yearly, and a revamp adding a second sulphuric acid train at Haldia in West Bengal at 375 tonnes per day.",
+      "What does this mean?",
+      "Green ammonia is the headline bet: fertiliser makers and industrial buyers want domestic supply that can qualify under India's hydrogen and ammonia subsidy architecture, not only spot imports when gas prices spike. Stage-I approval commits IOC to feasibility and land work, not yet full financial closure, but it locks internal capital priority. The petrochemical trio deepens integration at existing coastal refineries, cutting reliance on imported LAB and aromatics feedstocks when downstream detergent and chemical plants expand. Competing refiners face similar choices between decarbonisation projects and margin-enhancing chemical units; IOC is doing both in one board packet.",
+      "Why should I care?",
+      "If you buy fertiliser or run an industrial boiler that could switch to ammonia, long-dated IOC supply at Nagapattinam is a 2028-plus story worth tracking in tender planning. Chemical distributors on the east and west coast should map LAB and benzene output timelines against customer contracts. EPC and equipment vendors should watch IOC's next filings for financial closure dates and technology partners. Investors in IOC should model how much of the ₹16,649 crore sits in regulated return businesses versus merchant chemical and green ammonia exposure. Follow environmental clearance progress at Nagapattinam, Paradip LAB orders, and central hydrogen mission disbursement rules that could affect project returns.",
+    ],
+  },
+  {
+    slug: "coal-india-gasification-sponsor-support-december-2026",
+    title: "Coal India agreed to back roughly ₹19,000 crore of debt at its gasification venture",
+    summary:
+      "Coal India Ltd's board approved a sponsor support undertaking on 5 December 2026 for Bharat Coal Gasification and Chemicals, including ₹6,254 crore of equity and promises to fund cost overruns on a coal gasification project lenders are sizing at about ₹19,000 crore of debt.",
+    category: "industry",
+    companyOrSector: "Coal / chemicals",
+    publishedAt: "2026-12-05T18:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("coal-india-gasification-sponsor-support-december-2026"),
+    keyTakeaways: [
+      "BCGCL is a May 2024 joint venture with BHEL; Coal India holds 51% and must keep majority control under lender terms.",
+      "The sponsor undertaking covers equity schedules, unfunded capex, liquidity shortfalls after startup and delayed viability-gap or GST credits.",
+      "The filing follows a weak private response to earlier government gasification subsidy rounds, making PSU balance sheets central to execution.",
+    ],
+    body: [
+      "What's going on here?",
+      "Coal gasification turns mined fuel into syngas for chemicals and fertiliser, but Indian projects struggle to raise bank debt without parent guarantees. Bharat Coal Gasification and Chemicals Ltd, a joint venture of Coal India Ltd and Bharat Heavy Electricals Ltd incorporated in May 2024, is lining up roughly ₹19,000 crore of borrowing. On 5 December 2026 Coal India told exchanges its board approved a Sponsor Support Undertaking tied to those facilities. The miner commits ₹6,254 crore of equity on the approved debt-equity ratio and must keep at least 51% ownership with management control for the loan tenor. If costs run over lender-approved limits, sponsors fund the gap or inject equity if banks refuse extra debt. After commercial operations, they must backstop cash flow mismatches that threaten scheduled repayments, and arrange money if viability-gap funding or GST credits arrive late.",
+      "What does this mean?",
+      "Lenders wanted explicit recourse to India's coal monopoly before signing term sheets on a technology-heavy chemical plant. The undertaking binds Coal India's consolidated balance sheet to BCGCL outcomes, not only the initial equity ticket. That differs from renewable bids the same company pursued with SECI this week: here the state miner is the primary risk bearer for a domestic gasification milestone. For chemical buyers, successful execution could eventually diversify feedstock away from imported gas, but timelines remain multi-year. Weak private participation in earlier subsidy rounds makes PSU guarantees the workable path to financial close.",
+      "Why should I care?",
+      "Coal India minority shareholders should read upcoming annual reports for contingent liability disclosures and capex competition with mining and renewable investments. Fertiliser and methanol users should treat gasification headlines as long-dated supply optionality, not near-term price relief. Lenders and rating agencies will test whether undertaking language matches project cash flows once BHEL and Coal India publish joint progress reports. Watch debt signing ceremonies, environmental and mining clearances for the plant site, and whether a third government subsidy round attracts private sponsors now that sponsor support is spelled out.",
+    ],
+  },
+  {
+    slug: "poonawalla-fincorp-qip-december-2026",
+    title: "Poonawalla Fincorp raised ₹3,000 crore from global institutions at ₹480 a share",
+    summary:
+      "Poonawalla Fincorp Ltd allotted 6.25 crore shares to qualified institutional buyers on 4 December 2026 at ₹480 each in a ₹3,000 crore qualified institutions placement, with Singapore's GIC taking about a quarter of the issue and Societe Generale another 18%.",
+    category: "industry",
+    companyOrSector: "Non-bank finance",
+    publishedAt: "2026-12-05T17:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("poonawalla-fincorp-qip-december-2026"),
+    keyTakeaways: [
+      "The QIP priced at a 4.83% discount to the ₹504.35 floor price set under SEBI rules and lifted paid-up equity capital to ₹188.64 crore across 94.32 crore shares.",
+      "Government of Singapore entities received about 1.61 crore shares, or 25.8% of the placement; Societe Generale took 18.3%.",
+      "Proceeds are earmarked to strengthen capital and fund business growth at the NBFC.",
+    ],
+    body: [
+      "What's going on here?",
+      "Non-bank lenders that grew books quickly need equity when regulations tighten risk weights or when wholesale funding costs jump. Poonawalla Fincorp Ltd opened a qualified institutions placement on 1 December 2026 and closed it on 4 December after collecting applications and funds. Its committee of directors approved allotting 6,25,00,000 shares at ₹480 apiece, raising ₹3,000 crore. The price sat 4.83% below the regulatory floor of ₹504.35. Government of Singapore-linked investors took about 1.61 crore shares, roughly 26% of the issue, while Societe Generale received about 1.14 crore shares, near 18%. WF Asian Smaller Companies Fund and the Monetary Authority of Singapore also took meaningful lines. Paid-up share capital rose from ₹176.14 crore on 88.07 crore shares to ₹188.64 crore on 94.32 crore shares after allotment.",
+      "What does this mean?",
+      "Qualified placements let NBFCs tap global long-only capital in days, avoiding the roadshow length of a follow-on public offer. Sovereign and bank investors signal comfort with governance after the brand's corporate transitions, though dilution falls on existing holders unless earnings scale quickly. The discount to floor is typical in accelerated structures where anchoring investors demand a price cushion. Competing retail-focused lenders may view the pricing as a benchmark for their own capital raises if credit costs stay elevated after the December RBI hike.",
+      "Why should I care?",
+      "If you hold Poonawalla Fincorp stock, model diluted earnings per share and book value from the new share count and watch how management deploys the ₹3,000 crore across secured and unsecured books. Borrowers are unlikely to see product rate changes immediately, but a thicker capital ratio supports continued lending in consumer and SME segments. Investors comparing NBFCs should read the revised shareholding pattern filing and any board guidance on return on equity targets. Track December-quarter disbursement growth, cost of funds after the repo move, and whether the lender taps markets again before organic capital generation catches up.",
+    ],
+  },
+  {
     slug: "pnb-rllr-885-december-2026",
     title: "PNB raised its repo-linked lending rate to 8.85% from 5 December",
     summary:
@@ -17376,6 +17472,10 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "rbi-gold-loan-auction-relief-december-2026": "policy",
+  "ioc-green-ammonia-petrochemical-capex-december-2026": "companies",
+  "coal-india-gasification-sponsor-support-december-2026": "companies",
+  "poonawalla-fincorp-qip-december-2026": "markets",
   "pnb-rllr-885-december-2026": "policy",
   "lt-usn-kattupalli-msra-december-2026": "companies",
   "spicejet-six-day-suspension-december-2026": "markets",
