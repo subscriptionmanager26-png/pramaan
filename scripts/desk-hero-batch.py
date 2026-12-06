@@ -3687,6 +3687,57 @@ def lt_usn_kattupalli_msra_december(d: ImageDraw.ImageDraw) -> None:
     d.arc([700, 200, 1100, 480], 200, 340, fill=GOLD, width=6)
 
 
+def dr_reddys_denosumab_us_fda_december(d: ImageDraw.ImageDraw) -> None:
+    """Biosimilar vial bridge from lab to US commercial shelf."""
+    d.rounded_rectangle([100, 240, 280, 520], radius=32, fill=RED)
+    d.line([(190, 280), (190, 480)], fill=CREAM, width=16)
+    d.rounded_rectangle([320, 280, 480, 520], radius=32, fill=BLUE)
+    d.line([(400, 320), (400, 480)], fill=CREAM, width=16)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rectangle([640, 300, 760, 560], fill=YELLOW)
+    d.rectangle([820, 240, 940, 560], fill=RED)
+    d.rectangle([1000, 320, 1120, 560], fill=BLUE)
+    d.polygon([(580, 400), (640, 360), (640, 440)], fill=GOLD)
+
+
+def telangana_invest_summit_policies_december(d: ImageDraw.ImageDraw) -> None:
+    """Policy scrolls fanning into industrial park grid."""
+    for i in range(5):
+        d.polygon([(120 + i * 18, 180), (200 + i * 18, 220), (200 + i * 18, 520), (120 + i * 18, 480)], fill=[RED, BLUE, YELLOW, GOLD, RED][i])
+    d.line([(540, 200), (540, 560)], fill=GOLD, width=2)
+    for row in range(3):
+        for col in range(4):
+            x = 620 + col * 120
+            y = 280 + row * 90
+            d.rectangle([x, y, x + 100, y + 70], fill=BLUE if (row + col) % 2 else YELLOW)
+
+
+def lemon_tree_aurika_shimla_december(d: ImageDraw.ImageDraw) -> None:
+    """Hill resort silhouette with phased room blocks lighting up."""
+    d.polygon([(120, 560), (280, 280), (440, 560)], fill=BLUE)
+    d.rectangle([200, 360, 360, 560], fill=CREAM)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, on in enumerate([True, True, True, False, False, False]):
+        x = 660 + (i % 3) * 90
+        y = 360 + (i // 3) * 100
+        d.rectangle([x, y, x + 70, y + 80], fill=YELLOW if on else BLUE)
+
+
+def mumbai_airport_terminal_1_phased_study_december(d: ImageDraw.ImageDraw) -> None:
+    """Terminal scaffold with phased demolition stair steps."""
+    d.rectangle([140, 220, 480, 560], fill=BLUE)
+    d.rectangle([180, 260, 440, 320], fill=CREAM)
+    for i in range(4):
+        x0 = 200 + i * 40
+        y0 = 340 + i * 35
+        x1 = x0 + 180 - i * 25
+        y1 = y0 + 36
+        d.rectangle([x0, y0, x1, y1], fill=[RED, YELLOW, GOLD, RED][i])
+    d.line([(540, 180), (540, 560)], fill=GOLD, width=2)
+    d.polygon([(700, 520), (760, 420), (820, 480), (880, 360), (1120, 320)], fill=RED)
+    d.ellipse([1040, 280, 1120, 360], fill=YELLOW)
+
+
 def spicejet_six_day_suspension_december(d: ImageDraw.ImageDraw) -> None:
     """Grounded jet with pause gate over calendar blocks."""
     d.polygon([(140, 380), (420, 320), (460, 480), (180, 520)], fill=BLUE)
@@ -3872,3 +3923,7 @@ if __name__ == "__main__":
     save("ioc-green-ammonia-petrochemical-capex-december-2026", ioc_green_ammonia_petrochemical_capex_december)
     save("coal-india-gasification-sponsor-support-december-2026", coal_india_gasification_sponsor_support_december)
     save("poonawalla-fincorp-qip-december-2026", poonawalla_fincorp_qip_december)
+    save("dr-reddys-denosumab-us-fda-december-2026", dr_reddys_denosumab_us_fda_december)
+    save("telangana-invest-summit-policies-december-2026", telangana_invest_summit_policies_december)
+    save("lemon-tree-aurika-shimla-december-2026", lemon_tree_aurika_shimla_december)
+    save("mumbai-airport-terminal-1-phased-study-december-2026", mumbai_airport_terminal_1_phased_study_december)

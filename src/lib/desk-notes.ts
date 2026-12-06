@@ -26,6 +26,102 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "lemon-tree-aurika-shimla-december-2026",
+    title: "Lemon Tree opened an Aurika resort outside Shimla with 63 rooms live",
+    summary:
+      "Lemon Tree Hotels Ltd said on 5 December 2026 that Aurika Naldehra near Shimla is open, with 63 of 90 rooms and suites running in the first phase while the balance comes online soon, adding a hill-leisure flag to an owned Aurika portfolio that already includes Udaipur and Mumbai.",
+    category: "industry",
+    companyOrSector: "Hotels / leisure travel",
+    publishedAt: "2026-12-06T16:10:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("lemon-tree-aurika-shimla-december-2026"),
+    keyTakeaways: [
+      "The Naldehra property sits about 25 km from Shimla with dining, spa, indoor pool, lawns, and banquet space across 90 keys at full build.",
+      "Aurika is Lemon Tree’s upscale brand; this is its third owned Aurika hotel and first in a hill station.",
+      "The group runs more than 140 hotels across 80-plus cities with a pipeline exceeding 150 properties, per its filing.",
+    ],
+    body: [
+      "What's going on here?",
+      "Domestic leisure travellers kept booking hill breaks even as corporate travel stayed uneven through 2026, and hotel chains chase owned upscale assets where rate power lasts beyond a single festive week. Lemon Tree Hotels Ltd told exchanges on 5 December 2026 that Aurika Naldehra opened at Naldehra, roughly 25 kilometres from Shimla, as the third owned property under its Aurika Hotels & Resorts brand and its first in a mountain market. The resort has 90 rooms and suites in total; 63 are operating in phase one while the remaining 27 are slated to follow shortly. Amenities include an all-day restaurant with indoor and outdoor seating for 172 covers, a 40-seat bar, five spa therapy rooms, a heated indoor pool, a Jacuzzi, a fitness centre, children's recreation space, and outdoor lawns aimed at weddings and corporate events.",
+      "What does this mean?",
+      "Opening keys in tranches lets a operator test staffing, kitchen throughput, and peak-week pricing before every suite is on sale, which matters on narrow hill roads where logistics bites harder than in a metro suburb. Parking the resort under Aurika rather than the midscale Lemon Tree flag signals management wants average daily rates closer to destination leisure norms in Rajasthan and Mumbai than to highway transit hotels. Owned inventory also keeps more of the room profit on the balance sheet compared with managed or franchised deals, at the cost of upfront capital and operating risk if weather or air connectivity disappoints. Rivals such as Indian Hotels, ITC, and smaller boutique chains will watch whether Naldehra can sustain occupancy after the first full summer season.",
+      "Why should I care?",
+      "If you plan weddings or offsites in Himachal Pradesh, a new large-format resort with lawns and banquet capacity adds supply beyond older Shimla properties, though access and winter closures still deserve a site visit. Holiday shoppers comparing branded stays should check which wing is open before paying peak tariffs for rooms still finishing. Investors in Lemon Tree should read how Aurika revenue mixes with the wider midscale base and whether phase-two keys lift margins or dilute early yield. Track occupancy commentary on the next earnings call, competitor pricing in the Kufri-Naldehra corridor, and any state tourism incentives tied to new room stock.",
+    ],
+  },
+  {
+    slug: "dr-reddys-denosumab-us-fda-december-2026",
+    title: "Dr Reddy's won US approval to sell two Amgen bone drugs as biosimilars",
+    summary:
+      "Dr. Reddy's Laboratories Ltd said on 5 December 2026 that the US Food and Drug Administration approved SYBDENSI and FIDONCY, denosumab biosimilars referencing Amgen's Prolia and Xgeva, and that the Hyderabad company will commercialise both in the United States through its own sales force for the first time.",
+    category: "industry",
+    companyOrSector: "Pharmaceuticals / US biosimilars",
+    publishedAt: "2026-12-06T15:50:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("dr-reddys-denosumab-us-fda-december-2026"),
+    keyTakeaways: [
+      "SYBDENSI mirrors Prolia as a 60 mg prefilled syringe; FIDONCY mirrors Xgeva as a 120 mg vial, both developed with Iceland-based Alvotech under a May 2024 licence pact.",
+      "Dr Reddy's holds exclusive US commercial rights and plans direct marketing rather than licensing to a US partner.",
+      "Denosumab biologics treat osteoporosis and certain cancer-related bone conditions where originator drugs have carried high US price tags for years.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian generic drugmakers built scale in small molecules decades ago, but large biologic copies require years of analytical work, clinical bridging, and refrigerated supply chains before a US regulator will let them share shelf space with originators. Dr. Reddy's Laboratories Ltd said in a 5 December 2026 exchange filing that the US Food and Drug Administration approved two denosumab biosimilars: SYBDENSI, referencing Amgen Inc's Prolia osteoporosis therapy, and FIDONCY, referencing Amgen's Xgeva used in some oncology settings. Alvotech hf develops and manufactures both products under a licence and supply agreement signed in May 2024, while Dr Reddy's keeps exclusive rights to sell them in the United States. Management said these will be the first biosimilars it commercialises directly in the US through its own infrastructure rather than through a third-party commercial partner.",
+      "What does this mean?",
+      "FDA approval is only the turn; revenue depends on payer formularies, hospital contracting, and how aggressively incumbents defend share with rebates. Denosumab has been a multibillion-dollar franchise for Amgen, so even a modest slice at a lower net price can move the needle for a midsize Indian exporter. Owning the sales team raises margin capture but also fixed costs if launch uptake is slow. The Alvotech tie-up shows how Hyderabad majors still rely on specialist biologics plants for fill-finish and comparability packages they cannot easily replicate at home. Other Indian peers with US biosimilar pipelines will read Dr Reddy's pricing and payer wins as a live benchmark.",
+      "Why should I care?",
+      "US patients and employers rarely see immediate price moves on day one of a biosimilar launch, but added entrants over time have historically trimmed net costs in crowded therapy classes. If you follow Dr Reddy's as an investor, watch US launch guidance, inventory builds, and whether management reinvests biosimilar cash into more direct commercial plays. Policy watchers should note how IRA-style US pricing reforms interact with new biologic entrants. Follow FDA launch notices, initial wholesaler availability, and any litigation between originator and biosimilar camps over patent dance provisions.",
+    ],
+  },
+  {
+    slug: "telangana-invest-summit-policies-december-2026",
+    title: "Telangana will unveil 13 policies and 51 industrial parks at its global summit",
+    summary:
+      "Reporting ahead of the Invest Telangana Global Summit opening 7 December 2026 said the state government will announce 13 new sector policies and 51 industrial parks on day one, as Chief Minister A Revanth Reddy hosts more than 3,000 delegates under a pledge-to-production theme.",
+    category: "industry",
+    companyOrSector: "State policy / investment",
+    publishedAt: "2026-12-06T15:05:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("telangana-invest-summit-policies-december-2026"),
+    keyTakeaways: [
+      "The summit at Bharat Future City runs 7 to 9 December 2026 with defence minister Rajnath Singh as chief guest at the inaugural plenary.",
+      "Last year's edition drew investment pledges worth about ₹5.75 lakh crore and launched the Telangana Rising 2047 vision targeting a $3 trillion state economy by 2047.",
+      "Sessions cover semiconductors, data centres, electric vehicles, pharma, aerospace, and AI, alongside public expos for defence and gaming from 10 December.",
+    ],
+    body: [
+      "What's going on here?",
+      "State investment summits only matter when land, power, and single-window rules change, not when brochures recycle old MOUs. Coverage on 6 December 2026 ahead of the Invest Telangana Global Summit said the Telangana government will release 13 new policies and 51 industrial parks when the event opens on 7 December at Bharat Future City near Hyderabad. Chief Minister A Revanth Reddy is scheduled to announce the package as the state tries to convert prior pledges into commissioned plants and payrolls under a pledge-to-production theme spanning land allotment through production. Defence Minister Rajnath Singh will headline the inaugural session. Organisers expect more than 3,000 participants, including executives from global technology, automotive, aerospace, and pharma names alongside multilateral agencies. The prior summit reportedly secured proposals worth about ₹5.75 lakh crore and framed Telangana Rising 2047 with a $3 trillion economy ambition by 2047.",
+      "What does this mean?",
+      "New industrial parks matter when they arrive with substations, wastewater clearance, and plug-and-play sheds, because manufacturers otherwise discount MOU totals as marketing. Telangana competes with Karnataka, Tamil Nadu, and Gujarat for semiconductor, EV, and data-centre investments that need stable power tariffs and land banks near fibre and airports. Bundling 13 policies at once signals an attempt to refresh incentives across sectors rather than dribble changes through the year. The defence and gaming expos open to the public later in the week, which helps local suppliers see demand even if they never sit in the main plenary hall.",
+      "Why should I care?",
+      "If you run a factory supplier or logistics firm in south-central India, fresh park notifications can redirect trucking lanes and warehousing bids for years. Corporate strategists comparing Hyderabad with rival states should read the actual policy fine print on employment subsidies, stamp duty, and power charges rather than headline pledge totals. Job seekers in engineering and trades should watch which park sectors match their skills once plots are allocated. Follow day-one circulars on the 13 policies, industrial park maps with infrastructure status, and quarterly data on prior MOUs that moved to groundbreaking.",
+    ],
+  },
+  {
+    slug: "mumbai-airport-terminal-1-phased-study-december-2026",
+    title: "Mumbai airport will study a phased Terminal 1 rebuild after state intervention",
+    summary:
+      "Mumbai International Airport Ltd will hire a consultant to examine phased redevelopment of Terminal 1 after Maharashtra chief minister Devendra Fadnavis pushed back on a single-stage demolition plan, while the operator still targets shifting about five million passengers to Navi Mumbai from April 2027.",
+    category: "industry",
+    companyOrSector: "Aviation / Mumbai airports",
+    publishedAt: "2026-12-06T12:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("mumbai-airport-terminal-1-phased-study-december-2026"),
+    keyTakeaways: [
+      "MIAL had proposed demolishing Terminal 1 between April 2027 and March 2028 before rebuilding through December 2030.",
+      "Fadnavis asked for a phased approach to limit passenger disruption and avoid forcing flights to Navi Mumbai before airlines are ready.",
+      "An airlines committee objected on 2 December to unilateral cuts in summer 2027 international slots and demanded capacity data for Terminals 1 and 2.",
+    ],
+    body: [
+      "What's going on here?",
+      "Rebuilding an ageing terminal while India's busiest single-site airport stays open is a scheduling fight as much as a construction project. Reporting on 6 December 2026 said Mumbai International Airport Ltd, which operates Chhatrapati Shivaji Maharaj International Airport, will appoint a consultant to study phased redevelopment of Terminal 1 after Maharashtra chief minister Devendra Fadnavis intervened against a single-stage demolition that risked shifting millions of passengers during peak seasons. MIAL had earlier outlined full demolition between April 2027 and March 2028, with reconstruction finishing around December 2030, and still wants to move about five million annual passengers to the newer Navi Mumbai airport operated by Adani from April 2027 to free capacity. Airlines have resisted abrupt international slot cuts; a committee letter dated 2 December asked the airport to disclose Terminal 1 and Terminal 2 capacity assumptions before trimming summer 2027 schedules.",
+      "What does this mean?",
+      "A phased demolition stretches contractor mobilisation and may cost more, but it can keep check-in counters open while steel goes up next door, which is what carriers selling tickets twelve months ahead need. State intervention slows the operator's preferred timeline yet reduces the odds of a winter schedule shock like the fight that paused a harder cut plan in October 2026. Navi Mumbai still needs proving time on immigration throughput, lounges, and harbour commute before Gulf and European airlines accept bulk moves. Passengers booking Mumbai connections for 2027 should treat airport codes and terminal notes as live variables until the consultant report and ministry sign off.",
+      "Why should I care?",
+      "If you fly domestically through Mumbai Terminal 1 or connect internationally from Terminal 2, watch the consultant study and any revised demolition windows before locking summer 2027 itineraries. Corporate travel desks should keep dual-airport policies flexible between main Mumbai and Navi Mumbai fields. Investors in airport and airline stocks should read whether phased work delays capital expenditure recovery or merely spreads disruption. Follow MIAL's consultant appointment, ministry meeting outcomes, and airline committee filings on summer slot allocations.",
+    ],
+  },
+  {
     slug: "spicejet-auditors-going-concern-december-2026",
     title: "SpiceJet's auditors could not verify its going-concern accounts",
     summary:
@@ -17544,6 +17640,10 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "lemon-tree-aurika-shimla-december-2026": "companies",
+  "dr-reddys-denosumab-us-fda-december-2026": "companies",
+  "telangana-invest-summit-policies-december-2026": "policy",
+  "mumbai-airport-terminal-1-phased-study-december-2026": "companies",
   "spicejet-auditors-going-concern-december-2026": "markets",
   "adani-ports-karanja-terminal-december-2026": "companies",
   "swara-baby-ipo-size-cut-december-2026": "companies",
