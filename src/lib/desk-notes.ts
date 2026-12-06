@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "spicejet-auditors-going-concern-december-2026",
+    title: "SpiceJet's auditors could not verify its going-concern accounts",
+    summary:
+      "SpiceJet Ltd filed March-quarter and full-year results in the early hours of 6 December 2026 showing a standalone net loss of ₹704.61 crore for the quarter and ₹1,842.76 crore for FY26, while its auditors said they could not obtain enough evidence to endorse management's use of going-concern accounting as current liabilities exceeded current assets by more than ₹5,006 crore at 31 March.",
+    category: "industry",
+    companyOrSector: "Aviation / SpiceJet",
+    publishedAt: "2026-12-06T11:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("spicejet-auditors-going-concern-december-2026"),
+    keyTakeaways: [
+      "March-quarter revenue from operations fell to ₹1,273.50 crore from ₹1,360.86 crore a year earlier; FY26 revenue was ₹4,317 crore versus ₹4,883 crore in FY25.",
+      "The airline blamed grounded aircraft awaiting maintenance, Middle East airspace restrictions, higher aviation turbine fuel and a weaker rupee for the quarter loss.",
+      "Management cited prior warrant and equity raises totalling ₹4,172 crore and talks with investors while scheduled flights stay paused through 10 December 2026.",
+    ],
+    body: [
+      "What's going on here?",
+      "An airline can keep selling tickets only while lessors, fuel vendors and staff believe bills will be paid. SpiceJet Ltd released financial results for the quarter and year ended 31 March 2026 in an exchange filing timed in the early hours of Sunday 6 December 2026, after a board meeting that ran from Saturday afternoon into late evening. The carrier reported a standalone net loss of ₹704.61 crore for the March quarter against a profit of ₹324.87 crore a year ago, and a full-year net loss of ₹1,842.76 crore against an ₹58 crore profit in FY25. Revenue from operations slid in both periods. In management's account, losses reflected aircraft parked for maintenance, geopolitical airspace limits since late February 2026, higher jet fuel prices and currency weakness, plus deferred payments to employees, vendors and lessors. The filing said current liabilities exceeded current assets by more than ₹5,006 crore at the balance-sheet date, conditions that may cast significant doubt on the company's ability to continue as a going concern. Statutory auditors stated they were unable to obtain sufficient appropriate evidence to evaluate management's decision to prepare accounts on a going-concern basis. The disclosure lands while SpiceJet has already paused scheduled flights through 10 December as it reorganises.",
+      "What does this mean?",
+      "Auditor qualification on going concern is sharper than a routine loss print because it tells creditors and regulators the numbers may not assume normal operations twelve months out unless fresh capital arrives. Equity warrant and preferential issues totalling ₹4,172 crore in prior years buy time but do not by themselves close the working-capital gap when a shrunk fleet is not flying revenue legs. Middle East disruptions and ATF spikes hurt every Indian carrier, but SpiceJet entered the episode with thinner buffers than larger rivals. Trade groups have separately asked the government to police refunds and new ticket sales. Investors weighing any rescue package must now reconcile management's recapitalisation story with auditor scepticism and the liability overrun disclosed at March.",
+      "Why should I care?",
+      "If you hold SpiceJet tickets or refund credits, treat the results as confirmation that schedule risk and refund timing remain live issues until cash infusion and fleet restoration are visible. Bondholders, lessors and airport operators should read the auditor's emphasis alongside UK court judgments on unpaid rents cited in recent reporting. Equity holders face dilution if a rescue prices at a deep discount while losses compound. Policy watchers should track ministry responses on passenger protection, any DGCA conditions tied to fresh sales, and whether institutional money materialises after the six-day operating pause. Follow exchange updates on investor talks, revised winter schedules after 11 December, and whether auditors issue a clean opinion only after capital is evidenced in bank accounts.",
+    ],
+  },
+  {
+    slug: "adani-ports-karanja-terminal-december-2026",
+    title: "Adani Ports closed a ₹682 crore bankruptcy buy for the Karanja terminal",
+    summary:
+      "Adani Ports and Special Economic Zone Ltd said on 5 December 2026 it completed the acquisition of Karanja Terminal and Logistics Private Limited for ₹682.01 crore upfront after National Company Law Tribunal approval, and plans more than ₹2,000 crore over ten years to lift cargo capacity from 5 million tonnes a year to 10 million tonnes.",
+    category: "industry",
+    companyOrSector: "Ports / logistics",
+    publishedAt: "2026-12-06T10:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("adani-ports-karanja-terminal-december-2026"),
+    keyTakeaways: [
+      "APSEZ acquired 100% of KTLPL under the Corporate Insolvency Resolution Process with payments to financial, operational and government creditors per the approved plan.",
+      "The multipurpose terminal sits on Karanja Creek near Nhava Sheva in Maharashtra with highway access and approvals for 1,000 metres of waterfront and 200 acres of reclamation.",
+      "Karanja becomes the 17th domestic port in APSEZ's portfolio; CEO Ashwani Gupta cited dry bulk, containers and oilfield services as revenue lines.",
+    ],
+    body: [
+      "What's going on here?",
+      "Coastal cargo in western India still needs additional berths near Mumbai even as larger container gateways expand. On Saturday 5 December 2026, Adani Ports and Special Economic Zone Ltd told exchanges it completed the acquisition of Karanja Terminal and Logistics Private Limited after the National Company Law Tribunal, Mumbai bench, sanctioned its resolution plan. The upfront consideration was ₹682.01 crore for full shareholding acquired through the insolvency process, covering equity infusion and payments to financial creditors, operational creditors and government dues as laid out in the plan. The facility on Karanja Creek in Raigad district lies near the Nhava Sheva port complex with connectivity to National Highway 348 about seven kilometres away. APSEZ said it intends to invest more than ₹2,000 crore over the next decade to modernise and expand handling capacity from about 5 million metric tonnes per annum to 10 million metric tonnes. Existing environmental and waterfront approvals cover 1,000 metres of frontage and 200 acres of reclaimed land.",
+      "What does this mean?",
+      "Buying a stressed asset through CIRP lets a port operator add capacity without greenfield delays if land and permits are already in place. Karanja broadens APSEZ's west coast footprint for Maharashtra-origin cargo in dry bulk, fertiliser, coal and container segments, and management flagged offshore oil and gas service potential given proximity to the Mumbai basin. The seller's reported turnover was modest in FY26 compared with prior years, so the economic case rests on capex execution and hinterland share gains rather than historic earnings. Competing operators on the Jawaharlal Nehru Port and Mumbai harbour must price berth availability and inland logistics against a rejuvenated Karanja. Integrating insolvency assets also requires clearing legacy creditor claims before lenders fund the expansion phase.",
+      "Why should I care?",
+      "If you move industrial raw materials through Raigad or Navi Mumbai corridors, additional multipurpose berths can change trucking routes and demurrage costs once the expansion ships. Chemical and fertiliser importers should watch tariff notifications and commissioning timelines. Investors in APSEZ should model the ₹2,000 crore capex pipeline against leverage targets and separate Karanja from container volume cycles at Mundra or Vizhinjam. EPC and equipment vendors can track modernisation tenders. Follow quarterly disclosures on construction milestones, cargo mix data after reopening, and whether offshore service contracts materialise.",
+    ],
+  },
+  {
+    slug: "swara-baby-ipo-size-cut-december-2026",
+    title: "FirstCry cut Swara Baby's IPO target to ₹632 crore",
+    summary:
+      "Brainbees Solutions Ltd, which runs FirstCry, said on 6 December 2026 that subsidiary Swara Baby Products filed an updated prospectus for an issue worth ₹631.69 crore, down from an earlier ₹800 crore plan combining a ₹450 crore fresh issue and a smaller promoter offer for sale.",
+    category: "industry",
+    companyOrSector: "Consumer / parenting retail",
+    publishedAt: "2026-12-06T09:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("swara-baby-ipo-size-cut-december-2026"),
+    keyTakeaways: [
+      "The revised issue comprises about 4.05 crore fresh shares and 1.64 crore shares in the offer for sale, roughly 5.69 crore equity shares with a ₹2 face value.",
+      "The parent's planned OFS slice fell to ₹90.84 crore from ₹150 crore under the earlier framework.",
+      "Swara Baby filed the prospectus with the Registrar of Companies in Gwalior on 5 December after the size change.",
+    ],
+    body: [
+      "What's going on here?",
+      "Parent-child initial public offering structures let listed consumer platforms float manufacturing arms without merging every asset into one balance sheet. Brainbees Solutions Ltd, operator of the FirstCry parenting marketplace, informed stock exchanges on 6 December 2026 that subsidiary Swara Baby Products filed a prospectus dated 5 December with the Registrar of Companies in Gwalior, Madhya Pradesh. The offering is now sized at ₹631.69 crore, below the ₹800 crore package contemplated earlier. The revised transaction combines a fresh issue of about ₹450 crore with an offer for sale of ₹181.69 crore; the previous outline targeted up to ₹500 crore of primary stock and up to ₹300 crore of secondary sales. Brainbees' own OFS tranche drops to ₹90.84 crore from ₹150 crore. In share count terms the issue comprises about 4.05 crore new shares and 1.64 crore OFS shares, totalling around 5.69 crore equity shares at ₹2 face value each.",
+      "What does this mean?",
+      "Shrinking a filed IPO usually signals bankers and promoters recalibrated demand after comparable consumer listings, anchor conversations or volatility in maternity and baby categories. A smaller primary raise still funds capacity if Swara Baby's use-of-proceeds remain tied to plants and working capital, but founders take less money off the table through the reduced parent OFS. For FirstCry shareholders the event is partly portfolio housekeeping: listing the manufacturing subsidiary can clarify valuation while keeping ecommerce and offline store economics in the parent. Competing baby-care brands watching IPO windows may delay their own filings until Swara Baby's bookbuilding sets a fresh price-to-earnings reference. Retail investors should read the final red herring for margin trends in private-label diapers and feeding accessories rather than assuming the FirstCry brand alone guarantees valuation.",
+      "Why should I care?",
+      "If you buy parenting products online or in FirstCry stores, the IPO does not change prices tomorrow, but a listed manufacturer can invest in supply chain traceability and SKU breadth that affect shelf availability. Prospective IPO applicants in consumer goods should study how much downsizing occurred between draft and filed prospectus. Brainbees investors should track dilution at the subsidiary level and any service agreements between parent and Swara Baby after listing. Follow Securities and Exchange Board of India observations on the prospectus, manager anchoring data, and the price band once announced.",
+    ],
+  },
+  {
     slug: "rbi-gold-loan-auction-relief-december-2026",
     title: "RBI asked gold lenders to auction pledged jewellery only as a last step",
     summary:
@@ -17472,6 +17544,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "spicejet-auditors-going-concern-december-2026": "markets",
+  "adani-ports-karanja-terminal-december-2026": "companies",
+  "swara-baby-ipo-size-cut-december-2026": "companies",
   "rbi-gold-loan-auction-relief-december-2026": "policy",
   "ioc-green-ammonia-petrochemical-capex-december-2026": "companies",
   "coal-india-gasification-sponsor-support-december-2026": "companies",
