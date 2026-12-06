@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "corporates-bank-loans-vs-bonds-december-2026",
+    title: "Companies still prefer bank loans over bonds even after the RBI hike",
+    summary:
+      "Reporting on 6 December 2026 said corporate borrowers are likely to keep tapping bank credit after public lenders raised repo-linked lending rates by 50 basis points, because weighted average bank loans near 7.5% still sit below November corporate bond prints of 8% to 8.5% while tight liquidity is pushing bond yields up faster than loan rates.",
+    category: "industry",
+    companyOrSector: "Corporate credit / RBI policy",
+    publishedAt: "2026-12-06T22:10:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("corporates-bank-loans-vs-bonds-december-2026"),
+    keyTakeaways: [
+      "Bank of Baroda, Indian Bank and Bank of India lifted repo-linked lending rates by 50 bps after the 5 December MPC move, taking cumulative RLLR increases to 75 bps.",
+      "The spread between five-year corporate bond yields and bank lending rates widened to 67 basis points in October from 21 bps in January 2026, per wire citations of RBI and C-Bonds data.",
+      "RBI data cited in the piece showed credit to private corporates grew 25.1% in Q2 FY27 versus 9% a year earlier.",
+    ],
+    body: [
+      "What's going on here?",
+      "When the Reserve Bank of India tightens policy, chief financial officers do not automatically march to the bond market. Coverage on 6 December 2026 said lenders including Bank of Baroda, Indian Bank and Bank of India raised repo-linked lending rates by 50 basis points after the Monetary Policy Committee lifted the repo to 6% on 5 December, part of a cumulative 75 basis point pass-through on those benchmarks this cycle. Market participants quoted in the story still expect many companies to fund expansion and working capital through bank lines rather than fresh five-year bonds. In November, typical three- to five-year corporate issuances priced around 8% to 8.5%, while the weighted average lending rate on bank loans was about 7.5% in October, according to figures attributed to RBI and C-Bonds data. The gap between five-year bond yields and bank loan rates reportedly widened to 67 basis points in October from 21 basis points in January 2026. Commercial paper yields have also hardened, trimming the short-term market alternative. Corporate credit demand itself looks brisk: RBI statistics cited in the piece put growth in lending to private corporates at 25.1% in the second quarter of FY27 versus 9% a year earlier.",
+      "What does this mean?",
+      "A rate hike travels through funding channels at different speeds. In a liquidity deficit, bond traders reprice coupons quickly, while banks can hold loan spreads steadier for relationship clients even as their published benchmarks rise. That wedge steers CFOs toward revolving credit and term loans when capex timelines are uncertain and they want flexibility on prepayment. Locking a decade-long bond at today's yield feels expensive if management believes the tightening cycle may pause after one aggressive step. Liquidity managers quoted in the story tied the wider spread to the RBI absorbing earlier surplus cash, so bond markets feel the squeeze before every corporate treasurer sees an identical move on existing sanction limits. The pattern does not eliminate bond issuance for rated majors, but it favors bilateral bank talk for mid-sized borrowers without tight credit curves.",
+      "Why should I care?",
+      "If you run a company with undrawn bank limits, compare your next rollover quote with a hypothetical bond issue rather than assuming markets are cheaper after the MPC. Treasury teams heavy on commercial paper should model higher refinance costs on weekly maturities. Bank stock investors may read robust corporate loan growth as volume support even as net interest margins depend on how fast deposit rates follow hikes. Fixed-income allocators should watch whether new supply migrates back to loans, slowing corporate bond primary calendars. Follow peer RLLR and MCLR bulletins from large private banks, weekly liquidity injections from the RBI, and January spreads between G-Sec and AAA corporate curves.",
+    ],
+  },
+  {
+    slug: "techno-digital-chennai-capacity-december-2026",
+    title: "Techno Digital will add 30 megawatts in Chennai as data centre space runs out",
+    summary:
+      "Techno Electric's data centre arm Techno Digital told BusinessLine on 6 December 2026 it plans ₹250 crore to ₹300 crore of expansions over six months, including roughly 30 megawatts in Chennai within eight to nine months, citing lead discussions near 150 megawatts while industry estimates say only about 10% of Chennai capacity remains unbooked.",
+    category: "industry",
+    companyOrSector: "Data centres / digital infrastructure",
+    publishedAt: "2026-12-06T22:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("techno-digital-chennai-capacity-december-2026"),
+    keyTakeaways: [
+      "Techno Digital launched in May 2025 with 5.6 megawatts commissioned in Chennai and sub-1 megawatt edge sites in Mumbai, Noida, Gurugram and Hyderabad.",
+      "Managing director Ankit Sariya said Chennai accounted for about 26% of national data centre absorption in the first half of 2026, second to Mumbai.",
+      "The company is also building 5 megawatts of a 10 megawatt Noida campus for April 2027 and runs a RailTel partnership for 102 edge centres across 23 states.",
+    ],
+    body: [
+      "What's going on here?",
+      "Cloud and AI tenants still sign long leases when they can find powered shells with fibre and water, and south India is no longer a backup market to Mumbai alone. In an interview published 6 December 2026, Techno Digital chief Ankit Sariya said the subsidiary of Techno Electric and Engineering Company Ltd will spend ₹250 crore to ₹300 crore over the next six months on capacity additions across its footprint. In Chennai, where 5.6 megawatts is already live on a campus expandable to 35 megawatts, Sariya targets another 30 megawatts within eight to nine months subject to demand, with customer conversations totaling roughly 150 megawatts. Industry estimates cited in the piece suggest Chennai absorbed about 26% of national data centre demand in the first half of 2026, behind only Mumbai. Sariya said about 300 megawatts of Chennai capacity looked available six months ago, yet 250 to 270 megawatts has since been booked, leaving only a thin slice open. Separately, Techno Digital expects to commission 5 megawatts of a 10 megawatt Noida project by April 2027, is constructing smaller sites in Kolkata and Kurnool, and partners with RailTel Corporation of India on a 102-site edge network.",
+      "What does this mean?",
+      "When utilisation jumps from wide open to nearly full in half a year, pricing power and delivery timelines shift toward developers that already hold land and power tie-ups. Hyperscale and enterprise buyers chase Chennai for submarine cable access, skilled workforce depth and state incentives, but each new megawatt needs substations, chillers and import lead times for switchgear. Sariya noted the firm is not stockpiling GPUs years ahead because models evolve, which pushes operators to design flexible power and cooling rather than bet on one chipset generation. Competitors including CtrlS, Yotta and conglomerate-backed campuses face the same land and tariff constraints, so pre-leasing before concrete pours becomes common. For Techno Digital, scaling from a 5.6 megawatt beachhead to a multi-dozen megawatt hub tests project finance and customer concentration in one geography.",
+      "Why should I care?",
+      "If you buy colocation or cloud services tied to Chennai, expect longer queue times for new whitespace and firmer escalators in renewals. IT hardware distributors and MEP contractors benefit from build cycles, but labour and equipment bottlenecks can slip handover dates. Investors in Techno Electric should watch how digital infrastructure revenue mixes with legacy power EPC and whether 150 megawatt leads convert to signed contracts. Policy readers should pair this with state electricity tariffs and water use rules that decide if absorption stays metro-centric. Follow Techno Digital commissioning milestones, competitor capacity charts for Chennai and Hyderabad, and hyperscaler capex guidance that references India regions.",
+    ],
+  },
+  {
+    slug: "bom-furever-pet-accounts-december-2026",
+    title: "Bank of Maharashtra launched savings accounts aimed at pet owners",
+    summary:
+      "Bank of Maharashtra introduced FurEver accounts on 6 December 2026, bundling spend, reserve and growth savings products for pet parents as the Pune-based lender courts deposit growth amid tight liquidity and rising competition for household balances.",
+    category: "industry",
+    companyOrSector: "Retail banking / consumer",
+    publishedAt: "2026-12-06T21:40:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bom-furever-pet-accounts-december-2026"),
+    keyTakeaways: [
+      "FurEver packages three linked accounts for daily pet expenses, emergency savings and longer-term goals with digital banking, UPI, debit card and alert features.",
+      "Reporting tied the launch to India's fast-growing pet food market and households treating animals as family members.",
+      "The bank already adjusted retail deposit rates earlier in December as public-sector lenders compete for stable funding after RBI tightening.",
+    ],
+    body: [
+      "What's going on here?",
+      "Banks hunting retail deposits sometimes slice marketing by life stage; pet ownership is now common enough to get its own product wrapper. Coverage on 6 December 2026 said Bank of Maharashtra launched FurEver accounts aimed at pet parents who want separate buckets for routine vet and food bills, surprise medical costs and longer savings goals. The bundle comprises a spend account for day-to-day expenses, a reserve account for emergencies and a growth account pitched for future needs, with internet and mobile banking, UPI, debit cards and SMS or email alerts. The Pune-based public sector bank framed the offer as recognition that pet care spans everyday budgets and shock costs, citing industry research on India's rising pet food and services market and cultural shifts toward treating pets as family. The launch lands as lenders face tighter system liquidity and households compare bank deposits with mutual funds and equities for idle cash.",
+      "What does this mean?",
+      "Labelled savings pots do not change underlying interest rates by themselves, but they help banks capture sticky balances from customers who might otherwise park vet funds in generic wallets or apps. For a mid-sized PSU lender, differentiated retail propositions can support branch footfall and fee income on cards and payments even when wholesale funding costs rise after policy tightening. Competitors from private banks and neobanks already target young urban savers; pet-themed accounts are a narrow but visible bid for attention in that fight. The product's success will show up in deposit mix and customer acquisition cost, not in quarterly macro prints. Regulators care that marketing matches actual terms on minimum balances and fees.",
+      "Why should I care?",
+      "If you own pets and bank with BoM or another PSU lender, compare FurEver's rates and charges with a plain savings plus recurring deposit split before opening multiple accounts. Household budgeters may still prefer one high-yield deposit and separate labels in a spreadsheet unless the bundle offers a measurable rate or fee edge. Investors in Bank of Maharashtra should treat the launch as a deposit-mobilisation tactic alongside recent term-rate tweaks, not a earnings driver on its own. Watch BoM's next quarterly update on retail account growth, whether peers copy pet-linked bundles, and deposit rate boards after further RBI moves.",
+    ],
+  },
+  {
     slug: "lemon-tree-aurika-shimla-december-2026",
     title: "Lemon Tree opened an Aurika resort outside Shimla with 63 rooms live",
     summary:
@@ -17640,6 +17712,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "corporates-bank-loans-vs-bonds-december-2026": "policy",
+  "techno-digital-chennai-capacity-december-2026": "companies",
+  "bom-furever-pet-accounts-december-2026": "companies",
   "lemon-tree-aurika-shimla-december-2026": "companies",
   "dr-reddys-denosumab-us-fda-december-2026": "companies",
   "telangana-invest-summit-policies-december-2026": "policy",

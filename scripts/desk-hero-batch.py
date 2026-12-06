@@ -3712,6 +3712,45 @@ def telangana_invest_summit_policies_december(d: ImageDraw.ImageDraw) -> None:
             d.rectangle([x, y, x + 100, y + 70], fill=BLUE if (row + col) % 2 else YELLOW)
 
 
+def corporates_bank_loans_vs_bonds_december(d: ImageDraw.ImageDraw) -> None:
+    """Bank column vs bond staircase; spread gap widens."""
+    d.rectangle([120, 200, 460, 560], fill=BLUE)
+    d.rectangle([180, 260, 400, 320], fill=CREAM)
+    d.rectangle([180, 360, 400, 420], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, h in enumerate([180, 260, 340, 420]):
+        x = 640 + i * 100
+        d.rectangle([x, 560 - h, x + 70, 560], fill=[RED, RED, BLUE, BLUE][i])
+    d.polygon([(600, 400), (640, 380), (640, 420)], fill=GOLD)
+
+
+def techno_digital_chennai_capacity_december(d: ImageDraw.ImageDraw) -> None:
+    """Server rack blocks filling; narrow vacant slot."""
+    d.line([(520, 180), (520, 560)], fill=GOLD, width=2)
+    for i in range(4):
+        for j in range(3):
+            x = 140 + j * 110
+            y = 220 + i * 80
+            fill = YELLOW if i * 3 + j < 10 else CREAM
+            d.rectangle([x, y, x + 90, y + 60], fill=fill if fill != CREAM else BLUE)
+    for k in range(2):
+        x = 700 + k * 120
+        d.rectangle([x, 240, x + 100, 520], fill=RED if k == 0 else BLUE)
+    d.rectangle([1080, 300, 1160, 520], fill=CREAM)
+
+
+def bom_furever_pet_accounts_december(d: ImageDraw.ImageDraw) -> None:
+    """Three piggy jars: spend, reserve, growth."""
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, col in enumerate([RED, BLUE, YELLOW]):
+        x = 160 + i * 200
+        d.ellipse([x, 320, x + 140, 520], fill=col)
+        d.rectangle([x + 50, 260, x + 90, 340], fill=GOLD)
+    d.rounded_rectangle([700, 280, 1120, 520], radius=24, fill=BLUE)
+    for y in range(320, 480, 50):
+        d.rectangle([740, y, 1080, y + 30], fill=CREAM)
+
+
 def lemon_tree_aurika_shimla_december(d: ImageDraw.ImageDraw) -> None:
     """Hill resort silhouette with phased room blocks lighting up."""
     d.polygon([(120, 560), (280, 280), (440, 560)], fill=BLUE)
@@ -3923,6 +3962,9 @@ if __name__ == "__main__":
     save("ioc-green-ammonia-petrochemical-capex-december-2026", ioc_green_ammonia_petrochemical_capex_december)
     save("coal-india-gasification-sponsor-support-december-2026", coal_india_gasification_sponsor_support_december)
     save("poonawalla-fincorp-qip-december-2026", poonawalla_fincorp_qip_december)
+    save("corporates-bank-loans-vs-bonds-december-2026", corporates_bank_loans_vs_bonds_december)
+    save("techno-digital-chennai-capacity-december-2026", techno_digital_chennai_capacity_december)
+    save("bom-furever-pet-accounts-december-2026", bom_furever_pet_accounts_december)
     save("dr-reddys-denosumab-us-fda-december-2026", dr_reddys_denosumab_us_fda_december)
     save("telangana-invest-summit-policies-december-2026", telangana_invest_summit_policies_december)
     save("lemon-tree-aurika-shimla-december-2026", lemon_tree_aurika_shimla_december)
