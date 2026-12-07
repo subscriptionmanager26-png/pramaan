@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "electric-pv-november-penetration-december-2026",
+    title: "Electric cars made up 7.3% of November retail sales in India",
+    summary:
+      "Federation of Automobile Dealers Associations data cited on 7 December 2026 said electric passenger vehicles reached 7.34% of retail car sales in November, up from 4.12% a year earlier, while VAHAN registrations for ten major EV makers rose 95.5% to 33,420 units even as EVs still sit far below the 30% new-sales goal for 2030.",
+    category: "industry",
+    companyOrSector: "Passenger EVs / retail",
+    publishedAt: "2026-12-07T11:20:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("electric-pv-november-penetration-december-2026"),
+    keyTakeaways: [
+      "FADA put November 2026 electric PV share at 7.34% of retail passenger vehicle sales versus 4.12% in November 2025.",
+      "VAHAN data for ten tracked carmakers showed 33,420 electric registrations in November, up 95.5% year on year, with January–November cumulative EV registrations above 3.2 lakh units.",
+      "Tata Motors led with 13,611 November EV registrations (about 40.7% of the tracked set), followed by Mahindra at 7,717 units; broader PV retail grew 10.74% in the same month per FADA.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's electric car market is still small versus total vehicle sales, but the November 2026 retail mix shows a clear step up in shopper uptake. Coverage on 7 December 2026 cited Federation of Automobile Dealers Associations figures putting electric passenger vehicles at 7.34% of retail car sales that month, compared with 4.12% in November 2025. Registration data from the government's VAHAN portal for ten major electric carmakers counted 33,420 electric PV registrations in November, a 95.5% jump year on year. Cumulative electric PV registrations from January through November 2026 crossed 3.2 lakh units, up 86.6% from the same eleven-month window a year earlier. That pace outran the broader passenger vehicle market, which FADA said expanded 10.74% in November. Tata Motors remained the volume leader with 13,611 electric registrations, roughly 40.7% of the tracked manufacturers, while Mahindra placed second at 7,717 units, more than doubling its year-ago tally. New model launches through the year, from mass-market SUVs to premium entries, widened choice beyond the handful of brands that dominated early adoption.",
+      "What does this mean?",
+      "Penetration is climbing because more price points and body styles exist, not because fuel prices alone flipped every buyer overnight. Dealers still sell roughly ninety traditional cars for every ten electrics at the showroom, so charging access, resale assumptions and loan pricing remain the practical gate for most families. The 30% new-vehicle sales target for 2030 therefore needs years of compounding at this rate plus cheaper batteries and denser fast-charging corridors. For incumbents, November share gains reward early SKU ramps; for challengers such as VinFast and Kia, the same month shows that fresh launches can grab share quickly. State subsidies and fleet mandates matter, but the November print is primarily a consumer-choice story inside passenger vehicles rather than a two-wheeler or commercial fleet shift.",
+      "Why should I care?",
+      "If you are shopping for a family car, compare total cost of ownership across at least one electric and one petrol trim in your budget band, including home charging installation and service intervals. Auto finance teams should watch whether delinquencies on EV loans differ from ICE pools as penetration rises. Investors should read November registration breadth, not only Tata and Mahindra, because share shifts among followers signal how contested the category is becoming. Policy readers should pair retail share with grid upgrades in your city. Follow December FADA retail splits, January 2027 model launches flagged for early next year, and quarterly disclosures on charging partnerships from major OEMs.",
+    ],
+  },
+  {
+    slug: "india-cotton-imports-record-december-2026",
+    title: "India is on track for record cotton imports after a weak harvest",
+    summary:
+      "Reporting on 7 December 2026 said El Niño-linked drought could push India's 2026/27 cotton imports to a record 9.5 million tonnes while production falls to a two-decade low near 24.87 million bales, as export orders shift from Bangladesh to Indian mills and a temporary customs duty waiver through 31 December keeps foreign fibre attractive when domestic arrivals lag.",
+    category: "industry",
+    companyOrSector: "Textiles / cotton",
+    publishedAt: "2026-12-07T11:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-cotton-imports-record-december-2026"),
+    keyTakeaways: [
+      "A textiles ministry panel estimate cited in wire reporting put 2026/27 cotton imports up 32% year on year to a record 9.5 million tonnes as domestic output may drop 11.2% to 24.87 million bales.",
+      "Traders attributed the gap to the lowest rainfall in more than a decade hurting yields during the maturity stage, alongside stronger mill consumption as global apparel orders move toward India from Bangladesh.",
+      "India waived an 11% cotton import duty from 1 June through 31 December 2026; market participants said supplies still trail normal peak-arrival season levels, raising talk of extending duty-free access beyond month-end.",
+    ],
+    body: [
+      "What's going on here?",
+      "When domestic cotton fails in the field, India's textile mills do not automatically slow looms. They buy abroad. Wire copy published 7 December 2026 described El Niño-linked drought cutting Indian cotton production toward a two-decade low while imports head for a record. A textiles ministry committee estimate put 2026/27 marketing-year imports up 32% from the prior year to 9.5 million tonnes, against production falling roughly 11.2% to 24.87 million bales. Traders quoted in the piece said the crop did not get enough water during the maturity window, crushing yields after the weakest rainfall in more than a decade. At the same time, mill demand has firm support from apparel export orders as global retailers redirect some production away from Bangladesh amid labour unrest and rising costs there. India temporarily removed an 11% customs duty on cotton imports from 1 June through 31 December 2026 to ease tightness. Mills were active on foreign purchases when imported fibre priced below local cotton, though a recent rally in global prices has made that arbitrage less clear-cut. Dealers said arrivals in India's peak season still look thin, which feeds expectations that duty-free imports may need to run past the scheduled 31 December cut-off.",
+      "What does this mean?",
+      "Textile margins hinge on fibre cost more than fashion headlines. A import-heavy year transfers price risk from farmers to exchange rates and freight, while spinning mills that locked domestic cotton early may face a cost gap versus peers buying US, Brazilian or West African bales. Record import estimates also support global cotton prices when the world's second-largest producer turns net buyer at scale. For garment exporters, secure fibre supply matters more than a quarter-point move in the rupee if purchase orders from Europe and the US stay shifted toward India. Extending the duty waiver would signal the government prioritises loom utilisation over farm-gate prices in a short crop year, a political trade-off in cotton belts that may push for compensatory support elsewhere.",
+      "Why should I care?",
+      "If you run an export-oriented apparel unit, stress-test yarn contracts through the March quarter and model scenarios where duty-free imports end on schedule versus roll into 2027. Farmers and ginners in Maharashtra and Gujarat should watch international price direction and any state procurement talk if local arrivals disappoint. Investors in listed textile chains should separate volume growth from gross margin commentary on cotton mix. Follow the ministry panel's final import tally revisions, December customs notifications on duty extension, and weekly arrival data at major markets.",
+    ],
+  },
+  {
+    slug: "fada-december-dealer-outlook-december-2026",
+    title: "Only four in ten car dealers expect growth this December",
+    summary:
+      "FADA said on 7 December 2026 that just 40.09% of dealers expect December vehicle sales to rise after November's 21.2% registration jump, citing tighter affordability after the Reserve Bank of India's 50 basis point rate hike and scheduled January manufacturer price increases, while passenger vehicle inventory sat at 41–43 days versus FADA's 21-day norm.",
+    category: "industry",
+    companyOrSector: "Automobile dealers / FADA",
+    publishedAt: "2026-12-07T10:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("fada-december-dealer-outlook-december-2026"),
+    keyTakeaways: [
+      "FADA reported a 21.2% year-on-year rise in vehicle registrations in November 2026 after festive demand, but only 40.09% of surveyed dealers expect December sales to grow.",
+      "Dealers flagged the RBI's 50 basis point repo hike to 6% on 5 December and planned new-year list-price increases as December affordability drags.",
+      "Passenger vehicle inventory remained at 41–43 days at end-November versus FADA's recommended 21 days; 54.19% of dealers expect growth across the December–February quarter.",
+    ],
+    body: [
+      "What's going on here?",
+      "Showroom traffic does not follow a straight line from one festival peak to the next. On 7 December 2026 the Federation of Automobile Dealers Associations said Indian dealers remain cautious about December even after November vehicle registrations rose 21.2% year on year, helped by Diwali deferred demand and a strong festive calendar. Only 40.09% of dealers surveyed expect sales to grow in December itself. The lobby pointed to affordability pressure right after the Reserve Bank of India lifted the repo rate by 50 basis points to 6% on 5 December, alongside manufacturer price increases scheduled around the new year that raise EMI burdens before wages catch up. Inventory adds friction: passenger vehicle stock at dealerships stood at 41–43 days at the end of November, roughly double the 21-day level FADA recommends, which invites heavier discounting if wholesale dispatches outpace walk-in demand. The mood improves slightly on a three-month view, with 54.19% of dealers expecting growth between December and February, banking on wedding-season demand, new model launches and a January registration rebound. FADA also warned about a high base from January 2026 tax cuts, rural income uncertainty after a weaker rabi sowing outlook, and continued margin squeeze from EV investment and technology upgrades at outlets.",
+      "What does this mean?",
+      "Dealer surveys translate policy and pricing into order books before official registration data confirm the trend. A weak December expectation after a strong November often means financiers tighten loan-to-value ratios or OEMs push year-end schemes to clear aged stock, which shows up in January gross margins more than in a single Nifty headline. Elevated inventory tells manufacturers to align factory shipments with retail offtake; ignoring it tends to reproduce the steeper year-end discount cycles FADA has campaigned against. The RBI hike passes to auto loans with a short lag, so December footfall is the first real-world test of whether festive pent-up demand insulated buyers from higher borrowing costs. Rural caution matters because two-wheelers and entry cars still lean on farm income and NBFC finance outside top metros.",
+      "Why should I care?",
+      "If you plan to buy a car or two-wheeler this month, compare finance offers from at least two lenders because dealer subsidies may not fully offset higher EMIs after the rate move. Fleet buyers can sometimes negotiate on slow-moving trims when days-supply sits above forty. Investors in auto OEMs and financiers should read December retail updates alongside wholesale numbers to avoid confusing factory push with consumer pull. Watch FADA's mid-month traffic commentary, January price circulars from major brands, and NBFC collections data on recent vintage loans.",
+    ],
+  },
+  {
     slug: "oyo-prism-ipo-price-band-december-2026",
     title: "Oyo's parent set a ₹12 to ₹13 price band for its December IPO",
     summary:
@@ -17736,6 +17808,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "electric-pv-november-penetration-december-2026": "companies",
+  "india-cotton-imports-record-december-2026": "companies",
+  "fada-december-dealer-outlook-december-2026": "companies",
   "oyo-prism-ipo-price-band-december-2026": "markets",
   "corporates-bank-loans-vs-bonds-december-2026": "policy",
   "techno-digital-chennai-capacity-december-2026": "companies",
