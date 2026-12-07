@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "fortis-gleneagles-acquisition-december-2026",
+    title: "Fortis will buy the Gleneagles hospital chain for ₹2,182 crore",
+    summary:
+      "Fortis Healthcare Ltd said on 7 December 2026 it will acquire a 99.2% stake in Gleneagles Healthcare India for ₹2,182 crore through a share swap with promoter Northern TK Venture, raise another ₹2,000 crore from the same IHH-linked investor, and add roughly 900 operational beds across Mumbai, Bengaluru, Hyderabad and Chennai.",
+    category: "industry",
+    companyOrSector: "Hospitals / healthcare",
+    publishedAt: "2026-12-07T17:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("fortis-gleneagles-acquisition-december-2026"),
+    keyTakeaways: [
+      "Fortis will issue about 2.57 crore shares at ₹850 apiece to Northern TK Venture in exchange for a 99.2% stake in Gleneagles Healthcare India, valuing the target near ₹2,182 crore.",
+      "Gleneagles operates six NABH-accredited hospitals with roughly 900 beds and room to add about 400 more across existing sites; the network posted about ₹1,065 crore revenue in FY26.",
+      "A separate ₹2,000 crore preferential issue to the same promoter entity is earmarked for debt reduction and growth; IHH Healthcare's Fortis stake would rise from about 31.2% to 35.4% subject to shareholder and regulatory approvals.",
+    ],
+    body: [
+      "What's going on here?",
+      "Listed hospital operators in India are still buying regional chains instead of only greenfield buildings. On 7 December 2026 Fortis Healthcare Ltd said its board approved acquiring 99.2% of Gleneagles Healthcare India Private Ltd from Northern TK Venture Pte Ltd, an indirect unit of Malaysia's IHH Healthcare Berhad, which is already Fortis's largest shareholder. Fortis will pay by issuing roughly 2.57 crore equity shares at ₹850 each, a total consideration of about ₹2,182 crore for the hospital network. Gleneagles runs six tertiary and quaternary-care hospitals with about 900 operational beds in Mumbai, Bengaluru, Hyderabad and Chennai, with potential to add roughly 400 beds at existing campuses. The sellers are affiliates of Northern TK, which will first acquire the Gleneagles securities and then transfer them to Fortis. In parallel Fortis approved another preferential issue of about 2.38 crore shares at ₹839 apiece to raise ₹2,000 crore in cash from the same promoter entity for debt reduction, working capital and general corporate purposes including future deals. Both transactions need shareholder votes and regulatory clearances; the Gleneagles purchase is a material related-party deal requiring public shareholder approval.",
+      "What does this mean?",
+      "Hospital consolidation works when operators can fill beds faster than they can commission new towers. Fortis already manages Gleneagles assets under an operations contract, which lowers integration risk compared with a cold acquisition. The deal deepens Fortis in Mumbai and Bengaluru and gives owned presence in Hyderabad and Chennai, cities where affluent insured patients increasingly expect branded tertiary care. Share issuance rather than cash conserves liquidity for capex while letting IHH tighten control, lifting its expected stake from about 31.2% to 35.4%. The ₹2,000 crore cash infusion separately strengthens the balance sheet for the group's stated goal of scaling toward 12,000 beds over coming years. Pricing references independent valuation from PwC; combined network revenue is estimated near ₹1,186 crore with about ₹133 crore EBITDA in FY27 on the filings' assumptions.",
+      "Why should I care?",
+      "If you hold health insurance, wider branded networks in southern metros can shrink the gap between cashless approvals and out-of-pocket referrals when specialists sit outside your panel. Medical professionals weighing job moves should compare integration timelines and clinical service lines across the six Gleneagles sites. Investors in hospital chains should track how quickly Fortis harmonises billing and occupancy across legacy and acquired assets, and whether the equity-funded structure dilutes minority holders relative to a part-cash deal. Watch postal ballot and public shareholder meeting dates, Competition Commission filings, and quarterly occupancy commentary from Mumbai and Hyderabad once the swap closes.",
+    ],
+  },
+  {
+    slug: "chemplast-commodity-slump-sale-december-2026",
+    title: "Chemplast will sell its commodity chemicals arm for ₹800 crore",
+    summary:
+      "Chemplast Sanmar Ltd said on 7 December 2026 it approved a ₹800 crore slump sale of PVC, caustic soda and related commodity lines to promoter entity Sanmar Group International, a step toward shedding low-margin bulk chemicals while it pursues a Cabot Sanmar specialty stake and higher-margin custom manufacturing.",
+    category: "industry",
+    companyOrSector: "Specialty chemicals",
+    publishedAt: "2026-12-07T17:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("chemplast-commodity-slump-sale-december-2026"),
+    keyTakeaways: [
+      "The slump sale covers suspension PVC, caustic soda, hydrogen peroxide, EDC and chloromethanes businesses that generated about ₹2,993 crore turnover in FY26, roughly 71% of Chemplast's consolidated revenue.",
+      "Buyer Sanmar Group International is a wholly owned unit of promoter Sanmar Holdings, which already holds 54.99% of Chemplast; shareholder approval via postal ballot is required along with regulator sign-offs.",
+      "Management said commodity headwinds, including Chinese PVC overcapacity and feedstock stress, justify separating bulk chemicals from specialty paste PVC, refrigerant gases and custom manufacturing, with completion targeted for Q4 FY27.",
+    ],
+    body: [
+      "What's going on here?",
+      "Commodity chemical makers in India have spent years watching Chinese capacity and import pressure erode margins on bulk PVC and chlor-alkali chains. On 7 December 2026 Chemplast Sanmar Ltd said its board approved selling the commodity portfolio to Sanmar Group International Ltd, a wholly owned subsidiary of promoter Sanmar Holdings, for ₹800 crore through a slump sale. The package includes suspension polyvinyl chloride resin, caustic soda, hydrogen peroxide, ethylene dichloride and chloromethanes. Those lines produced about ₹2,993 crore of turnover in FY26, about 71% of consolidated sales, but management argues they need ongoing capital and restructuring while specialty businesses offer better growth. Chemplast has executed a business transfer agreement; the deal is arm's length per Deloitte and Bansi S Mehta valuation reports and an ICICI Securities fairness opinion. Because the buyer sits inside the promoter group, Chemplast must secure shareholder approval under listing regulations and Companies Act provisions. Completion is proposed for the fourth quarter of FY27. Separately, exchange filings the same morning discussed acquiring a 50% controlling stake in fumed-silica producer Cabot Sanmar and pro forma debt falling toward about ₹1,164 crore from near ₹2,898 crore as of September 2026 once the reorganisation closes.",
+      "What does this mean?",
+      "Slump sales let a listed company exit an entire operating bundle without line-by-line asset auctions, but they also concentrate future margin profile in whatever businesses remain. After the transaction Chemplast wants to be read as a specialty platform: custom manufacturing, speciality paste PVC and refrigerants, where capex already deployed should compound rather than fight global PVC gluts. Selling to a promoter affiliate avoids a distressed third-party bid but invites scrutiny on price and ongoing supply relationships, especially if the commodity units still sell into downstream customers linked to the group. Pro forma math in filings pointed to higher EBITDA margins near 17% and lower leverage once commodity debt leaves the consolidated sheet, though investors must verify numbers when the Cabot Sanmar leg finalises.",
+      "Why should I care?",
+      "If you supply feedstock or buy PVC and caustic from Chemplast, contract continuity and payment terms may shift to Sanmar Group International even as product grades stay familiar. Specialty chemical investors should compare post-deal capital allocation against peers that already exited bulk chains. Equity holders must vote on the related-party slump sale and watch whether minority investors receive parallel upside from the Cabot Sanmar acquisition. Track postal ballot notices, Competition Commission clearance if applicable, and quarterly margin bridges once commodity revenue drops out of the consolidated P&L.",
+    ],
+  },
+  {
+    slug: "bajaj-finance-fy27-guidance-raise-december-2026",
+    title: "Bajaj Finance lifted its loan growth target after a strong September quarter",
+    summary:
+      "Bajaj Finance Ltd told exchanges on 7 December 2026 it now expects assets under management to grow 26% to 28% in FY27, up from an earlier 22% to 24% range, while targeting about 30% profit growth and a gross NPA ratio near 1% to 1.1% versus a prior forecast above 1.4%.",
+    category: "industry",
+    companyOrSector: "Consumer finance / NBFCs",
+    publishedAt: "2026-12-07T17:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bajaj-finance-fy27-guidance-raise-december-2026"),
+    keyTakeaways: [
+      "FY27 AUM growth guidance moved to 26%–28% from 22%–24% after September-quarter AUM rose about 25% year on year to roughly ₹5.85 lakh crore.",
+      "The lender now projects FY27 profit after tax growth around 30% and return on assets of 4.5%–4.7%, with end-year gross NPAs at 1.0%–1.1%.",
+      "Management also reaffirmed plans to expand headcount about 50% by FY31; the update landed two days after the Reserve Bank of India raised the repo rate by 50 basis points to 6%.",
+    ],
+    body: [
+      "What's going on here?",
+      "Large non-bank lenders set the tone for whether households still borrow for vehicles, appliances and working capital after each Reserve Bank of India rate move. On 7 December 2026 Bajaj Finance Ltd filed revised guidance for the financial year to March 2027, lifting its assets-under-management growth band to 26% to 28% from the earlier 22% to 24%. The company cited momentum from the September 2026 quarter, when consolidated profit rose about 18% year on year and AUM expanded roughly 25% to near ₹5.85 lakh crore after adding about ₹37,680 crore in the period. It now targets about 30% profit growth for the full year and a gross non-performing asset ratio of 1.0% to 1.1% at March 2027, down from a previous view above 1.4%. Return-on-assets guidance inched up to 4.5% to 4.7%. The filing follows a fresh ₹11,700 crore qualified institutional placement in November and approval of a $5 billion medium-term note shelf offshore, signalling funding optionality while loan books scale. Shares reacted positively on the day per market reporting, even though the RBI had just hiked the policy repo by 50 basis points to 6% on 5 December to combat inflation.",
+      "What does this mean?",
+      "Guidance upgrades matter when they come from balance-sheet confidence, not one-off fee income. Bajaj Finance is betting that disbursement pipelines across consumer, SME and rural affiliates can outrun modestly higher borrowing costs, and that collections remain healthy enough to cut gross NPA expectations. That is a constructive read on Indian consumption, though it is company-specific rather than proof every NBFC can replicate the trajectory. Rate hikes pass to floating personal and business loans over weeks, so the December footfall and January origination data will test whether demand softens after EMIs reset. Competitors watch Bajaj's pricing and credit filters because aggressive growth with stable NPAs forces others to match underwriting or concede market share.",
+      "Why should I care?",
+      "If you finance a two-wheeler, appliance or small business through Bajaj Finance or a rival NBFC, compare whether new loans price the full RBI hike before signing. Mutual fund holders with financial sector exposure should weigh this guidance against margin commentary from banks that fund NBFCs. Investors should read the next quarterly update for early signs of slippage in unsecured or rural books, not only headline AUM. Follow monthly disbursement disclosures, collection efficiency metrics after the rate hike, and whether other large NBFCs revise their own FY27 outlook in response.",
+    ],
+  },
+  {
     slug: "electric-pv-november-penetration-december-2026",
     title: "Electric cars made up 7.3% of November retail sales in India",
     summary:
@@ -17808,6 +17880,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "fortis-gleneagles-acquisition-december-2026": "companies",
+  "chemplast-commodity-slump-sale-december-2026": "companies",
+  "bajaj-finance-fy27-guidance-raise-december-2026": "companies",
   "electric-pv-november-penetration-december-2026": "companies",
   "india-cotton-imports-record-december-2026": "companies",
   "fada-december-dealer-outlook-december-2026": "companies",
