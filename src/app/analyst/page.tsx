@@ -5,7 +5,7 @@ import { AgentV2Chat } from "@/components/agent-v2/AgentV2Chat";
 import { pageMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = pageMetadata({
-  path: "/ai/v2",
+  path: "/analyst",
   title: "Analyst preview",
   description: "PocketEdge investing analyst for Indian markets.",
   robots: { index: false, follow: false },

@@ -3,9 +3,8 @@
 import { useChat } from "@ai-sdk/react";
 import { DefaultChatTransport, type UIMessage } from "ai";
 import Link from "next/link";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 
-import { useOptionalAgentShell } from "@/components/agent/agent-shell-context";
 import { AgentV2Composer } from "@/components/agent-v2/AgentV2Composer";
 import { AgentV2EmptyState } from "@/components/agent-v2/AgentV2EmptyState";
 import { AgentV2Messages } from "@/components/agent-v2/AgentV2Messages";
@@ -18,14 +17,8 @@ function loginUrl(): string {
 }
 
 export function AgentV2Chat() {
-  const shell = useOptionalAgentShell();
   const [gate, setGate] = useState<AccessGate>(null);
 
-  useEffect(() => {
-    if (shell && !shell.activeAdvisorId) {
-      shell.setActiveAdvisor("general");
-    }
-  }, [shell]);
 
   const fetchWithGate = useCallback(async (input: RequestInfo | URL, init?: RequestInit) => {
     const res = await fetch(input, init);
