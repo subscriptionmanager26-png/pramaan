@@ -26,6 +26,30 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "oyo-prism-ipo-price-band-december-2026",
+    title: "Oyo's parent set a ₹12 to ₹13 price band for its December IPO",
+    summary:
+      "Exchange filings on 6 December 2026 said Oravel Stays Ltd, marketed as Prism and owner of the Oyo hotel platform, fixed an initial public offering price band of ₹12 to ₹13 per share with the issue opening on 11 December, closing on 15 December, and anchor investor bids due on 10 December.",
+    category: "industry",
+    companyOrSector: "Hospitality / IPOs",
+    publishedAt: "2026-12-07T05:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("oyo-prism-ipo-price-band-december-2026"),
+    keyTakeaways: [
+      "Public filings on 6 December 2026 set a ₹12 to ₹13 per share price band for Prism, the Oyo parent known legally as Oravel Stays Ltd.",
+      "The IPO is scheduled to open on 11 December 2026 and close on 15 December 2026, with anchor investors able to bid on 10 December 2026.",
+      "The listing follows a draft red herring prospectus that proposed a ₹6,650 crore fresh issue aimed mainly at repaying loans at a Singapore subsidiary rather than a promoter sell-down.",
+    ],
+    body: [
+      "What's going on here?",
+      "A long-awaited consumer internet listing moved one step closer to the market when Oravel Stays Ltd, the company behind the Oyo hospitality brand and marketed under the Prism name, disclosed its issue pricing in public filings on 6 December 2026. The price band is ₹12 to ₹13 per share. Retail and institutional investors can subscribe when the offer opens on Thursday, 11 December 2026 and closes on Monday, 15 December 2026. Qualified institutional buyers in the anchor portion can place bids a day earlier, on 10 December 2026, per the filing chain cited on the wire. Oyo operates budget and mid-market hotels, vacation rentals and related brands across dozens of countries. The IPO is structured as a fresh share sale that earlier prospectus material sized at up to ₹6,650 crore, with most proceeds earmarked to repay or prepay borrowings at subsidiary Oravel Stays Singapore rather than letting founders cash out at the listing.",
+      "What does this mean?",
+      "The price band is the bridge between a prospectus story and the cheques investors actually write. At the band’s midpoint, shareholders are valuing a travel platform that scaled quickly on leases and debt, then spent years repairing unit economics and franchise relations before regulators cleared the paperwork. A band this low in rupee terms usually reflects a very large share count or prior splits, so readers should compare enterprise value and debt pay-down math in the final prospectus rather than treating the rupee tick as a meme-stock quote. Anchor books on 10 December will show whether domestic mutual funds and foreign portfolio investors treat the offer as a growth reopening for Indian leisure travel or mainly as a balance-sheet swap for expensive loans. Competing listings for bandwidth and the recent 50 basis point Reserve Bank of India rate hike may colour demand even when the travel recovery itself looks intact.",
+      "Why should I care?",
+      "If you invest in IPOs, read the final prospectus for updated finance costs, franchise churn, and how much of the Singapore loan pile the issue actually retires at the final price. Hotel partners and franchisees should watch whether fresh equity eases delayed payments to property owners. Employees with ESOPs need the band to translate grants into real rupees on listing day. Even if you skip the issue, Prism’s pricing sets a reference for other consumer internet debuts waiting behind it. Follow anchor subscription ratios on 10 December, grey-market hints if you use them, and early listing-day volume versus the ₹12 support and ₹13 upper band.",
+    ],
+  },
+  {
     slug: "corporates-bank-loans-vs-bonds-december-2026",
     title: "Companies still prefer bank loans over bonds even after the RBI hike",
     summary:
@@ -17712,6 +17736,7 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "oyo-prism-ipo-price-band-december-2026": "markets",
   "corporates-bank-loans-vs-bonds-december-2026": "policy",
   "techno-digital-chennai-capacity-december-2026": "companies",
   "bom-furever-pet-accounts-december-2026": "companies",
