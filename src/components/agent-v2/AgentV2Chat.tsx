@@ -87,7 +87,7 @@ export function AgentV2Chat() {
     return (
       <div className="flex min-h-[min(70vh,480px)] flex-1 items-center justify-center px-4 py-10">
         <p className="max-w-sm text-center text-[14px] leading-6 text-ink-2">
-          The new analyst is invite-only for now.
+          The analyst is not available for your account right now.
         </p>
       </div>
     );
@@ -97,7 +97,7 @@ export function AgentV2Chat() {
     <div className="flex min-h-0 flex-1 flex-col">
       <div className="shrink-0 border-b border-line px-3 py-3 sm:px-4">
         <h1 className="text-headline text-ink">PocketEdge analyst</h1>
-        <p className="mt-0.5 text-[13px] text-ink-2">Invite-only preview · read-only market data</p>
+        <p className="mt-0.5 text-[13px] text-ink-2">Preview · read-only market data</p>
       </div>
 
       <div className="flex min-h-0 flex-1 flex-col">

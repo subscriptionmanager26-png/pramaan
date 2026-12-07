@@ -19,10 +19,11 @@ const XAI_DEFAULTS: Record<AgentModelRoute, string> = {
 export function resolveAgentV2Provider(): AgentV2Provider {
   const forced = process.env.AGENT_V2_PROVIDER?.trim().toLowerCase();
   if (forced === "anthropic" || forced === "xai") return forced;
-  if (process.env.ANTHROPIC_API_KEY?.trim()) return "anthropic";
+  // Grok is PocketEdge's provider; Claude is used only if no xAI key is set.
   if (process.env.XAI_API_KEY?.trim()) return "xai";
+  if (process.env.ANTHROPIC_API_KEY?.trim()) return "anthropic";
   throw new Error(
-    "Agent v2 is not configured: set ANTHROPIC_API_KEY or XAI_API_KEY (or AGENT_V2_PROVIDER with the matching key).",
+    "Agent v2 is not configured: set XAI_API_KEY (or ANTHROPIC_API_KEY, or AGENT_V2_PROVIDER with the matching key).",
   );
 }
 

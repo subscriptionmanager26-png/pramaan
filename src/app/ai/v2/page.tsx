@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo/metadata";
 export const metadata: Metadata = pageMetadata({
   path: "/ai/v2",
   title: "Analyst preview",
-  description: "Invite-only PocketEdge investing analyst preview.",
+  description: "PocketEdge investing analyst for Indian markets.",
   robots: { index: false, follow: false },
 });
 
