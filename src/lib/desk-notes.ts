@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "bharat-forge-amca-prototype-december-2026",
+    title: "Bharat Forge's consortium won the AMCA fighter prototype contract",
+    summary:
+      "Reporting on 7 December 2026 said a Bharat Forge Ltd-led group beat Tata Advanced Systems Ltd and a Larsen and Toubro consortium to become the lowest bidder for a ₹15,000 crore Defence Research and Development Organisation programme to build five Advanced Medium Combat Aircraft prototypes, with BEML Ltd and Data Patterns (India) Ltd as partners.",
+    category: "industry",
+    companyOrSector: "Defence aerospace",
+    publishedAt: "2026-12-07T22:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bharat-forge-amca-prototype-december-2026"),
+    keyTakeaways: [
+      "Wire reports on 7 December 2026 named the Bharat Forge consortium as L1 bidder for ₹15,000 crore of government-funded AMCA prototype work, with its quote said to be at least 10% below Tata Advanced Systems.",
+      "Partners include BEML and Data Patterns; the Aeronautical Development Agency will supply designs while the winner integrates prototypes near Puttaparthi in Andhra Pradesh.",
+      "Contract talks are expected to finish before month-end so prototype manufacturing can start from 1 January 2027, with the first airframe targeted around 2029 and all five by 2031.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's push to build a fifth-generation fighter has moved from design labs to a factory choice. On 7 December 2026, defence reporting said the Ministry of Defence declared Bharat Forge Ltd's consortium the lowest evaluated bidder for the Advanced Medium Combat Aircraft prototype programme, a ₹15,000 crore package to produce five flying prototypes plus a structural test article under Defence Research and Development Organisation oversight. Bharat Forge partners with BEML Ltd and Data Patterns (India) Ltd. Tata Advanced Systems Ltd reportedly placed second, roughly ten percent higher on price, while a Larsen and Toubro-led team with Bharat Electronics and Dynamatic Technologies finished third after bids were opened in front of all three groups. The winner will not design the stealth airframe from scratch; Bengaluru's Aeronautical Development Agency remains the design authority. The consortium's job is to manufacture, integrate and flight-test prototypes. Officials expect negotiations to close before the end of December 2026 so work can begin on 1 January 2027, with reporting citing a first prototype roll-out target around 2029 and all five aircraft by 2031. The programme also requires building a supplier ecosystem near Puttaparthi, Andhra Pradesh, where integration and flight testing will sit.",
+      "What does this mean?",
+      "Fighter production in India has largely sat with Hindustan Aeronautics Ltd for decades; awarding prototype build to a private consortium signals that the government wants parallel industrial capacity and competitive costing before serial orders arrive. Precision forging and heavy engineering skills at Bharat Forge matter because fifth-generation jets demand tight tolerances on structures and systems integration, while BEML brings large defence manufacturing experience and Data Patterns contributes avionics and electronics packaging. Price leadership versus Tata Advanced Systems may reflect a sharper bid, but investors should wait for signed contracts before treating margins as won. If negotiations stick to the reported January start, supply chains for composites, engines and subsystems will need to mobilise quickly, pulling orders toward southern and western component hubs. Failure to deliver on time would not cancel the programme but could push the Indian Air Force's medium-term fleet plans back toward imports.",
+      "Why should I care?",
+      "If you work in defence manufacturing or precision machining, AMCA prototype flow could open tier-two contracts even before a full production tender. Taxpayers are funding the entire development tranche, so parliamentary scrutiny on timelines and local content will stay high. Equity holders in Bharat Forge, Tata Advanced Systems, Larsen and Toubro and the electronics partners should read final contract clauses for payment milestones, not only the headline L1 announcement. Air force watchers should track whether engine and stealth sub-system imports stay bundled with the prototype phase. Follow the formal contract award, foundation work near Puttaparthi, and quarterly commentary from the Aeronautical Development Agency on prototype schedules.",
+    ],
+  },
+  {
+    slug: "aiib-climate-onlending-december-2026",
+    title: "AIIB lined up $1.25 billion for seven Indian lenders to fund climate projects",
+    summary:
+      "The Asian Infrastructure Investment Bank said on 7 December 2026 it signed $1.25 billion of financing with NaBFID, IIFCL, NABARD, Union Bank of India, RBL Bank, AU Small Finance Bank and IDFC FIRST Bank under an India climate mitigation on-lending programme for renewables, battery storage, clean transport and related projects.",
+    category: "industry",
+    companyOrSector: "Climate finance / banks",
+    publishedAt: "2026-12-07T22:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("aiib-climate-onlending-december-2026"),
+    keyTakeaways: [
+      "AIIB committed $1.25 billion across seven domestic financial institutions on 7 December 2026, with NaBFID taking $300 million and four lenders at $200 million each or $150 million depending on the institution.",
+      "Proceeds are meant to be on-lent to renewable power, battery energy storage, sustainable mobility and other greenhouse-gas-cutting projects through banks' existing corporate and project finance desks.",
+      "Union Bank of India, NABARD and IIFCL each receive $200 million; RBL Bank $150 million; AU Small Finance Bank and IDFC FIRST Bank $100 million each per the announcement.",
+    ],
+    body: [
+      "What's going on here?",
+      "Multilateral climate pools often stop at sovereign borrowers; this tranche is aimed straight at Indian lenders who already know local developers. On 7 December 2026 the Asian Infrastructure Investment Bank said it signed financing agreements totalling $1.25 billion with seven institutions under its India Climate Mitigation On-Lending Programme. The National Bank for Financing Infrastructure and Development (NaBFID) takes the largest share at $300 million. India Infrastructure Finance Company Ltd, the National Bank for Agriculture and Rural Development and Union Bank of India each receive $200 million. RBL Bank is allocated $150 million, while AU Small Finance Bank and IDFC FIRST Bank each receive $100 million. AIIB will use the banks as intermediaries to reach project sponsors and developers. Eligible uses include renewable generation, battery energy storage systems, sustainable transportation and other mitigation technologies. The announcement frames the goal as widening institutional rupee lending where developers still face maturity and pricing gaps despite India's renewable build-out.",
+      "What does this mean?",
+      "On-lending programmes work when a bank can match cheaper long-dated dollars or semi-concessional funds to projects that otherwise borrow at shorter tenors in the domestic market. NaBFID's outsized slice fits its infra mandate, while NABARD's participation signals rural and distributed energy as well as utility-scale solar. Smaller private banks joining the list shows regulators and sponsors want climate books diversified beyond public-sector lenders alone. None of this replaces equity or viability-gap funding for fledgling technologies; it mainly lowers the cost of debt for projects with contracted cash flows. Developers should expect each bank to apply its own credit process, so availability will vary by sponsor track record and offtake quality. If disbursements pick up in 2027, complement it could ease pressure on domestic bond markets that have seen volatile gilt yields after the Reserve Bank of India's December repo hike.",
+      "Why should I care?",
+      "If you develop solar, wind, storage or electric mobility assets, ask relationship banks whether AIIB-tied lines add tenor or reduce all-in borrowing costs on your next financial close. Corporate treasurers at industrials planning captive renewables or fleet electrification should compare on-lend rates against vanilla rupee loans after the recent policy rate increase. Bond investors need not treat this as new supply at the sovereign level, but faster project execution could improve cash flows at listed developers and engineering firms. Watch each bank's quarterly disclosures on climate loan growth, first project approvals under the programme, and whether the Union Budget adds matching domestic guarantees that amplify the AIIB capital.",
+    ],
+  },
+  {
+    slug: "endurance-brake-plant-tamil-nadu-december-2026",
+    title: "Endurance will spend ₹242 crore on a Tamil Nadu brake plant for two-wheelers",
+    summary:
+      "Endurance Technologies Ltd said on 7 December 2026 its board approved ₹242.10 crore to build braking assemblies and brake discs near Chennai, adding 32 lakh units of annual capacity from the first quarter of FY28 while existing Maharashtra lines run near 85% utilisation after two-wheeler volumes rose 18% in the September quarter.",
+    category: "industry",
+    companyOrSector: "Auto components / two-wheelers",
+    publishedAt: "2026-12-07T21:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("endurance-brake-plant-tamil-nadu-december-2026"),
+    keyTakeaways: [
+      "The board cleared a ₹242.10 crore capex on 7 December 2026 for a nine-acre site at SIPCOT Industrial Park, Kancheepuram, targeting production start in Q1 FY28.",
+      "The plant adds 32 lakh units a year each for brake assemblies and discs, on top of 99 lakh units of existing capacity at Waluj that is already about 85% utilised.",
+      "Management cited southern India OEM demand; the filing followed Q2 FY27 consolidated revenue growth of 33.6% with EBITDA margin slipping 160 basis points to 11.7%.",
+    ],
+    body: [
+      "What's going on here?",
+      "When scooter and motorcycle sales accelerate, brake and casting suppliers feel it in utilisation rates long before headlines focus on carmakers. On 7 December 2026 Endurance Technologies Ltd told exchanges its board approved ₹242.10 crore of investment for a new plant at SIPCOT Industrial Park in Kancheepuram district, Tamil Nadu. The facility will make braking system assemblies and brake discs for two-wheelers, adding 32 lakh units of annual capacity for each product line. Commercial production is slated for the first quarter of financial year 2027-28. The spend includes a nine-acre land parcel already acquired. Endurance said the site is meant to serve original equipment manufacturers in southern India. Its Waluj plants in Maharashtra can already produce 99 lakh units a year of each product type and were running at about 85% utilisation when the filing went out. The announcement landed the same day the company reminded investors that consolidated Q2 FY27 revenue rose 33.6% year on year to ₹4,786.2 crore, while EBITDA margin narrowed to 11.7% from 13.3% a year earlier. Managing director Anurang Jain linked demand to an 18% jump in two-wheeler industry volumes in the September quarter, with three-wheelers and passenger vehicles also up strongly.",
+      "What does this mean?",
+      "Suppliers expand near customers when freight and just-in-time penalties outweigh the cost of a greenfield site. Tamil Nadu and Karnataka host large two-wheeler assembly bases, so brake modules produced closer to the factory gate reduce logistics risk when volumes spike during festival seasons. Adding 32 lakh units is material but not transformational relative to existing national capacity; the bigger signal is that management sees southern demand as sustained rather than a one-quarter spike. Margin compression in Q2 shows raw material and energy costs still bite even when volumes grow, so the new plant must hit cost per unit targets quickly to protect returns. Competitors in castings and brakes will watch whether Endurance wins incremental platform awards or merely relocates existing workloads south.",
+      "Why should I care?",
+      "If you buy a new scooter or commuter bike in 2028, some of the braking hardware may come from this Chennai corridor plant rather than Maharashtra. Auto component investors should compare Endurance's capex intensity with peers that supply the same OEMs, and track whether margin recovery accompanies the volume uplift. Two-wheeler buyers rarely choose suppliers directly, but shorter supply chains can stabilise availability of safety-critical parts when industry volumes swing. Follow construction milestones at SIPCOT, OEM contract wins tied to the new lines, and the next two quarterly EBITDA margin bridges as Waluj stays highly utilised.",
+    ],
+  },
+  {
     slug: "fortis-gleneagles-acquisition-december-2026",
     title: "Fortis will buy the Gleneagles hospital chain for ₹2,182 crore",
     summary:
@@ -17880,6 +17952,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "bharat-forge-amca-prototype-december-2026": "policy",
+  "aiib-climate-onlending-december-2026": "policy",
+  "endurance-brake-plant-tamil-nadu-december-2026": "companies",
   "fortis-gleneagles-acquisition-december-2026": "companies",
   "chemplast-commodity-slump-sale-december-2026": "companies",
   "bajaj-finance-fy27-guidance-raise-december-2026": "companies",
