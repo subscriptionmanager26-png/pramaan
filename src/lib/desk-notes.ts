@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-refiners-china-vessels-oil-december-2026",
+    title: "State refiners may charter Chinese ships to lift Gulf oil again",
+    summary:
+      "A finance ministry order issued on 8 December 2026 exempted Indian Oil Corp, Bharat Petroleum Corp and Hindustan Petroleum from border-country registration rules so they can hire China- and Hong Kong-flagged tankers to import crude, LPG and LNG from the Middle East for up to six months or until the Gulf shipping crisis ends.",
+    category: "industry",
+    companyOrSector: "Oil import / shipping policy",
+    publishedAt: "2026-12-08T23:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-refiners-china-vessels-oil-december-2026"),
+    keyTakeaways: [
+      "Rules dating from the 2020 border clash had required special approval before Indian firms chartered vessels flagged, owned or operated from China or Hong Kong.",
+      "The temporary waiver covers free-on-board cargoes from the Middle East while attacks on ships near the Strait of Hormuz and Gulf of Oman have tightened tanker supply.",
+      "Officials told Reuters some Chinese owners will enter the Hormuz route but could not be hired until the order landed, and that freight rates may ease if more hulls compete.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian public-sector refiners import most crude and a large share of cooking gas by sea. After the June 2020 clash on the China border, New Delhi barred companies from using Chinese vendors without government registration, including ships. That rule still applied when missile and drone attacks on tankers ramped up from late 2025, squeezing availability on Middle East routes. On Monday 8 December 2026 the finance ministry issued an order that exempts Indian Oil Corporation Ltd, Bharat Petroleum Corporation Ltd and Hindustan Petroleum Corporation Ltd from those registration requirements when they charter China- or Hong Kong-flagged, owned and managed vessels. The relief lasts six months or until the Middle East crisis ends, whichever comes first. It applies to lifting crude oil, liquefied petroleum gas and liquefied natural gas on a free-on-board basis from the Gulf. Shipping sources quoted in wire reports said some Chinese tankers were willing to sail through Hormuz but could not be booked under the older restrictions, and that extra hulls may trim freight costs even if cargo prices stay volatile.",
+      "What does this mean?",
+      "Freight is part of the landed cost that feeds pump prices and LPG cylinder refills after excise and state taxes. When fewer owners bid for Indian parcels, refiners pay scarcity rates and may defer lifts, which shows up later in inventory draws rather than instant retail moves. The waiver does not undo broader geopolitical tension; it is a logistics fix for a known choke point. Private refiners and traders were not named in the published exemption, so the immediate relief is concentrated in the three state marketers that dominate domestic fuel supply. If attacks ease before six months, the order may matter less, but refiners will have had room to book cheaper ships. Competition watchdogs and strategic affairs desks will still watch dependence on foreign-flag tonnage as a longer-term energy-security issue.",
+      "Why should I care?",
+      "Households should read this as background to fuel availability rather than a signal that petrol prices will fall tomorrow. Fleet managers and LPG distributors still face passage risk; the order widens the supplier list, it does not stop conflict. Investors in the three oil marketing companies should pair the news with inventory and under-recovery commentary on quarterly calls. Policy readers should watch whether the exemption is extended, whether private importers seek parity, and if parliament questions mix security screening with emergency logistics. Follow finance ministry extensions, daily charter rate data on Middle East-India routes, and any parallel diplomacy on shipping insurance through Hormuz.",
+    ],
+  },
+  {
+    slug: "delhi-liquor-excise-rise-april-2027-december-2026",
+    title: "Delhi plans to lift liquor prices roughly 20% from April 2027",
+    summary:
+      "The Delhi cabinet approved a new excise policy on 8 December 2026 that would raise licence fees and excise duty from 1 April 2027, translating into an estimated 20% to 25% increase in retail liquor prices, while moving to modern barcodes, stricter licence conditions and a three-year fee revision cycle instead of annual resets.",
+    category: "industry",
+    companyOrSector: "Excise policy / Delhi consumers",
+    publishedAt: "2026-12-08T23:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("delhi-liquor-excise-rise-april-2027-december-2026"),
+    keyTakeaways: [
+      "Cabinet sign-off on 8 December 2026 targets higher licence fees and excise duty effective 1 April 2027, with officials estimating retail price increases of 20% to 25%.",
+      "The draft policy keeps a value-based excise structure but adds modern barcodes, tighter licensing rules and licence fee revisions every three years rather than annually.",
+      "Delhi vends a large share of imported spirits and beer; duty and fee moves feed straight into restaurant and retail bills after distributors pass through state charges.",
+    ],
+    body: [
+      "What's going on here?",
+      "India prices alcohol twice: customs at the border and excise inside each state. Delhi's market matters because national-capital restaurants, hotels and neighbourhood shops sell high volumes of imported labels alongside Indian brands. On 8 December 2026 the Delhi cabinet approved recommendations for a new excise policy that would take effect from 1 April 2027. Officials told reporters the package raises licence fees and excise duty in a way that could lift retail liquor prices by about 20% to 25%. The plan also calls for modern barcode tracking, stricter licensing conditions and a shift to revising licence fees every three years instead of each year. The timing gives retailers and distributors a full quarter to reprice inventories and renegotiate bar contracts before the fiscal year turns.",
+      "What does this mean?",
+      "When a state raises both the right to sell and the tax on each bottle, consumer bills move even if global whisky or beer costs are flat. Restaurants that bundle drinks with food menus may absorb part of the hike early to protect covers, then reset list prices ahead of summer trading. Premium outlets and corporate parties are more price-inelastic than neighbourhood shops, so volume may dip first in budget segments. Delhi's move sits in the same month the Centre clarified bulk Scotch imports under the United Kingdom trade pact, so importers are juggling federal tariff noise with a looming state levy step. Other states will watch whether revenue rises without a sharp drop in legal sales to neighbouring lower-tax markets.",
+      "Why should I care?",
+      "If you run hospitality in Delhi or buy corporate event packages, rebuild 2027 beverage budgets using the April implementation date, not today's shelf tags. Home consumers who stock festive bottles should expect winter discounts to clear inventory ahead of the duty reset. Investors in United Spirits, Radico Khaitan or Allied Blenders should read Delhi separately from national customs disputes because state excise still sets the final counter price. Track gazette notifications through March 2027, whether the legislative assembly alters the three-year fee rule, and excise collection data in the first quarter after the hike.",
+    ],
+  },
+  {
+    slug: "upl-upswing-international-consolidation-december-2026",
+    title: "UPL dropped its break-up plan and will buy out Upswing's overseas stakes",
+    summary:
+      "UPL Ltd said on 8 December 2026 it will withdraw the composite restructuring scheme its board approved in February 2026, citing volatile markets and stakeholder feedback, and instead swap new shares to absorb Upswing Trustee Co Ltd's stakes in UPL SAS and UPL Cayman in a deal valued above ₹6,000 crore so the Indian parent fully owns the international crop-protection business.",
+    category: "industry",
+    companyOrSector: "Agrochemicals / corporate structure",
+    publishedAt: "2026-12-08T22:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("upl-upswing-international-consolidation-december-2026"),
+    keyTakeaways: [
+      "The board scrapped the February 2026 composite scheme of arrangement and said day-to-day operations would continue unchanged.",
+      "A new swap will hand Upswing shares in UPL SAS and UPL Cayman to the listed parent in exchange for freshly issued UPL equity, consolidating foreign units valued above ₹6,000 crore.",
+      "Management expects the swap to close within three to four months, ending a parallel structure that had kept part of the global platform outside the main listed vehicle.",
+    ],
+    body: [
+      "What's going on here?",
+      "UPL Ltd is among India's largest crop-protection companies, but much of its revenue earns overseas through subsidiaries in Europe and other markets. In February 2026 the board approved a composite restructuring that would have split those lines from the domestic business. On 8 December 2026 the company told exchanges it will not proceed, blaming volatile market conditions, geopolitical uncertainty and feedback from stakeholders. The same meeting approved a different path: issue new equity to Upswing Trustee Company Ltd to buy its 5% holding in UPL SAS and 16.69% in UPL Cayman, and to acquire Upswing's remaining interest in UPL Cayman. Wire reports put the transaction value above ₹6,000 crore. UPL said it would end up owning the entire international platform and expects the share swap to finish in three to four months.",
+      "What does this mean?",
+      "Scrapping a break-up after ten months signals investors preferred one balance sheet to three listed stories during a patchy agrochemical cycle. Fully consolidating overseas units can simplify debt covenants, treasury hedging and earnings guidance, but it also concentrates currency and regulatory risk inside the parent. Farmers and distributors rarely see restructuring headlines, yet a single reporting entity can speed product registration transfers and unified pricing if management uses the simpler structure well. Equity holders face dilution from new shares issued to Upswing even as the promoters' trust vehicle exits minority positions in foreign subsidiaries. Creditors should read forthcoming swap ratios and independent valuation reports before treating the move as balance-sheet strengthening.",
+      "Why should I care?",
+      "If you own UPL shares, watch the exchange filing on share entitlement ratios and whether the swap price implies a premium or discount to recent overseas earnings. Agrochemical dealers should ask account managers whether brand portfolios change after integration, even though operations were said to be unaffected today. Bond investors should see if consolidated leverage metrics improve once inter-company loans are cleaned up. Follow shareholder votes if required, Competition Commission filings on cross-border steps, and quarterly commentary on whether the abandoned spin-off costs are written off in FY27 accounts.",
+    ],
+  },
+  {
+    slug: "miga-nabfid-solar-bess-billion-december-2026",
+    title: "A World Bank guarantee backs a $1 billion solar and battery loan for India",
+    summary:
+      "The Multilateral Investment Guarantee Agency said on 8 December 2026 it will guarantee a up to $1 billion term loan from Citi, HSBC, J.P. Morgan and MUFG to India's National Bank for Financing Infrastructure and Development, which will on-lend to projects with about 2.4 GW of solar and 2.0 GWh of battery storage nationwide.",
+    category: "industry",
+    companyOrSector: "Renewable finance / infrastructure",
+    publishedAt: "2026-12-08T22:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("miga-nabfid-solar-bess-billion-december-2026"),
+    keyTakeaways: [
+      "MIGA's cover runs up to 15 years against non-payment by a state-owned enterprise on the $1 billion facility arranged by four global banks.",
+      "NaBFID will pass proceeds to solar and battery energy storage projects totalling roughly 2.4 GW of generation and 2.0 GWh of storage capacity.",
+      "The package sits alongside World Bank IBRD guarantees and loans under the UPLIFT programme meant to deepen India's local infrastructure bond market.",
+    ],
+    body: [
+      "What's going on here?",
+      "Solar parks without evening storage leave grids buying expensive thermal power after sunset. Indian developers need long tenor rupee and dollar loans to pair panels with batteries, but banks worry about offtake risk and state utility payments. On 8 December 2026 MIGA, part of the World Bank Group, announced a guarantee on a term loan of up to $1 billion from Citi, HSBC, J.P. Morgan and MUFG Bank to the National Bank for Financing Infrastructure and Development. NaBFID will on-lend to solar and battery energy storage projects expected to total about 2.4 gigawatts of generation and 2.0 gigawatt-hours of storage across India. MIGA's guarantee protects the lenders if a state-owned enterprise fails to honour financial obligations for up to 15 years. The banks described it as the largest MIGA-backed financing in India to date. Parallel World Bank support under the UPLIFT programme adds IBRD guarantees and loans aimed at credit-enhancing local infrastructure bonds.",
+      "What does this mean?",
+      "Guarantees do not replace project diligence, but they can pull international banks into sectors where domestic lenders already have concentration limits. For renewables, cheaper long money speeds procurement of modules and cells when developers must meet commissioning deadlines tied to power purchase agreements. States still need credible payment security for distribution companies that buy the output; MIGA's cover addresses one layer of counterparty risk, not every land or evacuation delay. The 2 GWh storage slice is especially relevant for states with high evening peaks where solar alone cannot displace gas. If bond-market credit enhancement under UPLIFT works, similar projects could tap domestic institutional investors instead of only foreign banks.",
+      "Why should I care?",
+      "Households benefit indirectly if more stored solar smooths outages and caps peak tariffs, though wires and wheeling charges still dominate bills. If you invest in renewable developers or EPC firms, watch which projects draw NaBFID funding and whether commissioning timelines slip. Policy staff should pair this facility with central transmission plans and state storage tenders already in flight. Follow NaBFID disbursement announcements, individual project financial closures, and whether the Asian Development Bank's parallel guarantee mentioned in the release also closes.",
+    ],
+  },
+  {
+    slug: "pm-surya-ghar-residential-20gw-december-2026",
+    title: "Home rooftop solar under PM Surya Ghar crossed 20 gigawatts nationwide",
+    summary:
+      "Residential capacity under the PM Surya Ghar Muft Bijli Yojana reached 20.58 GW across more than 70 lakh households by November 2026, even as new rooftop installations slowed about 15% month on month to 1,388 MW in November while banks faced a government push to speed loan sanctions before the March 2027 scheme deadline.",
+    category: "industry",
+    companyOrSector: "Residential solar / household power",
+    publishedAt: "2026-12-08T22:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("pm-surya-ghar-residential-20gw-december-2026"),
+    keyTakeaways: [
+      "Pan-India installed residential rooftop capacity under the scheme stood at 20.58 GW covering 70.23 lakh households as of November 2026, the renewable energy ministry said on 8 December.",
+      "JMK Research estimated November installations fell about 14.7% from October to 1,388 MW, with Maharashtra, Uttar Pradesh and Andhra Pradesh leading that month.",
+      "A 8 December review with public-sector banks urged village-cluster campaigns and faster loan turnaround with under 150 days left toward the one-crore household goal.",
+    ],
+    body: [
+      "What's going on here?",
+      "The PM Surya Ghar Muft Bijli Yojana subsidises rooftop panels for homes that want lower bills and net metering where utilities allow it. On 8 December 2026 renewable energy minister Pralhad Joshi said the programme crossed 70 lakh households and 20.58 GW of installed residential capacity by November 2026, calling rooftops decentralised clean energy hubs. That milestone lands even as consultancy JMK Research said new additions slowed about 14.7% in November to 1,388 MW from 1,628 MW in October. Maharashtra, Uttar Pradesh and Andhra Pradesh led November installs, though application counts still outpaced completions in several states. With the scheme's target horizon near March 2027, the ministry and department of financial services met major public-sector banks on 8 December to review loan sanctions, nudging lenders to adopt tier-one and tier-two villages in clusters and cut turnaround time on credit.",
+      "What does this mean?",
+      "Crossing 20 GW shows households still adopt solar when subsidies and financing align, but the monthly dip hints at paperwork bottlenecks, discom approval delays or seasonal weather rather than fading interest alone. Banks matter because many families borrow against future bill savings; slow branch processing can stall installations even when modules are available. Andhra Pradesh, Uttar Pradesh and Maharashtra demonstrate that state facilitation and net-metering rules still differ widely. For the grid, millions of small rooftops reduce afternoon demand locally but do not replace utility-scale storage for evening peaks.",
+      "Why should I care?",
+      "If you planned to apply before subsidies shrink near the 2027 deadline, check your discom's net-metering queue and bank branch timelines, not only vendor quotes. Housing societies should compare group rooftop economics with individual loans. Investors in module makers and rooftop EPC firms should read November's slowdown as a processing story until December data confirm a trend. Watch monthly MNRE dashboards, state discom approval statistics, and whether banks publish cluster adoption numbers after the review meeting.",
+    ],
+  },
+  {
     slug: "rbi-household-inflation-expectations-december-2026",
     title: "Households told the RBI they expect inflation near 10%",
     summary:
@@ -18240,6 +18360,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-refiners-china-vessels-oil-december-2026": "policy",
+  "delhi-liquor-excise-rise-april-2027-december-2026": "policy",
+  "upl-upswing-international-consolidation-december-2026": "companies",
+  "miga-nabfid-solar-bess-billion-december-2026": "policy",
+  "pm-surya-ghar-residential-20gw-december-2026": "policy",
   "rbi-household-inflation-expectations-december-2026": "policy",
   "hudco-dharavi-redevelopment-finance-december-2026": "policy",
   "india-demat-additions-slow-november-december-2026": "markets",

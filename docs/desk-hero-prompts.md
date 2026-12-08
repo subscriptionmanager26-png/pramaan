@@ -1618,6 +1618,46 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Abstract services workflow |
 | Metaphor left | Visa stamp blocks + map outline |
 
+### `india-refiners-china-vessels-oil-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Policy gate opens so Gulf cargoes can use more tanker hulls |
+| Subject right | Refinery / LNG carrier silhouette |
+| Metaphor left | Strait route chevrons through opening gate |
+
+### `delhi-liquor-excise-rise-april-2027-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | State excise and licence fees step up retail bills |
+| Subject right | Policy architecture columns |
+| Metaphor left | Ascending duty steps on bottle form |
+
+### `upl-upswing-international-consolidation-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Overseas units fold back into one listed parent |
+| Subject right | Agrochemical plant / globe motif |
+| Metaphor left | Merging ownership circles + swap arrow |
+
+### `miga-nabfid-solar-bess-billion-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Guaranteed bank loan funds solar plus batteries |
+| Subject right | Sun disc + panel grid |
+| Metaphor left | Capital pipe into battery blocks |
+
+### `pm-surya-ghar-residential-20gw-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Household rooftops stack to national GW scale |
+| Subject right | Suburban rooftop panels |
+| Metaphor left | Rising capacity dial + multiplying homes |
+
 ### `dr-reddys-ap-licence-suspension-november-2026`
 
 | Field | Value |
