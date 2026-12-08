@@ -3877,6 +3877,48 @@ def powergrid_fy27_borrowing_ecb(d: ImageDraw.ImageDraw) -> None:
     d.ellipse([1020, 420, 1140, 540], fill=GOLD)
 
 
+def rbi_household_inflation_expectations_december(d: ImageDraw.ImageDraw) -> None:
+    """Kitchen basket with rising price dial near upper band."""
+    d.ellipse([120, 260, 460, 520], fill=BLUE)
+    d.rectangle([200, 320, 380, 480], fill=CREAM)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.arc([700, 220, 1100, 560], 200, 340, fill=RED, width=16)
+    d.line([(900, 390), (960, 300)], fill=INK, width=6)
+    d.ellipse([880, 360, 920, 400], fill=YELLOW)
+
+
+def hudco_dharavi_redevelopment_finance_december(d: ImageDraw.ImageDraw) -> None:
+    """Tower silhouettes with capital pipe from lender facade."""
+    d.rectangle([640, 180, 1180, 560], fill=BLUE)
+    for i, h in enumerate([420, 480, 360, 520]):
+        x = 100 + i * 90
+        d.rectangle([x, 560 - h, x + 60, 560], fill=[RED, BLUE, YELLOW, RED][i])
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rectangle([680, 400, 1100, 460], fill=YELLOW)
+    d.polygon([(600, 430), (680, 410), (680, 450)], fill=GOLD)
+
+
+def india_demat_additions_slow_november_december(d: ImageDraw.ImageDraw) -> None:
+    """Shrinking account tally beside rising index chevrons."""
+    d.rounded_rectangle([120, 240, 460, 540], radius=24, fill=BLUE)
+    d.ellipse([220, 300, 360, 440], outline=YELLOW, width=8)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, w in enumerate([900, 820, 740]):
+        d.rectangle([w, 280 + i * 80, w + 120, 360 + i * 80], fill=[RED, BLUE, YELLOW][i])
+    d.polygon([(700, 520), (760, 460), (900, 440), (1050, 480)], fill=RED)
+
+
+def tata_steel_apl_apollo_tender_january_2026(d: ImageDraw.ImageDraw) -> None:
+    """Steel coil motif with stepped tender calendar blocks."""
+    d.ellipse([180, 280, 420, 520], fill=YELLOW)
+    d.ellipse([200, 300, 400, 500], outline=BLUE, width=10)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i in range(4):
+        x = 660 + i * 100
+        d.rectangle([x, 400, x + 70, 560], fill=[RED, BLUE, YELLOW, RED][i])
+    d.rectangle([660, 240, 1060, 300], fill=BLUE)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -3969,3 +4011,7 @@ if __name__ == "__main__":
     save("telangana-invest-summit-policies-december-2026", telangana_invest_summit_policies_december)
     save("lemon-tree-aurika-shimla-december-2026", lemon_tree_aurika_shimla_december)
     save("mumbai-airport-terminal-1-phased-study-december-2026", mumbai_airport_terminal_1_phased_study_december)
+    save("rbi-household-inflation-expectations-december-2026", rbi_household_inflation_expectations_december)
+    save("hudco-dharavi-redevelopment-finance-december-2026", hudco_dharavi_redevelopment_finance_december)
+    save("india-demat-additions-slow-november-december-2026", india_demat_additions_slow_november_december)
+    save("tata-steel-apl-apollo-tender-january-2026", tata_steel_apl_apollo_tender_january_2026)

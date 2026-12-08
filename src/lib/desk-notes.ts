@@ -26,6 +26,102 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "rbi-household-inflation-expectations-december-2026",
+    title: "Households told the RBI they expect inflation near 10%",
+    summary:
+      "The Reserve Bank of India's November 2026 household inflation expectations survey showed median inflation seen at 10% over the next three months and 10.2% over the next year, the highest one-year reading since January 2025, as food and fuel costs feed into broader price worries after October CPI crossed the 6% ceiling.",
+    category: "industry",
+    companyOrSector: "Monetary policy / households",
+    publishedAt: "2026-12-08T17:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("rbi-household-inflation-expectations-december-2026"),
+    keyTakeaways: [
+      "Median household inflation expectations rose to 10% for the next three months in November 2026, up 10 basis points from September, and to 10.2% for the coming year, up 20 basis points.",
+      "Households now peg current inflation near 9%, about 1.3 percentage points above what they expected a year earlier in November 2025.",
+      "The survey landed a week after the Monetary Policy Committee lifted the repo rate 50 basis points and warned retail inflation may stay above 6% for several months.",
+    ],
+    body: [
+      "What's going on here?",
+      "When shoppers and salaried families expect prices to keep climbing, they bargain harder, demand bigger wage hikes, and sometimes bring forward big purchases before the next tariff or fuel adjustment. India's central bank tracks those beliefs through a bi-monthly household inflation expectations survey. Results for November 2026, published on 8 December, put the median expected inflation rate at 10% over the next three months and 10.2% over the next year. The three-month figure is the highest since July 2023. The one-year expectation is the strongest since January 2025. Both readings edged up from the September 2026 round, when households expected 9.9% near-term inflation and 10% over a year. Households also said they perceive current inflation around 9%, well above the 7.7% they expected for this point when surveyed in November 2025. The release follows October consumer price inflation printing above 6%, the top of the RBI's tolerance band, and a 50 basis point repo hike to 6% at the December policy meeting, larger than October's quarter-point move.",
+      "What does this mean?",
+      "Inflation expectations do not set grocery prices by themselves, but they shape how households plan EMIs, rent renewals, and wage negotiations. If families bake in double-digit inflation, real spending on discretionary items can cool even when headline equity indices rally, because confidence is about future bills, not today's portfolio mark. For the MPC, sticky household beliefs reinforce why Governor Sanjay Malhotra kept the door open to more hikes while calling the path data-dependent. Economists quoted in coverage suggested terminal repo rates in the 6.25% to 6.50% range may be needed so real rates sit near neutral against a FY28 inflation outlook, especially with U.S. rate moves still in play.",
+      "Why should I care?",
+      "If you are renewing a home loan or car loan, compare offers now and ask lenders how much of the December repo hike has already passed into floating rates. Salaried workers should separate actual increment letters from headline inflation prints when budgeting for 2027. Investors betting on a quick return to sub-6% CPI should pair equity views with these household surveys, not only brokerage year-end targets. Watch the December and January CPI releases, the next expectations survey in January 2027, and any RBI communication linking household beliefs to further tightening.",
+    ],
+  },
+  {
+    slug: "hudco-dharavi-redevelopment-finance-december-2026",
+    title: "HUDCO will lend ₹5,000 crore to the Dharavi redevelopment",
+    summary:
+      "Housing and Urban Development Corporation Ltd said on 8 December 2026 it sanctioned about ₹5,000 crore of financing for the Dharavi rehabilitation and redevelopment project, backing residential and commercial construction in one of Mumbai's largest informal settlements as Adani Realty leads the multi-tower resettlement plan.",
+    category: "industry",
+    companyOrSector: "Urban housing / project finance",
+    publishedAt: "2026-12-08T17:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("hudco-dharavi-redevelopment-finance-december-2026"),
+    keyTakeaways: [
+      "HUDCO disclosed on 8 December 2026 a ₹5,000 crore loan facility tied to the Dharavi redevelopment, described as supporting residential and commercial components of the resettlement programme.",
+      "The project sits in public focus because it combines mass housing for existing residents with saleable commercial inventory on scarce Mumbai land.",
+      "Public-sector lender involvement signals the Union and state governments want long-tenor finance routed through established housing financiers rather than only developer balance sheets.",
+    ],
+    body: [
+      "What's going on here?",
+      "Redeveloping Dharavi means relocating tens of thousands of families while keeping factories and small businesses running on tight plots between rail lines and highways. Adani Realty leads the consortium behind the Dharavi Rehabilitation and Redevelopment Project, which plans high-rise rehabilitation towers alongside commercial space that can cross-subsidise free homes for eligible residents. On 8 December 2026 Housing and Urban Development Corporation Ltd told exchanges it provided ₹5,000 crore of financing for the initiative. Filings described the facility as supporting residential and commercial development within Dharavi. HUDCO, a central public-sector enterprise, typically lends to state housing boards and large urban renewal schemes at tenors banks hesitate to offer. The announcement does not by itself clear every court challenge or slum-dweller eligibility dispute, but it shows the financial plumbing for construction is moving from headlines to sanctioned credit lines.",
+      "What does this mean?",
+      "Mega urban projects stall when concrete pours outrun loan disbursements. A ₹5,000 crore commitment from HUDCO gives the special purpose vehicle a dedicated lender class that reports to exchanges and can be monitored by shareholders and bond investors. For eligible residents, faster financial closure can translate into clearer timelines for transit camps and permanent flats, though legal and political protests may still delay ground work. For Mumbai's property market, commercial slabs inside the project compete with other redevelopment plays in the central suburbs. Taxpayers should note that public-sector finance here is project-specific credit, not a direct grant, so interest and repayment capacity still depend on sales and lease cash flows from the commercial inventory.",
+      "Why should I care?",
+      "If you live or run a business in Dharavi, track notices from the redevelopment authority on eligibility surveys, transit housing, and contractor appointments tied to disbursement milestones. Real estate investors comparing Adani Realty's Mumbai exposure should read HUDCO's loan covenants alongside tower launch schedules. Municipal finance watchers should pair this credit with Maharashtra's own infrastructure budgets and any state guarantees mentioned in fuller filing documents. Follow quarterly HUDCO commentary on disbursements, construction progress reports filed with the slum rehabilitation authority, and court orders on pending rehabilitation petitions.",
+    ],
+  },
+  {
+    slug: "india-demat-additions-slow-november-december-2026",
+    title: "Fewer new demat accounts opened in November despite a sharp market rally",
+    summary:
+      "India added about 2.57 million demat accounts in November 2026, down 23.6% from October and slightly below the year-ago pace, even as the Nifty 50 logged its strongest month of 2026 with a 13.4% gain and foreign portfolio investors poured a record $17.3 billion into domestic equities.",
+    category: "industry",
+    companyOrSector: "Retail investors / market infrastructure",
+    publishedAt: "2026-12-08T17:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-demat-additions-slow-november-december-2026"),
+    keyTakeaways: [
+      "New demat account openings were roughly 2.57 million in November 2026 versus 3.36 million in October and 2.70 million in November 2025, according to depositories data cited in market reports on 8 December.",
+      "Combined NSDL and CDSL accounts still grew to about 246.5 million by end-November, up roughly 12.3% since January 2026.",
+      "Net active clients on the National Stock Exchange rose only about 145,000 in November against 615,000 in October, while foreign investors recorded about $17.3 billion of equity inflows in the month.",
+    ],
+    body: [
+      "What's going on here?",
+      "Retail participation in Indian equities is often measured by how many new demat accounts depositories open each month, because a trading app download does not always become a funded account. Reporting on 8 December 2026 citing National Securities Depository Ltd and Central Depository Services (India) Ltd statistics said November 2026 saw about 2.57 million fresh accounts, a 23.6% drop from October's 3.36 million and a modest 4.9% decline from November 2025's 2.70 million. That slowdown came even as the Nifty 50 rose 13.44% in November, its best month between January and November 2026. The total account base still expanded to roughly 246.5 million from about 219.5 million in January. On the National Stock Exchange, brokers added only about 145,000 net active clients in November compared with 615,000 in October, with Groww, Angel One and Zerodha retaining the largest active bases. Foreign portfolio investors, meanwhile, bought a reported record $17.3 billion of Indian equities in November.",
+      "What does this mean?",
+      "A rally driven by foreign flows can lift indices without pulling in the same wave of first-time domestic traders seen during earlier post-pandemic booms. Slower demat growth may reflect saturation among urban app users, higher caution after volatile small-cap phases, or households choosing systematic investment plans and mutual funds instead of direct stock tickets. Strategists quoted in the coverage argued that steadier, slower account growth can be healthier than a frenzy that chases tips. For brokers, November still added active users, but the pace signals competition for the remaining digitally savvy pool is intensifying. Regulators watching leverage and derivatives participation may welcome cooling account openings if accompanied by better suitability checks rather than pure hype.",
+      "Why should I care?",
+      "If you advise family members on investing, do not assume every market rally will repeat 2021-style account spikes; focus on goal-based saving regardless of index headlines. Brokerage investors should read monthly active-client tallies alongside demat data to see whether users actually trade. Policy readers should watch whether slower retail onboarding coincides with higher foreign ownership in large caps and any follow-up education pushes from Sebi. Track December account prints, primary market subscription mixes, and quarterly results from discount brokers on acquisition costs per active client.",
+    ],
+  },
+  {
+    slug: "tata-steel-apl-apollo-tender-january-2026",
+    title: "Tata Steel's cash offer for APL Apollo shares runs from 15 to 29 January",
+    summary:
+      "Tata Steel Ltd said on 8 December 2026 its mandatory open offer to buy up to 26% of APL Apollo Tubes Ltd will open on 15 January 2027 and close on 29 January 2027 at ₹2,301.40 per share, seeking up to about ₹16,775 crore from public shareholders as part of a wider tubes and coated-steel combination.",
+    category: "industry",
+    companyOrSector: "Steel / tubes / takeovers",
+    publishedAt: "2026-12-08T16:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("tata-steel-apl-apollo-tender-january-2026"),
+    keyTakeaways: [
+      "The tendering window for Tata Steel's 26% open offer in APL Apollo runs 15 January through 29 January 2027 at ₹2,301.40 per share, according to a public statement on 8 December 2026.",
+      "The offer targets up to 7.28 crore equity shares, representing 26% of expanded voting share capital assuming full acceptance, for up to about ₹16,775 crore.",
+      "The timetable sits alongside Tata Steel's separate agreements to buy promoter stock and earlier approved asset sales of tube and coated-steel businesses to APL Apollo.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian takeover law requires anyone acquiring a controlling stake in a listed company to give remaining shareholders a cash exit at the same formula price. Tata Steel Ltd's plan to align with structural tubes major APL Apollo Tubes Ltd entered a new phase on 8 December 2026 when a public statement set the open-offer calendar. Retail and institutional shareholders may tender shares from 15 January 2027 through 29 January 2027. Tata Steel will pay ₹2,301.40 apiece for up to 7.28 crore shares, equivalent to 26% of expanded voting capital if every eligible holder participates, implying up to roughly ₹16,775 crore of cash consideration. The timeline follows weeks of regulatory filings on linked transactions, including Tata Steel's agreement to purchase about 26.38% from promoter vehicle S Gupta Holding Private Ltd and separate slump sales of tube assets. Kotak Mahindra Capital Company Ltd remains manager to the offer.",
+      "What does this mean?",
+      "A fixed calendar lets minorities decide whether to crystallise gains or stay for a combined tubes platform without watching only headline news on filing extensions. The price was set in November papers; the January window tests how many investors prefer cash versus betting on integration benefits after Tata Steel also sells plants to APL Apollo. Competing tube makers will read tendering volumes as a signal of shareholder confidence in the merged strategy. Tata Steel's treasury and rating analysts will watch acceptance ratios to see how much cash actually leaves the balance sheet on top of promoter-share payments approaching ₹15,510 crore.",
+      "Why should I care?",
+      "If you hold APL Apollo shares in demat form, mark the January tender dates and confirm with your broker how to submit an offer through the stock exchange mechanism. If you rely on APL Apollo for project supplies, customer service continuity questions belong in quarterly calls once control changes crystallise. Tata Steel bondholders should model combined equity payouts against incoming asset-sale proceeds. Watch daily tendering statistics during the offer period, Competition Commission decisions on both equity and asset legs, and any revised guidance on leverage from Tata Steel management.",
+    ],
+  },
+  {
     slug: "cbic-bulk-scotch-provisional-release-december-2026",
     title: "Customs will release bulk Scotch tanks while tariff classification stays disputed",
     summary:
@@ -18144,6 +18240,10 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "rbi-household-inflation-expectations-december-2026": "policy",
+  "hudco-dharavi-redevelopment-finance-december-2026": "policy",
+  "india-demat-additions-slow-november-december-2026": "markets",
+  "tata-steel-apl-apollo-tender-january-2026": "companies",
   "cbic-bulk-scotch-provisional-release-december-2026": "policy",
   "sebi-whatsapp-scam-alerts-december-2026": "policy",
   "cpse-dividend-collection-shortfall-december-2026": "policy",
