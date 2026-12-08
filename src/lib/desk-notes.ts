@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "cbic-bulk-scotch-provisional-release-december-2026",
+    title: "Customs will release bulk Scotch tanks while tariff classification stays disputed",
+    summary:
+      "On 8 December 2026 the Central Board of Indirect Taxes and Customs said importers of bulk Scotch whisky and beverage concentrates under the India-United Kingdom trade pact may take provisional clearance by bonding the full value of goods, using supplier certificates of analysis, and paying any later duty gap once investigators finish the classification review.",
+    category: "industry",
+    companyOrSector: "Alcohol import / customs",
+    publishedAt: "2026-12-08T12:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("cbic-bulk-scotch-provisional-release-december-2026"),
+    keyTakeaways: [
+      "Finance ministry instructions let pending and future bulk consignments clear on provisional assessment without customs holding shipments solely for laboratory test results.",
+      "Importers post a bond for the full goods value and undertake to pay differential duty plus interest if a final ruling moves the shipment off the trade-pact tariff line.",
+      "Listed distillers such as Radico Khaitan and United Spirits moved higher in morning trade as investors priced faster access to blending stock after weeks of stuck containers.",
+    ],
+    body: [
+      "What's going on here?",
+      "Bulk Scotch enters India in tankers for local blending into Indian-made foreign liquor brands, while bottled imports use a different harmonised tariff line. The July 2026 India-United Kingdom Comprehensive Economic and Trade Agreement cut duty on eligible bottled whisky, but revenue officials have argued that high-strength bulk concentrate is not the same product class, leaving containers stranded and bank guarantees tied up at ports. On Tuesday 8 December 2026 the Central Board of Indirect Taxes and Customs issued terms aimed at unblocking trade without settling the legal fight. Importers of covered bulk Scotch and alcoholic beverage concentrates may obtain provisional release by executing a bond for the full value of the consignment. Customs must clear goods based on a certificate of analysis from the foreign supplier and cannot withhold release while awaiting domestic test results. Importers declare their chosen classification for provisional assessment; both pending and future shipments qualify. Any bank guarantees already lodged for provisional release are to be returned. The importer must undertake to pay any differential duty with interest once investigators complete final assessment, so the underlying dispute continues even as trucks move.",
+      "What does this mean?",
+      "The mechanism separates logistics from litigation. Blenders need physical stock to keep bottling lines running through the festive quarter; weeks at port inflate working capital and invite excise shortages on shelves. Provisional bonds shift risk back to importers, who bet that their declared tariff line will survive audit. If final assessment reverts to the higher-duty treatment that wire reports cited in November, back payments could erase short-term margin relief. For state excise departments, steady concentrate supply matters more than customs classification jargon because retail prices are set locally and pass-through lags committee calendars. Global suppliers such as Diageo and Pernod Ricard still face audit risk, but the circular reduces the worst-case outcome of indefinite detention without a product on the truck.",
+      "Why should I care?",
+      "If you run hospitality procurement or a retail liquor licence, ask distributors whether incoming blended labels depend on bulk consignments cleared under the new bond rules and whether list prices assume the lower or higher duty path. Investors in Radico Khaitan, United Spirits, or Allied Blenders should read quarterly commentary on inventory days and any provisions for differential duty rather than treating the share bounce as permanent margin expansion. Policy watchers should track whether commerce and finance ministries publish a harmonised classification note that ends provisional status. Follow customs circular amendments, container release data at major ports, and any United Kingdom government statement on whether bonded release satisfies the trade pact's intent.",
+    ],
+  },
+  {
+    slug: "sebi-whatsapp-scam-alerts-december-2026",
+    title: "SEBI will use WhatsApp to warn users about investment scams",
+    summary:
+      "India's Securities and Exchange Board on 8 December 2026 said it partnered with Meta's WhatsApp messaging service to push alerts when users encounter suspicious investment content, extending watchdog outreach beyond exchange websites and e-mail into the chat apps where tip groups and impersonation fraud often start.",
+    category: "industry",
+    companyOrSector: "Market regulation / investors",
+    publishedAt: "2026-12-08T11:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sebi-whatsapp-scam-alerts-december-2026"),
+    keyTakeaways: [
+      "SEBI announced the WhatsApp collaboration on 8 December 2026 to flag potentially fraudulent investment pitches and scam patterns to users on the platform.",
+      "The move targets channels where unauthorised tip sheets, clone broker pages, and pump-and-dump schemes recruit retail traders outside regulated apps.",
+      "It complements existing SEBI advisories on grey-market premium chatter and social-media stock manipulation rather than replacing formal complaint or arbitration routes.",
+    ],
+    body: [
+      "What's going on here?",
+      "Retail participation in Indian equities has grown faster than financial literacy budgets, and fraudsters follow attention. Many scams now begin in WhatsApp groups that promise guaranteed returns, mirror registered research names, or route victims to fake trading apps. Traditional warnings on regulator websites or broker e-mails often arrive after money has already moved. On 8 December 2026 SEBI said it partnered with Meta Platforms' WhatsApp service to alert users to suspicious investment content and potential scams surfaced on the channel. Wire copy described the arrangement as a cooperation to reach investors inside the messaging environment where pitches spread virally. The announcement lands in the same month SEBI has been policing grey-market premium widgets on IPO pages and investigating chat-room stock manipulation cases, signalling a broader push to meet investors on popular apps rather than only through formal filings.",
+      "What does this mean?",
+      "Platform alerts can shorten the distance between a suspicious message and a pause, but they do not replace due diligence. WhatsApp's reach in India makes it a logical pipe for generic scam pattern warnings, similar to how banks send fraud SMS templates. Effectiveness will depend on how prominently alerts appear, whether users can report messages back into SEBI workflows, and how quickly Meta acts on account takedowns tied to verified complaints. Registered intermediaries still owe clients suitability and KYC obligations; the partnership does not make WhatsApp a regulated trading venue. Investors should treat any unsolicited tip as untrusted until they confirm the sender against SEBI's registered entity database and use only exchange-authorised applications for order placement.",
+      "Why should I care?",
+      "If you joined IPO or multibagger groups on chat apps, treat SEBI's alerts as a reminder to verify account numbers, payment UPI handles, and app store listings before transferring funds. Family members new to demat accounts may need help distinguishing official broker handles from impersonators. Compliance teams at brokerages should ensure their own WhatsApp business lines are clearly labelled so clients can spot clones. Watch whether SEBI publishes metrics on alert volumes, follow-up enforcement actions, and any technical standards for scam message classification after the pilot phase.",
+    ],
+  },
+  {
+    slug: "cpse-dividend-collection-shortfall-december-2026",
+    title: "Dividends from state firms have covered less than half the budget target",
+    summary:
+      "Department of Investment and Public Asset Management data cited on 8 December 2026 showed collections under dividends from public sector enterprises and other investments reached a little over ₹36,000 crore through early December, about 48% of the ₹75,000 crore budget estimate for the fiscal year, as weaker profitability at some CPSEs slowed payouts even as IDBI divestment proceeds may offset the gap.",
+    category: "industry",
+    companyOrSector: "Fiscal policy / CPSEs",
+    publishedAt: "2026-12-08T11:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("cpse-dividend-collection-shortfall-december-2026"),
+    keyTakeaways: [
+      "FY27 budget assumed ₹75,000 crore from dividends from public sector enterprises and other investments; actual collections were roughly ₹36,000 crore by early December 2026, near 48% of the estimate with one quarter left.",
+      "Officials quoted in coverage said shortfalls may be bridged by higher disinvestment and asset monetisation receipts, including completed IDBI Bank stake sale proceeds and ongoing monetisation pipelines.",
+      "Revised 2024 dividend policy requires most CPSEs to pay at least the higher of 30% of profit after tax or 4% of net worth, while financial-sector CPSEs face a 30% PAT floor.",
+    ],
+    body: [
+      "What's going on here?",
+      "The Union government counts dividends from centrally owned companies as a recurring receipt line, not as a one-off asset sale. For FY27 the budget placed ₹75,000 crore under the head dividends from public sector enterprises and other investments. Reporting on 8 December 2026 citing Department of Investment and Public Asset Management data said collections from 1 April through early December totalled a little over ₹36,000 crore, or about 48% of the budget estimate with roughly three months of the fiscal year remaining. Commentary attributed part of the lag to lower profitability at some enterprises, which directly feeds dividend capacity under rules tightened in 2024. That policy asks most CPSEs to distribute annually at least the higher of 30% of profit after tax or 4% of net worth, subject to legal limits, while financial-sector CPSEs must meet a 30% PAT minimum. Officials interviewed for the story were not described as panicking, pointing instead to disinvestment and asset monetisation lines that could cover any residual gap, including proceeds from the IDBI Bank strategic sale completed in the current year and ongoing monetisation trackers.",
+      "What does this mean?",
+      "When dividend flows undershoot, finance ministries either squeeze CPSE boards for special payouts, lean on one-time receipts, or accept a wider fiscal deficit. Bridging with IDBI-style sales shifts the burden from operating profits to balance-sheet transactions, which markets may cheer but planners cannot schedule every quarter. Slower dividends can also leave cash inside CPSEs for capex or debt paydown, affecting minority shareholders in listed subsidiaries that investors treat as yield proxies. The timing intersects with reported pressure on central excise collections, making each receipt head more salient for fertilizer and other entitlement spends. Companies still earning strong profits should face board questions on compliance with minimum payout rules before March.",
+      "Why should I care?",
+      "If you hold listed CPSE shares for dividends, compare payout ratios against the 2024 policy minima and watch interim versus final declarations in the March quarter. Bond investors in sovereign and state-linked issuers should treat dividend shortfalls as a signal to read the full revenue mix in the upcoming revised estimates rather than assuming automatic expenditure cuts. Policy staff in ministries negotiating asset sales should track monetisation dashboards alongside DIPAM dividend trackers. Follow February-March board dividend announcements, any supplementary demand for grants, and quarterly disinvestment updates that could backstop the budget line.",
+    ],
+  },
+  {
+    slug: "telangana-t-tap-textile-policy-december-2026",
+    title: "Telangana will pay factories to spin more of its own cotton into garments",
+    summary:
+      "Telangana's draft Textile and Apparel Policy 2.0, released during the Invest Telangana Global Summit on 8 December 2026, targets more than ₹10,000 crore of downstream investment and about 90,000 direct jobs through 2031, with higher capital subsidies and monthly wage top-ups for apparel and technical textile plants built outside core Hyderabad rather than in the urban zone.",
+    category: "industry",
+    companyOrSector: "Textiles / Telangana",
+    publishedAt: "2026-12-08T11:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("telangana-t-tap-textile-policy-december-2026"),
+    keyTakeaways: [
+      "Draft T-TAP 2.0 covers 2027-31 and notes the state grows large cotton volumes but spins only about one-fifth locally, framing integrated garmenting as the missing value-add step.",
+      "Large apparel units in rural and peri-urban zones may receive capital subsidies up to 20% of fixed investment capped near ₹40 crore plus worker incentives, including an extra ₹1,000 per woman hired monthly for five years.",
+      "Technical textile projects qualify for higher subsidy rates; projects in the core urban region are excluded from financial incentives to push capacity into peri-urban and rural belts.",
+    ],
+    body: [
+      "What's going on here?",
+      "Cotton states earn more when yarn, fabric, and stitched apparel stay in-state instead of leaving as raw fibre bales. Telangana's draft Textile and Apparel Policy 2.0, or T-TAP 2.0, unveiled during the Invest Telangana Global Summit on 8 December 2026, aims to attract more than ₹10,000 crore into downstream textile manufacturing and create at least 90,000 direct jobs between 2027 and 2031, with emphasis on women workers. The draft observes that Telangana produces substantial cotton but converts only about one-fifth locally, calling integrated manufacturing the untapped gap. Government planners identified more than 40,000 acres across multiple sites for phased textile parks, prioritising locations near workforce pools, utilities, and anchor investors such as units already committed to the Kakatiya Mega Textile Park at Warangal. Financial incentives focus on apparel, garmenting, and technical textiles in peri-urban and rural zones; core urban projects are ineligible. Large apparel investments in rural areas may receive a 20% capital subsidy on eligible fixed capital capped around ₹40 crore, lower rates in peri-urban belts, monthly support per local worker for five years, and an additional ₹1,000 monthly for each woman employed. Technical textile lines carry higher subsidy percentages plus interest subvention, with power tariff reimbursement of one rupee per unit for five years.",
+      "What does this mean?",
+      "The policy tries to pull stitching and technical fabric capacity into districts where land and labour costs beat Hyderabad's urban core, echoing how other states use geography-based incentives to decentralise factories. Caps on capital subsidies force investors to bring real machinery and payroll, not just land banking. Woman-worker top-ups signal social policy baked into industrial competitiveness, which can matter for export buyers auditing gender inclusion in supply chains. Competing states with PM MITRA parks and cotton hinterlands will compare subsidy stacks before committing expansions. For local spinners and weavers, the test is whether new garment units source yarn domestically or import fabric, which determines how much farm-gate cotton prices benefit.",
+      "Why should I care?",
+      "If you operate apparel export units or technical textile lines, model T-TAP 2.0 subsidies against Andhra Pradesh, Karnataka, and Tamil Nadu packages before signing land leases. Job seekers in Warangal and other proposed clusters should verify which anchors have broken ground versus summit pledges. Cotton growers should watch ginning and spinning investments tied to the 40,000-acre map. Follow final gazette notification of T-TAP 2.0, first approvals under the rural capital subsidy caps, and quarterly employment reporting from recipients.",
+    ],
+  },
+  {
+    slug: "adani-green-khavda-10gwh-storage-december-2026",
+    title: "Adani Green now operates more than 10 GWh of grid batteries at Khavda",
+    summary:
+      "Adani Green Energy Ltd said on 8 December 2026 operational battery storage at its Khavda renewable park in Gujarat reached 10.14 gigawatt-hours, up from 6.63 GWh in September, giving the site roughly half of India's grid-connected battery capacity and letting the company shift more daytime solar into evening peak hours.",
+    category: "industry",
+    companyOrSector: "Renewable power / storage",
+    publishedAt: "2026-12-08T11:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("adani-green-khavda-10gwh-storage-december-2026"),
+    keyTakeaways: [
+      "Company statements on 8 December 2026 put Khavda operational battery energy storage at 10.14 GWh after expansion from 6.63 GWh in September 2026.",
+      "Adani Green claimed the single-site total exceeds aggregate grid battery capacity in several large European economies and represents nearly half of India's operational grid-connected storage.",
+      "Management framed storage as necessary so renewable electrons remain useful after sunset, complementing solar and wind generation already commissioned at the desert cluster.",
+    ],
+    body: [
+      "What's going on here?",
+      "Solar parks in western Gujarat generate the most power around midday, while factories and homes often need juice after sunset. Battery energy storage systems charge when power is plentiful and discharge during peak hours, reducing curtailment and supporting renewable round-the-clock bids. On 8 December 2026 Adani Green Energy Ltd said operational battery capacity at its Khavda renewable energy park reached 10.14 gigawatt-hours, expanding from 6.63 GWh in September 2026. The company asserted the milestone makes Khavda the first location globally above 10 GWh at a single site and that the installation represents nearly half of India's operational grid-connected battery storage. Press materials compared the scale to national totals in several developed economies. Executives emphasised that generating renewable energy is insufficient unless it is available when demand peaks, positioning storage as the bridge between megawatt headlines and dependable supply for discoms and corporate buyers.",
+      "What does this mean?",
+      "Large batteries do not replace transmission lines, but they can absorb surplus solar inside the park and reduce immediate wastage while long-distance corridors catch up. For discoms signing renewable round-the-clock contracts, credible storage depth improves confidence that evening obligations will be met without leaning on thermal backup. Competitors such as Tata Power, Greenko, and NTPC are pursuing hybrid and storage-backed tariffs, so Khavda's scale sets a benchmark in auctions that reward dispatchable clean power. Investors should still separate operational megawatt-hours from contracted offtake and tariff discovery; batteries add capital intensity and maintenance cost even as cell prices fall. Achieving half of national grid storage in one cluster also raises concentration questions for planners balancing diversity against speed.",
+      "Why should I care?",
+      "If your factory buys open-access solar or renewable round-the-clock power, ask suppliers how many hours of storage back their evening commitments and whether outages at one cluster affect your contract. Policy readers should pair this milestone with transmission project timelines out of Gujarat and storage incentive schemes that ring-fence grid use. Competitors bidding in central and state tenders need updated cost assumptions for paired storage. Watch quarterly disclosures on storage utilisation rates, any curtailment commentary alongside the September results trend, and competing gigawatt-hour announcements from other developers through FY27.",
+    ],
+  },
+  {
     slug: "centum-rafael-defence-jv-december-2026",
     title: "Centum Electronics approved a defence joint venture with Israel's Rafael",
     summary:
@@ -18024,6 +18144,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "cbic-bulk-scotch-provisional-release-december-2026": "policy",
+  "sebi-whatsapp-scam-alerts-december-2026": "policy",
+  "cpse-dividend-collection-shortfall-december-2026": "policy",
+  "telangana-t-tap-textile-policy-december-2026": "policy",
+  "adani-green-khavda-10gwh-storage-december-2026": "policy",
   "centum-rafael-defence-jv-december-2026": "policy",
   "lg-electronics-vehicle-solutions-december-2026": "companies",
   "steel-exchange-green-steel-andhra-december-2026": "policy",
