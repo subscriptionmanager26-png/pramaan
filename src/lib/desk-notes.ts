@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "centum-rafael-defence-jv-december-2026",
+    title: "Centum Electronics approved a defence joint venture with Israel's Rafael",
+    summary:
+      "Centum Electronics Ltd said on 7 December 2026 its board cleared a joint venture with Rafael Advanced Defense Systems to make and sell defence, space and aerospace subsystems in India, with Rafael holding 70% and Centum 30%, aligning with the government's push to localize sensitive imports.",
+    category: "industry",
+    companyOrSector: "Defence electronics",
+    publishedAt: "2026-12-08T00:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("centum-rafael-defence-jv-december-2026"),
+    keyTakeaways: [
+      "Board approval on 7 December 2026 sets Rafael at 70% equity and Centum at 30% in a new entity focused on manufacturing and integration for Indian defence programmes.",
+      "Rafael cited India as a strategic market and said the venture would deepen its local industrial footprint and supplier links into its global chain.",
+      "The deal follows similar overseas partnerships Rafael signed recently, but the India structure targets subsystems rather than full platforms already bid by domestic primes.",
+    ],
+    body: [
+      "What's going on here?",
+      "Import substitution in defence rarely stops at final assembly; avionics, seekers and guidance electronics often remain the longest-lead foreign content. On 7 December 2026 Centum Electronics Ltd told exchanges its board approved a joint venture with Israel's state-owned Rafael Advanced Defense Systems Ltd to manufacture, integrate and sell defence, space and aerospace products in India. Rafael will hold 70% of the venture's equity and Centum the remaining 30%. Centum already supplies precision electronics into Indian aerospace programmes; Rafael brings missile, sensor and electronic warfare IP that Indian forces still buy from abroad. Rafael chief executive Yoav Tourgeman said India is a strategic market and that the venture reflects a long-term commitment to local technology transfer, not a one-off offset contract. The announcement lands the same week Bharat Forge's consortium emerged as lowest bidder on fighter prototype work, underscoring how both large structures and chip-level content are being pulled onshore.",
+      "What does this mean?",
+      "Joint ventures with foreign design houses let Indian suppliers climb the value chain without waiting decades for home-grown equivalents on every subsystem. A 70-30 split gives Rafael control over core know-how and export compliance while Centum anchors customer interface, certifications and shop-floor scale in India. For the Ministry of Defence, more local electronics content can shorten refit cycles on ships, aircraft and land systems already in service. Margins at Centum depend on how much volume the venture wins beyond legacy Centum lines; investors should treat board approval as the start of incorporation and product mapping, not booked revenue. Competitors such as Bharat Electronics and private EMS players will watch which programmes the venture targets first.",
+      "Why should I care?",
+      "If you work in defence electronics manufacturing, this is another signal that subsystem partnerships are open even as platform bids go to forging and aerospace conglomerates. Procurement officers should track which Rafael lines move into the venture and whether offsets count toward indigenous content tests on upcoming tenders. Equity holders in Centum need filings on capital calls, governance rights and revenue-sharing once the entity registers. Defence policy watchers should pair this with land-allocation moves for missile facilities in Andhra Pradesh in the same news cycle. Follow the joint venture's registration, first product list submitted for Indian certification, and Centum's quarterly commentary on B2B defence mix.",
+    ],
+  },
+  {
+    slug: "lg-electronics-vehicle-solutions-december-2026",
+    title: "LG Electronics India will build connected-car modules at Sri City from 2028",
+    summary:
+      "LG Electronics India Ltd said on 7 December 2026 it will enter vehicle solutions with phased investment at its Sri City, Andhra Pradesh plant, targeting commercial output from 2028 starting with telematics control units for domestic automakers while B2B revenue grows from about a tenth of sales today toward more than 15% in three years.",
+    category: "industry",
+    companyOrSector: "Auto electronics / appliances",
+    publishedAt: "2026-12-08T00:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("lg-electronics-vehicle-solutions-december-2026"),
+    keyTakeaways: [
+      "The board cleared the vehicle solutions line on 5 November 2026 alongside Q2 FY27 results; shareholder approval is still needed to widen the memorandum of association.",
+      "Production is planned at the existing Sri City campus with telematics control units as the first product for Indian original equipment manufacturers.",
+      "Managing director Hong-Ju Jeon said the move extends LG from smart homes to smart mobility and fits the Make-in-India push as carmakers add connected features.",
+    ],
+    body: [
+      "What's going on here?",
+      "Every new car contract in India now asks for locally sourced connected hardware, not only infotainment screens assembled abroad. LG Electronics India Ltd said on 7 December 2026 that it will manufacture connected-car solutions for domestic automakers, with commercial production targeted from 2028. The company plans phased capital spend at its Sri City plant in Andhra Pradesh, beginning with telematics control units that link vehicles to networks for tracking, diagnostics and software updates. The board approved the business line on 5 November 2026 when it reported quarterly results; widening the corporate charter still needs shareholder sign-off and routine regulatory clearances. LG said business-to-business sales are roughly 10-11% of revenue today and should exceed 15% over the next three years as industrial and automotive lines scale. India managing director Hong-Ju Jeon framed the step as moving LG from smart homes toward smart mobility in one of the world's fastest-growing passenger vehicle markets.",
+      "What does this mean?",
+      "Telematics boxes sit upstream of the apps drivers see; automakers want them built nearby to shorten launch cycles and meet local content rules on connected features. LG already runs large appliance and display fabs in India, so adding automotive electronics reuses clean-room skills and supplier relationships rather than a cold start. Rivals from tier-one auto suppliers and other consumer-electronics brands are chasing the same sockets as Bharat Stage emissions norms and safety rules push more sensors and modems into mass-market cars. The 2028 start date implies design wins need to land through 2027 model cycles; until then revenue impact is limited. If LG hits its B2B mix target, India's listed entity becomes less dependent on festive appliance demand alone.",
+      "Why should I care?",
+      "If you buy a new car after 2028, ask which connected modules are Indian-built and how that affects warranty and software update paths. Automotive procurement teams should benchmark LG against incumbent telematics vendors on cost, cybersecurity certifications and dual-sourcing flexibility. Investors in LG Electronics India and peer component makers should watch capex disclosures, shareholder meeting dates for the charter change, and any named OEM partnerships. Job seekers in Andhra Pradesh electronics clusters may see process-engineering roles ahead of line commissioning. Track the shareholder vote, first customer announcements, and quarterly B2B revenue splits as Sri City tooling orders appear.",
+    ],
+  },
+  {
+    slug: "steel-exchange-green-steel-andhra-december-2026",
+    title: "Steel Exchange India won state backing for a ₹5,194 crore green steel plant",
+    summary:
+      "Steel Exchange India Ltd said on 7 December 2026 Andhra Pradesh allotted land and a fiscal package worth up to ₹1,715 crore for a ₹5,194 crore specialty green steel plant in Vizianagaram that would lift capacity from 0.5 to 1.5 million tonnes in three phases between 2028 and 2031.",
+    category: "industry",
+    companyOrSector: "Steel / Andhra Pradesh",
+    publishedAt: "2026-12-08T00:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("steel-exchange-green-steel-andhra-december-2026"),
+    keyTakeaways: [
+      "A government order under Industrial Development Policy 4.0 approves 253.4 acres at Sreerampuram, L Kota mandal, with fixed capital investment of about ₹4,220 crore in the filing.",
+      "Commercial production is slated for March 2028, March 2029 and March 2031 across phases costing ₹1,297 crore, ₹1,441 crore and ₹2,456 crore respectively.",
+      "Incentives include electricity duty reimbursement capped at ₹555 crore, water charge support up to ₹73.5 crore, stamp duty relief and facilitation of 125 MW of green power supply.",
+    ],
+    body: [
+      "What's going on here?",
+      "States competing for industrial investment are bundling land, power and tax breaks into single government orders rather than negotiating piecemeal. On 7 December 2026 Steel Exchange India Ltd said Andhra Pradesh's industries department issued approval for a 1 million tonnes per annum integrated specialty green steel plant in Vizianagaram district after allotting 253.4 acres at Sreerampuram in L Kota mandal. Total project cost is estimated at ₹5,194 crore, including about ₹4,220 crore of fixed capital spend, with the company projecting roughly 3,000 jobs. The plant would raise installed steel capacity from 0.5 million tonnes to 1.5 million tonnes through three commercial start dates in March 2028, March 2029 and March 2031. Phase investments are put at ₹1,297 crore, ₹1,441 crore and ₹2,456 crore. The approved fiscal package can reach ₹1,715.50 crore, or about 40.65% of fixed capital, covering electricity duty reimbursement up to ₹555 crore, water charge subsidy capped near ₹73.5 crore, and full stamp duty relief on land purchases. Infrastructure commitments include approach roads to National Highway 516B and arranging 125 megawatts of green power at existing transmission voltage.",
+      "What does this mean?",
+      "Green steel labels in India still mix efficient electric arc routes, renewable power contracts and specialty grades rather than one national carbon standard, so incentive design matters as much as technology choice. A 40% fiscal offset lowers the breakeven hurdle but ties returns to actually hitting production milestones and consuming subsidized power and water within caps. Specialty steel margins depend on automotive, defence and capital goods orders; timing output from 2028 onward bets those sectors keep importing less as local fabs expand. For Andhra Pradesh, another large metals project deepens the east-coast industrial corridor alongside ports and renewable projects pledged at recent investment summits. Equity holders should model phased equity and debt needs against incentive tranches rather than assuming the full ₹5,194 crore spends upfront.",
+      "Why should I care?",
+      "If you source specialty steel for construction or manufacturing, added east-coast capacity may eventually shorten lead times and soften import premiums, though deliveries remain years away. Policymakers in other states will compare this incentive stack when pitching their own metal clusters. Residents near Vizianagaram should watch environmental clearances, water sourcing and hiring plans as the single-desk portal advances approvals. Investors in Steel Exchange India need monitoring of land possession dates, first-phase commissioning and whether green power tariffs stay competitive after subsidies roll off. Follow government-order implementation letters, lender tie-ups for phase one, and quarterly management updates on order books for specialty grades.",
+    ],
+  },
+  {
     slug: "bharat-forge-amca-prototype-december-2026",
     title: "Bharat Forge's consortium won the AMCA fighter prototype contract",
     summary:
@@ -17952,6 +18024,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "centum-rafael-defence-jv-december-2026": "policy",
+  "lg-electronics-vehicle-solutions-december-2026": "companies",
+  "steel-exchange-green-steel-andhra-december-2026": "policy",
   "bharat-forge-amca-prototype-december-2026": "policy",
   "aiib-climate-onlending-december-2026": "policy",
   "endurance-brake-plant-tamil-nadu-december-2026": "companies",
