@@ -26,6 +26,102 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "smartphone-retail-inventory-december-2026",
+    title: "Smartphone retailers are sitting on months of unsold stock",
+    summary:
+      "Channel checks published on 9 December 2026 said India's festive smartphone sell-through disappointed after brands and e-retailers stocked up ahead of higher memory prices, leaving an estimated three to four million units unsold online and prompting contract manufacturers such as Dixon Technologies Ltd to face slower near-term orders.",
+    category: "industry",
+    companyOrSector: "Consumer electronics / handset supply chain",
+    publishedAt: "2026-12-09T11:50:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("smartphone-retail-inventory-december-2026"),
+    keyTakeaways: [
+      "JM Financial told clients on 9 December 2026 that overall festive smartphone volumes fell more than 25% year on year, with online channels down about 40%.",
+      "The brokerage estimated e-retailers alone hold three to four million unsold handsets, enough to slow fresh stocking until inventories clear.",
+      "Smartphone brands typically place purchase orders with one to three months' visibility, so contract assemblers see order deferrals when retail shelves stay full.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian handset demand peaks around Navratri and Diwali, when retailers build inventory ahead of exchange offers and no-cost EMIs. Counterpoint Research had already flagged a steep festive volume drop in November as memory costs lifted average selling prices. On 9 December 2026 JM Financial published a research note after speaking with smartphone retailers and channel partners, describing aggressive pre-festive stocking followed by weaker checkout traffic. It said industry smartphone volumes during the festive window fell more than 25% year on year, online sales that usually make up roughly 37 to 40% of the market contracted about 40%, and some offline pockets reported post-festive declines of up to 50%. The mismatch left warehouses heavy with finished phones. JM Financial estimated e-retailers alone are holding three to four million unsold units and warned incremental stocking will slow until that pile shrinks. Contract manufacturers that assemble devices for major brands operate on short purchase orders, so weaker retail pull-through quickly shows up as deferred offtake rather than a distant forecast risk.",
+      "What does this mean?",
+      "Inventory overhang is a different problem from a one-week sales dip because it ties up working capital and blocks new model launches until old stock moves. Brands may lean on deeper discounts or trade-in subsidies to clear shelves, which pressures margins even if unit revenue looked stable on higher prices earlier in the season. For Indian electronics contract manufacturers, volume guidance matters more than a single brokerage downgrade because assembly lines earn on throughput, not commentary. Near-term earnings estimates can shrink even when long-term export and component-integration plans stay intact. Consumers hunting bargains may see better deals as retailers chase liquidity, but financing terms may not return to the deep festive discounts of 2025 while chip costs stay elevated.",
+      "Why should I care?",
+      "If you run a phone shop or marketplace catalogue, audit ageing stock before reordering new launches in January. Shoppers can compare whether delayed purchases beat current EMI plans once clearance pricing appears. Investors in handset brands and contract assemblers should read December channel checks alongside November sell-through data rather than treating them as duplicate headlines. Watch weekly online clearance ads, brands' March-quarter volume guidance, memory price indexes, and whether distributors report normalised sell-through by late December.",
+    ],
+  },
+  {
+    slug: "jane-street-sebi-court-documents-december-2026",
+    title: "A court told SEBI to hand more files to Jane Street",
+    summary:
+      "An Indian tribunal-related court ruling reported on 9 December 2026 ordered the Securities and Exchange Board of India to share additional documents with US trading firm Jane Street Group, which is fighting allegations of market manipulation after a temporary ban from Indian markets in July 2025.",
+    category: "industry",
+    companyOrSector: "Market regulation / trading firms",
+    publishedAt: "2026-12-09T11:40:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("jane-street-sebi-court-documents-december-2026"),
+    keyTakeaways: [
+      "Wire reports on 9 December 2026 said a court directed SEBI to provide Jane Street with further investigative material it had sought for its defence.",
+      "Jane Street was barred from Indian markets in July 2025 and later approached the Securities Appellate Tribunal arguing it needed regulator files to respond to manipulation claims.",
+      "The dispute sits alongside wider regulatory attention on high-frequency and proprietary trading flows in Indian derivatives.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's securities regulator can bar a firm from trading when it believes client funds or market integrity are at risk, but the firm still needs enough paperwork to challenge the order in appellate forums. Jane Street Group, a large US proprietary trading house, faced a temporary ban from Indian markets in July 2025 amid allegations of manipulative activity. It later approached the Securities Appellate Tribunal, arguing that Securities and Exchange Board of India files were essential to mount a defence. Reporting on 9 December 2026 said an Indian court ordered the regulator to share additional documents with Jane Street in the pending case. Details of which exhibits move and on what timeline may still be contested, but the direction reinforces that enforcement actions against global traders will be fought document by document, not only through press statements.",
+      "What does this mean?",
+      "Transparency cuts both ways: regulators must protect investigative sources, while defendants need enough discovery to avoid one-sided hearings. For domestic brokers and foreign proprietary shops, the case is a live template on how quickly trading privileges can pause and how long appeals take. It does not by itself reopen Jane Street's access to Indian venues, yet each document tranche can shape settlement odds or the severity of any eventual penalty. Market participants watching index and stock futures liquidity should remember that enforcement risk is operational, not only a compliance checklist item.",
+      "Why should I care?",
+      "If you trade Indian derivatives or route flow through global banks, read enforcement headlines as prompts to review surveillance policies and affiliate agreements. Portfolio investors rarely face direct bans, but sudden liquidity changes around large prop desks can affect short-term pricing on busy expiry weeks. Policy readers should track SAT hearings, whether SEBI narrows or widens document production, and any parallel guidance on overseas high-frequency participation. Follow the next court or tribunal dates, SEBI's compliance with the order, and Jane Street's trading status filings.",
+    ],
+  },
+  {
+    slug: "phonepe-profit-filing-december-2026",
+    title: "PhonePe filed a half-year profit ahead of its expected IPO",
+    summary:
+      "Walmart-backed PhonePe Ltd reported profit after tax of ₹201 crore in the six months to September 2026 in an addendum to draft listing papers filed early on 9 December 2026, compared with a ₹1,444 crore loss a year earlier, as revenue rose about 25% to ₹4,889 crore ahead of an anticipated January to March 2027 market debut.",
+    category: "industry",
+    companyOrSector: "Digital payments / fintech listings",
+    publishedAt: "2026-12-09T11:35:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("phonepe-profit-filing-december-2026"),
+    keyTakeaways: [
+      "An exchange addendum dated 9 December 2026 showed profit after tax of ₹201 crore for April-September 2026 against a ₹1,444 crore loss in the same period a year ago.",
+      "Revenue from operations reached ₹4,889 crore in the half year, up roughly 25% year on year, while the firm processed about 11.1 billion of 24.7 billion national UPI transactions in November.",
+      "The planned IPO remains largely an offer-for-sale by existing holders targeting a $12 billion to $15 billion valuation band reported in November.",
+    ],
+    body: [
+      "What's going on here?",
+      "PhonePe Ltd dominates India's Unified Payments Interface rails but spent years prioritising user growth over reported profit. Walmart Inc owns the majority stake and has been preparing a domestic listing after pausing the float in March 2026 when global markets turned volatile. In the early hours of 9 December 2026 the company filed an addendum to its draft red herring prospectus showing consolidated profit after tax of ₹201 crore for the six months ended 30 September 2026, versus a loss of ₹1,444 crore in the year-earlier half. Revenue from operations climbed about 25% to ₹4,889 crore over the same span. Reporting tied to the filing noted PhonePe processed roughly 11.1 billion of India's 24.7 billion UPI transactions in November 2026. The prospective IPO is still framed as a secondary sale by existing investors rather than a large fresh capital raise, with earlier sources placing valuation between $12 billion and $15 billion for a debut in the first quarter of calendar 2027.",
+      "What does this mean?",
+      "Turning profitable in the filing period gives bankers a cleaner story for anchor investors even when most proceeds go to selling shareholders. Payments still face policy risk because basic person-to-person UPI transfers remain free, while lending and financial product distribution contribute a growing revenue share. The filing also disclosed work on acquiring a non-bank lending unit from Flipkart affiliates, subject to Reserve Bank of India approval, which would deepen the credit monetisation path. A successful float would test whether public markets reward scale and diversification after Paytm's rough post-2021 trading history.",
+      "Why should I care?",
+      "If you hold consumer internet or bank shares, PhonePe's prospectus sets the next benchmark for UPI economics and cross-sell margins. Merchants should not assume UPI pricing changes because of the IPO, but the document will spell out reliance on government incentives and commissions. Employees at rival payment apps will watch pricing and anchor demand once the updated DRHP clears review. Track Securities and Exchange Board of India comments on the addendum, Walmart's disclosed stake after listing, RBI decisions on the Flipkart lender acquisition, and any revived merchant fee proposal on high-value UPI tickets.",
+    ],
+  },
+  {
+    slug: "visa-india-holiday-spending-december-2026",
+    title: "More than half of Indian shoppers plan to spend more on holiday gifts",
+    summary:
+      "Visa and Morning Consult survey results released on 9 December 2026 found 57% of Indian respondents expect to spend more on holiday gifts than the prior season despite budget pressures, with 93% open to using artificial intelligence for shopping help but only one in five willing to let an AI agent pay without approval.",
+    category: "industry",
+    companyOrSector: "Consumer spending / digital commerce",
+    publishedAt: "2026-12-09T11:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("visa-india-holiday-spending-december-2026"),
+    keyTakeaways: [
+      "Visa's 2026 Holiday Spending Shift survey, published 9 December 2026, polled 1,063 Indian adults in late September and early October 2026.",
+      "Fifty-seven percent of Indian respondents planned higher holiday gift spending, versus 49% in Australia and 53% in Japan in the same survey wave.",
+      "Ninety-three percent of Indians were open to AI-assisted shopping, yet only 20% would allow an AI agent to pay without their sign-off.",
+    ],
+    body: [
+      "What's going on here?",
+      "Payment networks track how households balance inflation stress against festival and year-end shopping. Visa Inc released Asia-Pacific results from its 2026 Holiday Spending Shift survey on 9 December 2026, conducted with Morning Consult among 1,063 adults in India between 26 September and 3 October 2026. Despite reporting that 93% of Indians had taken at least one step to manage everyday costs over the past year, 57% still expected to spend more on holiday gifts than in the previous season. That topped comparable shares in Australia and Japan in the same release. Travel experiences ranked among the most wanted non-cash gifts, with 82% of Indian respondents citing excitement for trips. Shoppers described an omnichannel path: a majority planned physical store visits while roughly 73% expected to buy gifts through main online channels. Fraud awareness ran high, with 49% saying they were targeted by scams during last year's holiday shopping and 91% adopting protective steps such as two-factor authentication.",
+      "What does this mean?",
+      "Higher planned gift spending alongside cost-cutting tactics fits the pattern desk has tracked elsewhere: consumers trade down on daily items but protect festivals, travel, and hobbies. Retailers can still see traffic if they offer visible discounts, because 51% of Indians said they hunt deals more often. Artificial intelligence interest is broad for price comparison, but checkout control remains personal, which limits near-term agentic commerce models without strong identity checks. Stablecoins remain unfamiliar to most respondents, signalling that mainstream holiday spending will stay on cards, UPI, and wallets for now.",
+      "Why should I care?",
+      "If you run a consumer brand or marketplace, align inventory to experience-led gifts and late-October start dates tied to Diwali rather than only December clearance. Merchants testing AI shopping assistants should keep explicit payment confirmation because trust drops at checkout. Investors weighing discretionary names can cross-check management commentary against this independent survey rather than inferring weakness from a single macro print. Watch January card spending data from the Reserve Bank of India, fraud complaint trends into the New Year sales, and whether AI checkout pilots disclose permission rates.",
+    ],
+  },
+  {
     slug: "india-canada-cepa-modi-december-2026",
     title: "India wants a long Canadian investment pledge to open farm trade",
     summary:
@@ -18456,6 +18552,10 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "smartphone-retail-inventory-december-2026": "companies",
+  "jane-street-sebi-court-documents-december-2026": "policy",
+  "phonepe-profit-filing-december-2026": "markets",
+  "visa-india-holiday-spending-december-2026": "markets",
   "india-canada-cepa-modi-december-2026": "policy",
   "adani-enterprises-ncd-december-2026": "markets",
   "gland-pharma-fda-recall-december-2026": "companies",
