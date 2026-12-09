@@ -3919,6 +3919,63 @@ def tata_steel_apl_apollo_tender_january_2026(d: ImageDraw.ImageDraw) -> None:
     d.rectangle([660, 240, 1060, 300], fill=BLUE)
 
 
+def airbus_india_aircraft_forecast_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Jet silhouette with ascending fleet bars."""
+    d.polygon([(140, 220), (480, 180), (520, 420), (100, 460)], fill=BLUE)
+    d.polygon([(700, 480), (900, 420), (1100, 440), (1060, 520), (720, 540)], fill=RED)
+    for i, h in enumerate([140, 200, 260, 320, 380]):
+        x = 640 + i * 85
+        d.rectangle([x, 560 - h, x + 55, 560], fill=[YELLOW, GOLD, BLUE, RED, YELLOW][i])
+
+
+def carlsberg_india_ipo_valuation_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Chilled shelf with stepped listing band."""
+    d.rectangle([100, 180, 480, 560], fill=BLUE)
+    for y in range(220, 520, 70):
+        d.rectangle([140, y, 440, y + 40], fill=[CREAM, YELLOW, CREAM][(y // 70) % 3])
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, h in enumerate([120, 200, 280, 360]):
+        x = 660 + i * 90
+        d.rectangle([x, 560 - h, x + 60, 560], fill=[RED, GOLD, BLUE, YELLOW][i])
+
+
+def powergrid_7gw_renewable_transmission_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Transmission tower with renewable flow chevrons."""
+    d.rectangle([280, 160, 320, 560], fill=RED)
+    d.line([(180, 220), (420, 220)], fill=GOLD, width=4)
+    d.line([(200, 360), (400, 360)], fill=GOLD, width=4)
+    d.polygon([(150, 160), (300, 80), (450, 160)], fill=BLUE)
+    d.polygon([(620, 520), (720, 400), (820, 480), (920, 420), (1040, 500)], fill=YELLOW)
+    d.ellipse([680, 240, 760, 320], fill=RED)
+    d.polygon([(980, 200), (1080, 240), (980, 280)], fill=GOLD)
+
+
+def itc_frozen_foods_quick_commerce_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Freezer panel with QR and rising order bars."""
+    d.rounded_rectangle([100, 200, 460, 560], radius=20, fill=BLUE)
+    d.rectangle([140, 240, 420, 520], fill=CREAM)
+    d.rectangle([180, 280, 260, 360], fill=INK)
+    for i in range(4):
+        x = 190 + (i % 2) * 70
+        y = 280 + (i // 2) * 70
+        d.rectangle([x + 8, y + 8, x + 62, y + 62], fill=CREAM)
+    for i, h in enumerate([100, 180, 260, 340]):
+        x = 640 + i * 90
+        d.rectangle([x, 560 - h, x + 55, 560], fill=[RED, YELLOW, BLUE, RED][i])
+
+
+def jakson_spirare_electrolyser_jv_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Electrolyser cell with hydrogen molecule motif."""
+    d.rounded_rectangle([120, 220, 460, 540], radius=16, fill=BLUE)
+    d.rectangle([180, 280, 400, 480], fill=CREAM)
+    for y in range(300, 460, 50):
+        d.line([(200, y), (380, y)], fill=YELLOW, width=3)
+    d.ellipse([720, 300, 820, 400], fill=RED)
+    d.ellipse([880, 300, 980, 400], fill=YELLOW)
+    d.line([(820, 350), (880, 350)], fill=GOLD, width=6)
+    d.polygon([(1020, 420), (1100, 380), (1100, 460)], fill=BLUE)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)

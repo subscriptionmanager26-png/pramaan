@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "airbus-india-aircraft-forecast-december-2026",
+    title: "Airbus expects India to order 3,480 jets over the next twenty years",
+    summary:
+      "Airbus said on 9 December 2026 that Indian airlines will need about 3,480 new aircraft through 2045 as passenger traffic grows roughly 8.2% a year, faster than any other major economy, with IndiGo and Air India already holding large portions of the single-aisle and wide-body pipelines.",
+    category: "industry",
+    companyOrSector: "Aviation / aerospace demand",
+    publishedAt: "2026-12-09T17:25:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("airbus-india-aircraft-forecast-december-2026"),
+    keyTakeaways: [
+      "Airbus's India market forecast, released 9 December 2026, cites 8.2% annual traffic growth and about 600 million incremental travellers by 2045.",
+      "The planemaker counted demand for roughly 3,180 single-aisle and at least 300 wide-body jets, with Indian carriers already ordering about 49% of the narrow-body need.",
+      "Regional connectivity is expected to lean on efficient single-aisles such as the A220 and A320neo families as India plans about 200 additional regional airports.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian flying habits are still compounding from a low base of trips per capita. On 9 December 2026 Airbus published its latest India forecast, saying airlines will require about 3,480 new passenger aircraft over the next twenty years. It pegged traffic growth at 8.2% a year, ahead of other large economies, driven by rising incomes and hundreds of millions of first-time flyers. The outlook assumes about 600 million additional travellers, a six-fold increase in the propensity to fly, and roughly 200 new regional airports by 2045. Of the new jets, about 1,000 would replace older fuel-hungry frames. Demand skews to 3,180 single-aisle aircraft with at least 300 wide-bodies, a figure Airbus said could rise if carriers accelerate international expansion. Indian airlines have already placed orders covering roughly 49% of narrow-body demand and 45% of wide-body demand in the forecast, with IndiGo and Air India carrying the largest pipelines. Trade reporting the same day noted IndiGo in talks for Embraer regional jets and Air India weighing wider long-haul orders, underscoring that the forecast is anchored in live fleet plans rather than a hypothetical market.",
+      "What does this mean?",
+      "A twenty-year order book of this size shapes airport slots, pilot training schools, maintenance hangars and lessor appetite long before each jet delivers. Efficient single-aisles matter because many new routes will be thin regional sectors where older turboprops struggle on unit costs. Wide-body demand rises only if Indian carriers keep pushing non-stop links to Europe, North America and the Gulf, where foreign airlines still carry much of the premium traffic. Airbus estimated India would need about 50,000 pilots and 44,000 technicians by 2045, with cabin crew nearing 66,000, implying roughly $1 billion of training spend. Aftermarket services revenue could climb from about $5.5 billion in 2026 to $25.3 billion by 2045 as the installed fleet ages. None of this guarantees every forecast aircraft is built or financed, but it signals how suppliers and airports are planning capacity.",
+      "Why should I care?",
+      "If you work in travel, hospitality or airport retail, long-haul and regional growth forecasts feed capex on lounges, hotels and ground transport. Students weighing aviation careers should read the skills gap as a decade-long hiring story, not a single-year hiring burst. Investors in airlines, airports or leasing names should compare Airbus's installed-base assumptions with each carrier's published order book and delivery slots. Watch Directorate General of Civil Aviation route awards, state airport PPP announcements, IndiGo and Air India fleet decisions, and quarterly load factors on newly opened regional routes.",
+    ],
+  },
+  {
+    slug: "carlsberg-india-ipo-valuation-december-2026",
+    title: "Carlsberg is said to value its India beer unit at about $2.7 billion",
+    summary:
+      "People familiar with the matter told Bloomberg on 9 December 2026 that Carlsberg A/S priced its Indian business near ₹24,500 crore ($2.7 billion) for an offer-for-sale IPO that could open as early as next week and raise about ₹3,700 crore by selling a 15% stake.",
+    category: "industry",
+    companyOrSector: "Alcoholic beverages / equity listings",
+    publishedAt: "2026-12-09T17:20:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("carlsberg-india-ipo-valuation-december-2026"),
+    keyTakeaways: [
+      "Bloomberg reported on 9 December 2026 that Carlsberg India Ltd could be valued near ₹24,500 crore ahead of a largely secondary share sale.",
+      "The mooted offering would comprise up to 86.42 million shares, a 15% stake, to raise roughly ₹3,700 crore for selling shareholders.",
+      "Draft documents filed earlier showed FY2026 revenue of ₹8,709 crore and a 21.9% volume share across 16 key states and union territories.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's equity calendar is still digesting a record year of new listings, and beer is one of the last large consumer franchises yet to test public valuations. Bloomberg reported on 9 December 2026, citing unnamed people, that Carlsberg A/S finalised a valuation of about ₹24,500 crore ($2.7 billion) for Carlsberg India Ltd ahead of an initial public offering. The people said the Danish brewer could launch the sale as early as the following week, targeting about ₹3,700 crore of proceeds. The structure described is entirely an offer for sale by the parent: South Asian Breweries Pte would divest as many as 86.42 million shares equal to a 15% stake, according to the prospectus cited in the story. Carlsberg India confidentially filed in July and published its red herring on 27 October 2026. Kotak Mahindra Capital, Citigroup and JPMorgan are bookrunners. Public documents already showed revenue of ₹8,709 crore for the year ended 31 March 2026 and a 21.9% market share by volume across 16 major states and union territories. A representative for Carlsberg declined to comment to Bloomberg, and the people cautioned that size, timing and pricing could still change.",
+      "What does this mean?",
+      "Beer economics in India are shaped state by state through excise ladders, outlet counts and advertising curbs, so a listed Carlsberg India would give investors a cleaner read on premiumisation than purely spirits names. An offer-for-sale lets the parent monetise without injecting fresh growth capital into the unit, which shifts the narrative toward dividend potential and working-capital discipline rather than an expansion war chest. Competing brewers and distillers will watch anchor demand and the price band for signals on how the market prices regulated sin goods after a busy 2026 IPO year approaching $19.7 billion of primary and secondary issuance. Success could encourage other multinational parents sitting on full-owned India consumer assets to consider partial floats.",
+      "Why should I care?",
+      "If you allocate to consumer or FMCG funds, the Carlsberg India band sets a new reference point for regulated beverage multiples. Industry employees watching ESOP or retention plans should note the parent is selling down, not buying in. Policy readers should pair the listing story with ongoing state excise reforms, including Delhi's April 2027 policy shift already covered on the desk. Track Securities and Exchange Board of India observations on the red herring, anchor allocation data, the final price band, and January subscription demand versus United Spirits and Radico Khaitan trading levels.",
+    ],
+  },
+  {
+    slug: "powergrid-7gw-renewable-transmission-december-2026",
+    title: "Power Grid won a ₹31,400 crore project to move 7.5 gigawatts of renewables",
+    summary:
+      "Power Grid Corporation of India told exchanges on 9 December 2026 that the Ministry of Power approved an interstate transmission scheme to integrate 7.5 gigawatts of renewable energy, estimated at ₹314.28 billion, with Power Grid as the implementation agency under the regulated tariff mechanism.",
+    category: "industry",
+    companyOrSector: "Power transmission / renewables integration",
+    publishedAt: "2026-12-09T15:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("powergrid-7gw-renewable-transmission-december-2026"),
+    keyTakeaways: [
+      "An exchange filing on 9 December 2026 said the ministry cleared a 7.5 GW renewable energy integration scheme on the interstate transmission system.",
+      "Power Grid Corporation of India Ltd is the nominated implementer under the regulated tariff mechanism at an estimated cost of ₹314.28 billion.",
+      "Such schemes let solar and wind clusters in resource-rich states reach industrial and urban load centres without each generator negotiating its own long line.",
+    ],
+    body: [
+      "What's going on here?",
+      "Renewable projects in Rajasthan, Gujarat or Karnataka are useless to Mumbai factories unless high-voltage wires and substations move the electrons. India's Ministry of Power allocates these interstate transmission system schemes when generation outpaces local wires. Power Grid Corporation of India Ltd informed stock exchanges on 9 December 2026 that the ministry approved a 7.5 gigawatt renewable energy integration scheme and allotted implementation to Power Grid under the regulated tariff mechanism. The estimated project cost is ₹314.28 billion. Regulated tariffs let the central transmission utility recover approved returns over the asset life rather than bidding each line in a merchant model. The filing did not spell out every corridor, but schemes of this size typically bundle new lines, pooling stations and grid strengthening so multiple solar and wind parks can evacuate together.",
+      "What does this mean?",
+      "When transmission is pre-planned, developers can sign power purchase agreements with more confidence that their output will reach paying buyers instead of facing curtailment. For Power Grid, a ministry-allotted scheme adds to its regulated asset base and visibility on capex, though execution risk sits in right-of-way, equipment lead times and weather delays. State utilities downstream still need distribution upgrades to absorb the extra green power at peak solar hours. The announcement fits a broader pattern of the centre underwriting grid build-out so India's 2030 non-fossil targets do not stall on missing wires.",
+      "Why should I care?",
+      "If you invest in renewables, transmission awards signal where the next gigawatts can actually connect. Industrial buyers hunting firm-and-dispatchable solar-plus-storage should watch which pools link to this scheme. Residents rarely see transmission lines directly, but smoother evacuation can reduce price spikes when summer demand peaks. Track Central Electricity Authority progress reports, Power Grid order wins for conductors and transformers, state discom compliance on renewable purchase obligations, and commissioning dates for plants waiting on these corridors.",
+    ],
+  },
+  {
+    slug: "itc-frozen-foods-quick-commerce-december-2026",
+    title: "ITC says quick commerce now drives half its frozen-food sales",
+    summary:
+      "ITC Ltd told BusinessLine on 9 December 2026 that its frozen foods retail business nearly doubled in two years, grew faster than the wider category, and now draws about half of sales through quick-commerce platforms as it expands direct distribution to more than 300 towns.",
+    category: "industry",
+    companyOrSector: "Packaged foods / quick commerce",
+    publishedAt: "2026-12-09T15:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("itc-frozen-foods-quick-commerce-december-2026"),
+    keyTakeaways: [
+      "Ashu Phakey, business head for frozen and fresh foods at ITC, said in a 9 December 2026 interview that frozen retail revenue nearly doubled over two years.",
+      "Quick-commerce channels account for nearly 50% of the frozen portfolio, which spans ITC Master Chef, Prasuma, Meatigo and Farmland vegetables.",
+      "ITC pegs India's frozen, chilled and ready-to-cook market near ₹10,000 crore but still under-penetrated outside metros.",
+    ],
+    body: [
+      "What's going on here?",
+      "Freezer aisles used to mean party snacks and peas; urban shoppers now expect prawns, kebabs and meal kits on demand. ITC Ltd, one of India's largest FMCG houses, told BusinessLine in an interview published 9 December 2026 that its frozen foods retail business nearly doubled over the past two years and outpaced both the broader food portfolio and the frozen category average over the last six to eight quarters. Ashu Phakey, vice president and business head for frozen and fresh foods, said quick-commerce platforms now contribute nearly half of frozen sales, up from a negligible share a few years ago. The company stocks multiple cuisines under ITC Master Chef, Prasuma, Meatigo and Farmland vegetables, and has pushed direct distribution into more than 300 towns and cities. ITC estimates India's combined frozen, chilled and ready-to-cook market at about ₹10,000 crore, still shallowly penetrated even in urban India, and is launching three to four consumer innovations a year, including air-fryer-friendly formats and protein-forward packs.",
+      "What does this mean?",
+      "Quick-commerce dark stores reset the economics of frozen food because they hold limited freezer depth but reorder fast on popular SKUs. A brand that wins top placement in a ten-minute app can scale without adding thousands of traditional freezers in kirana shops. Nearly half of ITC's frozen revenue through that channel shows how convenience is pulling the category from occasional treats toward weeknight meals. Competition from dedicated frozen startups and other FMCG majors will fight for the same freezer slots and influencer-led trial. Cold-chain integrity still matters: a melted and refrozen pack destroys trust faster than a delayed grocery delivery.",
+      "Why should I care?",
+      "If you manage a Blinkit, Zepto or Instamart catalogue, frozen attach rates influence basket size and energy costs in each store. Home cooks can compare whether meal kits beat cooking from scratch once delivery fees are included. Investors in ITC or other staples names should read frozen growth as a premiumisation lever inside a conglomerate still known for biscuits and cigarettes. Watch winter-quarter volume disclosures, new launches around fasting and festival occasions, competitor freezer listings, and whether quick-commerce players trim SKUs after recent profitability pushes.",
+    ],
+  },
+  {
+    slug: "jakson-spirare-electrolyser-jv-december-2026",
+    title: "Jakson Green and Spirare formed a joint venture to build electrolysers in India",
+    summary:
+      "Jakson Green and Spirare Energy announced on 9 December 2026 a green hydrogen joint venture, Spirare Infinity Private Limited, to manufacture electrolyser systems and deliver hydrogen solutions for domestic and export markets.",
+    category: "industry",
+    companyOrSector: "Green hydrogen / clean technology",
+    publishedAt: "2026-12-09T16:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("jakson-spirare-electrolyser-jv-december-2026"),
+    keyTakeaways: [
+      "The partners unveiled Spirare Infinity Private Limited on 9 December 2026 to pair Jakson Green's renewable EPC experience with Spirare's hydrogen engineering.",
+      "The venture will focus on scalable electrolyser systems and integrated green hydrogen projects in India and overseas.",
+      "The move follows other industrial JVs, including Larsen & Toubro and Torrent Power's hydrogen and ammonia partnership announced earlier in the week.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's green hydrogen policy promises subsidies for electrolysers made in the country, but plants only get built when developers can source equipment and integrate projects. On 9 December 2026 Jakson Green Ltd, a renewables developer and engineering firm, and Spirare Energy Pvt Ltd said they formed Spirare Infinity Private Limited to manufacture electrolyser systems and deliver green hydrogen solutions. The joint venture will target domestic and export customers, combining Jakson Green's track record in solar, green molecule projects and EPC with Spirare's work on hydrogen generation, system integration and delivery. The partners emphasised cost-effective, scalable electrolyser designs backed by project execution experience. Trade coverage the same week noted Larsen & Toubro Ltd and Torrent Power Ltd setting up a separate venture for green hydrogen and ammonia, showing multiple industrial groups racing to own pieces of the supply chain rather than waiting for imports alone.",
+      "What does this mean?",
+      "Local electrolyser capacity matters because shipping bulky equipment from Europe or China adds cost and delays India's 5 million tonne green hydrogen target. A Jakson-Spirare line does not by itself guarantee orders; developers still need bankable power purchase agreements for renewable electricity and offtake contracts with refiners, fertiliser makers or export markets. Manufacturing scale and efficiency will determine whether domestic kit undercuts imports once subsidies taper. For Spirare, pairing with a larger renewable EPC partner can shorten sales cycles on integrated solar-to-hydrogen bids.",
+      "Why should I care?",
+      "If you work in refining, ammonia or industrial gases, track which electrolyser vendors certify under government production-linked schemes. Renewable investors should watch whether Jakson allocates balance-sheet capital to manufacturing or keeps the venture project-financed. Policy readers should compare state port and land incentives for hydrogen hubs with actual FID announcements. Follow pilot orders from oil marketing companies, National Green Hydrogen Mission auction results, and any export MoUs tied to Spirare Infinity's first factory location.",
+    ],
+  },
+  {
     slug: "smartphone-retail-inventory-december-2026",
     title: "Smartphone retailers are sitting on months of unsold stock",
     summary:
@@ -18552,6 +18672,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "airbus-india-aircraft-forecast-december-2026": "companies",
+  "carlsberg-india-ipo-valuation-december-2026": "markets",
+  "powergrid-7gw-renewable-transmission-december-2026": "policy",
+  "itc-frozen-foods-quick-commerce-december-2026": "companies",
+  "jakson-spirare-electrolyser-jv-december-2026": "policy",
   "smartphone-retail-inventory-december-2026": "companies",
   "jane-street-sebi-court-documents-december-2026": "policy",
   "phonepe-profit-filing-december-2026": "markets",

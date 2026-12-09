@@ -1666,6 +1666,46 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Bioreactor / lab motif |
 | Metaphor left | Pause gate on production line |
 
+### `airbus-india-aircraft-forecast-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | India's passenger fleet expands at the fastest major-economy pace |
+| Subject right | Jet silhouette / terminal motif |
+| Metaphor left | Rising stacked fleet capacity bars |
+
+### `carlsberg-india-ipo-valuation-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Listed brewer valuation via promoter offer-for-sale |
+| Subject right | Chilled retail shelf silhouette |
+| Metaphor left | Stepped IPO price band blocks |
+
+### `powergrid-7gw-renewable-transmission-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Central wires unlock gigawatts of solar and wind |
+| Subject right | Transmission tower silhouette |
+| Metaphor left | Flow chevrons from sun/wind icons to grid |
+
+### `itc-frozen-foods-quick-commerce-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Ten-minute delivery unlocks freezer categories |
+| Subject right | Generic freezer case motif |
+| Metaphor left | QR tile plus rising order bars |
+
+### `jakson-spirare-electrolyser-jv-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Domestic electrolyser capacity for green hydrogen |
+| Subject right | Abstract electrolyser stack |
+| Metaphor left | Hydrogen molecule joining renewable input pipe |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.
