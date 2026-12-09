@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter, useSearchParams } from "next/navigation";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 
 import { AdvisorAvatar } from "@/components/agent/AdvisorAvatar";
 import { useAgentShell } from "@/components/agent/agent-shell-context";
@@ -17,6 +17,13 @@ import {
   getAdvisor,
 } from "@/lib/agent/advisors";
 import { aiTeamPreviewEnabled } from "@/lib/agent/ai-team-preview";
+import {
+  aiDirectChatAvailable,
+  directModeServerSnapshot,
+  directModeSnapshot,
+  subscribeDirectMode,
+  writeDirectModePreference,
+} from "@/lib/ai-direct/client-flag";
 import type { AgentMessage, JobAttachment, OrderState } from "@/lib/agent/types";
 import { formatBytes, MAX_FILE_BYTES } from "@/lib/agent/file-limits";
 import { isValidThreadId } from "@/lib/agent/thread-id";
@@ -53,7 +60,10 @@ export function PramaanAgentChat() {
   const auth = usePocketedgeAuth();
   const advisorId = activeAdvisorId ?? DEFAULT_ADVISOR_ID;
   const advisor = getAdvisor(advisorId);
-  const chatPaused = isAgenticAdvisorChatPaused(advisor);
+  const directMode = useSyncExternalStore(subscribeDirectMode, directModeSnapshot, directModeServerSnapshot);
+  const toggleDirectMode = useCallback(() => writeDirectModePreference(!directModeSnapshot()), []);
+  // The credits outage pauses the Cursor-backed path only; direct mode calls the model itself.
+  const chatPaused = isAgenticAdvisorChatPaused(advisor) && !directMode;
   const durableId = durableAdvisorThreadId(advisorId);
   const threadParam = searchParams.get("t");
   const hasAgent = Boolean(activeAdvisorId);
@@ -143,7 +153,9 @@ export function PramaanAgentChat() {
       const scope = includeLibrary ? "full" : "messages";
       const t0 = typeof performance !== "undefined" ? performance.now() : Date.now();
       const res = await fetch(
-        `/api/agent/chat-state?threadId=${encodeURIComponent(threadId)}&limit=40&fileLimit=100&scope=${scope}`,
+        directMode
+          ? `/api/ai/chat?threadId=${encodeURIComponent(threadId)}`
+          : `/api/agent/chat-state?threadId=${encodeURIComponent(threadId)}&limit=40&fileLimit=100&scope=${scope}`,
         { headers, cache: "no-store", signal: opts?.signal },
       );
       const timing = res.headers.get("server-timing");
@@ -159,7 +171,7 @@ export function PramaanAgentChat() {
       const json = await res.json();
       const next = (json.messages as AgentMessage[]) || [];
       applyServerMessages(threadId, next);
-      if (includeLibrary) {
+      if (includeLibrary && !directMode) {
         const map: Record<string, OrderState> = {};
         for (const o of json.orders ?? []) {
           map[o.id] = { status: o.status, brokerOrderId: o.brokerOrderId };
@@ -169,7 +181,7 @@ export function PramaanAgentChat() {
         libraryLoaded.current = true;
       }
     },
-    [threadId, applyServerMessages],
+    [threadId, applyServerMessages, directMode],
   );
 
   const reloadChat = useCallback(
@@ -206,7 +218,7 @@ export function PramaanAgentChat() {
 
   // Draft / localhost preview: composer immediately. Otherwise paint cache + fetch.
   useEffect(() => {
-    if (isDraft || aiTeamPreviewEnabled()) {
+    if (isDraft || (aiTeamPreviewEnabled() && !directMode)) {
       const draftKey = isDraft ? `__draft__:${draftNonce}` : `__agent__:${advisorId}:${draftNonce}`;
       // First send still on /ai — keep optimistic turns on this draft only.
       if (draftSendIdRef.current && loadedThreadRef.current === draftKey) {
@@ -261,7 +273,8 @@ export function PramaanAgentChat() {
     setFileLibrary([]);
     setError(null);
     setBusy(false);
-    const seeded = stripGhostTurns(readChatCache("", threadId) ?? []);
+    // Direct mode keeps its own history; never seed it from the personal-agents cache.
+    const seeded = directMode ? [] : stripGhostTurns(readChatCache("", threadId) ?? []);
     setMessages((prev) => {
       if (prev.some((m) => m.status === "working")) return prev;
       return seeded.length ? seeded : [];
@@ -279,7 +292,7 @@ export function PramaanAgentChat() {
         const { data } = await getPocketedgeSupabase().auth.getSession();
         if (loadGenRef.current !== gen) return;
         const uid = data.session?.user?.id || "";
-        const cached = stripGhostTurns(readChatCache(uid, threadId) ?? []);
+        const cached = directMode ? [] : stripGhostTurns(readChatCache(uid, threadId) ?? []);
         if (cached.length) {
           setMessages((prev) => mergeChatMessages(prev, cached));
         }
@@ -300,10 +313,10 @@ export function PramaanAgentChat() {
       // Invalidate only if this effect's gen is still current (Strict Mode / deps change).
       if (loadGenRef.current === gen) loadGenRef.current += 1;
     };
-  }, [isDraft, threadId, reloadChat, draftNonce, advisorId]);
+  }, [isDraft, threadId, reloadChat, draftNonce, advisorId, directMode]);
 
   useEffect(() => {
-    if (!threadId || isDraft) return;
+    if (!threadId || isDraft || directMode) return;
     void authHeaders().then((headers) =>
       fetch("/api/agent/warm", {
         method: "POST",
@@ -312,22 +325,23 @@ export function PramaanAgentChat() {
         cache: "no-store",
       }).catch(() => undefined),
     );
-  }, [threadId, isDraft, authHeaders]);
+  }, [threadId, isDraft, authHeaders, directMode]);
 
   // Lazy-load files/orders when the Files panel opens.
   useEffect(() => {
-    if (!filesOpen || !threadId || !isExistingThread || libraryLoaded.current) return;
+    if (!filesOpen || !threadId || !isExistingThread || libraryLoaded.current || directMode) return;
     void authHeaders().then((headers) => loadThread(headers, { includeLibrary: true }));
-  }, [filesOpen, threadId, isExistingThread, authHeaders, loadThread]);
+  }, [filesOpen, threadId, isExistingThread, authHeaders, loadThread, directMode]);
 
   const working = messages.some((m) => m.status === "working");
   useEffect(() => {
-    if (!working || !threadId) return;
+    // Direct mode streams the whole reply on the POST; polling would race the live blocks.
+    if (!working || !threadId || directMode) return;
     const id = window.setInterval(() => {
       void authHeaders().then((headers) => loadThread(headers, { includeLibrary: false }));
     }, 4000);
     return () => window.clearInterval(id);
-  }, [working, authHeaders, loadThread, threadId]);
+  }, [working, authHeaders, loadThread, threadId, directMode]);
 
   const healAttemptRef = useRef<Set<string>>(new Set());
 
@@ -511,6 +525,89 @@ export function PramaanAgentChat() {
     throw new Error("stream_empty");
   }
 
+  /** Direct AI (prototype): one POST that streams the whole reply; no personal-agents job. */
+  async function sendDirect(q: string, sendThreadId: string): Promise<boolean> {
+    if (!q) {
+      setError("Attachments are not supported in direct mode yet.");
+      return false;
+    }
+    const localId = `local-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
+    let currentId = localId;
+    const optimistic: AgentMessage = {
+      id: localId,
+      clientSendId: localId,
+      threadId: sendThreadId,
+      text: q,
+      status: "working",
+      createdAt: new Date().toISOString(),
+      blocks: [],
+      actions: [],
+      steps: ["Thinking…"],
+    };
+    setMessages((m) => [optimistic, ...m]);
+    const title = q.length > 72 ? `${q.slice(0, 72)}…` : q;
+    upsertThread({ id: sendThreadId, title, updatedAt: new Date().toISOString(), working: true });
+    const fail = (errText: string) => {
+      setMessages((m) =>
+        m.map((x) => (x.id === currentId ? { ...x, status: "failed" as const, steps: [], error: errText } : x)),
+      );
+      setError(errText);
+    };
+    try {
+      const headers = await authHeaders();
+      const res = await fetch("/api/ai/chat", {
+        method: "POST",
+        headers: { ...headers, "Content-Type": "application/json", Accept: "text/event-stream" },
+        body: JSON.stringify({ threadId: sendThreadId, advisorId, text: q }),
+      });
+      if (!res.ok || !res.body) {
+        const parsed = await parseJsonResponse(res);
+        fail(messageFromFailedResponse(parsed));
+        return false;
+      }
+      const reader = res.body.getReader();
+      const decoder = new TextDecoder();
+      let buffer = "";
+      let finished = false;
+      while (!finished) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        buffer += decoder.decode(value, { stream: true }).replace(/\r\n/g, "\n");
+        let boundary = buffer.indexOf("\n\n");
+        while (boundary !== -1) {
+          const frame = parseSseFrame(buffer.slice(0, boundary));
+          buffer = buffer.slice(boundary + 2);
+          const event = frame ? parseStreamEvent(frame) : undefined;
+          if (event) {
+            const fromId = currentId;
+            if (event.messageId && event.messageId !== currentId) currentId = event.messageId;
+            const toId = currentId;
+            setMessages((list) =>
+              list.map((m) => {
+                if (m.id !== fromId) return m;
+                if (event.final) return event.final;
+                return applyStreamEvent({ ...m, id: toId }, event);
+              }),
+            );
+            if (event.type === "done" || event.type === "error") {
+              finished = true;
+              if (event.type === "error") setError(event.message || "The assistant could not finish this message.");
+              if (event.metrics) console.info("[ai-direct]", event.metrics);
+            }
+          }
+          boundary = buffer.indexOf("\n\n");
+        }
+      }
+      if (!finished) fail("The connection closed before the reply finished.");
+      return finished;
+    } catch (e) {
+      fail(e instanceof Error ? e.message : "Something went wrong.");
+      return false;
+    } finally {
+      upsertThread({ id: sendThreadId, title, updatedAt: new Date().toISOString(), working: false });
+    }
+  }
+
   async function onSend(text: string, attachmentIds: string[]) {
     const q = text.trim();
     if ((!q && !attachmentIds.length) || busy) return false;
@@ -529,6 +626,13 @@ export function PramaanAgentChat() {
       return false;
     }
     const sendThreadId = threadId || durableId;
+    if (directMode) {
+      try {
+        return await sendDirect(q, sendThreadId);
+      } finally {
+        setBusy(false);
+      }
+    }
     const promotedFromDraft = isDraft;
     const optimisticId = `local-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
     const optimistic: AgentMessage = {
@@ -877,6 +981,21 @@ export function PramaanAgentChat() {
     />
   );
 
+  const directToggle = aiDirectChatAvailable() ? (
+    <button
+      type="button"
+      onClick={toggleDirectMode}
+      disabled={busy}
+      aria-pressed={directMode}
+      title="Prototype: answer with a direct model call instead of a cloud agent. Separate history."
+      className={`ml-auto shrink-0 rounded-full border px-3 py-1 text-[12px] font-semibold ${
+        directMode ? "border-ink bg-ink text-white" : "border-line bg-white text-ink-2"
+      }`}
+    >
+      Fast AI (beta){directMode ? " · on" : ""}
+    </button>
+  ) : null;
+
   if (!hasAgent) {
     return null;
   }
@@ -929,6 +1048,7 @@ export function PramaanAgentChat() {
               <p className="text-meta truncate">{advisor.tagline}</p>
             </div>
           </div>
+          {directToggle}
         </div>
 
         {showEmptyHome ? (

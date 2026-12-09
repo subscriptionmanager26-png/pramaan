@@ -1,0 +1,78 @@
+import { NextResponse } from "next/server";
+
+import { aiDirectAllowed, aiDirectChatEnabled } from "@/lib/ai-direct/flag";
+import { listThreadMessages } from "@/lib/ai-direct/store";
+import { runDirectChat } from "@/lib/ai-direct/run";
+import { isValidThreadId } from "@/lib/agent/thread-id";
+import { accessTokenFromRequest, pocketedgeUserFromRequest } from "@/lib/pocketedge/session";
+
+export const dynamic = "force-dynamic";
+export const maxDuration = 120;
+
+function notFound() {
+  return NextResponse.json({ error: "not_found" }, { status: 404 });
+}
+
+export async function GET(request: Request) {
+  if (!aiDirectChatEnabled()) return notFound();
+
+  const user = await pocketedgeUserFromRequest(request);
+  if (!user) return NextResponse.json({ error: "unauthorized" }, { status: 401 });
+  if (!aiDirectAllowed(user)) return NextResponse.json({ error: "forbidden" }, { status: 403 });
+
+  const accessToken = accessTokenFromRequest(request);
+  if (!accessToken) return NextResponse.json({ error: "unauthorized" }, { status: 401 });
+
+  const url = new URL(request.url);
+  const threadId = url.searchParams.get("threadId") ?? "";
+  if (!isValidThreadId(threadId)) {
+    return NextResponse.json({ error: "invalid_thread" }, { status: 400 });
+  }
+
+  try {
+    const messages = await listThreadMessages({ userId: user.id, accessToken, now: new Date() }, threadId);
+    return NextResponse.json({ messages });
+  } catch (e) {
+    console.error("[ai-direct] history load failed", e instanceof Error ? e.message : e);
+    return NextResponse.json({ error: "history_unavailable" }, { status: 503 });
+  }
+}
+
+export async function POST(request: Request) {
+  if (!aiDirectChatEnabled()) return notFound();
+
+  const user = await pocketedgeUserFromRequest(request);
+  if (!user) return NextResponse.json({ error: "unauthorized" }, { status: 401 });
+  if (!aiDirectAllowed(user)) return NextResponse.json({ error: "forbidden" }, { status: 403 });
+
+  const accessToken = accessTokenFromRequest(request);
+  if (!accessToken) return NextResponse.json({ error: "unauthorized" }, { status: 401 });
+
+  let body: { threadId?: string; advisorId?: string; text?: string };
+  try {
+    body = (await request.json()) as typeof body;
+  } catch {
+    return NextResponse.json({ error: "invalid_json" }, { status: 400 });
+  }
+
+  const threadId = typeof body.threadId === "string" ? body.threadId : "";
+  const text = typeof body.text === "string" ? body.text.trim() : "";
+  const advisorId = typeof body.advisorId === "string" && body.advisorId.trim() ? body.advisorId.trim() : "default";
+
+  if (!isValidThreadId(threadId)) {
+    return NextResponse.json({ error: "invalid_thread" }, { status: 400 });
+  }
+  if (text.length < 1 || text.length > 8000) {
+    return NextResponse.json({ error: "invalid_text" }, { status: 400 });
+  }
+
+  const now = new Date();
+  return runDirectChat({
+    ctx: { userId: user.id, accessToken, now },
+    user,
+    threadId,
+    advisorId,
+    text,
+    signal: request.signal,
+  });
+}
