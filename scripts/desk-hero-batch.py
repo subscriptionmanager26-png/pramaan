@@ -3976,6 +3976,63 @@ def jakson_spirare_electrolyser_jv_december_2026(d: ImageDraw.ImageDraw) -> None
     d.polygon([(1020, 420), (1100, 380), (1100, 460)], fill=BLUE)
 
 
+def bank_upi_sms_alerts_2027_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Phone with fading SMS bubbles above ₹500 threshold line."""
+    d.rounded_rectangle([120, 200, 420, 560], radius=28, fill=BLUE)
+    d.rectangle([160, 260, 380, 520], fill=CREAM)
+    for i, y in enumerate([300, 360, 420]):
+        d.rounded_rectangle([190, y, 350, y + 36], radius=8, fill=[YELLOW, RED, CREAM][i])
+    d.line([(520, 320), (1180, 320)], fill=GOLD, width=3)
+    d.polygon([(1000, 300), (1120, 320), (1000, 340)], fill=RED)
+    d.rectangle([640, 380, 1100, 520], fill=BLUE)
+
+
+def sail_government_ofs_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Blast furnace silhouette with descending share blocks."""
+    d.rectangle([140, 220, 460, 560], fill=RED)
+    d.polygon([(200, 220), (300, 120), (400, 220)], fill=BLUE)
+    d.ellipse([240, 380, 360, 480], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, h in enumerate([140, 220, 300, 380]):
+        x = 660 + i * 95
+        d.rectangle([x, 560 - h, x + 65, 560], fill=[BLUE, YELLOW, RED, GOLD][i])
+
+
+def coal_india_rajasthan_solar_bess_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Solar array chevrons beside battery stack."""
+    for i in range(5):
+        x = 120 + i * 70
+        d.polygon([(x, 480), (x + 35, 420), (x + 70, 480)], fill=YELLOW)
+    d.rounded_rectangle([160, 520, 440, 560], radius=8, fill=BLUE)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i in range(4):
+        y = 260 + i * 70
+        d.rectangle([680, y, 760, y + 50], fill=[RED, BLUE, RED, YELLOW][i])
+    d.polygon([(900, 520), (1020, 420), (1140, 520)], fill=BLUE)
+
+
+def wabag_municipal_water_platform_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Treatment tank with pipe network motif."""
+    d.ellipse([140, 280, 460, 520], outline=BLUE, width=10)
+    d.ellipse([220, 340, 380, 460], fill=CREAM)
+    d.line([(260, 360), (340, 440)], fill=YELLOW, width=6)
+    d.line([(520, 240), (520, 560)], fill=GOLD, width=2)
+    d.line([(640, 300), (1100, 300)], fill=BLUE, width=12)
+    d.line([(700, 400), (1060, 400)], fill=RED, width=8)
+    d.ellipse([1000, 260, 1080, 340], fill=YELLOW)
+
+
+def foreign_debt_inflows_subdued_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Bond coupon ladder with erratic inbound arrows."""
+    for i, h in enumerate([100, 180, 140, 260, 200]):
+        x = 120 + i * 75
+        d.rectangle([x, 560 - h, x + 50, 560], fill=[BLUE, RED, YELLOW, BLUE, RED][i])
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.polygon([(700, 480), (760, 420), (820, 500)], fill=YELLOW)
+    d.polygon([(900, 360), (960, 420), (900, 480)], fill=RED)
+    d.polygon([(1020, 440), (1080, 380), (1080, 500)], fill=BLUE)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)

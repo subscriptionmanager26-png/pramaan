@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "bank-upi-sms-alerts-2027-december-2026",
+    title: "Banks will stop texting you for small UPI and card payments in 2027",
+    summary:
+      "ICICI Bank, HDFC Bank, Canara Bank and others told customers on 9 December 2026 that SMS alerts for electronic banking debits and credits up to ₹500 will end from January 2027, keeping email alerts instead, after the Reserve Bank of India's June 2026 responsible-business rules let lenders choose how to notify users on very small digital transactions.",
+    category: "industry",
+    companyOrSector: "Retail banking / digital payments",
+    publishedAt: "2026-12-09T22:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bank-upi-sms-alerts-2027-december-2026"),
+    keyTakeaways: [
+      "Lenders including ICICI Bank, HDFC Bank and Canara Bank said on 9 December 2026 that SMS transaction alerts for electronic payments up to ₹500 will stop from 1 January 2027.",
+      "The Reserve Bank of India's June 2026 responsible-business directions still require instant SMS for electronic banking transactions above ₹500.",
+      "Banks cited alert fatigue from frequent UPI and wallet payments, including third-party initiations on features such as UPI Circle.",
+    ],
+    body: [
+      "What's going on here?",
+      "Most Indians now notice their bank balance through pings on every chai payment. From early 2027 several large lenders plan to quieten the smallest ones. ICICI Bank told customers on 9 December 2026 that SMS alerts for electronic banking transactions of ₹500 and below will stop from 7 January 2027, while email alerts continue for all amounts. Canara Bank said credits up to ₹500 and debits up to ₹200 would drop off SMS from 1 January 2027. Coverage the same day listed HDFC Bank, TJSB Bank and others making similar moves. The shift follows June 2026 Reserve Bank of India directions on responsible business conduct for commercial banks, which let lenders decide whether to send instant SMS on electronic banking transactions up to ₹500 without charging customers, but still mandate SMS for anything above that threshold. A senior private bank executive quoted in trade press said households receive a flurry of messages on low-value UPI payments, including spends authorised through family-linked UPI Circle accounts, and trimming SMS could help users focus on larger debits.",
+      "What does this mean?",
+      "Alert policy is a cost and fraud-prevention lever, not just customer service. Each SMS bears a per-message fee at bank scale, and high-frequency UPI users can trigger dozens of texts a day. Moving micro-payments to email pushes users toward in-app passbooks or aggregator dashboards for real-time balances. That works for smartphone-heavy customers but leaves a gap for seniors who may not monitor email. Consumer groups quoted in the same coverage asked banks to carve exceptions for older account holders. Regulators still expect banks to flag suspicious large transactions instantly, so the change narrows the channel rather than weakening high-value SMS rules.",
+      "Why should I care?",
+      "If you rely on SMS to spot unauthorised UPI debits, turn on app notifications or check your bank's email registration before January 2027. Joint account holders using UPI Circle should confirm every family member still receives the alerts they expect on bigger spends. Small merchants who reconcile tills from SMS forwards may need to shift to merchant console reports. Watch whether other public and private banks publish identical cut-off dates, if the RBI clarifies senior-citizen treatment, and whether fraud reporting volumes change after the first quarter of 2027.",
+    ],
+  },
+  {
+    slug: "sail-government-ofs-december-2026",
+    title: "The government launched a sale of up to seven per cent of Steel Authority of India",
+    summary:
+      "The Department of Investment and Public Asset Management opened an offer for sale on 9 December 2026 to divest 3.5% of Steel Authority of India Ltd with a 3.5% green-shoe option at a floor price of ₹148 per share, a stake sale that could raise about ₹4,300 crore and push the year's miscellaneous capital receipts above ₹1 lakh crore.",
+    category: "industry",
+    companyOrSector: "Disinvestment / steel",
+    publishedAt: "2026-12-09T22:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sail-government-ofs-december-2026"),
+    keyTakeaways: [
+      "DIPAM secretary Arunish Chawla said on 9 December 2026 the base offer for sale covers 3.5% of SAIL with a further 3.5% green-shoe option at a ₹148 floor price.",
+      "Wire reports said the transaction could raise up to roughly ₹4,280 crore and ten per cent of the base tranche is reserved for retail investors.",
+      "SAIL reported record April-November production data ahead of the sale, while the government's FY27 miscellaneous capital receipts target was ₹80,000 crore.",
+    ],
+    body: [
+      "What's going on here?",
+      "New Delhi funds highways, welfare and defence partly by selling minority stakes in profitable state companies. On 9 December 2026 the Department of Investment and Public Asset Management announced an offer for sale in Steel Authority of India Ltd, a Maharatna steelmaker still about 65% government owned. Secretary Arunish Chawla said on social media the base tranche equals 3.5% of equity with an option to sell another 3.5% if the issue is oversubscribed, at a floor price of ₹148 per share. SAIL closed near ₹162 on the National Stock Exchange the same day, so the floor sat about 8.7% below market. Ten per cent of the offer is reserved for retail investors and a separate employee tranche covers five lakh shares, according to exchange disclosures. Reporting tied to the launch said proceeds could reach roughly ₹4,280 crore if the green shoe fully exercises, and that cumulative miscellaneous capital receipts this year would cross ₹1 lakh crore against a budgeted ₹80,000 crore for FY27. SAIL had earlier highlighted record hot metal and finished steel output through November 2026, framing operations as stable into the sale window.",
+      "What does this mean?",
+      "Offer-for-sale mechanics let the treasury monetise without asking the company to issue fresh shares, so SAIL's capital spending plans are not directly diluted by new equity. Retail reservation is meant to widen participation beyond institutions that dominate most PSU blocks. A discounted floor is standard to clear supply on listing day, but it also signals the seller prioritises certainty over maximising every rupee of receipt. The stake sale sits alongside earlier FY27 divestments in Hindustan Copper, IRFC and Coal India cited in the same coverage, keeping the government on pace toward its annual target even as dividend collections from other central public sector enterprises have sometimes lagged budget assumptions.",
+      "Why should I care?",
+      "If you hold indexed funds or PSU-themed portfolios, incremental SAIL free float changes weightings slightly and can add short-term trading volume. Steel buyers watching sheet and long-product prices should separate operating performance from temporary equity supply. Retail investors should read the OFS timetable, cut-off for bidding, and how the green shoe extends allocation if demand overshoots. Track subscription data after the 10 December session, employee bid participation, SAIL's next output update, and whether DIPAM schedules further Maharatna sales before the March budget.",
+    ],
+  },
+  {
+    slug: "coal-india-rajasthan-solar-bess-december-2026",
+    title: "Coal India won a Rajasthan solar and battery project worth about eight thousand crore rupees",
+    summary:
+      "Coal India Ltd told exchanges on 9 December 2026 that Rajasthan Solar Park Development Company awarded it a letter of intent for a 975 megawatt solar project with 2,540 megawatt-hours of battery storage at Pugal in Bikaner, estimated at ₹8,000 crore with tariffs of ₹3.42 to ₹3.54 per kilowatt-hour across two lots.",
+    category: "industry",
+    companyOrSector: "Power / renewables diversification",
+    publishedAt: "2026-12-09T21:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("coal-india-rajasthan-solar-bess-december-2026"),
+    keyTakeaways: [
+      "An exchange filing on 9 December 2026 said Coal India received a letter of award for 975 MW of solar PV plus 2,540 MWh of battery storage in Rajasthan's Pugal Solar Park.",
+      "The project spans two lots with tariffs set at ₹3.54 per kWh on 750 MW with 1,980 MWh storage and ₹3.42 per kWh on 225 MW with 560 MWh storage.",
+      "Execution is slated over 24 months from signing the power purchase agreement, after which Coal India must submit securities under the award terms.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's largest coal miner is under pressure to show credible non-coal revenue as power buyers add renewables. On 9 December 2026 Coal India Ltd informed stock exchanges that Rajasthan Solar Park Development Company issued a letter of award for a 975 megawatt solar photovoltaic plant paired with 2,540 megawatt-hours of battery energy storage at Pugal Solar Park in Bikaner's district. The estimated project cost is ₹8,000 crore under request-for-selection lots the company won. Lot one covers three plots of 250 MW each with 1,980 MWh of storage at a tariff of ₹3.54 per kilowatt-hour. Lot two covers 225 MW with 560 MWh at ₹3.42 per kWh. The filing said execution would run 24 months from the power purchase agreement signing and that Coal India will furnish required securities on schedule before implementation and PPA execution. The award lands in the same week the miner's board backed sponsor support for a coal gasification venture, underscoring a dual push into molecules and grid-scale renewables.",
+      "What does this mean?",
+      "Solar-plus-storage awards test whether mining balance sheets can finance long-duration assets whose returns depend on tariff discipline and battery degradation, not pithead geology. A ₹3.42-3.54 per kWh bundled price implies Rajasthan's procurer expects the coal major to manage energy and capacity obligations across peak evening hours. For discoms, central public sector execution can accelerate projects that private developers might delay when land or connectivity slips. Coal India shareholders should watch how much equity the miner commits relative to mining capex and any BluPine acquisition talks reported earlier in December.",
+      "Why should I care?",
+      "Industrial buyers in northwest India tracking open-access solar should note when Pugal storage comes online because it may change evening marginal prices. Renewable engineering firms compete for EPC and battery supply contracts tied to the lots. Policy readers should compare this award with Rajasthan's wider solar park pipeline and Coal India's statutory renewables obligations. Follow PPA signing dates, financial closure milestones, module and cell procurement announcements, and quarterly updates on how much capital the miner allocates away from coal production.",
+    ],
+  },
+  {
+    slug: "wabag-municipal-water-platform-december-2026",
+    title: "WABAG and development lenders raised a hundred million dollar municipal water fund",
+    summary:
+      "VA Tech WABAG Ltd, the International Finance Corporation, Norfund and WaterEquity announced on 9 December 2026 a Municipal Water Platform to invest more than $100 million of equity in Indian municipal water and wastewater public-private partnerships, targeting up to 800 million litres per day of treatment capacity over five years.",
+    category: "industry",
+    companyOrSector: "Municipal water / PPP finance",
+    publishedAt: "2026-12-09T21:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("wabag-municipal-water-platform-december-2026"),
+    keyTakeaways: [
+      "WABAG, IFC, Norfund and WaterEquity unveiled the platform on 9 December 2026 to back municipal water PPP projects with over $100 million of equity capital.",
+      "The partners estimate the equity could enable projects worth more than $700 million, adding up to 800 million litres per day of treatment capacity in five years.",
+      "WABAG will act as exclusive EPC and long-term operations partner while co-investing a minority stake in the platform.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian cities still lose a large share of treated water to leaks and under-built sewage plants, yet municipalities struggle to sign bankable PPPs without credible equity. On 9 December 2026 VA Tech WABAG Ltd, the International Finance Corporation, Norway's Norfund and WaterEquity through its Water and Climate Resilience Fund launched a Municipal Water Platform to invest more than $100 million in equity across Indian municipal water projects. A joint statement said the platform targets combined treatment capacity up to 800 million litres per day over five years, potentially enabling projects worth more than $700 million that could expand safe water, sanitation and climate resilience services for millions of residents. WABAG will serve as exclusive engineering, procurement and construction contractor and long-term operator while co-investing a minority share, pairing development finance with an Indian water specialist that already runs treatment plants for utilities.",
+      "What does this mean?",
+      "Bundling IFC-style credit enhancement with an operator equity cheque lowers the risk that a municipal SPV stalls between tender award and financial close. For city corporations, the platform offers a repeat playbook instead of negotiating each plant's financing from scratch. Tariff and collection risk still sits with civic bodies and state regulators, so the fund does not remove political hurdles on user charges. For WABAG, minority co-investment aligns EPC margins with long-term performance incentives rather than one-off construction profits.",
+      "Why should I care?",
+      "Municipal contractors and pipe suppliers should track which cities approach the platform first because design standards will echo WABAG's prior BOT projects. Residents in water-stressed states may see fewer emergency tanker seasons if new treatment capacity connects to distribution networks on time. Development finance observers should compare this vehicle with National Bank for Financing Infrastructure and Development on-lending lines already backing urban utilities. Watch the first city agreements signed under the platform, state Jal Board tariff revisions, and any competitive bids from other global water funds entering the same pipeline.",
+    ],
+  },
+  {
+    slug: "foreign-debt-inflows-subdued-december-2026",
+    title: "Foreign investors still hesitate to buy Indian bonds despite easier RBI rules",
+    summary:
+      "Business Standard reported on 9 December 2026 that net foreign portfolio investment into Indian debt reached $6.72 billion in 2026 through 7 December, but $5.85 billion arrived in June alone and August-September saw $2.32 billion of outflows even after Reserve Bank of India liberalisations and tax tweaks meant to attract overseas capital.",
+    category: "industry",
+    companyOrSector: "Fixed income / capital flows",
+    publishedAt: "2026-12-09T21:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("foreign-debt-inflows-subdued-december-2026"),
+    keyTakeaways: [
+      "Reporting on 9 December 2026 said 2026 year-to-date net foreign portfolio debt inflows were $6.72 billion, heavily concentrated in June's $5.85 billion month.",
+      "August and September together recorded about $2.32 billion of net outflows after the initial post-reform surge, according to the coverage.",
+      "The December 2026 monetary policy committee added a Single Access Route and eased rules for non-resident Indians and other offshore investors in corporate bonds.",
+    ],
+    body: [
+      "What's going on here?",
+      "Overseas funds bought Indian government and corporate debt aggressively in June 2026 when the Reserve Bank of India expanded the Fully Accessible Route, relaxed concentration limits and the Union government exempted capital gains tax on foreign portfolio debt. Reporting on 9 December 2026 in Business Standard said net foreign portfolio investment into Indian debt securities reached $6.72 billion between January and 7 December, but nearly 87% of that landed in June alone, including $3.24 billion through the general limit and $2.27 billion through the fully accessible route. July still saw about $1.95 billion of inflows, yet August and September net outflows totalled roughly $2.32 billion, with September alone losing about $2.16 billion. Domestic ten-year government bond yields rose from 6.58% at the start of 2026 to 7.27% by 8 December, while economists quoted in the piece said narrow India-US rate spreads and hedging costs blunted returns after inflation ate into real yields. The December 2026 monetary policy committee announced further steps, including a single access route for fresh corporate bond purchases and wider latitude for non-resident Indians and other offshore persons to buy eligible debt without registering as foreign portfolio investors.",
+      "What does this mean?",
+      "Rule changes open doors, but global relative value still drives allocations. When US Treasury yields stay attractive and rupee hedging is expensive, foreign desks can redeploy to home markets even if Indian regulators remove friction. The December corporate-bond measures aim to deepen non-government issuance, where Indian companies fund expansions, yet market participants quoted in the story said impact depends on whether flows are new money or merely route changes. For borrowers, volatile foreign participation affects demand at primary auctions and the spread domestic banks must clear when they hold gilts.",
+      "Why should I care?",
+      "If you manage mutual funds or insurance books, watch monthly debt flow data alongside RBI notification details on the new single access route before assuming foreign demand will absorb supply. Corporate treasury teams planning overseas bond taps should track whether foreign portfolio desks return after the December policy. Home loan borrowers are indirectly affected when gilt yields feed into bank rate setting, though the link is slower than equity flows. Follow weekly RBI foreign investment statistics, the next half-yearly debt limit utilisation report, rupee forward premia, and US Federal Reserve guidance that drives global rate comparisons.",
+    ],
+  },
+  {
     slug: "airbus-india-aircraft-forecast-december-2026",
     title: "Airbus expects India to order 3,480 jets over the next twenty years",
     summary:
@@ -18672,6 +18792,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "bank-upi-sms-alerts-2027-december-2026": "policy",
+  "sail-government-ofs-december-2026": "policy",
+  "coal-india-rajasthan-solar-bess-december-2026": "policy",
+  "wabag-municipal-water-platform-december-2026": "policy",
+  "foreign-debt-inflows-subdued-december-2026": "policy",
   "airbus-india-aircraft-forecast-december-2026": "companies",
   "carlsberg-india-ipo-valuation-december-2026": "markets",
   "powergrid-7gw-renewable-transmission-december-2026": "policy",
