@@ -1,5 +1,6 @@
 -- Direct AI chat (prototype, behind AI_DIRECT_CHAT=1) for the pocketedge project.
--- NOT APPLIED. Copy into pocketedge/supabase/migrations and apply only after review.
+-- Applied to pocketedge (zweqxjeuwwfrlpbuuayg) on 2026-12-09 as migration "ai_direct_chat".
+-- Copy into pocketedge/supabase/migrations so that repo's history matches.
 --
 -- Small normalized tables, one row per message, RLS per user. Replaces the
 -- personal_agents_store JSON-blob rows for this path. Reads are always

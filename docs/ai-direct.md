@@ -1,8 +1,8 @@
 # Direct AI chat prototype (no personal-agents)
 
 Status: prototype behind a flag. The personal-agents path is unchanged and stays the default.
-Nothing has been run against the real model or database yet. That needs the migration
-applied and an Anthropic credential (see "To try it").
+Nothing has been run against the real model yet. The migration is applied; a live run still needs
+an Anthropic credential and the Supabase env (see "To try it").
 
 ## What it is
 
@@ -32,7 +32,7 @@ Direct: UI → POST /api/ai/chat (pramaan) → Anthropic Messages API (streaming
 - Prompt: `src/lib/ai-direct/prompt.ts`. It has a byte-stable cached block (identity, confidentiality,
   presentation, trading, memory, Zerodha, MF rules) and a small per-turn block (date in IST, client name,
   advisor persona, Zerodha linked, top 12 memories).
-- Storage: `supabase/pocketedge-migrations/20261209170000_ai_direct_chat.sql` (**not applied**).
+- Storage: `supabase/pocketedge-migrations/20261209170000_ai_direct_chat.sql` (applied to pocketedge on 9 Dec 2026).
   - `ai_chat_threads`, `ai_chat_messages` and `ai_memories`, with one row per message and owner-only RLS.
   - Every read is `(user_id, thread_id)` plus a limit, served by an index. A turn costs about six small
     queries: thread upsert (2), insert user row, insert assistant row, last 20 rows of history, top 12
@@ -46,7 +46,7 @@ Direct: UI → POST /api/ai/chat (pramaan) → Anthropic Messages API (streaming
 
 ## To try it
 
-1. Apply the migration to pocketedge. It is additive: three new tables.
+1. Migration: already applied to pocketedge (9 Dec 2026).
 2. In `.env.local`, set:
    - `AI_DIRECT_CHAT=1`
    - `NEXT_PUBLIC_AI_DIRECT_CHAT=1`
