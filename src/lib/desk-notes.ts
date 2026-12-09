@@ -26,6 +26,102 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-canada-cepa-modi-december-2026",
+    title: "India wants a long Canadian investment pledge to open farm trade",
+    summary:
+      "India's high commissioner to Canada said on 8 December 2026 that negotiators are near a Comprehensive Economic Partnership Agreement, with New Delhi seeking a multi-decade investment commitment potentially above US$100 billion in return for duty-free quotas on Canadian pulses and easier movement of professionals as Prime Minister Narendra Modi visits Ottawa and Toronto this week.",
+    category: "industry",
+    companyOrSector: "Trade policy / agriculture",
+    publishedAt: "2026-12-09T00:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-canada-cepa-modi-december-2026"),
+    keyTakeaways: [
+      "High Commissioner Dinesh Patnaik told Reuters on 8 December 2026 he was 99% confident a CEPA can conclude during Modi's Canada visit, with a formal signing expected next year.",
+      "India is pressing for Canadian investment over 15 to 20 years matching or exceeding the US$100 billion EFTA pledge, while considering lower-volume duty-free pulse imports than Canada's current shipments.",
+      "Parallel talks cover uranium supply, a C$5 billion data-centre venture near Ottawa, immigration access for Indian professionals, and defence and aviation side agreements.",
+    ],
+    body: [
+      "What's going on here?",
+      "Canada and India have spent years negotiating a Comprehensive Economic Partnership Agreement after diplomatic ties cooled over the 2023 homicide allegations dispute. Bilateral trade sits near US$9 billion against a US$50 billion target for 2030. On 8 December 2026 India's high commissioner to Canada, Dinesh Patnaik, told Reuters that negotiators intend to announce conclusion of talks during Prime Minister Narendra Modi's first bilateral Canada visit since 2015, with a signing likely in 2026. Patnaik said India wants Ottawa to commit to long-term investment potentially worth more than US$100 billion over 15 to 20 years, in the spirit of the European Free Trade Association's US$100 billion pledge to India. In exchange, India is weighing duty-free import quotas for Canadian lentils, yellow peas and other pulses, though volumes would stay below Canada's current annual shipments while negotiators finalise numbers. Canadian trade minister Maninder Sidhu said Ottawa still seeks an ambitious deal giving Canadian firms access to one of the world's fastest-growing markets. Reporting also flagged uranium agreements worth at least C$2.6 billion, preferential visa routes for Indian professionals hurt by Canada's study-permit cuts, and a planned C$5 billion data centre joint venture near Ottawa to be unveiled on the visit.",
+      "What does this mean?",
+      "Pulse imports matter to Indian dal prices because Canada is a major supplier when domestic harvests fall short. Quota-based duty relief can lower landed costs for traders without opening the border to unlimited shipments that depress farm-gate prices. Linking market access to investment pledges mirrors how New Delhi packaged the EFTA deal: foreign capital in exchange for tariff room. For Canadian miners and energy firms, uranium and potash diplomacy rides alongside goods talks. IT and healthcare workers care about visa reciprocity because services chapters often stall when movement of professionals is left vague. None of this rewrites tariffs until legal text is ratified, but announcing conclusion this week would let importers and provinces plan sourcing and outreach ahead of formal signature.",
+      "Why should I care?",
+      "If you buy pulses for a food business or run a dal brand, watch whether quota volumes and seasonal timing appear in the published annex. Farmers in pulse-growing states should compare proposed Canadian inflows with minimum support price politics for the next kharif marketing season. Investors in logistics, cold storage and port handling on the west coast may see steadier Canadian cargo if the pact holds. Policy readers should track protest dynamics around Modi's Toronto events, parliamentary ratification in both countries, and whether investment pledges come with enforceable milestones or remain political signalling.",
+    ],
+  },
+  {
+    slug: "adani-enterprises-ncd-december-2026",
+    title: "Adani Enterprises opens a new secured bond sale paying up to 9.25%",
+    summary:
+      "Adani Enterprises Ltd's fourth public issue of secured non-convertible debentures opens on 9 December 2026 with a base size of ₹500 crore and a greenshoe to ₹1,000 crore, offering coupons up to 9.25% on AA-rated paper as at least three quarters of proceeds are earmarked to repay existing borrowings.",
+    category: "industry",
+    companyOrSector: "Corporate debt / household savers",
+    publishedAt: "2026-12-09T00:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("adani-enterprises-ncd-december-2026"),
+    keyTakeaways: [
+      "The NCD issue runs 9 to 22 December 2026 with a ₹1,000 face value, minimum application ₹10,000, and tenors of 36 and 60 months rated AA stable by CARE and ICRA.",
+      "Coupon schedules top out at 9.25% on the longer tenor, above the January 2026 public NCD that priced lower despite a weaker rating at the time.",
+      "At least 75% of net proceeds must repay or prepay existing debt and interest, with the balance for general corporate purposes.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian households and HNIs often park surplus cash in company fixed deposits and public bond issues when bank deposit rates lag inflation expectations. Adani Enterprises Ltd, the flagship incubator for the Adani group's ports, energy and airport bets, is tapping that channel again. Its secured NCD public issue opens on 9 December 2026 with a base size of ₹500 crore and a greenshoe that can take the package to ₹1,000 crore, closing on 22 December unless extended or curtailed. Units carry a ₹1,000 face value with a ₹10,000 minimum ticket and further lots in ₹1,000 steps. CARE Ratings and ICRA rate the paper AA with a stable outlook, an upgrade from the prior January 2026 retail NCD that still drew full subscription within an hour. This round advertises coupons up to 9.25% on the 60-month series and slightly lower on the 36-month series, reflecting a tighter interest-rate backdrop at the long end. The prospectus binds the company to use at least 75% of net proceeds to repay or prepay existing loans and related interest, signalling balance-sheet refinancing rather than fresh project equity.",
+      "What does this mean?",
+      "When a conglomerate pledges collateral and routes most cash to lenders, retail buyers are betting on timely coupons and principal more than on operating upside in ports or airports. Higher coupons than the January issue reward investors for credit-spread and tenor risk after the group's recent ratings journey. Savers comparing bank FDs, gilt funds and corporate NCDs should read security cover, default history and call options, not only headline yield. For the issuer, retail debt diversifies funding away from banks and overseas bonds when markets are volatile. Weak subscription would be a sentiment signal, though January's quick fill shows dedicated retail demand for brand-name issuers at the right spread.",
+      "Why should I care?",
+      "If you chase yield on bond platforms or your broker's debt tab, line up the issue calendar on 9 December and check whether your demat account is active for NCD applications. Compare post-tax returns with senior citizens' schemes and PSU bank deposits after the RBI's December rate hike. Equity holders in Adani Enterprises should read refinancing as leverage management, not dilution, but still watch interest coverage in quarterly accounts. Track daily subscription data on the bourses, any revision to the coupon grid, and whether peer conglomerates launch competing retail debt in the same fortnight.",
+    ],
+  },
+  {
+    slug: "gland-pharma-fda-recall-december-2026",
+    title: "US regulators recalled two Gland Pharma batches after glass ampoules shattered",
+    summary:
+      "The US Food and Drug Administration said on 8 December 2026 that Gland Pharma Ltd is recalling two batches of phytonadione injectable emulsion because ampoules broke or shattered, with sixteen complaints logged including five injuries to healthcare workers from glass cuts.",
+    category: "industry",
+    companyOrSector: "Injectable pharma / US supply",
+    publishedAt: "2026-12-08T23:50:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("gland-pharma-fda-recall-december-2026"),
+    keyTakeaways: [
+      "FDA enforcement records dated 8 December 2026 cite Class II risk for two recall batches of phytonadione injectable emulsion marketed by Gland Pharma.",
+      "Sixteen customer complaints tied to ampoule breakage included five reports of cuts to healthcare personnel handling the packs.",
+      "Phytonadione is vitamin K used in hospitals for bleeding-risk patients; supply disruption forces pharmacies to substitute alternate manufacturers.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian injectable specialists earn large export revenues selling hospital-critical medicines in regulated markets. Quality failures on the production line or in packaging can trigger swift recalls because hospitals cannot risk glass in infusion lines. On 8 December 2026 the US FDA posted that Gland Pharma Ltd is recalling two batches of phytonadione injectable emulsion after ampoules broke or shattered during handling. Phytonadione is synthetic vitamin K used when patients need rapid clotting support. The agency logged sixteen complaints, including five cases where glass cuts injured nurses or technicians. Class II recalls imply temporary health consequences though not usually death. Wire headlines also tagged Glenmark Pharmaceuticals because trading terminals map related tickers, but the enforcement notice names Gland as the recalling manufacturer. Hospital buyers must quarantine lot numbers, return stock and source alternatives from other approved vendors while Gland investigates root cause.",
+      "What does this mean?",
+      "Packaging defects differ from chemistry failures but still halt revenue on affected SKUs and invite FDA scrutiny of filling and inspection lines. For Gland, injectable US sales are a strategic profit pool; even limited batches matter when hospital contracts run on reliability scores. Competing Indian injectable exporters may pick up short-term orders, but pharmacists prefer pre-qualified alternates to avoid treatment gaps. Customers rarely see a price change, yet theatre schedules and neonatal units depend on uninterrupted vitamin K availability. Investors should treat the recall as an operating incident until management quantifies inventory write-offs and any warning-letter risk.",
+      "Why should I care?",
+      "Hospital procurement officers should verify lot numbers against FDA notices before dispensing. If you hold Gland or hospital-supply chain stocks, watch the next exchange filing for recall costs and whether US inspection dates shift. Patients on anticoagulants are unaffected unless their clinic used the recalled lots, but caregivers can ask which brand was administered. Follow FDA resolution updates, whether Gland resumes shipments on the same presentation, and quarterly export commentary on US injectable growth.",
+    ],
+  },
+  {
+    slug: "incred-holdings-ipo-anchor-december-2026",
+    title: "InCred raised ₹445 crore from anchors before its IPO opens",
+    summary:
+      "InCred Holdings Ltd allotted ₹445.21 crore to nineteen anchor investors at ₹130 per share on 8 December 2026, including SBI Mutual Fund, BlackRock, Abu Dhabi Investment Authority and Norway's Government Pension Fund Global, ahead of a ₹1,494-crore IPO opening 9 December that will bolster subsidiary InCred Financial Services' Tier-I capital.",
+    category: "industry",
+    companyOrSector: "NBFC lending / capital markets",
+    publishedAt: "2026-12-08T23:35:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("incred-holdings-ipo-anchor-december-2026"),
+    keyTakeaways: [
+      "Anchor placement on 8 December 2026 covered 3.42 crore shares at ₹130, with SBI Mutual Fund and Quant Mutual Fund investing ₹77.5 crore and ₹60 crore respectively.",
+      "The IPO price band is ₹123 to ₹130 for the 9 to 11 December 2026 book, combining a ₹750-crore fresh issue and a ₹744-crore promoter sell-down.",
+      "Fresh issue proceeds will flow into RBI-registered middle-layer NBFC InCred Financial Services to support lending and improve Tier-I capital adequacy.",
+    ],
+    body: [
+      "What's going on here?",
+      "Non-bank lenders that grow retail and SME books must keep core capital ratios above Reserve Bank of India floors or slow disbursements. InCred Holdings Ltd, founded in 2017 by Bhupinder Singh, runs lending through an RBI-registered middle-layer NBFC subsidiary across education, housing, business and other verticals. Ahead of a ₹1,494-crore initial public offering opening on 9 December 2026, the company on 8 December allotted ₹445.21 crore of equity to nineteen anchor investors at ₹130 per share. SBI Mutual Fund and Quant Mutual Fund led domestic subscriptions at ₹77.5 crore and ₹60 crore. Global names included BlackRock Global Funds, Abu Dhabi Investment Authority, Goldman Sachs Bank Europe, BNP Paribas, Société Générale and Norway's Government Pension Fund Global. The wider IPO offers a ₹123 to ₹130 price band, valuing the holding company near ₹9,000 crore to ₹9,500 crore, with ₹750 crore of fresh capital and roughly ₹744 crore of shares sold by existing investors. Management plans to push fresh money into the NBFC subsidiary to lift Tier-I buffers and fund loans.",
+      "What does this mean?",
+      "Anchor books signal which institutions are willing to hold stock through listing volatility. Heavy domestic mutual fund and sovereign wealth participation suggests confidence in the credit underwriting model more than a one-day pop trade. For borrowers, stronger capital can mean continued loan sanctions if rating agencies stay comfortable. For the NBFC sector, another middle-layer listing tests whether public markets still fund growth stories after RBI tightened governance rules on large non-banks. Selling shareholders still exit part of their stakes, so investors must separate growth capital from liquidity for promoters.",
+      "Why should I care?",
+      "If you apply for IPOs, compare the anchor price with the retail band and read how much capital actually reaches the lender versus the OFS. Borrowers in InCred's verticals should expect branding and compliance spend to rise post-listing without immediate rate cuts. Sector investors can use the subscription tally as a temperature check for fintech-linked NBFC sentiment after the December repo hike. Watch day-one subscription multiples, the 16 December listing performance, and subsequent disclosure on capital adequacy at the subsidiary.",
+    ],
+  },
+  {
     slug: "india-refiners-china-vessels-oil-december-2026",
     title: "State refiners may charter Chinese ships to lift Gulf oil again",
     summary:
@@ -18360,6 +18456,10 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-canada-cepa-modi-december-2026": "policy",
+  "adani-enterprises-ncd-december-2026": "markets",
+  "gland-pharma-fda-recall-december-2026": "companies",
+  "incred-holdings-ipo-anchor-december-2026": "markets",
   "india-refiners-china-vessels-oil-december-2026": "policy",
   "delhi-liquor-excise-rise-april-2027-december-2026": "policy",
   "upl-upswing-international-consolidation-december-2026": "companies",
