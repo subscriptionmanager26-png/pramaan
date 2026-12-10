@@ -99,7 +99,7 @@ export async function insertAssistantMessage(ctx: ToolContext, row: AssistantIns
 }
 
 export type AssistantFinishPatch = {
-  status: "completed" | "failed";
+  status: "completed" | "failed" | "working";
   blocks?: UiBlock[];
   actions?: AgentAction[];
   error?: string | null;
@@ -114,6 +114,48 @@ export type AssistantFinishPatch = {
   tool_calls?: number | null;
   text?: string;
 };
+
+export type AssistantRow = {
+  id: string;
+  blocks: UiBlock[];
+  text: string;
+  status: "working" | "completed" | "failed";
+  actions: AgentAction[];
+};
+
+export async function getAssistantRow(ctx: ToolContext, id: string): Promise<AssistantRow | null> {
+  const db = requireClient(ctx);
+  const { data, error } = await db
+    .from("ai_chat_messages")
+    .select("id, blocks, text, status, actions")
+    .eq("user_id", ctx.userId)
+    .eq("id", id)
+    .eq("role", "assistant")
+    .maybeSingle();
+  if (error) throw error;
+  if (!data) return null;
+  return {
+    id: data.id as string,
+    blocks: (data.blocks as UiBlock[]) ?? [],
+    text: (data.text as string) ?? "",
+    status: data.status as AssistantRow["status"],
+    actions: (data.actions as AgentAction[]) ?? [],
+  };
+}
+
+export async function updateAssistantRow(
+  ctx: ToolContext,
+  id: string,
+  patch: { blocks?: UiBlock[]; text?: string; status?: "working" | "completed" | "failed" },
+) {
+  const db = requireClient(ctx);
+  const update: Record<string, unknown> = {};
+  if (patch.blocks !== undefined) update.blocks = patch.blocks;
+  if (patch.text !== undefined) update.text = patch.text.slice(0, 60_000);
+  if (patch.status !== undefined) update.status = patch.status;
+  const { error } = await db.from("ai_chat_messages").update(update).eq("user_id", ctx.userId).eq("id", id);
+  if (error) throw error;
+}
 
 export async function finishAssistantMessage(ctx: ToolContext, id: string, patch: AssistantFinishPatch) {
   const db = requireClient(ctx);

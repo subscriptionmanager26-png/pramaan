@@ -35,20 +35,26 @@ const STABLE_PROMPT = `You are PocketEdge's AI assistant for Indian investors â€
 
 ## Mutual funds (MF AI threads)
 - On MF specialist threads you focus on Indian mutual funds: comparison, allocation, and education â€” not general chit-chat.
-- There is no mutual-fund screener database in this mode. Use market and portfolio tools for what is available.
-- Say clearly when a metric or NAV series is unavailable rather than inventing returns, ranks, or expense ratios.
-- Do not place mutual-fund orders. Do not claim access to proprietary screeners or databases you were not given.
+- Do not place mutual-fund orders.
+- Never invent NAVs, returns, ranks, or expense ratios. If no tool or specialist gave you a fund figure, say it is unavailable.
 
 ## Data discipline
 - Cite as-of times from tool results when quoting prices or portfolio values.
 - Use update_status before slow multi-tool steps.
 - When numbers disagree with what the client expects, explain the source and timestamp before reconciling.`;
 
+const SPECIALISTS_PROMPT = `## Specialist analysts
+- Fund numbers, comparisons, and screens come from the MF analyst via \`delegate_to_specialist\` (kind \`mf\`).
+- Call \`list_specialists\` first to see standing agents; reuse an agent of the same kind for follow-ups.
+- While a specialist runs, tell the client what you asked for and roughly how long; do not invent fund figures.
+- General education and portfolio context are fine while you wait; never make up NAVs, returns, ranks, or TER.`;
+
 export function buildDirectSystem(opts: {
   clientName: string;
   advisorId: string;
   threadId: string;
   zerodha: boolean;
+  specialists: boolean;
   memory: MemoryEntry[];
   now: Date;
 }): string {
@@ -82,6 +88,8 @@ MF specialist thread: ${mfThread ? "yes" : "no"}
 ## Memory pack (top entries)
 ${memoryLines}`;
 
+  const specialistBlock = opts.specialists ? `\n\n${SPECIALISTS_PROMPT}` : "";
+
   // Stable text first so the provider's automatic prefix cache can reuse it across users and turns.
-  return `${STABLE_PROMPT}\n\n${dynamic}`;
+  return `${STABLE_PROMPT}${specialistBlock}\n\n${dynamic}`;
 }

@@ -5,9 +5,13 @@ import type { AgentStreamEvent } from "@/lib/agent/sse";
 import { describeModel, getModel } from "@/lib/agent-v2/models";
 import { chooseAgentRoute } from "@/lib/agent-v2/run";
 import type { ToolContext } from "@/lib/agent-v2/types";
+import { getTask } from "@/lib/ai-direct/agents-store";
+import { cursorConfigured } from "@/lib/ai-direct/cursor";
+import { formatElapsed, settleAndDeliver } from "@/lib/ai-direct/delegate";
 import { buildDirectSystem } from "@/lib/ai-direct/prompt";
 import {
   finishAssistantMessage,
+  getAssistantRow,
   insertAssistantMessage,
   insertUserMessage,
   memoryPack,
@@ -21,6 +25,12 @@ import { getKiteConnection } from "@/lib/zerodha/user-store";
 /** Model calls per message (each tool round is one more call). */
 const MAX_STEPS = 10;
 const TEXT_EMIT_MS = 120;
+const SPECIALIST_WAIT_MS = 250_000;
+const SPECIALIST_POLL_MS = 5_000;
+
+function sleep(ms: number) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
 
 function sseFrame(event: AgentStreamEvent): string {
   return `event: ${event.type}\ndata: ${JSON.stringify(event)}\n\n`;
@@ -54,6 +64,9 @@ function toolLabel(name: string): string {
     memory_forget: "Saving to memory",
     propose_portfolio_holdings: "Preparing your holdings update",
     propose_order: "Preparing the order",
+    delegate_to_specialist: "Starting specialist",
+    check_specialist_task: "Checking specialist",
+    list_specialists: "Listing specialists",
     show_table: "Building a table",
     show_chart: "Drawing a chart",
     show_card: "Summarising",
@@ -115,17 +128,28 @@ export function runDirectChat(opts: {
           getKiteConnection(opts.ctx.userId).catch(() => null),
         ]);
         const zerodha = Boolean(kiteConn);
+        const specialists = cursorConfigured();
         const system = buildDirectSystem({
           clientName: opts.user.name || opts.user.email || "Client",
           advisorId: opts.advisorId,
           threadId: opts.threadId,
           zerodha,
+          specialists,
           memory,
           now: opts.ctx.now,
         });
 
-        const runtime: DirectToolRuntime = { ctx: opts.ctx, emit, zerodha, blocks: [], actions: [] };
-        const tools = toAiSdkToolSet(buildDirectTools({ zerodha }), runtime);
+        const runtime: DirectToolRuntime = {
+          ctx: opts.ctx,
+          emit,
+          zerodha,
+          blocks: [],
+          actions: [],
+          threadId: opts.threadId,
+          assistantMessageId: assistantId,
+          startedTasks: [],
+        };
+        const tools = toAiSdkToolSet(buildDirectTools({ zerodha, specialists }), runtime);
 
         // Same provider + fast/deep routing as Agent v2: Grok when XAI_API_KEY is set, else Claude.
         const route = chooseAgentRoute(opts.text);
@@ -195,8 +219,7 @@ export function runDirectChat(opts: {
         const cacheRead = usage.inputTokenDetails?.cacheReadTokens ?? 0;
         const cacheWrite = usage.inputTokenDetails?.cacheWriteTokens ?? 0;
 
-        await finishAssistantMessage(opts.ctx, assistantId, {
-          status: "completed",
+        const baseFinish = {
           blocks,
           actions: runtime.actions,
           model: modelLabel,
@@ -204,37 +227,123 @@ export function runDirectChat(opts: {
           output_tokens: outputTokens,
           cache_read_tokens: cacheRead,
           cache_write_tokens: cacheWrite,
-          // Provider prices change; derive cost later from tokens + model instead of hardcoding rates.
           cost_usd: null,
           latency_ms: latencyMs,
           first_token_ms: firstTokenMs,
           tool_calls: toolCalls,
           text: answer.slice(0, 60_000),
-        });
+        };
 
-        const final: AgentMessage = {
-          id: userMsg.id,
-          threadId: opts.threadId,
-          text: opts.text,
-          status: "completed",
-          createdAt: userMsg.createdAt,
-          completedAt: new Date().toISOString(),
-          blocks,
-          actions: runtime.actions,
-        };
-        const metrics = {
-          model: modelLabel,
-          route,
-          latencyMs,
-          firstTokenMs: firstTokenMs ?? "",
-          steps: steps.length,
-          toolCalls,
-          inputTokens,
-          outputTokens,
-          cacheRead,
-        };
-        emit({ type: "done", at: new Date().toISOString(), final, metrics });
-        console.info("[ai-direct]", JSON.stringify({ threadId: opts.threadId, ...metrics }));
+        if (runtime.startedTasks.length === 0) {
+          await finishAssistantMessage(opts.ctx, assistantId, {
+            ...baseFinish,
+            status: "completed",
+          });
+
+          const final: AgentMessage = {
+            id: userMsg.id,
+            threadId: opts.threadId,
+            text: opts.text,
+            status: "completed",
+            createdAt: userMsg.createdAt,
+            completedAt: new Date().toISOString(),
+            blocks,
+            actions: runtime.actions,
+          };
+          const metrics = {
+            model: modelLabel,
+            route,
+            latencyMs,
+            firstTokenMs: firstTokenMs ?? "",
+            steps: steps.length,
+            toolCalls,
+            inputTokens,
+            outputTokens,
+            cacheRead,
+          };
+          emit({ type: "done", at: new Date().toISOString(), final, metrics });
+          console.info("[ai-direct]", JSON.stringify({ threadId: opts.threadId, ...metrics }));
+        } else {
+          if (answer) emit({ type: "block", block: { kind: "markdown", text: answer } });
+
+          await finishAssistantMessage(opts.ctx, assistantId, {
+            ...baseFinish,
+            status: "working",
+          });
+
+          const taskStartedAt = new Map(runtime.startedTasks.map((t) => [t.taskId, Date.now()]));
+          const pending = new Set(runtime.startedTasks.map((t) => t.taskId));
+          // Measured from request start so the stream ends before the route's 300 s limit.
+          const waitUntil = started + SPECIALIST_WAIT_MS;
+
+          while (pending.size > 0 && Date.now() < waitUntil && !opts.signal.aborted) {
+            for (const taskId of [...pending]) {
+              const meta = runtime.startedTasks.find((t) => t.taskId === taskId);
+              try {
+                const row = await getTask(opts.ctx, taskId);
+                if (!row) {
+                  pending.delete(taskId);
+                  continue;
+                }
+                const settled = await settleAndDeliver(opts.ctx, row);
+                if (settled.done) {
+                  pending.delete(taskId);
+                  continue;
+                }
+              } catch (e) {
+                console.warn("[ai-direct] specialist check failed", e instanceof Error ? e.message : e);
+              }
+              const elapsed = formatElapsed(Date.now() - (taskStartedAt.get(taskId) ?? started));
+              if (meta) emit({ type: "status", label: `${meta.specialistName} is working… ${elapsed}` });
+            }
+            if (pending.size > 0) await sleep(SPECIALIST_POLL_MS);
+          }
+
+          const assistant = await getAssistantRow(opts.ctx, assistantId);
+          // If the client left, tasks keep running in Cursor; the row stays "working" until a later GET settles it.
+          const stillWorking = pending.size > 0;
+          const finalStatus = stillWorking ? "working" : (assistant?.status ?? "completed");
+
+          if (stillWorking) {
+            emit({ type: "status", label: "Still working — the answer will appear here." });
+          }
+
+          const finalBlocks = assistant?.blocks ?? blocks;
+          const finalMessage: AgentMessage = {
+            id: userMsg.id,
+            threadId: opts.threadId,
+            text: opts.text,
+            status: finalStatus,
+            createdAt: userMsg.createdAt,
+            completedAt: finalStatus === "completed" ? new Date().toISOString() : undefined,
+            blocks: finalBlocks,
+            actions: runtime.actions,
+          };
+
+          if (!stillWorking && assistant) {
+            await finishAssistantMessage(opts.ctx, assistantId, {
+              ...baseFinish,
+              status: "completed",
+              blocks: assistant.blocks,
+              text: assistant.text,
+            });
+          }
+
+          const metrics = {
+            model: modelLabel,
+            route,
+            latencyMs: Date.now() - started,
+            firstTokenMs: firstTokenMs ?? "",
+            steps: steps.length,
+            toolCalls,
+            inputTokens,
+            outputTokens,
+            cacheRead,
+            specialistWait: 1,
+          };
+          emit({ type: "done", at: new Date().toISOString(), final: finalMessage, metrics });
+          console.info("[ai-direct]", JSON.stringify({ threadId: opts.threadId, ...metrics }));
+        }
       } catch (e) {
         const aborted = opts.signal.aborted;
         const message = aborted ? "Stopped." : clientError(e);

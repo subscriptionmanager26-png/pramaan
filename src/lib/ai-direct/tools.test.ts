@@ -4,6 +4,19 @@ import test from "node:test";
 import type { AgentStreamEvent } from "@/lib/agent/sse";
 import { buildDirectTools } from "@/lib/ai-direct/tools";
 
+function testRuntime() {
+  return {
+    ctx: { userId: "u", accessToken: "t", now: new Date() },
+    emit: () => undefined,
+    zerodha: false,
+    blocks: [],
+    actions: [] as import("@/lib/agent/types").AgentAction[],
+    threadId: "adv_mf",
+    assistantMessageId: "00000000-0000-4000-8000-000000000001",
+    startedTasks: [] as Array<{ taskId: string; specialistName: string }>,
+  };
+}
+
 test("buildDirectTools: no zerodha tool when zerodha false", () => {
   const tools = buildDirectTools({ zerodha: false });
   assert.equal(
@@ -29,13 +42,7 @@ test("propose_order: LIMIT without price is error", async () => {
   assert.ok(tool);
   const out = await tool.run(
     { symbol: "INFY", side: "BUY", quantity: 1, order_type: "LIMIT", rationale: "test" },
-  {
-      ctx: { userId: "u", accessToken: "t", now: new Date() },
-      emit: () => undefined,
-      zerodha: false,
-      blocks: [],
-      actions: [],
-    },
+    testRuntime(),
   );
   assert.equal(out.isError, true);
 });
@@ -45,13 +52,7 @@ test("propose_portfolio_holdings: dedupes tickers last wins and emits action", a
   assert.ok(tool);
   const events: AgentStreamEvent[] = [];
   const actions: import("@/lib/agent/types").AgentAction[] = [];
-  const rt = {
-    ctx: { userId: "u", accessToken: "t", now: new Date() },
-    emit: (e: AgentStreamEvent) => events.push(e),
-    zerodha: false,
-    blocks: [],
-    actions,
-  };
+  const rt = { ...testRuntime(), emit: (e: AgentStreamEvent) => events.push(e), actions };
   const out = await tool.run(
     {
       summary: "Update book",
@@ -79,13 +80,7 @@ test("show_table: pushes block and emits", async () => {
   const tool = buildDirectTools({ zerodha: false }).find((t) => t.def.name === "show_table");
   assert.ok(tool);
   const events: AgentStreamEvent[] = [];
-  const rt = {
-    ctx: { userId: "u", accessToken: "t", now: new Date() },
-    emit: (e: AgentStreamEvent) => events.push(e),
-    zerodha: false,
-    blocks: [],
-    actions: [],
-  };
+  const rt = { ...testRuntime(), emit: (e: AgentStreamEvent) => events.push(e) };
   const out = await tool.run(
     {
       columns: [{ key: "a", label: "A" }],
@@ -96,4 +91,33 @@ test("show_table: pushes block and emits", async () => {
   assert.equal(out.content, "shown");
   assert.equal(rt.blocks.length, 1);
   assert.equal(events[0]?.type, "block");
+});
+
+test("buildDirectTools: no specialist tools when specialists flag false", () => {
+  const tools = buildDirectTools({ zerodha: false, specialists: false });
+  assert.equal(
+    tools.some((t) => t.def.name === "delegate_to_specialist"),
+    false,
+  );
+});
+
+test("delegate_to_specialist: rejects bad kind and short task without network", async () => {
+  const prev = process.env.CURSOR_API_KEY;
+  process.env.CURSOR_API_KEY = "test-key-for-tools";
+  try {
+    const tools = buildDirectTools({ zerodha: false, specialists: true });
+    const delegate = tools.find((t) => t.def.name === "delegate_to_specialist");
+    assert.ok(delegate);
+    const rt = testRuntime();
+    const badKind = await delegate.run(
+      { kind: "not_a_kind", task: "Compare HDFC Flexi Cap vs Parag Parikh Flexi Cap over 5 years." },
+      rt,
+    );
+    assert.equal(badKind.isError, true);
+    const short = await delegate.run({ kind: "mf", task: "too short" }, rt);
+    assert.equal(short.isError, true);
+  } finally {
+    if (prev === undefined) delete process.env.CURSOR_API_KEY;
+    else process.env.CURSOR_API_KEY = prev;
+  }
 });

@@ -123,6 +123,7 @@ export function PramaanAgentChat() {
   /** Id chosen for the current draft send (before URL updates). */
   const draftSendIdRef = useRef<string | null>(null);
   /** In-flight first send — used to detect silent wipe back to New chat. */
+  const directSendInFlightRef = useRef(false);
   const pendingSendRef = useRef<{
     optimisticId: string;
     sendThreadId: string;
@@ -351,11 +352,13 @@ export function PramaanAgentChat() {
 
   const working = messages.some((m) => m.status === "working");
   useEffect(() => {
-    // Direct mode streams the whole reply on the POST; polling would race the live blocks.
-    if (!working || !threadId || directMode) return;
+    if (!working || !threadId) return;
+    if (directMode && directSendInFlightRef.current) return;
+    const intervalMs = directMode ? 8000 : 4000;
     const id = window.setInterval(() => {
+      if (directMode && directSendInFlightRef.current) return;
       void authHeaders().then((headers) => loadThread(headers, { includeLibrary: false }));
-    }, 4000);
+    }, intervalMs);
     return () => window.clearInterval(id);
   }, [working, authHeaders, loadThread, threadId, directMode]);
 
@@ -547,6 +550,8 @@ export function PramaanAgentChat() {
       setError("Attachments are not supported in direct mode yet.");
       return false;
     }
+    directSendInFlightRef.current = true;
+    let threadStillWorking = false;
     const localId = `local-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
     let currentId = localId;
     const optimistic: AgentMessage = {
@@ -607,6 +612,9 @@ export function PramaanAgentChat() {
             );
             if (event.type === "done" || event.type === "error") {
               finished = true;
+              if (event.type === "done" && event.final?.status === "working") {
+                threadStillWorking = true;
+              }
               if (event.type === "error") setError(event.message || "The assistant could not finish this message.");
               if (event.metrics) console.info("[ai-direct]", event.metrics);
             }
@@ -620,7 +628,13 @@ export function PramaanAgentChat() {
       fail(e instanceof Error ? e.message : "Something went wrong.");
       return false;
     } finally {
-      upsertThread({ id: sendThreadId, title, updatedAt: new Date().toISOString(), working: false });
+      directSendInFlightRef.current = false;
+      upsertThread({
+        id: sendThreadId,
+        title,
+        updatedAt: new Date().toISOString(),
+        working: threadStillWorking,
+      });
     }
   }
 
