@@ -60,7 +60,23 @@ export function PramaanAgentChat() {
   const auth = usePocketedgeAuth();
   const advisorId = activeAdvisorId ?? DEFAULT_ADVISOR_ID;
   const advisor = getAdvisor(advisorId);
-  const directMode = useSyncExternalStore(subscribeDirectMode, directModeSnapshot, directModeServerSnapshot);
+  const [directAllowed, setDirectAllowed] = useState(false);
+  useEffect(() => {
+    if (!aiDirectChatAvailable()) return;
+    let cancelled = false;
+    void pocketedgeAuthHeaders()
+      .then((headers) => fetch("/api/ai/chat?access=1", { headers, cache: "no-store" }))
+      .then((res) => {
+        if (!cancelled) setDirectAllowed(res.ok);
+      })
+      .catch(() => undefined);
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+  const directPreferred = useSyncExternalStore(subscribeDirectMode, directModeSnapshot, directModeServerSnapshot);
+  // Only allow-listed users (checked by the server) get the prototype, whatever the stored preference says.
+  const directMode = directAllowed && directPreferred;
   const toggleDirectMode = useCallback(() => writeDirectModePreference(!directModeSnapshot()), []);
   // The credits outage pauses the Cursor-backed path only; direct mode calls the model itself.
   const chatPaused = isAgenticAdvisorChatPaused(advisor) && !directMode;
@@ -981,7 +997,7 @@ export function PramaanAgentChat() {
     />
   );
 
-  const directToggle = aiDirectChatAvailable() ? (
+  const directToggle = directAllowed ? (
     <button
       type="button"
       onClick={toggleDirectMode}

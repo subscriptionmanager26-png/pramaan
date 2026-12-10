@@ -24,6 +24,8 @@ export async function GET(request: Request) {
   if (!accessToken) return NextResponse.json({ error: "unauthorized" }, { status: 401 });
 
   const url = new URL(request.url);
+  // Access probe: the UI shows the toggle only when this returns 200.
+  if (url.searchParams.get("access") === "1") return NextResponse.json({ allowed: true });
   const threadId = url.searchParams.get("threadId") ?? "";
   if (!isValidThreadId(threadId)) {
     return NextResponse.json({ error: "invalid_thread" }, { status: 400 });
