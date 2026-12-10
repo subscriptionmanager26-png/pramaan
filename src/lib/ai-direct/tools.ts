@@ -8,6 +8,11 @@ import type { AgentStreamEvent } from "@/lib/agent/sse";
 import { kiteHttpCall } from "@/lib/zerodha/kite-mcp-http";
 import { KiteMcpConsentRequired, KiteMcpUnauthorized } from "@/lib/zerodha/kite-mcp-oauth";
 
+import { listUserAgents } from "@/lib/ai-direct/agents-store";
+import { getTask } from "@/lib/ai-direct/agents-store";
+import { settleAndDeliver, startSpecialistTask } from "@/lib/ai-direct/delegate";
+import { cursorConfigured } from "@/lib/ai-direct/cursor";
+import { getSpecialist, listSpecialists } from "@/lib/ai-direct/specialists";
 import {
   memoryForget,
   memorySave,
@@ -24,6 +29,9 @@ export type DirectToolRuntime = {
   zerodha: boolean;
   blocks: UiBlock[];
   actions: AgentAction[];
+  threadId: string;
+  assistantMessageId: string;
+  startedTasks: Array<{ taskId: string; specialistName: string }>;
 };
 
 /** Provider-neutral tool definition (JSON Schema input), adapted to the AI SDK below. */
@@ -511,9 +519,114 @@ const zerodhaTool: DirectTool = {
   },
 };
 
-export function buildDirectTools(opts: { zerodha: boolean }): DirectTool[] {
+function specialistKindEnum(): [string, ...string[]] {
+  const kinds = listSpecialists().map((s) => s.kind);
+  return kinds.length ? (kinds as [string, ...string[]]) : ["mf"];
+}
+
+function specialistTools(): DirectTool[] {
+  const kindEnum = specialistKindEnum();
+  const delegateSchema = z.object({
+    kind: z.enum(kindEnum),
+    task: z.string().min(10).max(8000),
+    agent_id: z.string().uuid().optional(),
+  });
+  const checkTaskSchema = z.object({ task_id: z.string().uuid() });
+
+  return [
+    {
+      def: toolDef(
+        "list_specialists",
+        "List specialist cloud analysts and this client's standing agents. Reuse an agent of the same kind for follow-ups so it keeps context.",
+        z.object({}),
+      ),
+      run: async (_input, rt) => {
+        const catalog = listSpecialists().map((s) => ({
+          kind: s.kind,
+          name: s.name,
+          description: s.description,
+          typicalMinutes: s.typicalMinutes,
+        }));
+        const agents = await listUserAgents(rt.ctx);
+        const payload = {
+          specialists: catalog,
+          your_agents: agents.map((a) => ({
+            id: a.id,
+            kind: a.kind,
+            title: a.title,
+            summary: a.summary,
+            status: a.status,
+            last_used_at: a.last_used_at,
+          })),
+          note: "Reuse an agent of the same kind for follow-ups so it keeps conversation context.",
+        };
+        return { content: JSON.stringify(payload) };
+      },
+    },
+    {
+      def: toolDef(
+        "delegate_to_specialist",
+        "Hand a self-contained research brief to a specialist cloud agent (fund names, horizon, what to compare). Max two per message.",
+        delegateSchema,
+      ),
+      run: async (input, rt) => {
+        const parsed = delegateSchema.safeParse(input);
+        if (!parsed.success) return invalidInput(parsed.error.issues);
+        if (!getSpecialist(parsed.data.kind)) {
+          return { isError: true, content: JSON.stringify({ error: `Unknown specialist kind: ${parsed.data.kind}` }) };
+        }
+        if (parsed.data.task.trim().length < 10) {
+          return { isError: true, content: JSON.stringify({ error: "Task is too short." }) };
+        }
+        if (rt.startedTasks.length >= 2) {
+          return { isError: true, content: JSON.stringify({ error: "At most two specialist delegations per message." }) };
+        }
+        try {
+          const started = await startSpecialistTask(rt.ctx, {
+            kind: parsed.data.kind,
+            task: parsed.data.task,
+            agentId: parsed.data.agent_id,
+            threadId: rt.threadId,
+            assistantMessageId: rt.assistantMessageId,
+          });
+          rt.startedTasks.push({ taskId: started.taskId, specialistName: started.specialistName });
+          rt.emit({ type: "status", label: `${started.specialistName} is working…` });
+          return {
+            content: `Started (task ${started.taskId}). It usually takes ${started.typicalMinutes} minutes. Tell the user what you asked for and that the result will appear here; meanwhile you may share general context but no fund numbers.`,
+          };
+        } catch (e) {
+          const msg = e instanceof Error ? e.message : "Could not start specialist task.";
+          return { isError: true, content: JSON.stringify({ error: msg }) };
+        }
+      },
+    },
+    {
+      def: toolDef("check_specialist_task", "Poll one delegated specialist task by id and return status or result.", checkTaskSchema),
+      run: async (input, rt) => {
+        const parsed = checkTaskSchema.safeParse(input);
+        if (!parsed.success) return invalidInput(parsed.error.issues);
+        const row = await getTask(rt.ctx, parsed.data.task_id);
+        if (!row) return { isError: true, content: JSON.stringify({ error: "No task with that id." }) };
+        const settled = await settleAndDeliver(rt.ctx, row);
+        if (!settled.done) {
+          return { content: JSON.stringify({ task_id: row.id, status: "running" }) };
+        }
+        return {
+          content: JSON.stringify({
+            task_id: row.id,
+            status: settled.ok ? "completed" : "failed",
+            result: settled.result,
+          }),
+        };
+      },
+    },
+  ];
+}
+
+export function buildDirectTools(opts: { zerodha: boolean; specialists?: boolean }): DirectTool[] {
   const tools = [...agentV2DirectTools(), ...builtInTools];
   if (opts.zerodha) tools.push(zerodhaTool);
+  if (opts.specialists && cursorConfigured()) tools.push(...specialistTools());
   return tools;
 }
 

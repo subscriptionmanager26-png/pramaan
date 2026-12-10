@@ -1,13 +1,15 @@
 import { NextResponse } from "next/server";
 
-import { aiDirectAllowed, aiDirectChatEnabled } from "@/lib/ai-direct/flag";
+import { aiAgentsAllowed, aiDirectAllowed, aiDirectChatEnabled } from "@/lib/ai-direct/flag";
+import { cursorConfigured } from "@/lib/ai-direct/cursor";
+import { settleThread } from "@/lib/ai-direct/delegate";
 import { listThreadMessages } from "@/lib/ai-direct/store";
 import { runDirectChat } from "@/lib/ai-direct/run";
 import { isValidThreadId } from "@/lib/agent/thread-id";
 import { accessTokenFromRequest, pocketedgeUserFromRequest } from "@/lib/pocketedge/session";
 
 export const dynamic = "force-dynamic";
-export const maxDuration = 120;
+export const maxDuration = 300;
 
 function notFound() {
   return NextResponse.json({ error: "not_found" }, { status: 404 });
@@ -32,7 +34,15 @@ export async function GET(request: Request) {
   }
 
   try {
-    const messages = await listThreadMessages({ userId: user.id, accessToken, now: new Date() }, threadId);
+    const ctx = { userId: user.id, accessToken, now: new Date() };
+    if (cursorConfigured() && aiAgentsAllowed(user)) {
+      try {
+        await settleThread(ctx, threadId);
+      } catch (e) {
+        console.error("[ai-direct] settleThread failed", e instanceof Error ? e.message : e);
+      }
+    }
+    const messages = await listThreadMessages(ctx, threadId);
     return NextResponse.json({ messages });
   } catch (e) {
     console.error("[ai-direct] history load failed", e instanceof Error ? e.message : e);

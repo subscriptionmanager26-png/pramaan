@@ -38,6 +38,25 @@ Direct: UI → POST /api/ai/chat (pramaan) → Grok via the AI SDK (streaming, t
     queries: thread upsert (2), insert user row, insert assistant row, last 20 rows of history, top 12
     memories. Finishing the turn is one update.
   - Nothing reads `personal_agents_store` except the existing single-row Kite connection lookup.
+## Specialist cloud agents
+
+When `CURSOR_API_KEY` is set on the server, the direct assistant can delegate fund research to **Cursor Cloud
+Agents** while keeping the user in the same chat:
+
+- **Manager + workers**: Grok (direct `streamText` loop) plans the answer and calls `delegate_to_specialist`.
+  Each worker is a cloud agent in the MF screener repo, with instructions inlined (no MCP tools on the worker).
+- **Registry** (`ai_agents`): per-user standing agents (`kind`, `cursor_agent_id`, title, summary, status).
+  Reuse the same row for follow-ups via `agent_id` so the cloud agent keeps thread context.
+- **Tasks** (`ai_agent_tasks`): one row per delegation, linked to the assistant message and Cursor `run_id`.
+  At most **two** running tasks per user; at most **two** delegations per manager message.
+- **Results**: while the POST is open, the run loop polls Cursor every 5 s (up to ~250 s) and appends
+  `**From the MF analyst**` markdown to the assistant row. If the client leaves early, `GET ?threadId=`
+  calls `settleThread` before returning history. Tasks older than 30 minutes are marked failed (`timed out`).
+- **Env**: `CURSOR_API_KEY` (required for specialists), `AI_AGENTS_ALLOWED_EMAILS` (required; only these accounts get specialists, and empty means nobody), `AI_AGENT_MF_REPOSITORY` (default Mutualfundscreener
+  GitHub URL), `AI_AGENT_MF_REF` (default `main`). No personal-agents, job queue, or webhook.
+
+Migration: `supabase/pocketedge-migrations/20261210120000_ai_agents.sql` (not yet applied).
+
 - UI: a "Fast AI (beta)" pill in the chat header (desktop header only for now). It appears only when the
   build has `NEXT_PUBLIC_AI_DIRECT_CHAT=1`. The choice is remembered per browser.
   - Direct mode keeps its own history for the same thread id, and doesn't poll, warm or use the PA cache.
@@ -113,8 +132,9 @@ because the project is I/O-throttled.
    fresh threads.
 5. **Slack**: `handle-slack.ts`, Slack install/OAuth and channel replies are not ported. This needs a
    Slack events route in pramaan that calls the same `runDirectChat` core with a non-SSE sink.
-6. **MF screener data**: MF AI answered from a local Postgres inside the Cursor VM. The direct path has
-   no MF dataset. It either needs hosted tables or an API, or it keeps "deep research" on Cursor.
+6. **MF screener data**: MF numbers in direct mode come from the MF analyst cloud agent (see Specialist cloud
+   agents above). Workers still have no `show_table` / memory MCP inside the VM — tables are markdown in the
+   appended block. No webhook; settlement is on stream wait or the next GET.
 7. **Dropped PA features**:
    - workspace skills and instructions, company MCP servers, user MCP connections
    - the credential vault and browser automation
