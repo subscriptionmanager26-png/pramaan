@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "cumi-infineon-sic-wafers-december-2026",
+    title: "Murugappa's CUMI will build a $141 million silicon carbide wafer plant with Infineon",
+    summary:
+      "Carborundum Universal Ltd said on 10 December 2026 it signed technology and supply agreements with Germany's Infineon Technologies to build a roughly $141 million silicon carbide substrate wafer factory in India, with Infineon licensing crystal growth and cold-split processes and committing to buy qualified 200 mm wafers for EV, grid and data-centre chips.",
+    category: "industry",
+    companyOrSector: "Semiconductors / industrials",
+    publishedAt: "2026-12-10T22:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("cumi-infineon-sic-wafers-december-2026"),
+    keyTakeaways: [
+      "CUMI's 10 December 2026 exchange filing pegs total capex at about $141 million over five years, funded with equity, central and state subsidies under India Semiconductor Mission 2.0, and debt if required.",
+      "Infineon will transfer boule growth and proprietary Cold Split know-how, charge a €7 million licence fee in tranches after approvals, and sign a volume purchase agreement as anchor customer.",
+      "Silicon carbide wafers feed high-power chips used in electric vehicles, fast chargers, renewables and artificial intelligence data centres, where Murugappa Group already backs OSAT and fabless ventures.",
+    ],
+    body: [
+      "What's going on here?",
+      "India still imports an estimated 60 to 70 percent of advanced semiconductor kits, so policymakers have been offering fiscal support for substrate and packaging plants that sit upstream of chip designers. On 10 December 2026 Carborundum Universal Ltd, the Murugappa Group materials firm, told exchanges it signed a strategic partnership with Infineon Technologies AG of Germany to set up a silicon carbide substrate wafer facility through a wholly owned subsidiary. The proposed spend is about $141 million, or roughly €120 million, spread over five years. CUMI has applied to the Digital India Corporation under the Ministry of Electronics and Information Technology for approval and subsidies under India Semiconductor Mission 2.0. Infineon will act as technology provider and anchor offtaker. Parallel agreements cover licence and support for boule growth, transfer of Cold Split intellectual property, and a framework to qualify and purchase 200 mm wafers. The Murugappa portfolio already includes CG Semi's planned OSAT campus in Sanand and chip designer Axiro Semiconductor, so the wafer project closes another gap in the domestic supply chain.",
+      "What does this mean?",
+      "Substrate capacity is the bottleneck before fabs can promise stable yields on silicon carbide power devices. A qualified Indian source lowers freight and customs risk for automakers rolling out 800-volt platforms and for grid contractors building solar plus storage parks. Infineon's purchase commitment de-risks early revenue while third-party sales would still pay royalties to Munich under the licence. Implementation hinges on ISM 2.0 funding letters, export-control clearances, incorporation of the project company, and product qualification timelines that typically run longer than building shells. Competitors such as Vedanta-linked projects and global incumbents will watch substrate pricing once commercial wafers ship.",
+      "Why should I care?",
+      "If you supply heat sinks, inverters or charging equipment, track CUMI filings on financial closure and sample certification dates because design wins often freeze once a wafer source is qualified. Policy watchers should see whether ISM 2.0 awards keep pace with the wave of MoUs announced in 2025 and 2026. Investors in Murugappa-linked listed names should weigh equity calls against the group's simultaneous OSAT and green energy bets. Follow MeitY approval status, state incentive negotiations, and Infineon's quarterly commentary on supplier diversification out of Asia.",
+    ],
+  },
+  {
+    slug: "rbi-nbfc-25-percent-approval-december-2026",
+    title: "The RBI wants prior sign-off before anyone owns a quarter of an NBFC",
+    summary:
+      "Draft Reserve Bank of India directions released on 10 December 2026 would require mandatory prior approval when a shareholder or acquirer would hold 25 percent or more of a non-banking financial company, tightening fit-and-proper scrutiny of large stakes in shadow lenders that do not face full bank-style ownership rules today.",
+    category: "industry",
+    companyOrSector: "NBFC regulation",
+    publishedAt: "2026-12-10T21:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("rbi-nbfc-25-percent-approval-december-2026"),
+    keyTakeaways: [
+      "The draft defines a significant holding as 25 percent or more of voting power in an NBFC, aligning the trigger with prior consultation thresholds used in several bank ownership rules.",
+      "Prospective buyers would need RBI clearance before crossing the line, extending fit-and-proper reviews beyond promoters to large financial and strategic investors.",
+      "The proposal lands the same week the central bank published voluntary artificial intelligence guidance for banks, signalling broader tightening of regulated lender governance.",
+    ],
+    body: [
+      "What's going on here?",
+      "Non-banking financial companies lend like banks but historically faced lighter ownership scrutiny once they stayed below promoter change-of-control tests. As several large NBFCs approached bank-scale balance sheets, the Reserve Bank of India has been harmonising oversight with the scale-based framework it uses for deposit-taking lenders. Reporting on 10 December 2026, including a market pulse summary of regulatory filings, said the RBI circulated draft directions that would treat an aggregate 25 percent shareholding as a significant holding. Crossing that threshold would require prior approval from the regulator, not only post-facto disclosure. The language mirrors fit-and-proper questionnaires already used when investors seek to buy sizeable stakes in private banks. The draft is part of a week in which the RBI also issued voluntary artificial intelligence adoption guidance for banks and continued pressing upper-layer NBFCs on capital and governance.",
+      "What does this mean?",
+      "Private equity and strategic buyers bidding for control or near-control blocks in finance companies must budget months for RBI questionnaires on funding sources, related parties and track records. Sellers cannot close block deals on exchange timelines alone when the buyer intends to land above one quarter of voting rights. NBFC boards may see more frequent pre-clearance discussions before qualified institutional placements or preferential allotments that could push an investor over the line. The rule does not by itself cap foreign ownership, but it gives the RBI a veto point similar to banking licences. Smaller stakes below 25 percent remain governed by existing disclosure norms.",
+      "Why should I care?",
+      "If you invest in listed NBFCs, expect deal headlines to mention RBI approval risk whenever a buyer targets a quarter or more of the register. Borrowers are unlikely to see product changes immediately, but slower capital raises can tighten credit in stressed names. Lawyers structuring mergers between NBFCs and banks should map the new threshold against Competition Commission timelines. Watch the final notification, comment-window submissions, and whether the RBI aligns the definition with Securities and Exchange Board of India takeover code percentages.",
+    ],
+  },
+  {
+    slug: "sebi-broker-error-profit-ipf-december-2026",
+    title: "SEBI wants brokers to send error-trade profits to the investor protection fund",
+    summary:
+      "A Securities and Exchange Board of India consultation paper dated 10 December 2026 proposes that net gains from same-day liquidation of mistaken client trades routed through broker error accounts be credited to stock exchange investor protection funds, removing the incentive to misuse error books while leaving losses with the broker.",
+    category: "industry",
+    companyOrSector: "Market regulation / broking",
+    publishedAt: "2026-12-10T21:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sebi-broker-error-profit-ipf-december-2026"),
+    keyTakeaways: [
+      "Profits on non-institutional erroneous trades would be calculated at the client permanent account number level for each stock symbol before netting to the exchange investor protection fund.",
+      "Brokers may net profits and losses across equity and equity derivatives at the same client PAN, addressing hedging cases raised by market participants.",
+      "Institutional error trades would stay outside the proposal because of basket complexity and stronger client safeguards.",
+    ],
+    body: [
+      "What's going on here?",
+      "When a broker fat-fingers an order or mis-tags a client code, exchanges allow the firm to park the position in a designated error account and square it off. If prices move favourably before liquidation, the broker can keep the gain under today's practice, which critics say encourages sloppy controls. On 10 December 2026 the Securities and Exchange Board of India released a consultation paper, discussed at its Secondary Market Advisory Committee in November, proposing a new rule. Net profits from erroneous non-institutional trades moved into a broker's error account on the same trading day would flow to the relevant stock exchange investor protection fund. Calculation would happen at each client's permanent account number for every symbol. Losses would still stay with the broker. The draft allows netting of profits and losses across equity and equity derivatives at the PAN level so hedged mistakes are not penalised twice. Institutional trades would be exempt, and shifting partial liquidations across unrelated client codes would be treated as non-genuine modifications.",
+      "What does this mean?",
+      "Brokers lose a small but controversial revenue line tied to operational errors, which should push faster automated checks before orders hit the market. Retail and wealthy clients gain a moral safeguard that windfall gains from their mis-allocated trades do not stay with the intermediary. Investor protection funds, used for compensating victims of fraud and defaults, would see incremental inflows that are modest compared with major scam recoveries but symbolically important. Compliance teams must rebuild surveillance to sequence liquidations without gaming which lots offset gains.",
+      "Why should I care?",
+      "If you trade through an app or full-service broker, read consent emails on policy changes and keep screenshots when you dispute mis-booked trades. Investors in listed brokerage stocks should treat this as a minor revenue hygiene issue rather than a demand shock. Comments on the consultation are open until 31 December 2026. Watch the final circular, whether exchanges amend error-account manuals the same week, and any broker litigation arguing the rule overrides contract terms.",
+    ],
+  },
+  {
+    slug: "au-sfb-qip-universal-bank-december-2026",
+    title: "AU Small Finance Bank raised ₹6,000 crore to fund its universal bank shift",
+    summary:
+      "AU Small Finance Bank Ltd completed a ₹6,000 crore qualified institutional placement on 10 December 2026 at ₹960 per share after bids exceeded ₹19,000 crore, lifting pro forma capital adequacy toward 23.3 percent as it prepares for Reserve Bank approval to become a universal bank.",
+    category: "industry",
+    companyOrSector: "Small finance banks",
+    publishedAt: "2026-12-10T20:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("au-sfb-qip-universal-bank-december-2026"),
+    keyTakeaways: [
+      "The bank exercised the full ₹2,000 crore greenshoe on top of a ₹4,000 crore base issue, allotting 6.25 crore shares to 58 bidders at a 1.2 percent discount to the 7 December 2026 close.",
+      "Management said pro forma capital adequacy rises from 18.5 percent to about 23.3 percent and Tier-I from 16.8 percent to 21.5 percent as of 30 September 2026.",
+      "AU SFB holds in-principle Reserve Bank consent to transition from small finance bank status and pitches the raise as fuel for the next decade of balance-sheet growth.",
+    ],
+    body: [
+      "What's going on here?",
+      "Small finance banks that outgrow their niche need equity before regulators let them compete for current accounts and corporate loans like universal lenders. AU Small Finance Bank Ltd, India's largest small finance bank by assets, told exchanges on 10 December 2026 that it closed a qualified institutional placement worth ₹6,000 crore, the largest equity raise in its history. The capital raising committee fixed ₹960 per share, a 1.2 percent discount to the 7 December closing price of ₹971.80. Investors bid more than ₹19,000 crore against the base issue size of ₹4,000 crore, prompting the bank to exercise the entire ₹2,000 crore greenshoe. It allotted 6.25 crore equity shares to 58 institutional bidders, including sovereign wealth funds, global asset managers, domestic insurers, pension funds, mutual funds and alternative investment funds. On a pro forma basis as of 30 September 2026, the bank expects capital adequacy to rise from 18.5 percent to 23.3 percent and Tier-I capital from 16.8 percent to 21.5 percent. Founder and chief executive Sanjay Agarwal framed the issue as preparation for the next growth phase and the transition toward universal bank status, for which the Reserve Bank of India has already granted in-principle approval.",
+      "What does this mean?",
+      "Thicker capital buffers let AU chase vehicle, secured business and housing loans without bumping into regulatory speed limits. The modest pricing discount signals confidence that institutions wanted size more than a bargain entry point. Universal bank conversion would widen permissible products and branch economics, though execution still needs final RBI sign-off and technology spend. Competing NBFCs and private banks may respond with their own capital raises if they fear AU scaling faster in Rajasthan and Maharashtra strongholds.",
+      "Why should I care?",
+      "If you borrow from AU for a car, tractor or small business, branch credit policies may loosen slightly as capital ratios improve. Depositors gain comfort from higher Tier-I, though deposit rates still track market competition rather than CAR alone. Equity investors should watch dilution against loan growth guidance in upcoming results. Track RBI final approval on universal bank conversion, quarterly slippage trends, and whether AU deploys the cash into secured assets versus unsecured personal credit.",
+    ],
+  },
+  {
+    slug: "heritage-foods-paneer-plant-december-2026",
+    title: "Heritage Foods opened a ₹75 crore paneer line near Tirupati",
+    summary:
+      "Heritage Foods Ltd inaugurated a paneer plant at its Gokul unit near Tirupati on 10 December 2026, spending about ₹75 crore to add one tonne per hour of output and lifting group paneer capacity to 34 tonnes per day as packaged dairy demand rises in retail and food service.",
+    category: "industry",
+    companyOrSector: "Dairy / packaged foods",
+    publishedAt: "2026-12-10T20:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("heritage-foods-paneer-plant-december-2026"),
+    keyTakeaways: [
+      "The facility processes about 7,500 litres of milk per hour alongside one tonne per hour of paneer, with management guiding roughly ₹280 crore of annual net revenue at full utilisation.",
+      "Vice chairperson Bhuvaneswari Nara led the inauguration, citing rising household and food-service demand for paneer and other value-added dairy.",
+      "The investment extends Heritage's Andhra footprint where it already runs milk procurement networks tied to Tirupati consumption clusters.",
+    ],
+    body: [
+      "What's going on here?",
+      "Urban shoppers are buying more ready-to-cook dairy than loose milk alone, and paneer sits on the intersection of vegetarian protein and festival cooking. On 10 December 2026 Heritage Foods Ltd said it commissioned a new paneer plant at its Gokul facility near Tirupati in Andhra Pradesh. The project cost about ₹75 crore and adds one tonne per hour of paneer capacity while handling around 7,500 litres of milk per hour on adjacent lines. Company-wide paneer output now reaches 34 tonnes per day. Management expects the plant to generate about ₹280 crore of annual net revenue once utilisation ramps. Vice chairperson and managing director Bhuvaneswari Nara told reporters the line supports long-term expansion across value-added dairy as consumers stock pantries beyond liquid milk. Heritage already sources milk across southern states; Tirupati offers strong proximity to temple-town retail and quick-service restaurants.",
+      "What does this mean?",
+      "Dedicated paneer lines improve yield versus ad hoc conversion of surplus milk, which stabilises margins when raw milk prices swing. Higher capacity lets Heritage bid for modern trade shelf space and institutional contracts with hotel chains that want consistent cube size and moisture specs. Farmers supplying the Gokul cluster gain another captive outlet, reducing pour-out risk on flush days. Competitors such as Amul, Mother Dairy and regional cooperatives still dominate national paneer volumes, so Heritage's push is a share grab in south India rather than a category creation story.",
+      "Why should I care?",
+      "If you run a restaurant or cloud kitchen in Andhra Pradesh or Telangana, negotiate supply contracts early because new lines often prioritise anchor buyers during ramp-up. Shoppers should watch whether modern trade promotions appear once the plant hits steady output. Investors in Heritage should compare value-added mix in the next quarterly filing against capex payback assumptions. Track milk procurement prices in Andhra, competitor paneer price lists, and whether Heritage exports any output to Gulf retail chains.",
+    ],
+  },
+  {
     slug: "rbi-ai-financial-sector-framework-december-2026",
     title: "The RBI told banks to write board-level rules before AI spreads further",
     summary:
@@ -19152,6 +19272,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "cumi-infineon-sic-wafers-december-2026": "policy",
+  "rbi-nbfc-25-percent-approval-december-2026": "policy",
+  "sebi-broker-error-profit-ipf-december-2026": "policy",
+  "au-sfb-qip-universal-bank-december-2026": "markets",
+  "heritage-foods-paneer-plant-december-2026": "companies",
   "rbi-ai-financial-sector-framework-december-2026": "policy",
   "railways-png-households-december-2026": "policy",
   "india-data-centre-equity-funding-december-2026": "markets",

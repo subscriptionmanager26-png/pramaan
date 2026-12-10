@@ -4200,6 +4200,58 @@ def zydus_guselkumab_biosimilar_december_2026(d: ImageDraw.ImageDraw) -> None:
     d.line([(1020, 400), (1140, 400)], fill=GOLD, width=4)
 
 
+def cumi_infineon_sic_wafers_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Wafer disc with cold-split chevrons and EV power arc."""
+    d.ellipse([160, 260, 440, 540], outline=BLUE, width=10)
+    d.ellipse([220, 320, 380, 480], fill=YELLOW)
+    d.line([(300, 360), (300, 440)], fill=RED, width=6)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.polygon([(720, 520), (880, 280), (1040, 520)], fill=BLUE)
+    d.rectangle([820, 360, 940, 420], fill=RED)
+
+
+def rbi_nbfc_25_percent_approval_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Policy columns with narrowing ownership gate."""
+    d.rectangle([140, 220, 460, 560], fill=BLUE)
+    for y in range(280, 520, 60):
+        d.rectangle([200, y, 400, y + 30], fill=CREAM)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.polygon([(700, 560), (820, 300), (940, 560)], fill=RED)
+    d.rectangle([760, 400, 880, 440], fill=YELLOW)
+
+
+def sebi_broker_error_profit_ipf_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Error pipe diverting gains into investor shield vault."""
+    d.line([(160, 400), (460, 400)], fill=BLUE, width=14)
+    d.polygon([(460, 400), (520, 360), (520, 440)], fill=BLUE)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rounded_rectangle([680, 320, 900, 480], radius=16, fill=RED)
+    d.polygon([(780, 300), (820, 260), (860, 300)], fill=YELLOW)
+    d.rectangle([960, 360, 1140, 440], fill=YELLOW)
+
+
+def au_sfb_qip_universal_bank_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Bank facade with capital bars filling adequacy dial."""
+    d.rectangle([140, 260, 460, 560], fill=BLUE)
+    d.rectangle([220, 320, 380, 380], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, h in enumerate([120, 200, 280, 360]):
+        x = 680 + i * 90
+        d.rectangle([x, 560 - h, x + 60, 560], fill=[RED, BLUE, YELLOW, RED][i])
+    d.ellipse([1040, 320, 1160, 440], outline=GOLD, width=6)
+    d.pieslice([1050, 330, 1150, 430], 200, 340, fill=YELLOW)
+
+
+def heritage_foods_paneer_plant_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Dairy block with rising output bars on cream shelf."""
+    d.rounded_rectangle([160, 300, 420, 540], radius=20, fill=CREAM, outline=BLUE, width=4)
+    d.ellipse([240, 340, 340, 440], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, h in enumerate([100, 180, 260, 340]):
+        x = 700 + i * 85
+        d.rectangle([x, 560 - h, x + 55, 560], fill=[RED, BLUE, YELLOW, RED][i])
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -4311,3 +4363,8 @@ if __name__ == "__main__":
     save("india-data-centre-equity-funding-december-2026", india_data_centre_equity_funding_december_2026)
     save("signature-global-delhi-land-december-2026", signature_global_delhi_land_december_2026)
     save("swiggy-instamart-city-exits-december-2026", swiggy_instamart_city_exits_december_2026)
+    save("cumi-infineon-sic-wafers-december-2026", cumi_infineon_sic_wafers_december_2026)
+    save("rbi-nbfc-25-percent-approval-december-2026", rbi_nbfc_25_percent_approval_december_2026)
+    save("sebi-broker-error-profit-ipf-december-2026", sebi_broker_error_profit_ipf_december_2026)
+    save("au-sfb-qip-universal-bank-december-2026", au_sfb_qip_universal_bank_december_2026)
+    save("heritage-foods-paneer-plant-december-2026", heritage_foods_paneer_plant_december_2026)
