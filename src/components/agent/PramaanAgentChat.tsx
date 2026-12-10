@@ -353,7 +353,9 @@ export function PramaanAgentChat() {
   const working = messages.some((m) => m.status === "working");
   useEffect(() => {
     if (!working || !threadId) return;
-    if (directMode && directSendInFlightRef.current) return;
+    // Don't bail out here while a direct send is streaming: `working` is already true then and won't change
+    // when the stream ends with a specialist still running, so this effect would never re-run to start polling.
+    // The tick below skips itself while a send is in flight instead.
     const intervalMs = directMode ? 8000 : 4000;
     const id = window.setInterval(() => {
       if (directMode && directSendInFlightRef.current) return;
