@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "spicejet-bse-trading-suspension-december-2026",
+    title: "The BSE suspended SpiceJet trading after missed financial filings",
+    summary:
+      "The Bombay Stock Exchange halted trading in SpiceJet Ltd shares on 10 December 2026 after the airline failed to satisfy listing rules on timely results for the March and June 2026 quarters, freezing promoter holdings and leaving more than four lakh mostly retail shareholders unable to sell through normal exchange routes while DGCA probes maintenance data and limits new bookings.",
+    category: "industry",
+    companyOrSector: "Aviation / SpiceJet",
+    publishedAt: "2026-12-10T11:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("spicejet-bse-trading-suspension-december-2026"),
+    keyTakeaways: [
+      "BSE disclosures on 10 December 2026 show trading suspended for non-compliance with Securities and Exchange Board of India listing norms on consecutive quarter-end financial statements.",
+      "Exchange notices said promoter demat balances stay frozen during the suspension and limited weekly Z-group trade-for-trade dealing may apply after fifteen days if non-compliance persists.",
+      "Bloomberg reported on 10 December that the Directorate General of Civil Aviation asked SpiceJet to refrain from new bookings while seeking maintenance records on six operational aircraft.",
+    ],
+    body: [
+      "What's going on here?",
+      "Listed airlines must file quarterly accounts on time or exchanges can stop their shares changing hands on the open market. SpiceJet Ltd filed March-quarter and full-year results only on 6 December 2026, months past original deadlines, and its auditors issued a disclaimer of opinion on FY26 statements citing weak going-concern evidence. The Bombay Stock Exchange still moved on 10 December 2026 to suspend trading for missing compliant filings over the March and June 2026 reporting periods under Regulation 33 of SEBI listing obligations. Promoter shares and related demat balances freeze for the suspension window. Reporting on the same day estimated more than 4.3 lakh shareholders, mostly retail, holding roughly a fifth of the equity. After fifteen days, BSE rules may allow severely limited delivery trades once a week in the Z category for up to six months unless compliance is restored. Separately, Bloomberg said the Directorate General of Civil Aviation opened a probe and asked the carrier to hold off on new bookings while reviewing maintenance data on two Bombardier Q400 turboprops and four Boeing narrow-bodies still listed as operational.",
+      "What does this mean?",
+      "A trading halt is different from a six-day operating pause because it removes the daily exit door equity holders expect even when aircraft eventually return to the schedule promised from 11 December. Liquidity risk now sits alongside operational and lessor litigation risks already flagged in prior filings. Promoter freezes signal the exchange will not let controlling shareholders trade out while disclosure gaps remain. Retail holders keep demat balances but cannot rely on price discovery or block exits until revocation steps are completed and fines paid. Regulatory attention on maintenance and ticket sales raises the bar on any recapitalisation plan the board approved in November because fresh money must satisfy both aviation safety overseers and listing compliance officers.",
+      "Why should I care?",
+      "If you own SpiceJet shares, treat them as hard to sell until BSE publishes a formal revocation and you confirm orders execute in the ordinary cash market. Ticket buyers should weigh DGCA scrutiny and refund delays before booking beyond charter segments the airline says will continue. Creditors and lessors should read the suspension alongside UK court judgments and FY26 auditor qualifications when sizing recovery. Policy watchers should track whether SEBI or the civil aviation ministry coordinates passenger protection as capital raises advance. Follow exchange circulars on revocation, weekly Z-group trade volumes if they begin, DGCA enforcement letters, and audited June-quarter submissions that could end the listing breach.",
+    ],
+  },
+  {
+    slug: "equity-mutual-fund-flows-november-december-2026",
+    title: "Indian equity mutual funds drew the least new money in forty-two months",
+    summary:
+      "Association of Mutual Funds in India data released on 10 December 2026 showed net inflows into equity mutual funds fell about seventy-nine percent month on month to roughly Rs 6,929 crore in November, the lowest since May 2023, as large-cap funds posted about Rs 3,521 crore of net outflows after the Nifty 50's strongest monthly rally in more than six years prompted profit booking and rebalancing.",
+    category: "industry",
+    companyOrSector: "Mutual funds / household flows",
+    publishedAt: "2026-12-10T11:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("equity-mutual-fund-flows-november-december-2026"),
+    keyTakeaways: [
+      "AMFI figures cited on 10 December 2026 put November net equity inflows near Rs 6,929 crore versus about Rs 32,985 crore in October, a seventy-nine percent drop.",
+      "Large-cap schemes recorded roughly Rs 3,521 crore of net outflows in November after modest inflows in October, the heaviest large-cap redemption month in about six years in wire coverage.",
+      "Small-cap and mid-cap funds still attracted net money, though inflows moderated to about Rs 5,258 crore and Rs 3,801 crore respectively from higher October prints.",
+    ],
+    body: [
+      "What's going on here?",
+      "Household money often follows recent performance, and November gave Indian index investors a violent rally to lock in. The Nifty 50 and BSE Sensex posted double-digit monthly gains in November 2026, aided by record foreign portfolio buying, easing oil and strong earnings updates, according to wire reports tied to the flow release. Against that backdrop, net investments into open-ended equity mutual funds slid to about Rs 6,929 crore in November from roughly Rs 32,985 crore in October, Association of Mutual Funds in India data showed on 10 December 2026. That ranked as the weakest equity inflow month in forty-two months. Large-cap funds flipped to roughly Rs 3,521 crore of net outflows. Small-cap and mid-cap buckets remained positive but at slower clips near Rs 5,258 crore and Rs 3,801 crore. Thematic and sectoral funds also saw net withdrawals near Rs 2,659 crore. Fund executives quoted in coverage described the moves as rebalancing and profit booking rather than a structural exit from equities, noting systematic investment plans continued elsewhere in the industry data set.",
+      "What does this mean?",
+      "When headline indices jump in a single month, distributors often see switches from equity to debt or gold products and redemptions from funds that trailed the rally. Large-cap outflows hit funds that mirror the index weights foreign investors had been buying, which can force managers to sell liquid large names even when their medium-term view stays constructive. Slower but positive small- and mid-cap inflows suggest domestic buyers still hunt alpha away from the benchmark heavyweights. The print does not by itself signal an end to the SIP culture, but it does show tactical buckets react quickly to paper gains.",
+      "Why should I care?",
+      "If you run SIPs, November's industry total is a reminder to separate your automatic savings from one-off profit-taking in funds that surged with the index. Investors debating fresh lump sums should read category-level flow tables, not just the headline Nifty move. Advisers building model portfolios should note gold and silver exchange-traded fund inflows hit records the same month, a parallel shift in physical-metal demand through markets channels. Watch December AMFI releases, foreign portfolio equity flow data, and whether large-cap outflows persist into year-end window dressing.",
+    ],
+  },
+  {
+    slug: "india-eu-fta-council-signing-december-2026",
+    title: "The European Union cleared the way to sign India's trade pact",
+    summary:
+      "The Council of the European Union authorized signing and provisional application of the India-European Union free trade agreement on 9 December 2026, removing a key Brussels procedural hurdle days before Prime Minister Narendra Modi's 16 December visit to formalise what officials have called a landmark market-access deal covering goods, services and investment.",
+    category: "industry",
+    companyOrSector: "Trade policy / India-EU",
+    publishedAt: "2026-12-10T11:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-eu-fta-council-signing-december-2026"),
+    keyTakeaways: [
+      "Wire reports on 9 and 10 December 2026 said the EU Council adopted decisions authorising signature and provisional application of the India-EU FTA ahead of Modi's Brussels trip.",
+      "Indian commerce officials have described the pact as broad market access for exporters while retaining safeguards on sensitive agriculture and industrial lines.",
+      "Provisional application allows tariff and rule changes to begin before full ratification by all EU member parliaments, though legal scrubbing and translation work still continue.",
+    ],
+    body: [
+      "What's going on here?",
+      "Major trade deals stall as often on Brussels procedure as on tariff math. On 9 December 2026 the Council of the European Union agreed to let the European Commission sign the long-negotiated free trade agreement with India and apply parts of it provisionally once the text is exchanged, according to wire copy carried in India's morning business media on 10 December. The step clears the way for Prime Minister Narendra Modi to attend a signing ceremony in Brussels on 16 December 2026. Indian officials have pitched the pact as improved access for goods and services exporters, with carve-outs for politically sensitive farm and industrial products. Provisional application is a standard EU tool that lets firms benefit from tariff cuts while national legislatures still debate ratification. The authorization arrives weeks after Commerce Minister Piyush Goyal told reporters the pact could become operational a few months after signature if timelines hold.",
+      "What does this mean?",
+      "Exporters of textiles, engineering goods, pharmaceuticals and IT-enabled services typically watch rules-of-origin and sanitary clauses more than headline tariff percentages. Provisional application reduces the lag between signature and first customs tariff lines changing at ports, but companies still need product-level classification work and new certificates. Importers of European capital goods or inputs may see phased duty relief that reshapes landed cost spreads versus suppliers from other regions. A Council green light does not end translation, legal review or member-state parliamentary politics, so implementation dates can slip if a capital raises objections late.",
+      "Why should I care?",
+      "If you run an export plant, ask your customs broker which EU tariff lines in your harmonised codes are scheduled for cuts and whether cumulation rules let you use imported inputs. Importers should model duty scenarios before reordering European components in 2027. Logistics and certification firms often see tender activity early when FTAs go live. Track the Brussels signing, EU Official Journal publication of tariff schedules, Indian customs notifications mirroring concessions, and any late carve-outs on autos, dairy or spirits before you reprice long-term contracts.",
+    ],
+  },
+  {
+    slug: "vecv-maas-capex-december-2026",
+    title: "VE Commercial Vehicles plans six thousand crore rupees of new spending",
+    summary:
+      "VE Commercial Vehicles Ltd said on 10 December 2026 it could invest about Rs 6,000 crore between FY27 and FY30 across manufacturing, electric trucks and buses, and a mobility-as-a-service fleet that management wants to pass two thousand leased vehicles by 2030, alongside a Rs 544 crore automated transmission plant near Ujjain and Eicher Motors board approval for up to Rs 750 crore toward a Volvo Financial Services India joint venture.",
+    category: "industry",
+    companyOrSector: "Commercial vehicles / leasing",
+    publishedAt: "2026-12-10T11:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("vecv-maas-capex-december-2026"),
+    keyTakeaways: [
+      "Chief executive B. Srinivas told BusinessLine on 10 December 2026 that VECV may spend roughly Rs 6,000 crore from FY27 through FY30 on factories, technology and customer-facing operations.",
+      "The mobility-as-a-service business, which leases trucks and buses rather than only selling them outright, could exceed two thousand vehicles on contract by 2030 in management targets.",
+      "April-November 2026 sales rose 20.4 percent year on year to 71,297 units, and Eicher Motors cleared up to Rs 750 crore for a proposed half stake in Volvo Financial Services India to deepen financing and leasing.",
+    ],
+    body: [
+      "What's going on here?",
+      "Fleet buyers increasingly ask for kilometers or seats delivered instead of owning every asset on the balance sheet. VE Commercial Vehicles Ltd, the Volvo-Eicher joint venture, told BusinessLine on 10 December 2026 it is ready to spend about Rs 6,000 crore between FY27 and FY30 on plants, electric powertrains and operating platforms that support both conventional sales and contracted transport. Managing director B. Srinivas said the mobility-as-a-service arm, which supplies trucks and buses through leases and transport contracts, could pass two thousand vehicles by 2030, up from a few hundred buses in cities like Chandigarh and employee shuttles for manufacturers. The company reported April-November sales of 71,297 units, up 20.4 percent year on year. Capital projects already in flight include a Rs 544 crore automated manual transmission plant near Ujjain slated for late 2027 and Eicher Motors board approval for up to Rs 750 crore toward a proposed fifty percent stake in Volvo Financial Services India to pair manufacturing with captive finance.",
+      "What does this mean?",
+      "Recurring contract revenue can smooth cyclicality in heavy truck demand but ties the OEM to utilization risk when customers slow freight movement. Electric bus and truck trials the company runs separately from MaaS still need charging depots and residual-value assumptions before they scale. A finance joint venture lets VECV capture spread and leasing income that otherwise flows to third-party lessors. Competitors such as Tata Motors and Ashok Leyland pursue similar service bundles, so capex plans are partly defensive to keep corporate fleet tenders.",
+      "Why should I care?",
+      "If you operate logistics fleets, compare outright purchase quotes with VECV and rival lease tenders that bundle maintenance. Investors in Eicher Motors should treat the Rs 6,000 crore VECV roadmap as contingent on freight growth moderating toward a long-term six to eight percent industry pace management cited. Lenders should watch leverage and Volvo Financial Services India transaction timing. Follow Ujjain plant commissioning updates, MaaS fleet counts disclosed in annual reports, and electric tractor-trailer pilot deployments scheduled around late 2027.",
+    ],
+  },
+  {
+    slug: "gold-silver-etf-inflows-november-december-2026",
+    title: "Gold and silver ETFs pulled in more than eighteen thousand crore in November",
+    summary:
+      "Mutual fund industry data released on 10 December 2026 showed gold exchange-traded funds attracted about Rs 9,077 crore of net inflows in November while silver ETFs drew roughly Rs 9,278 crore, together surpassing Rs 18,350 crore in a month when equity funds posted sharply lower subscriptions and large-cap schemes saw net outflows after the index rally.",
+    category: "industry",
+    companyOrSector: "Mutual funds / precious metals",
+    publishedAt: "2026-12-10T10:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("gold-silver-etf-inflows-november-december-2026"),
+    keyTakeaways: [
+      "AMFI statistics cited on 10 December 2026 pegged November gold ETF net inflows near Rs 9,077 crore, up from about Rs 3,474 crore in October and the highest monthly gold ETF inflow of 2026 in coverage.",
+      "Silver ETFs collected roughly Rs 9,278 crore in November versus about Rs 3,092 crore in October, wire reports said.",
+      "The precious-metal rush arrived as equity mutual fund net inflows fell about seventy-nine percent month on month, suggesting households rotated part of their incremental savings toward bullion proxies.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian households often reach for gold when equity markets look stretched or festival demand meets global price swings. On 10 December 2026 industry flow tables carried by business media showed gold exchange-traded funds taking about Rs 9,077 crore of net inflows in November 2026, up from roughly Rs 3,474 crore in October and described as the strongest gold ETF month so far this year. Silver ETFs added about Rs 9,278 crore versus near Rs 3,092 crore in the prior month. Combined precious-metal ETF inflows topped Rs 18,350 crore while equity funds registered only about Rs 6,929 crore of net new money and large-cap schemes posted outflows after November's sharp index gains. The pattern sits alongside jeweller promotions ahead of wedding season and ongoing debate over bullion import duties, though the flow release itself measures financial-channel demand rather than physical shop traffic.",
+      "What does this mean?",
+      "ETF inflows force asset managers to buy underlying metal or approved proxies, which can tighten domestic availability when international prices are already elevated. Parallel equity outflows from large-cap funds suggest some investors trimmed index-linked holdings to add inflation hedges without leaving the mutual fund ecosystem. Silver's faster monthly jump may reflect retail chasing momentum after industrial-demand narratives in solar and electronics, not only traditional gold jewellery buyers. The rotation does not capture bank fixed deposits or sovereign gold bonds, but it is a visible slice of urban financial savings.",
+      "Why should I care?",
+      "If you balance a portfolio across equity and bullion, November's industry tables are a prompt to check whether your precious-metal sleeve grew overweight through fund NAV gains rather than fresh choices. SIP investors should confirm whether separate gold ETF mandates stayed active while equity funds saw redemptions. Jewellery buyers should still compare making charges with ETF prices because the channels price imports differently. Watch December AMFI prints, international gold and silver prices, import duty announcements, and whether equity inflows recover after profit booking.",
+    ],
+  },
+  {
     slug: "india-corporate-bond-fpi-tax-budget-december-2026",
     title: "India may stop taxing foreign funds on gains from corporate bonds",
     summary:
@@ -18912,6 +19032,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "spicejet-bse-trading-suspension-december-2026": "companies",
+  "equity-mutual-fund-flows-november-december-2026": "markets",
+  "india-eu-fta-council-signing-december-2026": "policy",
+  "vecv-maas-capex-december-2026": "companies",
+  "gold-silver-etf-inflows-november-december-2026": "markets",
   "india-corporate-bond-fpi-tax-budget-december-2026": "policy",
   "dcb-bank-insurer-preferential-december-2026": "companies",
   "aurionpro-nagpur-metro-afc-december-2026": "companies",

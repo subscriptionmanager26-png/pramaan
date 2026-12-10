@@ -3919,6 +3919,60 @@ def tata_steel_apl_apollo_tender_january_2026(d: ImageDraw.ImageDraw) -> None:
     d.rectangle([660, 240, 1060, 300], fill=BLUE)
 
 
+def spicejet_bse_trading_suspension_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Exchange gate closed over demat ledger rows."""
+    d.rectangle([100, 200, 480, 560], fill=BLUE)
+    for y in range(240, 520, 56):
+        d.rectangle([140, y, 440, y + 28], fill=[CREAM, YELLOW][(y // 56) % 2])
+    d.rectangle([840, 260, 1080, 520], fill=RED)
+    d.line([(890, 300), (1030, 480)], fill=CREAM, width=14)
+    d.line([(1030, 300), (890, 480)], fill=CREAM, width=14)
+    d.polygon([(700, 520), (760, 440), (900, 420), (1060, 460), (1100, 520)], fill=GOLD)
+
+
+def equity_mutual_fund_flows_november_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Profit-taking outflow arrow vs SIP brick stack."""
+    for i, h in enumerate([280, 220, 160, 100]):
+        x = 120 + i * 90
+        d.rectangle([x, 560 - h, x + 60, 560], fill=[BLUE, RED, YELLOW, GOLD][i])
+    d.polygon([(700, 200), (780, 280), (700, 360)], fill=RED)
+    d.line([(780, 280), (1120, 280)], fill=RED, width=6)
+    d.rectangle([860, 400, 1100, 560], fill=BLUE)
+    for y in range(420, 540, 35):
+        d.rectangle([880, y, 1080, y + 22], fill=YELLOW if y % 70 else CREAM)
+
+
+def india_eu_fta_council_signing_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Two landmass blocks linked by treaty bridge."""
+    d.polygon([(80, 320), (220, 180), (360, 320), (220, 480)], fill=BLUE)
+    d.polygon([(920, 320), (1060, 180), (1200, 320), (1060, 480)], fill=RED)
+    d.rectangle([400, 300, 880, 360], fill=GOLD)
+    d.rectangle([460, 380, 820, 440], fill=YELLOW)
+    for i in range(5):
+        d.polygon([(500 + i * 70, 420), (530 + i * 70, 400), (560 + i * 70, 420)], fill=BLUE)
+
+
+def vecv_maas_capex_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Truck silhouette beside subscription loop arrows."""
+    d.rectangle([120, 360, 420, 520], fill=RED)
+    d.ellipse([160, 500, 240, 560], fill=INK)
+    d.ellipse([300, 500, 380, 560], fill=INK)
+    d.arc([700, 200, 1100, 520], 200, 340, fill=BLUE, width=14)
+    d.polygon([(900, 200), (960, 260), (900, 320)], fill=YELLOW)
+    d.rectangle([740, 380, 1060, 460], fill=GOLD)
+
+
+def gold_silver_etf_inflows_november_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Bullion bars with rising inflow chevrons."""
+    d.rectangle([140, 320, 260, 520], fill=GOLD)
+    d.rectangle([300, 280, 420, 520], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, h in enumerate([120, 200, 280, 360, 420]):
+        x = 620 + i * 75
+        d.rectangle([x, 560 - h, x + 50, 560], fill=[RED, BLUE, YELLOW, GOLD, RED][i])
+    d.polygon([(950, 220), (1020, 180), (1090, 220), (1020, 260)], fill=BLUE)
+
+
 def airbus_india_aircraft_forecast_december_2026(d: ImageDraw.ImageDraw) -> None:
     """Jet silhouette with ascending fleet bars."""
     d.polygon([(140, 220), (480, 180), (520, 420), (100, 460)], fill=BLUE)
@@ -4187,3 +4241,8 @@ if __name__ == "__main__":
     save("hudco-dharavi-redevelopment-finance-december-2026", hudco_dharavi_redevelopment_finance_december)
     save("india-demat-additions-slow-november-december-2026", india_demat_additions_slow_november_december)
     save("tata-steel-apl-apollo-tender-january-2026", tata_steel_apl_apollo_tender_january_2026)
+    save("spicejet-bse-trading-suspension-december-2026", spicejet_bse_trading_suspension_december_2026)
+    save("equity-mutual-fund-flows-november-december-2026", equity_mutual_fund_flows_november_december_2026)
+    save("india-eu-fta-council-signing-december-2026", india_eu_fta_council_signing_december_2026)
+    save("vecv-maas-capex-december-2026", vecv_maas_capex_december_2026)
+    save("gold-silver-etf-inflows-november-december-2026", gold_silver_etf_inflows_november_december_2026)
