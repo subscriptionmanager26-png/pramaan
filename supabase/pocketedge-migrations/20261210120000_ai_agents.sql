@@ -1,5 +1,6 @@
 -- Specialist cloud agents + delegated tasks for direct AI chat (behind CURSOR_API_KEY).
--- NOT YET APPLIED — copy into pocketedge/supabase/migrations when ready.
+-- Applied to pocketedge on 2026-12-10 as migrations "ai_agents" and "ai_agent_tasks_fk_indexes".
+-- Copy into pocketedge/supabase/migrations to keep that repo in sync.
 
 create table if not exists public.ai_agents (
   id uuid primary key default gen_random_uuid(),
@@ -38,6 +39,12 @@ create index if not exists ai_agent_tasks_thread_idx
 create index if not exists ai_agent_tasks_running_thread_idx
   on public.ai_agent_tasks (user_id, thread_id)
   where status = 'running';
+
+create index if not exists ai_agent_tasks_agent_idx on public.ai_agent_tasks (agent_id);
+create index if not exists ai_agent_tasks_assistant_running_idx
+  on public.ai_agent_tasks (assistant_message_id)
+  where status = 'running';
+create index if not exists ai_agent_tasks_assistant_idx on public.ai_agent_tasks (assistant_message_id);
 
 alter table public.ai_agents enable row level security;
 alter table public.ai_agent_tasks enable row level security;
