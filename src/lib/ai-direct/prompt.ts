@@ -1,5 +1,3 @@
-import type Anthropic from "@anthropic-ai/sdk";
-
 import { getAdvisor } from "@/lib/agent/advisors";
 import type { MemoryEntry } from "@/lib/ai-direct/store";
 
@@ -53,7 +51,7 @@ export function buildDirectSystem(opts: {
   zerodha: boolean;
   memory: MemoryEntry[];
   now: Date;
-}): Anthropic.Beta.BetaTextBlockParam[] {
+}): string {
   const ist = new Intl.DateTimeFormat("en-IN", {
     timeZone: "Asia/Kolkata",
     weekday: "long",
@@ -84,8 +82,6 @@ MF specialist thread: ${mfThread ? "yes" : "no"}
 ## Memory pack (top entries)
 ${memoryLines}`;
 
-  return [
-    { type: "text", text: STABLE_PROMPT, cache_control: { type: "ephemeral" } },
-    { type: "text", text: dynamic },
-  ];
+  // Stable text first so the provider's automatic prefix cache can reuse it across users and turns.
+  return `${STABLE_PROMPT}\n\n${dynamic}`;
 }

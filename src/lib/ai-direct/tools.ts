@@ -1,4 +1,4 @@
-import Anthropic from "@anthropic-ai/sdk";
+import { jsonSchema, tool as aiTool, type ToolSet } from "ai";
 import { z } from "zod";
 
 import { allTools } from "@/lib/agent-v2/registry";
@@ -26,8 +26,15 @@ export type DirectToolRuntime = {
   actions: AgentAction[];
 };
 
+/** Provider-neutral tool definition (JSON Schema input), adapted to the AI SDK below. */
+export type DirectToolDef = {
+  name: string;
+  description: string;
+  input_schema: Record<string, unknown> & { type: "object" };
+};
+
 export type DirectTool = {
-  def: Anthropic.Beta.BetaTool;
+  def: DirectToolDef;
   run: (input: unknown, rt: DirectToolRuntime) => Promise<{ content: string; isError?: boolean }>;
 };
 
@@ -68,20 +75,15 @@ function invalidInput(issues: z.ZodError["issues"]): { isError: true; content: s
   return { isError: true, content: JSON.stringify({ INVALID_INPUT: first }) };
 }
 
-function zodObjectSchema(schema: z.ZodType): Anthropic.Beta.BetaTool.InputSchema {
+function zodObjectSchema(schema: z.ZodType): DirectToolDef["input_schema"] {
   const raw = z.toJSONSchema(schema) as Record<string, unknown>;
   const rest = { ...raw };
   delete rest.$schema;
-  return rest as Anthropic.Beta.BetaTool.InputSchema;
+  return rest as DirectToolDef["input_schema"];
 }
 
-function toolDef(name: string, description: string, schema: z.ZodType): Anthropic.Beta.BetaTool {
-  return {
-    name,
-    description,
-    input_schema: zodObjectSchema(schema),
-    eager_input_streaming: true,
-  };
+function toolDef(name: string, description: string, schema: z.ZodType): DirectToolDef {
+  return { name, description, input_schema: zodObjectSchema(schema) };
 }
 
 const labelSchema = z.object({ label: z.string().max(80) });
@@ -513,4 +515,23 @@ export function buildDirectTools(opts: { zerodha: boolean }): DirectTool[] {
   const tools = [...agentV2DirectTools(), ...builtInTools];
   if (opts.zerodha) tools.push(zerodhaTool);
   return tools;
+}
+
+/**
+ * AI SDK ToolSet for streamText. Each tool still validates its own input with zod inside `run`
+ * (the JSON Schema here is only what the model sees), never throws, and returns plain text.
+ */
+export function toAiSdkToolSet(tools: DirectTool[], rt: DirectToolRuntime): ToolSet {
+  const set: ToolSet = {};
+  for (const t of tools) {
+    set[t.def.name] = aiTool({
+      description: t.def.description,
+      inputSchema: jsonSchema(t.def.input_schema),
+      execute: async (input: unknown) => {
+        const out = await t.run(input, rt);
+        return out.isError ? `ERROR: ${out.content}` : out.content;
+      },
+    });
+  }
+  return set;
 }

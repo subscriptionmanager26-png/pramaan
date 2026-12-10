@@ -18,7 +18,6 @@
     "@ai-sdk/anthropic": "4.0.106",
     "@ai-sdk/react": "4.0.180",
     "@ai-sdk/xai": "5.0.47",
-    "@anthropic-ai/sdk": "1.18.0",
     "@modelcontextprotocol/sdk": "1.32.2",
     "@supabase/ssr": "^0.8.0",
     "@supabase/supabase-js": "^2.117.2",

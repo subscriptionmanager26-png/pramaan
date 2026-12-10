@@ -1,26 +1,26 @@
 # Direct AI chat prototype (no personal-agents)
 
 Status: prototype behind a flag. The personal-agents path is unchanged and stays the default.
-Nothing has been run against the real model yet. The migration is applied; a live run still needs
-an Anthropic credential and the Supabase env (see "To try it").
+Nothing has been run against the real model yet. The migration is applied. It uses Grok, like the rest
+of the site, through the same model setup as Agent v2 (see "To try it").
 
 ## What it is
 
 ```
 Today:  UI → /api/agent/* → personal-agents (Vercel) → job row in Supabase → cron dispatch
         → Cursor Cloud Agent (VM + git clone of a specialist repo) → PA MCP tools → poll/settle back
-Direct: UI → POST /api/ai/chat (pramaan) → Anthropic Messages API (streaming, tools run in-process)
+Direct: UI → POST /api/ai/chat (pramaan) → Grok via the AI SDK (streaming, tools run in-process)
         → SSE straight back to the same UI renderer
 ```
 
 - Route: `src/app/api/ai/chat/route.ts`. `POST {threadId, advisorId, text}` streams SSE; `GET ?threadId=`
   returns history. It returns 404 unless `AI_DIRECT_CHAT=1`.
-- Loop: `src/lib/ai-direct/run.ts`. It is a manual streaming tool loop on `claude-sonnet-5-5` with effort
-  `medium`, capped at 10 tool rounds. It emits the existing `AgentStreamEvent` frames (`status`, `block`,
-  `action_required`, `done`, `error`), so `applyStreamEvent` and the existing chat UI render the reply unchanged.
-- Server-side refusal fallback (`fallbacks: "default"`, beta `server-side-fallback-2026-07-01`) is on.
-  If Sonnet 5.5 declines a request on policy grounds, the API re-runs it on a fallback model inside the
-  same call. Remove it in `baseParams` if you don't want that.
+- Loop: `src/lib/ai-direct/run.ts`. It is an AI SDK `streamText` tool loop, capped at 10 model calls.
+  - The model comes from Agent v2's `getModel()`: Grok when `XAI_API_KEY` is set, otherwise Claude.
+  - Each message is routed fast or deep by the same rule as Agent v2 (`grok-4-fast-non-reasoning` vs
+    `grok-4.7` by default; override with `AGENT_V2_MODEL_FAST` / `AGENT_V2_MODEL_DEEP`).
+  - It emits the existing `AgentStreamEvent` frames (`status`, `block`, `action_required`, `done`, `error`),
+    so `applyStreamEvent` and the existing chat UI render the reply unchanged.
 - Tools: `src/lib/ai-direct/tools.ts`.
   - The Agent v2 read-only tools are reused as they are: market, portfolio, news, calc and market clock,
     all RLS-scoped through the user's JWT.
@@ -29,7 +29,7 @@ Direct: UI → POST /api/ai/chat (pramaan) → Anthropic Messages API (streaming
     (the existing Portfolio confirm card), and `memory_search` / `memory_save` / `memory_update` / `memory_forget`.
   - `zerodha` is an allow-listed, read-only pass-through to Kite MCP. It goes through pramaan's existing
     `kiteHttpCall`, using the user's stored Kite OAuth token, and is added only when Kite is linked.
-- Prompt: `src/lib/ai-direct/prompt.ts`. It has a byte-stable cached block (identity, confidentiality,
+- Prompt: `src/lib/ai-direct/prompt.ts`. It has a byte-stable block first (so the provider's automatic prefix cache can reuse it) (identity, confidentiality,
   presentation, trading, memory, Zerodha, MF rules) and a small per-turn block (date in IST, client name,
   advisor persona, Zerodha linked, top 12 memories).
 - Storage: `supabase/pocketedge-migrations/20261209170000_ai_direct_chat.sql` (applied to pocketedge on 9 Dec 2026).
@@ -52,40 +52,41 @@ Direct: UI → POST /api/ai/chat (pramaan) → Anthropic Messages API (streaming
    - `NEXT_PUBLIC_AI_DIRECT_CHAT=1`
    - `POCKETEDGE_SUPABASE_URL`
    - `NEXT_PUBLIC_POCKETEDGE_SUPABASE_ANON_KEY`
-   - an Anthropic credential: `ant auth login`, or set `ANTHROPIC_API_KEY` yourself
+   - `XAI_API_KEY` (already set on Vercel for production; locally, add it yourself)
    - optionally `AI_DIRECT_CHAT_ALLOWED_EMAILS` to limit who can use it
 3. Run `npm run dev`, sign in, open an advisor chat, turn on **Fast AI (beta)** and send a message.
-   The browser console logs `[ai-direct] {latencyMs, firstTokenMs, toolCalls, inputTokens, …, costUsd}`
-   for each reply, and the same numbers are stored on the assistant row.
+   The browser console logs `[ai-direct] {model, route, latencyMs, firstTokenMs, steps, toolCalls, tokens}`
+   for each reply, and the same numbers are stored on the assistant row. `cost_usd` is left empty; derive
+   it from tokens and the model's current price.
+
+Alternatively, on a Vercel deploy of this branch, only `AI_DIRECT_CHAT=1` and `NEXT_PUBLIC_AI_DIRECT_CHAT=1`
+are new. The Supabase variables exist for preview and production, and `XAI_API_KEY` for production (add it to
+preview to test there).
 
 Tests: `npm run test:ai-direct` (11 passing: block validators, tool registry/schema shape,
 order and holdings proposal validation).
 
 ## Latency and cost vs the Cursor path
 
-These numbers are **estimates, not measurements**. Fill in the measured column from
-`ai_chat_messages.latency_ms / first_token_ms / cost_usd` after a test session.
+These numbers are **estimates, not measurements**. Replace them with the real values from
+`ai_chat_messages.latency_ms / first_token_ms / input_tokens / output_tokens` after a test session.
 
-Prompt size: 26 tools ≈ 13.6k chars (about 3.6k tokens) plus a stable system block of about 0.9k tokens.
-That gives a cached prefix of about 4.5k tokens.
+Prompt size: 26 tools ≈ 13.6k chars (about 3.6k tokens) plus a stable system block of about 0.9k tokens,
+so each model call starts with about 4.5k tokens of fixed prefix.
 
 | | Cursor Cloud Agent path (today) | Direct path (estimate) |
 |---|---|---|
-| Steps before the first token | job insert → cron/kick dispatch → agent VM start → repo clone → MCP connect → model | one HTTPS call to the Messages API |
-| First visible text | tens of seconds; the UI shows "Starting…" and polls | ~1–3 s (TTFT at medium effort; a status label arrives in under 0.5 s) |
-| Simple answer, no tools | often 30 s+ end to end | ~3–6 s |
+| Steps before the first token | job insert → cron/kick dispatch → agent VM start → repo clone → MCP connect → model | one HTTPS call to the model API |
+| First visible text | tens of seconds; the UI shows "Starting…" and polls | ~1–3 s (a status label arrives in under 0.5 s) |
+| Simple answer, no tools | often 30 s+ end to end | ~2–6 s (fast route) |
 | One round of data tools | 1–3 min is typical for cloud-agent runs | ~5–12 s (2 model calls plus RPCs of roughly 0.2–1 s each) |
-| Model cost per typical turn | Cursor agent run billing (per-run plus tokens, not itemized here) | ~$0.01 without tools, ~$0.03–0.04 with one tool round (Sonnet 5.5: $2/M in, $10/M out, $0.10/M cache read) |
+| Tokens per typical turn | not itemized (Cursor agent run billing) | ~6–8k in / ~0.5k out without tools; ~12–16k in / ~1–1.5k out with one tool round |
 | Supabase I/O per turn | job and store JSON-blob rows, polling (≈90% of the 4.9 GB/day egress) | ~6 tiny indexed queries plus 1 update; no polling |
 | Infra | personal-agents Vercel app, cron, Cursor seats/credits, GitHub repos | none beyond pramaan |
 
-How the per-turn estimate is built:
-- The first call reads the ~4.5k-token prefix from cache (≈$0.0005), pays for ~1–2k uncached history
-  and message tokens (≈$0.003) and ~0.5k output (≈$0.005).
-- A tool round adds a second call with ~2–4k tokens of tool results (≈$0.006), a cache write of the
-  conversation (≈$0.005) and ~0.8k output (≈$0.008).
-- The first request after five idle minutes pays one cache write of the prefix (≈$0.011).
-- Setting effort to `low` (`AI_DIRECT_CHAT_EFFORT=low`) should cut output tokens further on chat-style questions.
+To turn tokens into dollars, multiply by the current xAI price for the model the reply used (stored in
+`ai_chat_messages.model`). Most turns should take the fast route. xAI caches repeated prompt prefixes
+automatically, and the cached prefix shows up as `cache_read_tokens`.
 
 The Cursor-path latencies above come from how that path is built, not from measurement. To measure them,
 compare job `createdAt` with the settle time in personal-agents' jobs for the same week. Pull only a sample,
@@ -118,7 +119,7 @@ because the project is I/O-throttled.
    - workspace skills and instructions, company MCP servers, user MCP connections
    - the credential vault and browser automation
    - agent-written artifacts and reports
-   Decide which to keep. Anthropic's MCP connector or code-execution tool can cover some of them.
+   Decide which to keep; hosted MCP or code-execution tools from the model provider can cover some of them.
 8. **Optional slow "deep research" mode**: keep Cursor Cloud Agents behind an explicit button, routed
    through the existing PA path, until 1–6 are done.
 9. **Hardening before wider rollout**:

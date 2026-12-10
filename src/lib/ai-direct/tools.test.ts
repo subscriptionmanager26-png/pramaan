@@ -21,7 +21,6 @@ test("buildDirectTools: unique names and object input_schema without $schema", (
     const schema = t.def.input_schema as Record<string, unknown>;
     assert.equal(schema.type, "object");
     assert.equal("$schema" in schema, false);
-    assert.equal(t.def.eager_input_streaming, true);
   }
 });
 
