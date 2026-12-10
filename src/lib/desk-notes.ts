@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "rbi-ai-financial-sector-framework-december-2026",
+    title: "The RBI told banks to write board-level rules before AI spreads further",
+    summary:
+      "The Reserve Bank of India issued voluntary guidance on 10 December 2026 asking banks and other regulated lenders to adopt board-approved artificial intelligence strategies with limits on autonomous agents, mandatory human overrides and clear customer disclosure when chatbots handle interactions.",
+    category: "industry",
+    companyOrSector: "Banking regulation / AI",
+    publishedAt: "2026-12-10T17:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("rbi-ai-financial-sector-framework-december-2026"),
+    keyTakeaways: [
+      "RBI guidance on 10 December 2026 asks financial firms to maintain board-signed AI policies covering governance, data security, customer protection and risk management.",
+      "Lenders must cap how much autonomy AI agents have, restrict their access to systems and data, and keep the ability to suspend or terminate models without vendor help.",
+      "Customer-facing uses require disclosure when users interact with AI, and institutions remain fully accountable for third-party AI outcomes.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian banks are deploying chatbots, credit models and operations tools faster than a single rulebook has kept pace. On 10 December 2026 the Reserve Bank of India published a framework for artificial intelligence adoption by regulated financial entities. The document is voluntary and non-prescriptive, but it sets expectations boards cannot ignore. Each institution should maintain an AI strategy and policy approved at director level, covering accountability, customer safeguards and cybersecurity. The RBI also said it will review whether formal directions are needed as adoption widens. The guidance limits how far AI agents can act on their own, requires human approval paths for sensitive actions and insists firms can intervene or shut systems independently. For retail touchpoints, banks must tell customers when they are speaking with AI rather than staff. Firms that buy AI from vendors remain on the hook for results. The release flagged risks such as impersonation, manipulated communications and attempts to bypass internal controls.",
+      "What does this mean?",
+      "Compliance teams will translate the framework into model inventories, testing logs and board papers before the next audit cycle. Lenders that rushed pilots into call centres or loan underwriting now need written autonomy boundaries and kill switches. Third-party contracts with fintech and cloud vendors will be re-read for liability clauses because the RBI assigns accountability to the regulated entity, not the software supplier. The voluntary tag does not mean optional forever; RBI language about future formal guidelines signals enforcement could harden once incident data accumulates. For customers, the practical change is more explicit labelling on apps and IVR trees, and potentially slower rollouts while governance catches up.",
+      "Why should I care?",
+      "If you bank or borrow through apps that already use bots, expect clearer labels and possibly more hand-offs to human agents on disputed transactions. IT vendors selling into Indian finance should prepare governance documentation boards can sign. Investors in listed banks and NBFCs should watch next annual reports for AI risk sections and any provisioning tied to model errors. Track RBI follow-up circulars, the first major enforcement case citing the framework, and whether banks slow AI spending in favour of audit-ready controls.",
+    ],
+  },
+  {
+    slug: "railways-png-households-december-2026",
+    title: "Indian Railways plans piped gas for 1.5 lakh colony homes in phase one",
+    summary:
+      "Indian Railways and city gas distributors will connect about 152,000 households in railway colonies across 29 divisions in the first phase of a PNG Drive 3.0 programme, with ₹200 crore earmarked to replace cylinder kitchens and fuel canteens with piped natural gas over coming years.",
+    category: "industry",
+    companyOrSector: "Energy / railways",
+    publishedAt: "2026-12-10T17:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("railways-png-households-december-2026"),
+    keyTakeaways: [
+      "BPCL said on 10 December 2026 the first phase targets 1.52 lakh domestic PNG connections across 1,320 railway colonies in seven zones.",
+      "Railway Board chairman Satish Kumar told a seminar the wider exercise has identified about three lakh potential household hook-ups nationwide.",
+      "The programme pairs Indian Railways with 36 city gas distribution entities across 118 geographic areas, backed by ₹200 crore across two phases.",
+    ],
+    body: [
+      "What's going on here?",
+      "Government housing estates still cook on subsidised LPG cylinders even as urban India pushes piped gas to standalone homes. On 10 December 2026 Bharat Petroleum Corporation Ltd said Indian Railways will extend piped natural gas to roughly 152,415 households in the first phase of PNG Drive 3.0, implemented with the petroleum ministry, the Petroleum and Natural Gas Regulatory Board and local gas distributors. The initial wave covers 1,320 colonies across 29 divisions in seven zones, including Northern, Eastern and Northeast Frontier Railways, plus four production units such as the Modern Coach Factory at Rae Bareli. Railway Board chairman Satish Kumar told a transition seminar the network has mapped about three lakh potential domestic connections overall and wants a time-bound rollout. Indian Railways has budgeted ₹200 crore across two phases. Beyond kitchens, the plan reaches canteens, workshops and factories where gas can replace cylinders for heating and industrial processes.",
+      "What does this mean?",
+      "Bulk colony conversions give city gas companies predictable volume without marketing door to door in scattered suburbs. Railway estates offer dense meter counts per trench, which improves project economics versus sparse rural lines. Households gain continuous supply and shed cylinder logistics, though tariffs will follow regulated city gas formulas rather than subsidised LPG entitlements. Coordination risk sits at the boundary between railway land permissions and distributor licences; the seminar released handbooks and MoUs to standardise timelines. Success in phase one would justify widening to the remaining zones in the three-lakh connection pipeline.",
+      "Why should I care?",
+      "If you live in a railway colony, watch notices on meter installation and any change in kitchen fuel billing. Contractors and pipe suppliers tied to CGD players may see tender flow from this anchored customer. BPCL, GAIL and other oil marketing companies gain another avenue to grow gas share in a market still weighted to LPG and biomass in many states. Track zone-wise commissioning data, PNGRB permissions that stall individual colonies, and whether phase-two funding expands beyond the initial ₹200 crore envelope.",
+    ],
+  },
+  {
+    slug: "india-data-centre-equity-funding-december-2026",
+    title: "India's data centre builders raised sixteen times more equity in 2026",
+    summary:
+      "Tracxn data cited on 10 December 2026 showed infrastructure operators raised about $1.6 billion in equity in 2026 alone, nearly sixty times 2025's total, with Nxtra, CtrlS, Sify Infinit Spaces and Yotta capturing ninety-seven percent of funding since 2021 as cloud demand and tax incentives pulled capital into gigawatt-scale campuses.",
+    category: "industry",
+    companyOrSector: "Digital infrastructure",
+    publishedAt: "2026-12-10T17:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-data-centre-equity-funding-december-2026"),
+    keyTakeaways: [
+      "Operators accounted for 99% of roughly $2 billion in sector equity raised between January 2021 and November 2026, according to Tracxn's 10 December report.",
+      "2026 equity intake of about $1.6 billion included Nxtra's $1 billion Alpha Wave round and Yotta's $150 million raise after CPP Investments took a CtrlS stake.",
+      "Nxtra, CtrlS, Sify Infinit and Yotta held 97% of cumulative funding; equipment suppliers in the same universe raised only about $14 million combined.",
+    ],
+    body: [
+      "What's going on here?",
+      "Hyperscale cloud commitments and India's data protection rollout are pulling foreign capital into domestic server campuses. Market intelligence firm Tracxn said in a report circulated on 10 December 2026 that Indian data centre operators raised about $1.6 billion in equity during 2026, nearly sixty times the sum recorded in 2025 and roughly four-fifths of all sector equity since January 2021. The surge concentrated in a handful of platforms. Nxtra, backed by Bharti Airtel, drew a $1 billion round from Alpha Wave Global, Airtel and Carlyle in March 2026. Canada's CPP Investments bought into CtrlS, and Yotta raised $150 million mid-year. Together with Sify Infinit Spaces, those four names took about 97% of funding tracked since 2021. Operators building and running halls captured 99% of dollars while cooling, power and rack suppliers sharing the same database attracted only about $14 million. Reporting tied the timing to cloud investment pledges late in 2025, a Union Budget tax holiday for data centres running to 2047, and the IndiaAI Mission.",
+      "What does this mean?",
+      "Equity cheques this large signal investors expect contracted rents from global cloud tenants rather than speculative co-location alone. Parent groups such as Airtel, Sify and Hiranandani can retain control while selling minority stakes, which shapes how IPO candidates like Yotta and Sify Infinit price future listings. Concentration also means second-tier operators may keep funding expansions through debt and joint ventures, as most of 2022 through 2025 demonstrated. Equipment vendors remain starved because India still imports an estimated 60 to 70 percent of high-value kit, leaving little equity story for local rack makers.",
+      "Why should I care?",
+      "If you lease colocation or cloud capacity, watch whether new supply in Mumbai, Chennai and Hyderabad pressures pricing after 2027 energisation dates. Power and land brokers near announced gigawatt roadmaps should expect tighter competition for substations. Public market investors awaiting Sify Infinit or Yotta listings must reconcile private-round valuations with reported subscription multiples on recent tech IPOs. Follow debt raises that still fund most construction, grid connection approvals for multi-hundred-megawatt sites, and whether smaller operators form consortia to chase tenant contracts.",
+    ],
+  },
+  {
+    slug: "signature-global-delhi-land-december-2026",
+    title: "Signature Global paid ₹1,284 crore for 190 acres to enter Delhi housing",
+    summary:
+      "Signature Global Ltd said on 10 December 2026 it won about 190 acres in West Delhi's land-pooling zones for ₹1,284 crore, a move that could yield 13 to 14 million square feet of mid-segment homes priced around ₹1.5 crore to ₹2 crore per unit and an estimated ₹20,000 to ₹22,000 crore of gross development value.",
+    category: "industry",
+    companyOrSector: "Residential real estate",
+    publishedAt: "2026-12-10T16:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("signature-global-delhi-land-december-2026"),
+    keyTakeaways: [
+      "The Gurugram-based developer emerged as successful bidder on 10 December 2026 for land along Urban Extension Road-II near Dwarka and the Dwarka Expressway.",
+      "Management guided mid-housing units at roughly ₹1.5 crore to ₹2 crore, its core price band in the National Capital Region.",
+      "The Delhi parcel follows a November win of about 475 acres in Raigad, Maharashtra, as the company widens beyond Gurugram.",
+    ],
+    body: [
+      "What's going on here?",
+      "Delhi's land-pooling policy finally produced a large private housing bid from a developer known for Gurugram mid-market projects. Signature Global Ltd said on 10 December 2026 it will pay about ₹1,284 crore for roughly 190 acres in West Delhi, chiefly in L-zone sectors along Urban Extension Road-II. The site sits near Dwarka Subcity and the Dwarka Expressway, within roughly twenty minutes of Yashobhoomi and about 19 kilometres from Indira Gandhi International Airport. The company estimates 13 to 14 million square feet of saleable area and a gross development value between ₹20,000 crore and ₹22,000 crore once approvals advance under the Delhi Development Authority framework. Chairman Pradeep Kumar Aggarwal said the bid opens the capital market after years building in Gurugram, with indicative pricing of ₹1.5 crore to ₹2 crore per apartment. Signature may co-develop some parcels with third-party investors after payment obligations are met. The deal follows a November 2026 Raigad land win in the Mumbai Metropolitan Region.",
+      "What does this mean?",
+      "Mid-segment supply in Delhi has lagged Gurugram and Noida despite similar commuter demand. A listed developer with execution experience lowers the risk that pooled land stalls in litigation, though DDA timelines still govern licensing. Connectivity via the Green and Grey Metro lines supports the mid-price pitch to buyers who work in Gurgaon or central Delhi. For Signature shareholders, the capital call stretches the balance sheet while Raigad and Farrukhnagar projects also consume cash. Joint ventures on portions of the land could share risk if payment schedules tighten.",
+      "Why should I care?",
+      "If you are shopping for a first home in the ₹1.5 crore band, track registration dates and builder instalment plans once DDA issues possession letters. Competing developers in NCR will watch pricing on launch day for signals on Delhi absorption. Investors in Signature should read net debt after land payments and pre-sales velocity in existing Gurugram inventory. Follow DDA approval milestones, metro extension timelines, and any farm compensation litigation in L-zone that could delay plotting.",
+    ],
+  },
+  {
+    slug: "swiggy-instamart-city-exits-december-2026",
+    title: "Swiggy is pulling Instamart out of about ten smaller cities",
+    summary:
+      "Moneycontrol reported on 10 December 2026 that Swiggy Ltd's Instamart quick-commerce arm will shut operations in roughly ten tier-II and tier-III cities after earlier job cuts, as the listed company tries to narrow losses on dark stores while rivals keep expanding nationwide.",
+    category: "industry",
+    companyOrSector: "Quick commerce",
+    publishedAt: "2026-12-10T16:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("swiggy-instamart-city-exits-december-2026"),
+    keyTakeaways: [
+      "Instamart is preparing exits from about ten smaller cities, largely tier-II and tier-III markets, according to reporting on 10 December 2026.",
+      "Swiggy shares rose about eleven percent over two sessions as investors read the pullback as a path to better unit economics after September-quarter Instamart losses widened.",
+      "The network still counted about 1,240 dark stores across 133 cities after adding 69 net stores in the September quarter.",
+    ],
+    body: [
+      "What's going on here?",
+      "Quick-commerce players opened dark stores in dozens of towns before every route earned enough orders to cover rent and riders. Swiggy Ltd's Instamart unit is now reversing part of that map. Reporting on 10 December 2026 said Instamart will wind down operations in roughly ten cities, mostly tier-II and tier-III locations, as management reassesses which markets justify warehouse costs. The move follows a November restructuring that cut about 340 roles and lands in a week when Swiggy shares rallied about eleven percent over two sessions, as traders bet shrinkage will trim losses. Instamart still operated about 1,240 stores across 133 cities after the September quarter, when net order value reached roughly ₹6,553 crore and monthly transacting users hit 14.8 million. Blinkit and Zepto continue to chase share in larger metros, so Swiggy is effectively conceding some geographies to protect contribution margins elsewhere.",
+      "What does this mean?",
+      "Closing cities frees working capital tied to low-velocity inventory and redirects riders to denser pin codes where basket sizes justify subsidies. Shoppers in exited towns revert to scheduled ecommerce or local kiranas until another app re-enters. The strategy pairs with earlier guidance that Instamart losses may have peaked, but it does not guarantee profitability while rivals discount in core markets. Restaurant partners on the core Swiggy app are less affected; the read-through is sector-wide discipline pressure rather than a demand collapse.",
+      "Why should I care?",
+      "If you rely on ten-minute grocery delivery outside major metros, confirm your app still serves your pin code before renewing memberships. Kirana owners in those towns may see a short-term traffic bump. Investors should compare Instamart store count in the next results with gross order value growth to see if revenue holds while cities shrink. Watch competitor responses in surrendered markets, Swiggy management commentary on December-quarter margin guidance, and any further headcount changes tied to warehouse consolidation.",
+    ],
+  },
+  {
     slug: "spicejet-bse-trading-suspension-december-2026",
     title: "The BSE suspended SpiceJet trading after missed financial filings",
     summary:
@@ -19032,6 +19152,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "rbi-ai-financial-sector-framework-december-2026": "policy",
+  "railways-png-households-december-2026": "policy",
+  "india-data-centre-equity-funding-december-2026": "markets",
+  "signature-global-delhi-land-december-2026": "companies",
+  "swiggy-instamart-city-exits-december-2026": "companies",
   "spicejet-bse-trading-suspension-december-2026": "companies",
   "equity-mutual-fund-flows-november-december-2026": "markets",
   "india-eu-fta-council-signing-december-2026": "policy",

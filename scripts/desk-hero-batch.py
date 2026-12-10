@@ -3919,6 +3919,66 @@ def tata_steel_apl_apollo_tender_january_2026(d: ImageDraw.ImageDraw) -> None:
     d.rectangle([660, 240, 1060, 300], fill=BLUE)
 
 
+def rbi_ai_financial_sector_framework_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Neural mesh behind bank facade with human override lever."""
+    d.rectangle([120, 180, 460, 560], fill=BLUE)
+    for y in range(220, 520, 70):
+        d.ellipse([180, y, 400, y + 40], outline=GOLD, width=3)
+    d.polygon([(200, 300), (260, 260), (320, 300), (320, 380), (200, 380)], fill=RED)
+    d.rectangle([700, 240, 760, 520], fill=YELLOW)
+    d.ellipse([820, 360, 900, 440], fill=RED)
+    for i, h in enumerate([100, 160, 220]):
+        d.rectangle([980 + i * 50, 560 - h, 1020 + i * 50, 560], fill=[GOLD, BLUE, RED][i])
+
+
+def railways_png_households_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Gas pipe branching into housing blocks vs LPG cylinder stack."""
+    d.line([(140, 400), (480, 400)], fill=GOLD, width=8)
+    d.line([(300, 400), (300, 280)], fill=BLUE, width=6)
+    for x in range(160, 460, 80):
+        d.rectangle([x, 420, x + 50, 540], fill=[RED, YELLOW][(x // 80) % 2])
+    d.ellipse([720, 300, 820, 500], fill=RED)
+    d.rectangle([850, 320, 900, 480], fill=BLUE)
+    d.ellipse([950, 300, 1050, 500], fill=RED)
+    d.rectangle([1080, 320, 1130, 480], fill=BLUE)
+    d.polygon([(640, 260), (1180, 220), (1140, 180), (680, 200)], fill=GOLD)
+
+
+def india_data_centre_equity_funding_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Server racks with equity arrow scaling upward."""
+    for i in range(4):
+        d.rectangle([100 + i * 95, 300, 170 + i * 95, 560], fill=[BLUE, RED, YELLOW, BLUE][i])
+        d.rectangle([110 + i * 95, 320, 160 + i * 95, 540], fill=CREAM)
+    for i, h in enumerate([140, 220, 320, 420]):
+        x = 680 + i * 70
+        d.rectangle([x, 560 - h, x + 50, 560], fill=[RED, GOLD, BLUE, YELLOW][i])
+    d.polygon([(900, 200), (1100, 160), (1080, 240)], fill=GOLD)
+
+
+def signature_global_delhi_land_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Parcel grid opening into mid-rise housing silhouette."""
+    for row in range(3):
+        for col in range(4):
+            x = 100 + col * 90
+            y = 380 + row * 50
+            d.rectangle([x, y, x + 70, y + 35], outline=GOLD, width=2)
+    d.rectangle([700, 220, 1120, 560], fill=BLUE)
+    for y in range(260, 520, 55):
+        d.rectangle([740, y, 1080, y + 30], fill=[YELLOW, CREAM, RED][(y // 55) % 3])
+    d.polygon([(680, 560), (760, 480), (1120, 480), (1180, 560)], fill=RED)
+
+
+def swiggy_instamart_city_exits_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Dark store shrinking footprint map pins retracting."""
+    d.ellipse([140, 200, 480, 540], outline=BLUE, width=6)
+    for x, y in [(220, 320), (300, 400), (360, 280)]:
+        d.ellipse([x, y, x + 24, y + 24], fill=RED)
+    d.rectangle([700, 280, 960, 520], fill=YELLOW)
+    d.line([(730, 300), (930, 500)], fill=INK, width=10)
+    d.line([(930, 300), (730, 500)], fill=INK, width=10)
+    d.polygon([(1000, 420), (1160, 380), (1140, 460)], fill=GOLD)
+
+
 def spicejet_bse_trading_suspension_december_2026(d: ImageDraw.ImageDraw) -> None:
     """Exchange gate closed over demat ledger rows."""
     d.rectangle([100, 200, 480, 560], fill=BLUE)
@@ -4246,3 +4306,8 @@ if __name__ == "__main__":
     save("india-eu-fta-council-signing-december-2026", india_eu_fta_council_signing_december_2026)
     save("vecv-maas-capex-december-2026", vecv_maas_capex_december_2026)
     save("gold-silver-etf-inflows-november-december-2026", gold_silver_etf_inflows_november_december_2026)
+    save("rbi-ai-financial-sector-framework-december-2026", rbi_ai_financial_sector_framework_december_2026)
+    save("railways-png-households-december-2026", railways_png_households_december_2026)
+    save("india-data-centre-equity-funding-december-2026", india_data_centre_equity_funding_december_2026)
+    save("signature-global-delhi-land-december-2026", signature_global_delhi_land_december_2026)
+    save("swiggy-instamart-city-exits-december-2026", swiggy_instamart_city_exits_december_2026)
