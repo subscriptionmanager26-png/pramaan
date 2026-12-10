@@ -5,7 +5,10 @@ export type AgentStreamEvent = {
   block?: import("@/lib/agent/types").UiBlock;
   action?: import("@/lib/agent/types").AgentAction;
   message?: string;
+  messageId?: string;
   at?: string;
+  final?: import("@/lib/agent/types").AgentMessage;
+  metrics?: Record<string, number | string>;
 };
 
 export type RawSseFrame = { id?: string; event: string; data: string };

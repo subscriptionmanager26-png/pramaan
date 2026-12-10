@@ -11,7 +11,8 @@
     "feed-monitor:test": "tsx scripts/feed-monitor-test.ts",
     "af:sync-sources": "tsx scripts/af-sync-sources.ts",
     "af:ingest": "tsx scripts/af-ingest.ts",
-    "test:agent": "tsx --test \"src/lib/agent-v2/**/*.test.ts\""
+    "test:agent": "tsx --test \"src/lib/agent-v2/**/*.test.ts\"",
+    "test:ai-direct": "tsx --test \"src/lib/ai-direct/**/*.test.ts\""
   },
   "dependencies": {
     "@ai-sdk/anthropic": "4.0.106",
