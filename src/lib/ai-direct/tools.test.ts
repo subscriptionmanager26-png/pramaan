@@ -121,3 +121,18 @@ test("delegate_to_specialist: rejects bad kind and short task without network", 
     else process.env.CURSOR_API_KEY = prev;
   }
 });
+test("aiAgentsAllowed: fails closed without a list and matches only listed emails", async () => {
+  const { aiAgentsAllowed } = await import("@/lib/ai-direct/flag");
+  const user = (email: string) => ({ id: "u", email, name: "" }) as import("@/lib/pocketedge/session").PocketedgeUser;
+  const prev = process.env.AI_AGENTS_ALLOWED_EMAILS;
+  try {
+    delete process.env.AI_AGENTS_ALLOWED_EMAILS;
+    assert.equal(aiAgentsAllowed(user("a@example.com")), false);
+    process.env.AI_AGENTS_ALLOWED_EMAILS = " A@Example.com , b@example.com";
+    assert.equal(aiAgentsAllowed(user("a@example.com")), true);
+    assert.equal(aiAgentsAllowed(user("c@example.com")), false);
+  } finally {
+    if (prev === undefined) delete process.env.AI_AGENTS_ALLOWED_EMAILS;
+    else process.env.AI_AGENTS_ALLOWED_EMAILS = prev;
+  }
+});

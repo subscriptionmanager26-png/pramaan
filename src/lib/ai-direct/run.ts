@@ -7,6 +7,7 @@ import { chooseAgentRoute } from "@/lib/agent-v2/run";
 import type { ToolContext } from "@/lib/agent-v2/types";
 import { getTask } from "@/lib/ai-direct/agents-store";
 import { cursorConfigured } from "@/lib/ai-direct/cursor";
+import { aiAgentsAllowed } from "@/lib/ai-direct/flag";
 import { formatElapsed, settleAndDeliver } from "@/lib/ai-direct/delegate";
 import { buildDirectSystem } from "@/lib/ai-direct/prompt";
 import {
@@ -128,7 +129,7 @@ export function runDirectChat(opts: {
           getKiteConnection(opts.ctx.userId).catch(() => null),
         ]);
         const zerodha = Boolean(kiteConn);
-        const specialists = cursorConfigured();
+        const specialists = cursorConfigured() && aiAgentsAllowed(opts.user);
         const system = buildDirectSystem({
           clientName: opts.user.name || opts.user.email || "Client",
           advisorId: opts.advisorId,

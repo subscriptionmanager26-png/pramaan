@@ -52,7 +52,7 @@ Agents** while keeping the user in the same chat:
 - **Results**: while the POST is open, the run loop polls Cursor every 5 s (up to ~250 s) and appends
   `**From the MF analyst**` markdown to the assistant row. If the client leaves early, `GET ?threadId=`
   calls `settleThread` before returning history. Tasks older than 30 minutes are marked failed (`timed out`).
-- **Env**: `CURSOR_API_KEY` (required for specialists), `AI_AGENT_MF_REPOSITORY` (default Mutualfundscreener
+- **Env**: `CURSOR_API_KEY` (required for specialists), `AI_AGENTS_ALLOWED_EMAILS` (required; only these accounts get specialists, and empty means nobody), `AI_AGENT_MF_REPOSITORY` (default Mutualfundscreener
   GitHub URL), `AI_AGENT_MF_REF` (default `main`). No personal-agents, job queue, or webhook.
 
 Migration: `supabase/pocketedge-migrations/20261210120000_ai_agents.sql` (not yet applied).

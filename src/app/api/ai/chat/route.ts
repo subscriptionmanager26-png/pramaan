@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 
-import { aiDirectAllowed, aiDirectChatEnabled } from "@/lib/ai-direct/flag";
+import { aiAgentsAllowed, aiDirectAllowed, aiDirectChatEnabled } from "@/lib/ai-direct/flag";
 import { cursorConfigured } from "@/lib/ai-direct/cursor";
 import { settleThread } from "@/lib/ai-direct/delegate";
 import { listThreadMessages } from "@/lib/ai-direct/store";
@@ -35,7 +35,7 @@ export async function GET(request: Request) {
 
   try {
     const ctx = { userId: user.id, accessToken, now: new Date() };
-    if (cursorConfigured()) {
+    if (cursorConfigured() && aiAgentsAllowed(user)) {
       try {
         await settleThread(ctx, threadId);
       } catch (e) {
