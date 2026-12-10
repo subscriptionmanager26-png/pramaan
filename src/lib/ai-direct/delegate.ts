@@ -20,6 +20,7 @@ import {
   getLatestRunId,
   isSuccessRunStatus,
   isTerminalRunStatus,
+  safeErrorText,
 } from "@/lib/ai-direct/cursor";
 import { getSpecialist } from "@/lib/ai-direct/specialists";
 import { getAssistantRow, updateAssistantRow } from "@/lib/ai-direct/store";
@@ -140,11 +141,23 @@ export async function settleAndDeliver(ctx: ToolContext, taskRow: AgentTaskRow):
       outcome = isSuccessRunStatus(run.status)
         ? { ok: true, result: (run.result?.trim() || "The specialist finished without a reply.").slice(0, 60_000) }
         : { ok: false, error: `Specialist run ended with status ${run.status}` };
-    } catch {
+    } catch (e) {
+      console.warn(
+        "[ai-direct] specialist status check failed",
+        JSON.stringify({ taskId: taskRow.id, error: safeErrorText(e) }),
+      );
       return { done: false }; // network blip: try again on the next check
     }
   }
 
+  if (!outcome.ok) {
+    console.warn("[ai-direct] specialist task failed", JSON.stringify({ taskId: taskRow.id, error: outcome.error }));
+  } else {
+    console.info(
+      "[ai-direct] specialist task completed",
+      JSON.stringify({ taskId: taskRow.id, secs: Math.round((Date.now() - new Date(taskRow.created_at).getTime()) / 1000) }),
+    );
+  }
   const transitioned = await finishTask(ctx, taskRow.id, {
     status: outcome.ok ? "completed" : "failed",
     result: outcome.result,

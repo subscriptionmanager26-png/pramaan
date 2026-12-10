@@ -136,3 +136,12 @@ test("aiAgentsAllowed: fails closed without a list and matches only listed email
     else process.env.AI_AGENTS_ALLOWED_EMAILS = prev;
   }
 });
+
+test("safeErrorText: masks bearer values and long opaque tokens, caps length", async () => {
+  const { safeErrorText } = await import("@/lib/ai-direct/cursor");
+  const out = safeErrorText(new Error(`HTTP 401: Bearer key_abc123 rejected; token ${"x".repeat(40)} invalid`));
+  assert.ok(!out.includes("key_abc123"));
+  assert.ok(!out.includes("x".repeat(40)));
+  assert.ok(out.includes("HTTP 401"));
+  assert.equal(safeErrorText("y".repeat(10), 5).length, 5);
+});

@@ -5,6 +5,18 @@ function apiKey(): string {
   return process.env.CURSOR_API_KEY?.trim() ?? "";
 }
 
+/**
+ * Error text that is safe to log: capped, with anything token-shaped (long opaque strings, bearer values)
+ * masked, in case an upstream error ever echoes a credential.
+ */
+export function safeErrorText(e: unknown, max = 400): string {
+  const raw = e instanceof Error ? e.message : String(e);
+  return raw
+    .replace(/bearer\s+\S+/gi, "Bearer [redacted]")
+    .replace(/[A-Za-z0-9_\-]{32,}/g, "[redacted]")
+    .slice(0, max);
+}
+
 export function cursorConfigured(): boolean {
   return Boolean(apiKey());
 }
