@@ -4033,6 +4033,59 @@ def foreign_debt_inflows_subdued_december_2026(d: ImageDraw.ImageDraw) -> None:
     d.polygon([(1020, 440), (1080, 380), (1080, 500)], fill=BLUE)
 
 
+def india_corporate_bond_fpi_tax_budget_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Bond stack with tax wedge lifting away."""
+    for i, h in enumerate([160, 220, 280, 340]):
+        x = 140 + i * 80
+        d.rectangle([x, 560 - h, x + 55, 560], fill=[BLUE, RED, YELLOW, BLUE][i])
+    d.line([(520, 180), (520, 560)], fill=GOLD, width=2)
+    d.polygon([(700, 360), (900, 260), (1100, 360), (900, 460)], fill=CREAM, outline=RED, width=4)
+    d.line([(750, 400), (1050, 400)], fill=GOLD, width=3)
+
+
+def dcb_bank_insurer_preferential_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Bank column fed by insurer shields."""
+    d.rectangle([160, 240, 440, 560], fill=BLUE)
+    d.rectangle([220, 300, 380, 360], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, c in enumerate([RED, YELLOW, BLUE, RED]):
+        y = 260 + i * 70
+        d.polygon([(700, y + 40), (760, y), (820, y + 40)], fill=c)
+        d.rectangle([820, y + 10, 1080, y + 50], fill=CREAM, outline=c, width=2)
+
+
+def aurionpro_nagpur_metro_afc_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Metro gate with tap-to-pay ripple."""
+    d.rectangle([160, 280, 260, 560], fill=RED)
+    d.rectangle([300, 280, 400, 560], fill=RED)
+    d.ellipse([200, 220, 360, 300], fill=BLUE)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rounded_rectangle([680, 360, 820, 420], radius=12, fill=YELLOW)
+    for r in [480, 560, 640]:
+        d.ellipse([900 - r // 4, 400 - r // 4, 900 + r // 4, 400 + r // 4], outline=BLUE, width=3)
+
+
+def ntpc_green_telangana_9gw_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Wind and solar chevrons on a state map block."""
+    for i in range(4):
+        x = 120 + i * 85
+        d.polygon([(x, 500), (x + 40, 420), (x + 80, 500)], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.ellipse([720, 320, 880, 520], outline=BLUE, width=8)
+    d.line([(800, 260), (800, 340)], fill=RED, width=6)
+    d.polygon([(800, 260), (770, 300), (830, 300)], fill=RED)
+    d.rectangle([960, 380, 1140, 520], fill=BLUE)
+
+
+def zydus_guselkumab_biosimilar_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Twin vial motif with pathway arrow."""
+    d.rounded_rectangle([140, 280, 220, 520], radius=30, fill=BLUE)
+    d.rounded_rectangle([280, 300, 360, 500], radius=30, fill=RED)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.polygon([(700, 400), (860, 320), (1020, 400), (860, 480)], fill=YELLOW)
+    d.line([(1020, 400), (1140, 400)], fill=GOLD, width=4)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -4125,6 +4178,11 @@ if __name__ == "__main__":
     save("telangana-invest-summit-policies-december-2026", telangana_invest_summit_policies_december)
     save("lemon-tree-aurika-shimla-december-2026", lemon_tree_aurika_shimla_december)
     save("mumbai-airport-terminal-1-phased-study-december-2026", mumbai_airport_terminal_1_phased_study_december)
+    save("india-corporate-bond-fpi-tax-budget-december-2026", india_corporate_bond_fpi_tax_budget_december_2026)
+    save("dcb-bank-insurer-preferential-december-2026", dcb_bank_insurer_preferential_december_2026)
+    save("aurionpro-nagpur-metro-afc-december-2026", aurionpro_nagpur_metro_afc_december_2026)
+    save("ntpc-green-telangana-9gw-december-2026", ntpc_green_telangana_9gw_december_2026)
+    save("zydus-guselkumab-biosimilar-december-2026", zydus_guselkumab_biosimilar_december_2026)
     save("rbi-household-inflation-expectations-december-2026", rbi_household_inflation_expectations_december)
     save("hudco-dharavi-redevelopment-finance-december-2026", hudco_dharavi_redevelopment_finance_december)
     save("india-demat-additions-slow-november-december-2026", india_demat_additions_slow_november_december)

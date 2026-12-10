@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-corporate-bond-fpi-tax-budget-december-2026",
+    title: "India may stop taxing foreign funds on gains from corporate bonds",
+    summary:
+      "Reuters reported on 9 December 2026 that officials are weighing an end to capital gains and withholding taxes on foreign portfolio investors' holdings of Indian corporate bonds, with a possible announcement in the 1 February 2027 Union budget, building on June 2026 relief for government securities and December Reserve Bank of India rules that opened a single access route with no ceilings on new foreign purchases.",
+    category: "industry",
+    companyOrSector: "Corporate debt / capital flows",
+    publishedAt: "2026-12-10T05:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-corporate-bond-fpi-tax-budget-december-2026"),
+    keyTakeaways: [
+      "Reuters cited unnamed officials on 9 December 2026 discussing corporate bond tax relief for foreign portfolio investors ahead of the February budget.",
+      "Foreign investors held about ₹2.5 trillion of Indian corporate bonds, roughly 4% of listed stock outstanding, in coverage tied to the report.",
+      "The Reserve Bank of India's 4 December 2026 reforms already replaced multiple foreign investment routes with a single access route and no overall ceiling on new corporate debt purchases.",
+    ],
+    body: [
+      "What's going on here?",
+      "Overseas funds can buy Indian government bonds without certain capital gains taxes after June 2026, but corporate paper still sits in a greyer tax lane that fund managers cite when they size India allocations. Reuters reported on 9 December 2026, citing people familiar with the discussions, that the government is considering scrapping capital gains and withholding taxes on foreign portfolio investors' holdings of corporate bonds. The story said the measures could surface in the 1 February 2027 Union budget while stressing that no final decision had been taken. The talks arrive the same week the Reserve Bank of India replaced its general and voluntary retention routes with a single access route for new foreign portfolio investment in corporate debt, removing overall ceilings, issue-wise limits and minimum residual maturity on fresh purchases. Non-resident Indians and overseas citizens of India can also buy eligible corporate bonds without caps. Reuters put foreign holdings at about ₹2.5 trillion, near 4% of roughly ₹62 trillion of listed corporate bonds outstanding in October.",
+      "What does this mean?",
+      "Tax friction matters because Indian companies still raise much of their long-term money from banks even when bond markets widen. Waivers on government securities were meant to deepen the sovereign curve first; extending similar treatment to corporate issuers signals New Delhi wants insurers, pension funds and overseas buyers to share refinancing risk with lenders. Each exemption narrows the revenue base finance officials count on in budget math, so the trade is faster corporate fundraising against forgone collections. Higher domestic policy rates after the December monetary policy committee move already lift rupee yields, which can attract foreigners before any tax tweak, but hedging costs and India-US spreads still filter real-money demand.",
+      "Why should I care?",
+      "If you run a corporate treasury, watch budget day language on foreign bond taxation because it can change whether a rupee note targets domestic mutual funds or global accounts. Fixed-income investors should pair any tax headline with monthly foreign portfolio debt flow data rather than assuming inflows follow announcements alone. Borrowers planning external commercial borrowings should read parallel press on withholding relief for offshore loans, cited in the same reporting cycle. Track the budget speech, subsequent Central Board of Direct Taxes circulars, foreign investment utilisation reports, and primary corporate bond auction calendars in the weeks after 1 February.",
+    ],
+  },
+  {
+    slug: "dcb-bank-insurer-preferential-december-2026",
+    title: "DCB Bank lined up seven hundred crore rupees from five insurance companies",
+    summary:
+      "DCB Bank Ltd said on 9 December 2026 its board approved a preferential issue of up to 3.17 crore shares at ₹220.53 apiece to Aditya Birla Sun Life Insurance, Axis Max Life, PNB MetLife, HDFC Life and ICICI Lombard General Insurance, raising nearly ₹700 crore subject to shareholder and regulatory approvals after management had guided for ₹800-900 crore of capital by year end.",
+    category: "industry",
+    companyOrSector: "Private banking / insurer investments",
+    publishedAt: "2026-12-10T05:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("dcb-bank-insurer-preferential-december-2026"),
+    keyTakeaways: [
+      "An exchange disclosure on 9 December 2026 set the preferential price at ₹220.53 per share, a ₹210.53 premium over the ₹10 face value.",
+      "Aditya Birla Sun Life Insurance would take about ₹250 crore of stock, Axis Max Life about ₹200 crore, and HDFC Life and PNB MetLife ₹100 crore each, with ICICI Lombard at ₹50 crore.",
+      "Managing director Praveen Kutty had said on 26 October 2026 the lender aimed for ₹800-900 crore of commitments by the end of calendar 2026.",
+    ],
+    body: [
+      "What's going on here?",
+      "Mid-sized banks need patient equity when they want to grow gold loans and retail deposits without breaching capital ratios. DCB Bank Ltd told exchanges on 9 December 2026 that its board cleared a preferential allotment of up to 31,741,711 equity shares to five insurance companies, worth nearly ₹700 crore at ₹220.53 per share including premium. Aditya Birla Sun Life Insurance would receive the largest slice at roughly ₹250 crore, Axis Max Life Insurance about ₹200 crore, PNB MetLife and HDFC Life ₹100 crore each, and ICICI Lombard General Insurance ₹50 crore. The placement needs shareholder approval and Securities and Exchange Board of India clearances under private placement rules. Shares closed near ₹218 on the National Stock Exchange the same day, close to the issue price. Chief executive Praveen Kutty had said on 26 October 2026 that the bank was targeting ₹800-900 crore of firm commitments by the end of 2026, framing the capital as support for growth after July-September net profit of ₹236 crore and a 3.25% net interest margin.",
+      "What does this mean?",
+      "Insurers buying bank equity is a familiar pattern when long-term liabilities need assets that earn spread plus dividends. A preferential deal locks in investors without an open-market discount, but it also concentrates ownership among a handful of strategic buyers rather than broad retail flow. For DCB, the cheque strengthens capital ahead of any Basel buffer discussions and funds balance-sheet expansion while management monitors gold loan slippages. Competing private banks watching insurer appetite may price their own raises against this table of subscriptions.",
+      "Why should I care?",
+      "If you hold DCB Bank or small private lender funds, dilution and book value per share move with the final allotment and any future tranches needed to hit the upper end of management guidance. Insurance policyholders should read the investments as part of wider shareholder asset strategies rather than product changes. Borrowers are unlikely to see branch rates move overnight, but stronger capital can mean steadier credit availability in the bank's geographic strongholds. Watch the shareholder meeting vote, Reserve Bank of India no-objection timing, December-quarter slippage data in gold loans, and whether DCB tops up the raise to reach the ₹800-900 crore corridor Kutty outlined.",
+    ],
+  },
+  {
+    slug: "aurionpro-nagpur-metro-afc-december-2026",
+    title: "Nagpur Metro picked Aurionpro for a hundred and fifty crore rupee ticketing upgrade",
+    summary:
+      "Aurionpro Solutions Ltd said on 9 December 2026 that Maharashtra Metro Rail Corporation awarded it a ₹150 crore contract to build an automated fare collection system for Nagpur Metro Phase 2, covering open-loop card payments, National Common Mobility Card and QR tickets over a four-year rollout.",
+    category: "industry",
+    companyOrSector: "Urban transit / digital payments",
+    publishedAt: "2026-12-10T05:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("aurionpro-nagpur-metro-afc-december-2026"),
+    keyTakeaways: [
+      "The 9 December 2026 filing priced the Phase 2 automated fare collection scope at ₹150 crore excluding GST and recoverable costs.",
+      "The system must accept bank card open-loop taps, NCMC wallets and QR codes, with annual maintenance bundled.",
+      "Aurionpro described Nagpur Metro as a decade-long mobility customer, extending work on fare technology it already deploys at Indian transit agencies.",
+    ],
+    body: [
+      "What's going on here?",
+      "Commuters increasingly expect to tap a phone or debit card at a metro gate instead of queueing for a separate smart card. On 9 December 2026 Aurionpro Solutions Ltd informed exchanges that Maharashtra Metro Rail Corporation awarded it an automated fare collection contract for Nagpur Metro Phase 2. The order is valued at ₹150 crore before goods and services tax and reimbursable expenses, with execution slated over four years. Scope includes design, supply, installation, testing and commissioning of hardware and software that supports open-loop EMV payments, National Common Mobility Card interoperability and QR-based tickets, plus long-term maintenance. Aurionpro said Nagpur was among its earliest metro clients and that the win extends a relationship of more than ten years in fare collection technology. The company markets in-house device manufacturing and back-office platforms as a bundled offering for transit operators modernising gates after Phase 1 ridership stabilises.",
+      "What does this mean?",
+      "Open-loop acceptance pushes revenue risk toward banks and card networks while metros share interchange rather than hoarding float on closed wallets. National Common Mobility Card mandates mean Phase 2 cannot ship as a siloed app; it must read the same stored-value standard used on buses and suburban rail in other cities. For Aurionpro, a ₹150 crore ticket spreads engineering revenue over four years and ties maintenance income to uptime metrics at gates. Rivals such as other AFC vendors compete on certification speed with RuPay and Visa rails, device durability in heat, and integration with existing Phase 1 backends.",
+      "Why should I care?",
+      "If you live in Nagpur or transfer through the city, the project sets whether you can use your everyday debit card on new corridors without buying another metro pass. Fintech firms building transit QR stacks should watch tender specifications because they hint at API standards other Maharashtra projects may copy. Investors in Aurionpro should treat the order as execution-heavy backlog rather than immediate margin windfall. Follow civil completion milestones on Phase 2 tracks, pilot gate installations, bank issuer announcements on NCMC transit benefits, and comparable awards in Pune or Mumbai that benchmark pricing.",
+    ],
+  },
+  {
+    slug: "ntpc-green-telangana-9gw-december-2026",
+    title: "NTPC Green Energy signed a nine gigawatt renewable pact with Telangana",
+    summary:
+      "NTPC Green Energy Ltd told exchanges on 9 December 2026 it signed a memorandum of understanding with Telangana Renewable Energy Development Corporation to develop renewable energy projects up to nine gigawatts in the state, expanding the central utility's pipeline of green generation beyond its parent NTPC Ltd's conventional fleet.",
+    category: "industry",
+    companyOrSector: "Renewables / state policy",
+    publishedAt: "2026-12-10T05:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("ntpc-green-telangana-9gw-december-2026"),
+    keyTakeaways: [
+      "An exchange filing on 9 December 2026 said the memorandum with TGREDCO covers renewable development up to 9 GW without detailing technology split or timelines.",
+      "NTPC Green Energy was carved out to house the group's wind, solar and green hydrogen ambitions separate from coal-heavy generation assets.",
+      "Telangana has been courting large energy investments alongside industrial land and data-centre policies announced during its December summit week.",
+    ],
+    body: [
+      "What's going on here?",
+      "States compete for grid-scale renewables when they want factories and data centres to market clean power purchase agreements. On 9 December 2026 NTPC Green Energy Ltd, the listed renewable arm of NTPC Ltd, said it signed a memorandum of understanding with Telangana Renewable Energy Development Corporation to develop projects up to nine gigawatts. Exchange disclosures offered few line items on wind versus solar splits, land parcels or commissioning years, which is typical at the MoU stage. NTPC Green was created to ring-fence green investments as the parent still operates a large coal fleet and faces investor questions on transition pacing. Telangana's push sits in the same month as textile, aviation and infrastructure pledges during its global investment summit, signalling energy as another pillar in the state's pitch to anchor tenants.",
+      "What does this mean?",
+      "A nine-gigawatt headline is aspirational until tariffs, connectivity and environmental clearances convert memoranda into power purchase agreements. Central public sector developers bring cheaper borrowing and experience negotiating with the power ministry, which can accelerate projects that private sponsors delay when transmission lines slip. Distribution companies in Telangana still need upgrades to absorb intermittent generation, so generation MoUs must pair with grid and storage plans. For NTPC Green shareholders, the MoU adds option value to the order book but not immediate earnings.",
+      "Why should I care?",
+      "Industrial buyers scouting Hyderabad or tier-two Telangana sites should ask discoms how much of the MoU capacity will be available on open access versus utility bundles. Renewable engineering and module suppliers can track whether NTPC Green issues engineering, procurement and construction tenders before smaller developers. Climate-focused investors should compare this pledge with the company's existing commissioning record and leverage. Watch subsequent joint venture terms, tariff approvals by the state electricity regulatory commission, land allotment notifications, and Central Electricity Authority listings when projects move beyond the memorandum stage.",
+    ],
+  },
+  {
+    slug: "zydus-guselkumab-biosimilar-december-2026",
+    title: "Zydus tied up with Polpharma to sell a cheaper immunology drug abroad",
+    summary:
+      "Zydus Lifesciences Ltd said on 9 December 2026 its unit signed an exclusive deal with Polpharma Biologics to develop and market PB019, a proposed biosimilar of Johnson & Johnson's TREMFYA guselkumab, in the United States and Canada, with Polpharma manufacturing and Zydus holding commercial rights pending regulatory approvals.",
+    category: "industry",
+    companyOrSector: "Pharmaceuticals / biosimilars",
+    publishedAt: "2026-12-10T04:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("zydus-guselkumab-biosimilar-december-2026"),
+    keyTakeaways: [
+      "The 9 December 2026 agreement targets PB019, a biosimilar candidate to guselkumab, for psoriasis and related inflammatory conditions in North America.",
+      "Polpharma Biologics will handle development and production while Zydus Lifesciences Global FZE keeps exclusive US and Canada commercialisation rights if regulators approve.",
+      "Managing director Sharvil Patel framed immunology as a growth pillar for the firm's North American biosimilars portfolio alongside other complex biologics.",
+    ],
+    body: [
+      "What's going on here?",
+      "Biologic drugs for psoriasis and arthritis can cost tens of thousands of dollars a year, so health systems push for biosimilar copies once patents weaken. On 9 December 2026 Zydus Lifesciences Ltd said its wholly owned subsidiary Zydus Lifesciences Global FZE signed an exclusive agreement with Polpharma Biologics to develop, supply and commercialise PB019, a proposed biosimilar of TREMFYA (guselkumab), in the United States and Canada. Polpharma will lead manufacturing and development work while Zydus holds marketing rights subject to Food and Drug Administration and Health Canada clearances. Zydus managing director Sharvil Patel said North America remains a strategic market for the company's biosimilars push, with immunology offering room to expand affordable options for chronic inflammatory patients. Polpharma's chief executive said the partnership aims to widen access if regulators sign off. The deal lands in the same week Zydus disclosed a clean US FDA inspection at an Ahmedabad transdermal site and progress on its Swiss injectables acquisition, showing multiple parallel bets on complex dosage forms.",
+      "What does this mean?",
+      "Splitting roles lets an Indian marketer avoid front-loading biologic plant capex while still capturing margin on successful launches. Guselkumab competes in a crowded immunology aisle where payer formularies and interchangeability designations decide volume more than press releases. Zydus will need Phase III equivalence data and plant inspections before any launch timeline firms up, meaning investors should treat the pact as a pipeline option years out. For patients, approved biosimilars matter only after pharmacists can substitute them at lower copays.",
+      "Why should I care?",
+      "If you invest in Indian pharma exporters, compare Zydus's immunology bet with Sun Pharma, Dr Reddy's and Biocon biosimilar milestones in US filings. Employers and insurers watching specialty drug spend should track FDA acceptance of PB019 development plans and any patent litigation settlements involving the originator. Indian patients should rely on Central Drugs Standard Control Organisation approvals for domestic brands rather than North American partnership news. Follow clinical trial registrations, biologics licence application dates, FDA inspection outcomes at Polpharma sites, and US launch pricing relative to TREMFYA net prices.",
+    ],
+  },
+  {
     slug: "bank-upi-sms-alerts-2027-december-2026",
     title: "Banks will stop texting you for small UPI and card payments in 2027",
     summary:
@@ -18792,6 +18912,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-corporate-bond-fpi-tax-budget-december-2026": "policy",
+  "dcb-bank-insurer-preferential-december-2026": "companies",
+  "aurionpro-nagpur-metro-afc-december-2026": "companies",
+  "ntpc-green-telangana-9gw-december-2026": "policy",
+  "zydus-guselkumab-biosimilar-december-2026": "companies",
   "bank-upi-sms-alerts-2027-december-2026": "policy",
   "sail-government-ofs-december-2026": "policy",
   "coal-india-rajasthan-solar-bess-december-2026": "policy",
