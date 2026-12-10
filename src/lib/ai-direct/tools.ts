@@ -11,7 +11,7 @@ import { KiteMcpConsentRequired, KiteMcpUnauthorized } from "@/lib/zerodha/kite-
 import { listUserAgents } from "@/lib/ai-direct/agents-store";
 import { getTask } from "@/lib/ai-direct/agents-store";
 import { settleAndDeliver, startSpecialistTask } from "@/lib/ai-direct/delegate";
-import { cursorConfigured } from "@/lib/ai-direct/cursor";
+import { cursorConfigured, safeErrorText } from "@/lib/ai-direct/cursor";
 import { getSpecialist, listSpecialists } from "@/lib/ai-direct/specialists";
 import {
   memoryForget,
@@ -596,6 +596,10 @@ function specialistTools(): DirectTool[] {
           };
         } catch (e) {
           const msg = e instanceof Error ? e.message : "Could not start specialist task.";
+          console.error(
+            "[ai-direct] specialist start failed",
+            JSON.stringify({ kind: parsed.data.kind, reuse: Boolean(parsed.data.agent_id), error: safeErrorText(e) }),
+          );
           return { isError: true, content: JSON.stringify({ error: msg }) };
         }
       },
