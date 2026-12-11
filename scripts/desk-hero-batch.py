@@ -4252,6 +4252,56 @@ def heritage_foods_paneer_plant_december_2026(d: ImageDraw.ImageDraw) -> None:
         d.rectangle([x, 560 - h, x + 55, 560], fill=[RED, BLUE, YELLOW, RED][i])
 
 
+def sun_pharma_organon_close_december(d: ImageDraw.ImageDraw) -> None:
+    d.ellipse([100, 200, 480, 560], outline=BLUE, width=6)
+    d.ellipse([140, 240, 440, 520], fill=CREAM)
+    d.rounded_rectangle([220, 320, 360, 440], radius=60, fill=RED)
+    d.line([(290, 320), (290, 440)], fill=CREAM, width=10)
+    for i, off in enumerate([0, 120, 240]):
+        d.ellipse([620 + off, 280 + i * 40, 720 + off, 380 + i * 40], outline=GOLD, width=4)
+    d.polygon([(900, 520), (1050, 380), (1180, 520)], fill=YELLOW)
+    d.line([(700, 400), (900, 400)], fill=GOLD, width=3)
+
+
+def reliance_kgd6_settlement_december(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([80, 400, 500, 520], fill=BLUE)
+    d.ellipse([120, 340, 460, 420], fill=RED)
+    d.line([(200, 360), (380, 360)], fill=GOLD, width=3)
+    for x in range(640, 1100, 80):
+        d.rectangle([x, 480, x + 40, 560], fill=YELLOW if x % 160 else BLUE)
+    d.polygon([(720, 200), (780, 280), (720, 360), (660, 280)], fill=RED)
+    d.rectangle([1000, 160, 1140, 240], fill=GOLD)
+
+
+def sc_bank_pension_updation_december(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([120, 180, 480, 560], fill=BLUE)
+    for y in range(220, 520, 70):
+        d.rectangle([160, y, 440, y + 36], fill=CREAM)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.polygon([(700, 560), (850, 320), (1000, 560)], outline=RED, width=6)
+    d.rectangle([820, 300, 880, 420], fill=YELLOW)
+    d.rectangle([700, 180, 1000, 240], fill=RED)
+
+
+def vedanta_visl_amalgamation_december(d: ImageDraw.ImageDraw) -> None:
+    d.polygon([(200, 560), (280, 360), (360, 560)], fill=RED)
+    d.rectangle([300, 300, 380, 560], fill=INK)
+    d.rectangle([640, 200, 1180, 320], fill=BLUE)
+    d.rectangle([640, 380, 1100, 480], fill=YELLOW)
+    d.polygon([(900, 500), (980, 420), (1060, 500)], fill=RED)
+    d.line([(520, 400), (640, 400)], fill=GOLD, width=4)
+
+
+def tvs_motor_international_capacity_december(d: ImageDraw.ImageDraw) -> None:
+    d.ellipse([140, 340, 380, 520], outline=INK, width=8)
+    d.ellipse([380, 340, 620, 520], outline=INK, width=8)
+    d.line([(200, 400), (560, 400)], fill=RED, width=6)
+    for i, h in enumerate([140, 220, 300, 380]):
+        x = 720 + i * 75
+        d.rectangle([x, 560 - h, x + 50, 560], fill=[BLUE, RED, YELLOW, BLUE][i])
+    d.polygon([(1050, 200), (1120, 260), (1050, 320)], fill=GOLD)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -4368,3 +4418,8 @@ if __name__ == "__main__":
     save("sebi-broker-error-profit-ipf-december-2026", sebi_broker_error_profit_ipf_december_2026)
     save("au-sfb-qip-universal-bank-december-2026", au_sfb_qip_universal_bank_december_2026)
     save("heritage-foods-paneer-plant-december-2026", heritage_foods_paneer_plant_december_2026)
+    save("sun-pharma-organon-close-december-2026", sun_pharma_organon_close_december)
+    save("reliance-kgd6-settlement-december-2026", reliance_kgd6_settlement_december)
+    save("supreme-court-bank-pension-updation-december-2026", sc_bank_pension_updation_december)
+    save("vedanta-visl-amalgamation-december-2026", vedanta_visl_amalgamation_december)
+    save("tvs-motor-international-capacity-december-2026", tvs_motor_international_capacity_december)

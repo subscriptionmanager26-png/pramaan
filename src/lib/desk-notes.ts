@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "sun-pharma-organon-close-december-2026",
+    title: "Sun Pharma closed its $11.75 billion purchase of Organon",
+    summary:
+      "Sun Pharmaceutical Industries Ltd said on 11 December 2026 that it completed the all-cash acquisition of US-based Organon & Co., making Organon a wholly owned subsidiary, delisting its New York shares and lifting the combined group into the top 25 global drugmakers by market capitalisation with about $12.7 billion of revenue.",
+    category: "industry",
+    companyOrSector: "Pharmaceuticals / M&A",
+    publishedAt: "2026-12-11T22:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sun-pharma-organon-close-december-2026"),
+    keyTakeaways: [
+      "Sun Pharma acquired all outstanding Organon shares at $14.00 each under the April 2026 merger agreement, for an enterprise value of about $11.75 billion.",
+      "The combined company reports roughly 55,000 employees, customer-facing staff topping 24,000, manufacturing across 46 sites on six continents, and women's health, dermatology and biosimilars as scaled franchises.",
+      "Organon stock ceased trading on the New York Stock Exchange on completion; Citigroup, JPMorgan and MUFG served as financing banks for the Indian buyer.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian drugmakers have used overseas buys to add patented portfolios without rebuilding every therapy area from scratch. Sun Pharmaceutical Industries Ltd told exchanges and investors on 11 December 2026 that it finished the all-cash takeover of Organon & Co. agreed in April 2026. Every outstanding Organon share was purchased for $14.00, valuing the deal near $11.75 billion at enterprise value. Organon is now a wholly owned subsidiary. Its common stock stopped trading on the New York Stock Exchange and was delisted. Sun Pharma said the enlarged group ranks among the top 25 global pharmaceutical companies by market capitalisation as of late September 2026, with combined revenue of about $12.7 billion and innovative medicines near 27% of sales.",
+      "What does this mean?",
+      "Organon brought a focused women's health and established-brands portfolio that Sun lacked at comparable scale, while Sun contributes India dominance, biosimilar heft and a wider emerging-market factory network. Management framed day one around integration discipline rather than immediate synergy headlines. Roughly 18 countries each contribute more than $100 million of revenue in the merged footprint, which changes how commercial teams allocate launch dollars and regulatory filing priorities. Debt-funded deals of this size also bind Sun to deleveraging and margin targets investors will track quarter by quarter, even when top-line growth looks intact.",
+      "Why should I care?",
+      "If you hold Indian pharma indexes or Sun Pharma directly, read integration updates on women's health launches, biosimilar pipelines and US pricing exposure rather than treating completion as the end of the story. Employees and suppliers across both organisations face programme consolidation decisions over the next year. Patients in markets served by either brand should expect continuity short term, but portfolio pruning is common after large pharma mergers. Watch Sun's leverage ratios, Organon product revenue bridges in quarterly filings, and any FTC or ex-US antitrust conditions that survived closing.",
+    ],
+  },
+  {
+    slug: "vedanta-visl-amalgamation-december-2026",
+    title: "Vedanta Iron and Steel will fold three subsidiaries into one listed company",
+    summary:
+      "Vedanta Iron and Steel Ltd said on 11 December 2026 its board approved amalgamating ESL Steel, Sesa Resources and Sesa Mining Corporation into the listed parent to unify iron ore mining, beneficiation and steelmaking under single management, with ESL shareholders offered 107 VISL shares for every 196 ESL shares held.",
+    category: "industry",
+    companyOrSector: "Steel / Mining",
+    publishedAt: "2026-12-11T22:10:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("vedanta-visl-amalgamation-december-2026"),
+    keyTakeaways: [
+      "The scheme covers ESL Steel Ltd, Sesa Resources Ltd and Sesa Mining Corporation Ltd; SRL and SMCL are wholly owned so no new VISL shares will be issued for those legs.",
+      "ESL shareholders would receive 107 VISL equity shares for each 196 ESL shares under the swap ratio disclosed in the 11 December exchange filing.",
+      "Management guided a 10–12 month timeline to completion subject to stock exchange, shareholder, creditor and National Company Law Tribunal approvals.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian metals groups often stack iron ore mines, beneficiation plants and steel mills in separate legal entities left over from acquisitions. Vedanta Iron and Steel Ltd said on 11 December 2026 that its board signed off on amalgamating ESL Steel Ltd, Sesa Resources Ltd and Sesa Mining Corporation Ltd into the listed parent. ESL shareholders are proposed to receive 107 VISL shares for every 196 ESL shares. Sesa Resources and Sesa Mining Corporation are direct or indirect wholly owned units, so the parent will not issue new shares for those legs. Chief executive Pankaj Kumar Sharma said the move connects mining, processing and steel capacity inside one listed vehicle. The scheme still needs exchange, shareholder, creditor and NCLT clearances. Management expects the process to take about ten to twelve months.",
+      "What does this mean?",
+      "A single balance sheet can simplify how ore from Goa and other assets feeds steel output, how working capital moves between mines and mills, and how lenders score covenant headroom. Minority ESL holders get a defined swap into VISL rather than staying in a downstream-only entity. The rearrangement does not by itself raise production; it changes governance and disclosure lines investors use to value integrated margin. Vedanta's wider group still carries separate aluminium and oil interests, so VISL equity remains the pure-play ferrous bet within the conglomerate structure.",
+      "Why should I care?",
+      "If you own ESL or VISL paper, model the swap ratio and timeline before trading around record dates that will be set once tribunals clear the filing. Bondholders and vendors dealing with multiple Vedanta steel SPVs should watch whether guarantees and counterparty names consolidate. Policy readers tracking domestic ore linkage rules may see clearer compliance reporting when mine and mill sit together. Follow NCLT admission dates, dissent thresholds among ESL creditors, and VISL capex announcements after the structure closes.",
+    ],
+  },
+  {
+    slug: "reliance-kgd6-settlement-december-2026",
+    title: "Reliance will pay the government about ₹16,371 crore to settle the KGD6 gas dispute",
+    summary:
+      "Reliance Industries Ltd said on 11 December 2026 it will pay roughly ₹16,371 crore, about $1.77 billion at prevailing rates, to settle a long-running government claim that gas from ONGC's adjoining KG basin fields migrated into Reliance's KGD6 block, covering RIL's 66.7% share of principal and interest without admitting liability.",
+    category: "industry",
+    companyOrSector: "Oil & gas",
+    publishedAt: "2026-12-11T21:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("reliance-kgd6-settlement-december-2026"),
+    keyTakeaways: [
+      "The payment covers Reliance's 66.7% participating interest in the principal demand first raised in 2016 plus accrued interest, converted to rupees at the 11 December exchange rate.",
+      "Settlement followed Supreme Court–backed mediation after the Delhi High Court in 2025 overturned an arbitration award that had favoured Reliance.",
+      "Partner bp plc, holding the remaining 33.3% stake, is in separate talks with the government and mediator Justice Ranjana Desai as of the company's statement.",
+    ],
+    body: [
+      "What's going on here?",
+      "Domestic gas pricing fights can drag for years when reservoirs sit across licence boundaries in the Krishna Godavari basin. Reliance Industries Ltd said on 11 December 2026 it will pay about ₹16,371 crore to the government to close the claim that gas from Oil and Natural Gas Corporation's adjoining blocks migrated into Reliance's KGD6 acreage and was produced without sharing value. The sum reflects Reliance's 66.7% share of the principal raised in 2016 plus interest, translated into rupees at that day's rate, roughly $1.77 billion. Reliance reiterated it does not admit liability but chose settlement to avoid more litigation after the Delhi High Court in 2025 set aside an arbitration win and backed the government's unjust-enrichment argument. The company said adverse judicial remarks against it in earlier orders are expunged as part of the deal. bp, with the other 33.3% interest, is negotiating separately under mediation led by former Supreme Court judge Justice Ranjana Desai.",
+      "What does this mean?",
+      "A nine-figure rupee cheque removes a legal overhang that sat on investor slides whenever KG production or gas pricing reform came up, even though day-to-day operations continued. Cash outflow is large but within Reliance's balance-sheet capacity; the bigger shift is regulatory certainty on historical volumes rather than future tariff formulas. ONGC's original complaint triggered third-party reservoir studies and a Justice A P Shah committee report years ago, so closure also ends a parallel narrative about adjacent field connectivity. bp's separate track matters for how total liability splits between partners and whether one cheque settles the entire block.",
+      "Why should I care?",
+      "If you own Reliance or ONGC, treat the payment as a balance-sheet event with limited immediate impact on retail fuel prices but clearer corporate governance headlines. Gas consumers and fertiliser makers still depend on separate policy on administered pools and auction volumes; this settlement does not rewrite those rules. Lawyers and energy bankers will read the expungement language as a template for other legacy disputes. Watch bp's disclosed outcome, any revision to KG field revenue splits in quarterly notes, and whether ONGC pursues separate compensation beyond the government recovery.",
+    ],
+  },
+  {
+    slug: "supreme-court-bank-pension-updation-december-2026",
+    title: "The Supreme Court ordered banks to update retiree pensions like the RBI scheme",
+    summary:
+      "A Supreme Court bench on 11 December 2026 held that banks that joined the 29 October 1993 Indian Banks' Association bipartite settlement must update employee pensions on terms comparable to Reserve Bank of India retirees, extending the benefit to eligible ex-staff of all IBA member banks at the time regardless of whether each lender was a party before the court.",
+    category: "industry",
+    companyOrSector: "Public sector banks / Pensions",
+    publishedAt: "2026-12-11T20:40:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("supreme-court-bank-pension-updation-december-2026"),
+    keyTakeaways: [
+      "Justices Vikram Nath and Sandeep Mehta overturned a Punjab and Haryana High Court decision in a Punjab National Bank retiree case and tied banks to the pension updation promise embedded in the October 1993 bipartite settlement.",
+      "In the lead appeal the court directed banks to complete the statutory exercise within three months and pay revised pensions and arrears to eligible claimants from 1 March 2019, subject to waivers already signed.",
+      "The Indian Banks' Association, present as respondent, must help extend the formula to member banks not individually represented in the litigation.",
+    ],
+    body: [
+      "What's going on here?",
+      "Bank unions negotiated pension upgrades decades ago, but retirees have fought in court when ladders diverged from what RBI staff received. On 11 December 2026 a Supreme Court division bench held that lenders bound by the 29 October 1993 bipartite settlement under the Indian Banks' Association must update pensions on par with the RBI scheme. The ruling reversed a Punjab and Haryana High Court outcome in a case brought by retired Punjab National Bank employees. The bench said banks present or not in court cannot block the benefit for eligible retirees of other IBA members from that era because the association itself represented them in the settlement talks. For the appellants before the court, banks must run the process under the Banking Companies (Acquisition and Transfer of Undertakings) Act framework and pay revised pensions and arrears from 1 March 2019 within three months, honouring any period retirees already waived.",
+      "What does this mean?",
+      "Pension updation raises recurring expense for lenders still carrying large legacy workforces, and arrears from 2019 can hit near-term provisioning. The judgment also carries signalling value for active employees weighing whether promised settlements bind institutions years later. IBA's role as respondent makes implementation a sector exercise rather than a single-bank fix. The court stressed retirees deserve the same dignity as active staff, which may embolden similar claims in other long-pending welfare disputes.",
+      "Why should I care?",
+      "If you are a PSU bank retiree or a family member, check eligibility against the 1993 settlement membership list and approach your former employer for computation notices rather than waiting for media summaries. Investors in public sector banks should scan upcoming quarterly notes for one-time pension provisions and guided core cost ratios. Depositors rarely feel direct impact, but higher legacy costs can feed into margin conversations when banks seek capital. Watch IBA circulars to member banks, individual lender disclosures on arrears booked, and whether Parliament or the finance ministry issues administrative clarifications on funding.",
+    ],
+  },
+  {
+    slug: "tvs-motor-international-capacity-december-2026",
+    title: "TVS Motor says global demand is outpacing what its factories can build",
+    summary:
+      "TVS Motor Company chief executive designate Peyman Kargar told reporters on 11 December 2026 that international orders exceed supply, with Brazil sales above 100,000 units annually versus a much smaller base three years ago, and said the firm will add manufacturing capacity outside India and hire locally as it targets 40% of volume from overseas markets by 2030.",
+    category: "industry",
+    companyOrSector: "Two-wheelers / Auto",
+    publishedAt: "2026-12-11T20:35:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("tvs-motor-international-capacity-december-2026"),
+    keyTakeaways: [
+      "TVS Motor posted record international volume of 5.39 lakh units in the September quarter of FY27, up 35% year on year, per company disclosures cited in trade reporting on 11 December.",
+      "Kargar, who takes over as CEO from 27 January 2027, said the company will not discount to chase volume and is hiring across Europe, Indonesia, the Philippines, Mexico and Colombia while deploying Indian talent abroad.",
+      "Management reiterated EV investment will continue even if subsidies fade, framing electric scooters as a product bet rather than a compliance exercise.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian two-wheeler exporters are riding renewed demand in Africa, Latin America and parts of Asia while domestic EV competition intensifies. TVS Motor Company's chief executive designate Peyman Kargar spoke to journalists on 11 December 2026 ahead of assuming the top role in January 2027. He said demand in several international markets now runs ahead of allocated production, citing Brazil volumes above 100,000 units a year compared with a far smaller base three years earlier. TVS reported about 5.39 lakh international units in the second quarter of financial year 2027, up 35% year on year, in earlier company results referenced during the briefing. Kargar said the group will expand factory capacity beyond India, respect local content rules overseas, and lift international volume toward 40% of the total by 2030. He stressed the brand will not use heavy discounting to win share.",
+      "What does this mean?",
+      "When an automaker caps discounts while shipments rise, it usually signals pricing power or tight supply rather than a distressed clearance cycle. Building plants abroad trades upfront capital for shorter lead times and tariff compliance in growth markets such as Indonesia and Nigeria that Kargar named among strongholds. Taking direct control of sales and service in more countries raises overhead but can protect customer experience that pure distributor models sometimes miss. Continued EV spend without subsidy reliance implies TVS expects battery models to stay in the portfolio mix even if near-term margins compress.",
+      "Why should I care?",
+      "If you ride or resell TVS bikes overseas, expect allocation constraints until new lines ramp, which can affect model availability and spare parts timing. Competitors such as Bajaj Auto and Hero MotoCorp will read the capacity comments as a signal to defend share in the same export corridors. Indian component suppliers tied to TVS export programmes may see steadier orders if international mix rises toward the 2030 goal. Watch concrete announcements on greenfield sites, capex guidance in the next annual report, and whether EV market share holds after any subsidy changes.",
+    ],
+  },
+  {
     slug: "irfc-maharatna-status-december-2026",
     title: "IRFC became the first railway company to win Maharatna status",
     summary:
@@ -19560,6 +19680,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "sun-pharma-organon-close-december-2026": "companies",
+  "vedanta-visl-amalgamation-december-2026": "companies",
+  "reliance-kgd6-settlement-december-2026": "companies",
+  "supreme-court-bank-pension-updation-december-2026": "policy",
+  "tvs-motor-international-capacity-december-2026": "companies",
   "irfc-maharatna-status-december-2026": "policy",
   "encube-progesterone-cgt-fda-december-2026": "companies",
   "bhel-dangote-gas-turbines-december-2026": "companies",
