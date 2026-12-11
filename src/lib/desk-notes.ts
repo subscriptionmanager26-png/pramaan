@@ -26,6 +26,54 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "lupin-us-antitrust-settlement-december-2026",
+    title: "Lupin's US unit agreed to pay $30 million to settle state antitrust lawsuits",
+    summary:
+      "Lupin Ltd said on 10 December 2026 that its wholly owned US subsidiary Lupin Pharmaceuticals Inc will pay $30 million to settle multi-state civil litigation alleging anti-competitive conduct on certain generic drugs, subject to court approval, while denying wrongdoing and noting the charge is already provided for in FY26 accounts.",
+    category: "industry",
+    companyOrSector: "Pharmaceuticals / US generics",
+    publishedAt: "2026-12-11T04:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("lupin-us-antitrust-settlement-december-2026"),
+    keyTakeaways: [
+      "State attorneys general sued in the US District Court for the District of Connecticut, alleging federal and state antitrust violations tied to selected generic pharmaceutical products.",
+      "Lupin Pharmaceuticals Inc denies the claims but agreed to settle to avoid prolonged litigation cost after several co-defendants reached similar deals.",
+      "The $30 million payment is earmarked after final court approval and has been provided for in Lupin consolidated financial statements for financial year 2025-26.",
+    ],
+    body: [
+      "What's going on here?",
+      "Generic drug makers in the United States face recurring civil suits that accuse suppliers of coordinating prices or market allocations on off-patent molecules. Lupin Ltd told Indian exchanges on 10 December 2026 that Lupin Pharmaceuticals Inc, its wholly owned US arm, agreed to pay $30 million to settle litigation brought by state attorneys general alleging anti-competitive behaviour on certain generic products. The cases sit in the US District Court for the District of Connecticut and include claims under federal and state antitrust law on behalf of states, public entities and eligible consumers. Lupin said the subsidiary denies every allegation and entered the agreement to avoid the expense and uncertainty of a drawn-out fight, especially because other defendants have already settled. Court approval is still required before cash moves. Settling attorneys general would grant a full release of related claims against the subsidiary and specified affiliates, directors and employees. Lupin stressed the payment is not an admission of liability.",
+      "What does this mean?",
+      "Settlement checks are a recurring line item for large Indian exporters that sell hundreds of abbreviated new drug applications in America. A fixed $30 million hit is easier to model than an open-ended trial verdict, and booking the provision in FY26 keeps future quarters clean if judges sign the deal. The case does not by itself block US launches, but it adds to compliance and legal monitoring costs that sit alongside FDA inspection risk. Lupin's management has separately guided toward about $1.2 billion US revenue in 2026-27 with EBITDA margins near 24 percent, a path that assumes pricing pressure on mature products such as mirabegron and tolvaptan as exclusivity periods end. Legal settlements sit in the same bucket of US headwinds as rebated formulary competition, not plant shutdowns.",
+      "Why should I care?",
+      "If you hold Indian pharma exporters, treat state antitrust pools as an ordinary cost of the US channel rather than a one-off surprise unique to Lupin. Patients and pharmacy buyers rarely see shelf changes from settlements alone, but consolidated suits sometimes push earlier disclosure of pricing communications during discovery. Watch the Connecticut court approval calendar, whether remaining defendants settle on similar terms, Lupin's next US revenue bridge in quarterly results, and any Department of Justice parallel probes that are not covered by the state release.",
+    ],
+  },
+  {
+    slug: "svatantra-microfin-ipo-december-2026",
+    title: "Svatantra Microfin fixed a ₹104 to ₹110 price band for its IPO",
+    summary:
+      "Newspaper advertisements on 10 December 2026 said Svatantra Microfin Ltd set an initial public offering price band of ₹104 to ₹110 per share, the next step for the women-focused micro lender toward a stock market listing after filing draft papers earlier in the year.",
+    category: "industry",
+    companyOrSector: "Microfinance / NBFCs",
+    publishedAt: "2026-12-11T04:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("svatantra-microfin-ipo-december-2026"),
+    keyTakeaways: [
+      "Exchange-tracked wire copies cited a newspaper advertisement fixing the Svatantra Microfin IPO band at ₹104 to ₹110 per share on 10 December 2026.",
+      "Microfinance listings channel retail and institutional capital into small-ticket lenders that fund self-employed and rural borrowers outside traditional bank branch networks.",
+      "Final issue size, anchor investor allocations and opening dates will appear in updated prospectus filings on the Securities and Exchange Board of India site.",
+    ],
+    body: [
+      "What's going on here?",
+      "Microfinance companies raise equity when portfolio growth outruns deposit funding and regulators want stronger capital buffers on unsecured small loans. Wire headlines on 10 December 2026, citing a newspaper advertisement, said Svatantra Microfin Ltd set a price band of ₹104 to ₹110 per share for its initial public offering. Svatantra markets itself as a lender focused on women entrepreneurs and micro enterprises, a niche that expanded quickly after the Reserve Bank of India tightened rules on joint liability groups and forced consolidation among weaker non-banking finance companies. A published band is the formal pricing bracket retail and qualified institutional buyers will use when bidding; it typically lands a few days before the subscription window opens once the securities regulator clears final documents.",
+      "What does this mean?",
+      "IPO proceeds for micro lenders usually fund geographic expansion, digital underwriting and cushion against credit costs if monsoon or urban labour markets turn uneven. Investors price these issues on growth in disbursements, collection efficiency and whether the firm stayed inside RBI portfolio norms after industry stress episodes. A mid-hundreds rupee band on a relatively young franchise signals the promoters and bankers believe institutions will pay for a growth story rather than a pure dividend yield. Competing listed microfinance names will watch final demand because new supply can pull liquidity away from secondary trading in peers. Borrowers themselves rarely benefit directly from listing day, but a stronger balance sheet can keep ticket sizes stable when banks ration unsecured credit to weaker postal codes.",
+      "Why should I care?",
+      "If you subscribe to NBFC IPOs, wait for the updated prospectus for fresh loan book composition, funding cost and promoter lock-in before anchoring on the band. Field officers and micro borrowers should ignore listing hype and focus on the branch they already use. Savers comparing fixed deposits with equity risk should remember microfinance shares move with collection news, not quarterly NPA headlines alone. Watch SEBI final offer documents, anchor allocation disclosures, subscription multiples versus recent microfinance debuts, and post-listing commentary on growth versus margin.",
+    ],
+  },
+  {
     slug: "cumi-infineon-sic-wafers-december-2026",
     title: "Murugappa's CUMI will build a $141 million silicon carbide wafer plant with Infineon",
     summary:
@@ -19272,6 +19320,8 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "lupin-us-antitrust-settlement-december-2026": "companies",
+  "svatantra-microfin-ipo-december-2026": "markets",
   "cumi-infineon-sic-wafers-december-2026": "policy",
   "rbi-nbfc-25-percent-approval-december-2026": "policy",
   "sebi-broker-error-profit-ipf-december-2026": "policy",

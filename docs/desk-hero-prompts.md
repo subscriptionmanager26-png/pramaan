@@ -1706,6 +1706,22 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Abstract electrolyser stack |
 | Metaphor left | Hydrogen molecule joining renewable input pipe |
 
+### `lupin-us-antitrust-settlement-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Litigation cash closes multi-state generic pricing probes |
+| Subject right | Hospital pharmacy counter (generic) |
+| Metaphor left | Shrinking penalty ladder on medicine pack |
+
+### `svatantra-microfin-ipo-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Micro lender taps public equity for small-ticket growth |
+| Subject right | Rural credit branch facade |
+| Metaphor left | Rising disbursement bars into enterprise blocks |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.
