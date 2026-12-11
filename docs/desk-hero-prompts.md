@@ -1722,6 +1722,46 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Rural credit branch facade |
 | Metaphor left | Rising disbursement bars into enterprise blocks |
 
+### `navi-ipo-drhp-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Profitable digital lender seeks IPO capital |
+| Subject right | Abstract smartphone with rupee flow |
+| Metaphor left | Stepped profit recovery bars |
+
+### `tata-motors-cv-price-hike-january-2027-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Input inflation passes into truck sticker prices |
+| Subject right | Commercial truck silhouette |
+| Metaphor left | Rising cost staircase |
+
+### `india-aif-tax-offshore-shift-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Tax friction redirects fund domicile offshore |
+| Subject right | Split India / hub city map |
+| Metaphor left | Capital arrows across water |
+
+### `patel-engineering-bhutan-hydro-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Cross-border hydropower civil works contract |
+| Subject right | Dam contour schematic |
+| Metaphor left | Turbine and river flow motif |
+
+### `india-bonds-new-10-year-auction-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Sovereign issues fresh benchmark duration |
+| Subject right | Bond scroll motif |
+| Metaphor left | Yield curve arc |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.
