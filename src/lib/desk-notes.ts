@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "irfc-maharatna-status-december-2026",
+    title: "IRFC became the first railway company to win Maharatna status",
+    summary:
+      "The Department of Public Enterprises granted Maharatna recognition to Indian Railway Finance Corporation on 10 December 2026, making IRFC the first central public sector enterprise under the Ministry of Railways to hold the top tier and the fifteenth Maharatna CPSE nationwide.",
+    category: "industry",
+    companyOrSector: "Railway finance / CPSEs",
+    publishedAt: "2026-12-11T17:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("irfc-maharatna-status-december-2026"),
+    keyTakeaways: [
+      "The finance ministry's public enterprises department issued the Maharatna order on 10 December 2026 and Railways communicated it to IRFC on 11 December.",
+      "IRFC moved from Miniratna Category-I to Navratna in March 2025 and reached Maharatna in about 21 months, the fastest climb since the category was created in February 2010.",
+      "For the half year to 30 September 2026 IRFC reported total income up 22.8% year on year to ₹16,315.8 crore and profit after tax up 10.3% to ₹3,885.7 crore, with nil non-performing assets.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian Railway Finance Corporation exists to borrow in capital markets and lend to Indian Railways and allied projects, so its board powers affect how fast track and logistics debt can be raised without waiting on ministry clearances. On 10 December 2026 the Department of Public Enterprises under the Ministry of Finance granted IRFC Maharatna status. Railways told the company on 11 December. IRFC becomes the first CPSE under the railway ministry to hold the tag and the fifteenth Maharatna enterprise nationally. The company had been Navratna only since March 2025 after starting as Miniratna Category-I, completing the climb in roughly 21 months. Chairman and managing director Manoj Kumar Dubey said IRFC would use the added autonomy to lend faster on railway and logistics work. Financial disclosures for the six months to 30 September 2026 showed record first-half revenue and profit, with net worth at about ₹60,573 crore and zero reported NPAs.",
+      "What does this mean?",
+      "Maharatna boards can approve larger equity investments, joint ventures and subsidiary creation within government financial limits without routing every file through the administrative ministry. For IRFC that matters because Indian Railways has not taken fresh disbursements from the company since financial year 2024 and management has been lending into renewable energy, fertilisers, power transmission and other rail-linked infrastructure. Extra board room lets those diversification bets scale without the same bottlenecks Miniratna firms face. Investors still price the stock as a railway-tied lender, but the recognition signals Delhi views IRFC as financially strong enough to behave more like a quasi-sovereign borrower with strategic reach.",
+      "Why should I care?",
+      "If you hold IRFC or other railway-linked CPSEs, read whether Maharatna powers show up as faster project approvals or larger ticket sizes in the next few quarters rather than treating the tag as cosmetic. Bond investors should note IRFC's borrowing capacity and rating narrative can strengthen when autonomy rises alongside record earnings. Commuters and freight users ultimately care if cheaper, quicker finance speeds track and rolling-stock upgrades, though none of that lands overnight. Watch board resolutions on new lending segments, any subsidiary announcements, and whether Railways resumes fresh drawdowns from IRFC after the diversification period.",
+    ],
+  },
+  {
+    slug: "encube-progesterone-cgt-fda-december-2026",
+    title: "Encube won US approval for a progesterone IVF gel with six months of exclusivity",
+    summary:
+      "Encube Ethicals Ltd said on 11 December 2026 that the US Food and Drug Administration approved its abbreviated new drug application for progesterone gel 8%, a generic version of AbbVie's Crinone used in assisted reproduction, with competitive generic therapy status granting up to 180 days of US market exclusivity from first commercial launch.",
+    category: "industry",
+    companyOrSector: "Pharmaceuticals / US generics",
+    publishedAt: "2026-12-11T17:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("encube-progesterone-cgt-fda-december-2026"),
+    keyTakeaways: [
+      "The FDA approved Encube's progesterone gel 8% on 11 December 2026 as a generic equivalent to Crinone 8%, delivered via prefilled single-use applicators for luteal support in IVF cycles.",
+      "Regulators designated the product a Competitive Generic Therapy, making Encube eligible for 180 days of exclusivity in the US from the date it first ships commercially.",
+      "Encube cited IQVIA data putting US Crinone sales at about $25.2 million in the twelve months to June 2026; the company recently opened a ₹2,830 crore IPO subscription window.",
+    ],
+    body: [
+      "What's going on here?",
+      "Fertility clinics in the United States routinely prescribe progesterone supplementation after embryo transfer, and patented gels can keep prices elevated until a generic with exclusivity wins share. Encube Ethicals Ltd told exchanges on 11 December 2026 that the US FDA approved its abbreviated new drug application for progesterone gel 8%, a combination drug-and-device product modeled on AbbVie's Crinone 8%. Each prefilled applicator delivers 90 mg of progesterone in 1.125 grams of gel for assisted reproductive technology patients with progesterone deficiency. The agency assigned Competitive Generic Therapy status, which can grant 180 days of marketing exclusivity once Encube begins commercial sales. Management pointed to roughly $25.2 million of US Crinone revenue in the year to June 2026 based on IQVIA figures. The approval lands the same week Encube's ₹2,830 crore initial public offering opened, with executives telling investors the US business remains the main growth engine.",
+      "What does this mean?",
+      "CGT exclusivity lets a first approved generic capture prescriptions before rival ANDA holders pile in, improving near-term margin on a small but specialised niche. Encube already commercialises dozens of US products and guides to launching 10 to 15 additional ANDAs each year; fertility gels add complexity because device constituent parts face separate FDA scrutiny. A successful US launch helps fund the Soframycin-led India portfolio and tuck-in brand buys management described on the IPO roadshow. Patients and clinics may see lower net prices after exclusivity ends, but the initial window rewards the manufacturer that cleared both chemistry and applicator reviews.",
+      "Why should I care?",
+      "If you subscribe to pharma IPOs, weigh how much of Encube's valuation banks on US filings versus topical India brands, and read the prospectus for litigation and inspection risk on complex products. IVF patients in the US will not choose Indian listed shares, but US approval signals Encube can handle regulated combination packs, not only creams. Competitors with pending progesterone ANDAs should model Encube's six-month head start. Watch first commercial shipment dates, whether AbbVie challenges exclusivity, and Encube's quarterly US revenue bridge after listing.",
+    ],
+  },
+  {
+    slug: "bhel-dangote-gas-turbines-december-2026",
+    title: "BHEL signed a multibillion-rupee gas turbine export deal in West Africa",
+    summary:
+      "Bharat Heavy Electricals Ltd announced on 11 December 2026 a contract worth roughly ₹2,000 crore to ₹2,500 crore with Nigeria's Dangote Projects Free Zone Enterprise to supply nine gas turbine generator packages for fertiliser projects in Nigeria and Ethiopia, covering manufacture through supervised commissioning over about 32 months.",
+    category: "industry",
+    companyOrSector: "Heavy engineering / exports",
+    publishedAt: "2026-12-11T16:50:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bhel-dangote-gas-turbines-december-2026"),
+    keyTakeaways: [
+      "BHEL signed the Dangote order on 11 December 2026 for design, manufacture, supply and supervision of erection and commissioning of nine gas turbine generator sets.",
+      "Contract value is guided between ₹2,000 crore and ₹2,500 crore with completion targeted within 32 months from the effective date; civil works sit outside BHEL's scope.",
+      "The same day BHEL disclosed that Jindal India Power challenged a separate ₹385 crore arbitral award in Bombay High Court, a distinct domestic litigation thread.",
+    ],
+    body: [
+      "What's going on here?",
+      "State-owned Bharat Heavy Electricals has spent years trying to replace fading domestic thermal boiler orders with exports of turbines and grid gear. On 11 December 2026 BHEL told exchanges it signed an international contract with Dangote Projects Free Zone Enterprise in Nigeria valued between ₹2,000 crore and ₹2,500 crore. The scope covers nine gas turbine generator packages for fertiliser plants in Nigeria and Ethiopia, including engineering, manufacturing, supply up to Mumbai port, and supervision of erection, commissioning and performance tests. Civil construction is excluded. Management set a 32-month execution window from the contract start. The order arrives alongside a separate disclosure that Jindal India Power petitioned the Bombay High Court to upset an arbitral award favouring BHEL on an older Odisha power plant package; that fight is unrelated to the African export revenue line.",
+      "What does this mean?",
+      "Large turbine exports improve capacity utilisation at BHEL's manufacturing shops and support dollar or euro-linked payments that diversify revenue away from Indian state utility capex cycles. Fertiliser producers in Africa are expanding gas-based plants as they chase domestic nutrient supply, creating a buyer pool when Western OEM lead times stretch. Execution risk sits in shipping, site labour and forex on milestone payments across two countries. For India's trade statistics, engineering exports of this size help the capital goods narrative even when overall merchandise trade runs a deficit. Domestic investors often track BHEL's order book more closely than quarterly margins; multi-year contracts smooth headlines but tie up working capital in guarantees.",
+      "Why should I care?",
+      "If you hold capital goods or defence-adjacent exporters, compare BHEL's international mix with peers such as Larsen and Toubro or Thermax when judging cyclicality. Engineering graduates and suppliers along BHEL's vendor chain should watch procurement notices tied to the Dangote scope. Policy readers should see the deal as commercial diplomacy without needing a fresh line item in the union budget. Track milestone billing in BHEL's order-book disclosures, on-ground commissioning news from Nigeria and Ethiopia, and whether arbitration outcomes on legacy Indian projects distract management bandwidth.",
+    ],
+  },
+  {
+    slug: "jsw-mg-motor-stake-raise-december-2026",
+    title: "JSW Group will lift its stake in the MG Motor India venture to 47.5%",
+    summary:
+      "JSW Group said on 11 December 2026 it will increase its shareholding in JSW MG Motor India, its joint venture with China's SAIC Motor, to 47.5% from 35%, shifting control toward the Indian steel and energy conglomerate inside a partnership built to localise electric and conventional passenger vehicles.",
+    category: "industry",
+    companyOrSector: "Passenger vehicles / EVs",
+    publishedAt: "2026-12-11T16:20:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("jsw-mg-motor-stake-raise-december-2026"),
+    keyTakeaways: [
+      "Reuters corporate deals copy on 11 December 2026 cited JSW Group raising its stake in JSW MG Motor India from 35% to 47.5% while SAIC Motor remains the technology partner.",
+      "The venture sells MG-branded cars in India and has been central to JSW's push beyond metals into mobility and charging ecosystems.",
+      "Higher Indian ownership can change board influence on product cycles, local sourcing targets and capital calls without necessarily dissolving the Chinese JV structure overnight.",
+    ],
+    body: [
+      "What's going on here?",
+      "Foreign automakers and Indian industrial houses have used joint ventures for decades to access technology while satisfying local partnership norms. JSW Group, best known for steel and port infrastructure, partnered with SAIC Motor to run JSW MG Motor India after restructuring earlier MG operations in the country. Deal wires on 11 December 2026 reported JSW will lift its stake to 47.5% from 35%, moving close to a controlling interest though SAIC retains a major slice and supplies platforms, especially as battery electric models compete with Tata, Hyundai and Maruti Suzuki. The change lands while Indian passenger EV penetration is climbing from a low base and regulators keep scrutiny on Chinese-linked investment in critical sectors.",
+      "What does this mean?",
+      "A larger JSW stake typically means more say on capex timing, dealership expansion and how much working capital the Indian side injects when launches slip or incentives shift. SAIC still benefits from volume in a growth market without bearing the entire localization bill alone. For car buyers, ownership shuffles rarely change tomorrow's service network, but they can speed decisions on which models get India-first launches versus exports from China. Competitors watch whether JSW channels energy and steel contracts into battery or lightweighting projects tied to the car unit. Policy watchers may ask if minority foreign partners face new disclosure rules as Indian shareholders cross informal control thresholds.",
+      "Why should I care?",
+      "If you plan to buy an MG electric or petrol model, focus on warranty coverage and charging partnerships rather than cap-table news, but know a JSW-led board may push faster rollouts of India-built variants. Investors in JSW Steel or JSW Energy should read group capital allocation so auto equity needs do not starve core businesses. SAIC shareholders care about royalty flows from India. Watch exchange filings for the exact consideration and shareholder agreement amendments, new model launches under the revised board, and any government comments on Chinese JV ownership in autos.",
+    ],
+  },
+  {
+    slug: "consumer-durables-metal-relief-december-2026",
+    title: "Cheaper metals are easing costs for appliance makers but cable makers still hurt",
+    summary:
+      "HDFC Securities research commentary carried on 11 December 2026 said cooling metal prices are relieving raw material pressure for consumer durable firms even after recent price hikes, while wires and cables distributors cutting inventory drove mid-teens volume declines and new competition from UltraVolt threatens margins.",
+    category: "industry",
+    companyOrSector: "Consumer durables / cables",
+    publishedAt: "2026-12-11T16:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("consumer-durables-metal-relief-december-2026"),
+    keyTakeaways: [
+      "Analyst Keshav Lahoti said metal input costs have started to ease after a prolonged inflation spell, helping fan and appliance makers that already raised prices without killing demand.",
+      "Wires and cables volumes fell by the mid-teens percentage in the first two months of the October-December 2026 quarter as trade partners destocked, Lahoti told media on 11 December.",
+      "He flagged UltraVolt's market entry and possible aggressive dealer incentives as a margin risk across cable brands; he favoured V-Guard and Orient Electric among broader durables names on valuation.",
+    ],
+    body: [
+      "What's going on here?",
+      "Households still replace fans, switches and small appliances even when laptops and televisions stay weak, so the cost of copper, aluminium and steel feeds directly into whether brands hold festive pricing. Research analyst Keshav Lahoti of HDFC Securities told reporters on 11 December 2026 that metal prices have begun cooling after months of squeezing appliance makers. Companies had passed through hikes without a sharp demand collapse, which supports margins if input costs keep drifting down. The same conversation highlighted pain in wires and cables: distributors reduced inventory in the first two months of the third fiscal quarter, pushing industry volumes down by the mid-teens percentage. Lahoti expects subdued growth for cable makers through the December 2026 quarter. He also warned that UltraVolt's entry, still constrained by supply but potentially aggressive on channel payouts, could compress industry margins if discounting spreads.",
+      "What does this mean?",
+      "Durables margins often move with a lag: price increases stick on shelves while metal costs fall on new purchase orders, creating a short window of better gross profit if demand holds. Cable is more trade-heavy, so when electricians and dealers clear warehouses, manufacturers see volume drops before retail shoppers notice. Competition from a new brand funded with dealer incentives can force incumbents to match payouts, eroding EBITDA even when copper prices ease. Lahoti pointed investors toward names that gained share, such as V-Guard Industries and Orient Electric, after valuations compressed versus history, while separating the EMS growth story of Syrma SGS from the cable inventory cycle.",
+      "Why should I care?",
+      "If you are renovating a home, compare fan and wire quotes now versus last quarter; metal relief may not reach retail until older inventory clears. Investors holding cable stocks should watch distributor commentary on stocking cycles and UltraVolt's pricing rather than only metal futures. Shoppers awaiting laptop or TV deals may see less promotional intensity because those categories remain soft in the same analyst framework. Track December-quarter volume updates from polycab and allied brands, management remarks on channel inventory, and whether metal indexes stay down through the next earnings season.",
+    ],
+  },
+  {
     slug: "navi-ipo-drhp-december-2026",
     title: "Sachin Bansal's Navi filed draft papers for a ₹3,000 crore IPO",
     summary:
@@ -19440,6 +19560,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "irfc-maharatna-status-december-2026": "policy",
+  "encube-progesterone-cgt-fda-december-2026": "companies",
+  "bhel-dangote-gas-turbines-december-2026": "companies",
+  "jsw-mg-motor-stake-raise-december-2026": "companies",
+  "consumer-durables-metal-relief-december-2026": "companies",
   "lupin-us-antitrust-settlement-december-2026": "companies",
   "svatantra-microfin-ipo-december-2026": "markets",
   "cumi-infineon-sic-wafers-december-2026": "policy",
