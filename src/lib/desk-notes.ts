@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-raw-sugar-duty-free-imports-december-2026",
+    title: "India opened duty-free raw sugar imports with no volume cap until July 2027",
+    summary:
+      "A government order issued on 12 December 2026 lets mills and refineries import raw sugar at zero duty without the earlier one-million-tonne ceiling through 31 July 2027, provided they register with the trade directorate, refine at declared facilities, and sell the white sugar domestically by 31 October 2027.",
+    category: "industry",
+    companyOrSector: "Sugar / Food policy",
+    publishedAt: "2026-12-12T23:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-raw-sugar-duty-free-imports-december-2026"),
+    keyTakeaways: [
+      "Processors can import duty-free raw sugar without quantitative limits until 31 July 2027, widening an August 2026 scheme that capped duty-free inflows at one million tonnes through March 2027.",
+      "Only sugar mills, refineries, Indian Sugar Exim Corporation, and bulk buyers with processing tie-ups may obtain Directorate General of Foreign Trade registration certificates under the notification.",
+      "Importers must refine at facilities named in their applications and route all white sugar into the domestic market by 31 October 2027, with shipment details reported to the government.",
+    ],
+    body: [
+      "What's going on here?",
+      "Kitchen sugar prices climbed to record levels earlier in 2026 as cane yields stumbled and consumption ran ahead of mill output. On 12 December 2026 the government issued an order allowing unrestricted duty-free imports of raw sugar through 31 July 2027, according to wire copies citing the notification. That replaces a tighter window that capped traders at one million metric tonnes of duty-free raw sugar until 31 March 2027. Indian Sugar and Bio-Energy Manufacturers Association estimates pegged this season's production around 26.5 million tonnes against domestic demand near 29 million tonnes. Delhi had already halted diverting sugar into ethanol for 2026-27 to keep sweetener in the food pipeline. The new rule lets eligible processors pull overseas raw sugar, refine it domestically, and release white sugar into local shops.",
+      "What does this mean?",
+      "When local crushing trails consumption, import policy becomes the relief valve before retail inflation angers voters. Zero duty lowers the landed cost of raw sugar versus paying full tariffs or smuggling grey market supply. Limiting eligibility to mills and refineries with named processing sites reduces the risk of traders hoarding raw cargo in ports. The October 2027 white-sugar sale deadline pushes inventory into the market rather than cold storage. Bakeries, beverage brands and confectioners should see wholesale quotes ease if cargoes arrive on time, though global raw sugar prices and freight still set the floor. Uttar Pradesh and Maharashtra mill owners may face narrower margins if cheap imports undercut domestic cane prices, a tension policymakers accept when inflation dominates.",
+      "Why should I care?",
+      "If you run a food business, track DGFT registration timelines and port arrival schedules before locking festival-quarter contracts. Households should expect gradual retail relief rather than overnight cuts; mandi transmission is slow. Investors in sugar mills must weigh import arbitrage against cane-payment obligations to farmers. Watch weekly wholesale sugar prices in Delhi and Mumbai, DGFT shipment disclosures, ethanol diversion notifications, and ISMA crushing updates through the peak season.",
+    ],
+  },
+  {
+    slug: "social-worth-fibe-ipo-december-2026",
+    title: "Social Worth Technologies began its Fibe lending IPO for subscription",
+    summary:
+      "The parent of EarlySalary Services opened a ₹1,418 crore initial public offering on 12 December 2026 for its Fibe digital lending platform, comprising a ₹750 crore fresh issue to bolster NBFC capital and a ₹668 crore offer for sale by early investors, with bidding scheduled through 14 December at a price band that implies about a ₹6,800 crore post-issue market value.",
+    category: "industry",
+    companyOrSector: "Digital lending / NBFCs",
+    publishedAt: "2026-12-12T22:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("social-worth-fibe-ipo-december-2026"),
+    keyTakeaways: [
+      "Social Worth Technologies, which runs the Fibe app through EarlySalary Services Ltd, keeps roughly ₹10,854 crore of assets under management with personal loans at about ₹85,000 to ₹95,000 average ticket sizes and shorter purpose loans at merchant checkouts.",
+      "The issue includes ₹563 crore earmarked to fortify the NBFC balance sheet; the company reports no named promoter and about 69% pre-IPO ownership with early backers selling about 11% via the offer for sale.",
+      "Nearly the entire book is unsecured consumer credit distributed through the app, UPI surfaces, and partner merchants in healthcare, education, travel, and e-commerce.",
+    ],
+    body: [
+      "What's going on here?",
+      "Younger salaried borrowers often tap app-based lenders when banks slow unsecured personal loans after rate hikes. Reporting on 12 December 2026 said Social Worth Technologies Ltd, parent of NBFC EarlySalary Services that markets the Fibe brand, had its initial public offering open for subscription through 14 December. The issue combines a ₹750 crore fresh share sale, largely to augment EarlySalary's capital base, with a ₹668 crore offer for sale by venture investors who still own a majority stake. Fibe ranks among the larger digital consumer lenders by assets under management, mixing organic app traffic with checkout financing at hospitals, education centres, and e-commerce partners. Average personal-loan tickets sit near ₹85,000 with tenors around 17 months; purpose-driven loans at point of sale run smaller but feed cross-sell back into the core book.",
+      "What does this mean?",
+      "Listing gives an unsecured lender permanent equity to absorb credit costs when inflation and EMI burdens rise. A professionally managed cap table without a traditional promoter is unusual in Indian finance and will draw regulator scrutiny on related-party rules and board independence. About half the assets sit on balance sheet while the rest are co-lent, meaning partner banks fund most of each loan but EarlySalary still carries default-loss guarantees on a slice of risk. Fresh capital matters because personal loans charge rates that reflect thin collateral; growth in assets under management has outpaced profits in the prospectus years shown. Competing listed app lenders give public-market investors a way to compare gross non-performing assets, write-off policies, and marketing spend as a share of loans.",
+      "Why should I care?",
+      "If you use Fibe or similar apps, an IPO does not change your contract terms overnight, but a listed balance sheet must disclose collections monthly in exchange filings. Savers comparing deposits with fintech IPO lottery should read the prospectus stress scenarios, not just headline valuation multiples. Competing NBFCs may tweak personal-loan rates if Fibe's subscription books strongly. Watch final subscription data, anchor investor lists, Q1 post-listing disclosures on co-lending defaults, and Reserve Bank of India consumer-credit circulars affecting digital KYC.",
+    ],
+  },
+  {
+    slug: "sammaan-capital-board-chair-december-2026",
+    title: "Sammaan Capital will ask shareholders to let any director serve as board chair",
+    summary:
+      "Sammaan Capital Ltd said on 12 December 2026 it will seek postal-ballot approval to amend its articles so the board may appoint any director, not only an independent one, as chairperson, as Abu Dhabi-backed promoter Avenir Investment prepares to designate a chair after RBI cleared its stake build to 41.4% on conversion.",
+    category: "industry",
+    companyOrSector: "Housing finance / Governance",
+    publishedAt: "2026-12-12T21:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sammaan-capital-board-chair-december-2026"),
+    keyTakeaways: [
+      "The non-bank lender will route an articles-of-association change through shareholders so the board can pick a chair from among all directors, aligning with promoter Avenir Investment RSC's stated intent after RBI recognised its promoter status.",
+      "Avenir, a unit of International Holding Company PJSC, already holds 33.32% and will rise toward 41.4% when warrants convert within 18 months of the March 2026 ₹5,652 crore first tranche and pending ₹3,198 crore infusion.",
+      "The same filing sought postal-ballot approval for three-year independent director terms for former RBI executive director Anil Kumar Sharma and ex-Central Bank of India MD Matam Venkata Rao from 11 December 2026.",
+    ],
+    body: [
+      "What's going on here?",
+      "Mortgage lenders under Reserve Bank of India upper-layer supervision face tight board composition rules as foreign strategics buy in. Sammaan Capital Ltd, formerly known in the market as Indiabulls Housing Finance lineage, told exchanges on 12 December 2026 it will ask shareholders via postal ballot to amend its articles of association so any director may be appointed chairperson. Today many lenders limit the chair role to independent directors; Sammaan said its board concluded the company is better served by flexibility to pick leadership with capital-markets and regulatory depth, which may not always mean an independent label. Abu Dhabi-backed Avenir Investment RSC Ltd, already a 33.32% shareholder after a March 2026 ₹5,652 crore infusion and warrant package, has expressed intent to designate a board chair as operational integration with the promoter group proceeds. RBI has approved the stake acquisition and recognised Avenir's promoter rights. Separately, Sammaan sought approval to appoint Anil Kumar Sharma, formerly an RBI executive director, and Matam Venkata Rao, former Central Bank of India managing director, as independent directors for three years from 11 December 2026.",
+      "What does this mean?",
+      "Chair selection signals how much strategic control a deep-pocketed Gulf investor will exercise over loan growth, funding mixes, and overseas bond issuance at a listed housing finance company. Allowing executive or promoter-linked directors to chair can speed decisions but weakens the traditional Indian split where independents chair while promoters manage. Sammaan's filing framed the move as strengthening international capital raising and regulatory engagement, code for refinancing offshore after domestic liquidity tightened for wholesale borrowers. Independent director additions with central bank and public-sector bank pedigrees may reassure RBI examiners reviewing related-party transactions. Home loan borrowers feel governance shifts indirectly through service stability and payout discipline to fixed-deposit holders who fund part of the book.",
+      "Why should I care?",
+      "If you hold Sammaan bonds, NCDs, or equity, read the postal-ballot notice for the proposed chair's identity and committee memberships once Avenir names its choice. Competing housing finance companies will watch whether RBI comments on non-independent chairs at upper-layer NBFCs. Depositors should still monitor CRISIL or ICRA ratings rather than board titles alone. Track ballot voting results, Avenir chair designation filings, next quarterly asset-quality disclosures, and any offshore bond issuance tied to the new board lineup.",
+    ],
+  },
+  {
     slug: "rubicon-pithampur-fda-eir-december-2026",
     title: "Rubicon Research closed a US FDA inspection at its Pithampur plant",
     summary:
@@ -19920,6 +19992,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-raw-sugar-duty-free-imports-december-2026": "policy",
+  "social-worth-fibe-ipo-december-2026": "markets",
+  "sammaan-capital-board-chair-december-2026": "companies",
   "rubicon-pithampur-fda-eir-december-2026": "companies",
   "bajaj-finance-fd-rate-hike-december-2026": "policy",
   "hdfc-life-irdai-icici-pru-mf-stake-december-2026": "policy",

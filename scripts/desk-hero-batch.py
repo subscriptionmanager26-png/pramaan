@@ -3121,6 +3121,40 @@ def india_sugar_output_below_demand(d: ImageDraw.ImageDraw) -> None:
     d.line([(700, 420), (1100, 500)], fill=RED, width=3)
 
 
+def india_raw_sugar_duty_free_imports(d: ImageDraw.ImageDraw) -> None:
+    # port funnel + domestic shelf
+    d.polygon([(120, 560), (200, 400), (360, 400), (440, 560)], fill=BLUE)
+    d.rectangle([220, 440, 320, 520], fill=YELLOW)
+    for i in range(3):
+        d.polygon([(520 + i * 90, 560), (560 + i * 90, 480), (600 + i * 90, 560)], fill=GOLD)
+    d.rectangle([760, 320, 820, 560], fill=RED)
+    d.rectangle([860, 380, 920, 560], fill=RED)
+    d.rectangle([960, 420, 1020, 560], fill=RED)
+    d.polygon([(1080, 300), (1160, 340), (1080, 380)], fill=BLUE)
+
+
+def social_worth_fibe_ipo(d: ImageDraw.ImageDraw) -> None:
+    d.rounded_rectangle([100, 180, 380, 560], radius=32, fill=BLUE)
+    d.rounded_rectangle([140, 240, 340, 520], radius=20, fill=CREAM)
+    d.rectangle([180, 300, 300, 340], fill=YELLOW)
+    d.rectangle([180, 380, 300, 420], fill=RED)
+    for i, h in enumerate([100, 160, 220, 280]):
+        x = 620 + i * 70
+        d.rectangle([x, 560 - h, x + 50, 560], fill=[RED, BLUE, YELLOW, RED][i])
+    d.ellipse([1000, 360, 1100, 460], fill=GOLD)
+
+
+def sammaan_capital_board_chair(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([120, 380, 480, 420], fill=BLUE)
+    d.rectangle([120, 460, 480, 500], fill=BLUE)
+    d.ellipse([190, 300, 250, 360], fill=RED)
+    d.ellipse([350, 300, 410, 360], fill=YELLOW)
+    d.rectangle([640, 200, 1180, 560], fill=GOLD)
+    d.rectangle([700, 280, 1120, 340], fill=RED)
+    d.rectangle([700, 400, 1050, 460], fill=BLUE)
+    d.polygon([(900, 160), (960, 200), (900, 240)], fill=YELLOW)
+
+
 def hetero_lenacapavir_global(d: ImageDraw.ImageDraw) -> None:
     d.rounded_rectangle([140, 260, 260, 520], radius=50, fill=RED)
     d.line([(200, 300), (200, 480)], fill=CREAM, width=16)
@@ -4423,3 +4457,6 @@ if __name__ == "__main__":
     save("supreme-court-bank-pension-updation-december-2026", sc_bank_pension_updation_december)
     save("vedanta-visl-amalgamation-december-2026", vedanta_visl_amalgamation_december)
     save("tvs-motor-international-capacity-december-2026", tvs_motor_international_capacity_december)
+    save("india-raw-sugar-duty-free-imports-december-2026", india_raw_sugar_duty_free_imports)
+    save("social-worth-fibe-ipo-december-2026", social_worth_fibe_ipo)
+    save("sammaan-capital-board-chair-december-2026", sammaan_capital_board_chair)
