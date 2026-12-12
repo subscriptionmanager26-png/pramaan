@@ -1762,6 +1762,46 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Bond scroll motif |
 | Metaphor left | Yield curve arc |
 
+### `cca-post-quantum-digital-certificates-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Stronger certificate keys before quantum-era breaks |
+| Subject right | Abstract regulator seal / PKI motif |
+| Metaphor left | Ascending key-size bars with shield |
+
+### `jio-palo-alto-cybersecurity-cosell-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Telecom bundles enterprise security for new revenue |
+| Subject right | Telecom tower silhouette |
+| Metaphor left | Shield nodes on data-flow lines |
+
+### `baazar-style-west-bengal-warehouse-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Regional warehouse feeds small-town store clusters |
+| Subject right | Warehouse with loading bays |
+| Metaphor left | Box flow toward shop icons |
+
+### `cocacola-nyte-don-wellness-drink-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | FMCG brands reach adults via quick commerce |
+| Subject right | Generic beverage can |
+| Metaphor left | Factory-to-phone distribution arrows |
+
+### `irdai-hdfc-ergo-loan-premium-penalty-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Loan-counter insurance premiums above filed rates |
+| Subject right | Bank counter / policy scroll |
+| Metaphor left | Premium bar above approved dotted line |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.

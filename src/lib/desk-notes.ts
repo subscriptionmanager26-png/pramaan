@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "cca-post-quantum-digital-certificates-december-2026",
+    title: "India will stop certifying websites with keys that quantum computers could break",
+    summary:
+      "The Controller of Certifying Authorities ordered India's licensed digital-signature issuers this week to retire weak RSA and elliptic-curve keys, cap new end-user certificates at one year, and file upgraded signing requests by 18 December 2026 as AI and high-performance computing raise the risk to online banking, tax and e-governance trust chains.",
+    category: "industry",
+    companyOrSector: "Cybersecurity / Regulation",
+    publishedAt: "2026-12-12T11:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("cca-post-quantum-digital-certificates-december-2026"),
+    keyTakeaways: [
+      "The CCA barred certifying authorities from issuing new digital signature certificates with RSA 2048-bit or ECC P-256 keys and required stronger parameters on five common certificate types.",
+      "End-user DSC validity is now capped at one year nationwide to ease a later migration toward post-quantum cryptography across India's public-key infrastructure.",
+      "Licensed CAs must submit revised certificate-signing requests to the CCA by 18 December 2026 and file month-end compliance reports after auditing their cryptographic assets.",
+    ],
+    body: [
+      "What's going on here?",
+      "Every secure website and signed tax return in India ultimately depends on a chain of digital certificates issued by licensed certifying authorities supervised by the Controller of Certifying Authorities. In an order issued earlier this week, the CCA told all 23 licensed CAs, spanning government units such as CSC e-Governance and CDSL Ventures as well as private players like Protean eGov Technologies, to stop issuing new digital signature certificates built on weaker RSA 2048-bit keys and ECC P-256 curves. Stronger keys must replace them on five widely used DSC categories. The regulator also capped validity on end-user certificates at one year, down from longer tenures that are harder to rotate quickly. CAs must submit upgraded certificate-signing requests by 18 December 2026 and certify by month-end that they have inventoried every cryptographic system that touches issuance, validation and relying-party software.",
+      "What does this mean?",
+      "Digital signatures underpin everything from company filings on MCA21 to GST returns and broker onboarding. When key lengths lag behind cryptanalytic progress, a compromised certificate authority can impersonate banks or software publishers at scale. The CCA framed the move as part of a rolling upgrade path, with artificial intelligence and faster compute cited as the latest triggers rather than an imminent quantum breach. Shorter certificate lifetimes force businesses and professionals to renew more often, which is inconvenient but limits how long a stolen key stays valid. Banks and exchanges that integrate with DSC login flows may need to test older corporate laptops and middleware stacks against the new minimum standards before January renewals stack up.",
+      "Why should I care?",
+      "If your firm signs invoices, tenders or regulatory forms with a DSC token, check whether your certifying authority has re-issued credentials on the stronger key profile and whether internal IT has updated trust stores. Chartered accountants and company secretaries should expect more frequent renewal reminders for client tokens. Investors in listed cyber-security and identity software vendors may see more government migration projects, but the near-term revenue is compliance services, not consumer apps. Watch CCA compliance circulars after 18 December, any browser vendor blocks on legacy Indian CAs reminiscent of the 2025 eMudhra key controversy, and IRDAI or RBI advisories if insurers and banks delay customer-facing upgrades.",
+    ],
+  },
+  {
+    slug: "jio-palo-alto-cybersecurity-cosell-december-2026",
+    title: "Jio will resell Palo Alto cybersecurity bundles to Indian enterprises",
+    summary:
+      "Palo Alto Networks signed a multi-year revenue-sharing co-sell pact with Jio Platforms to offer enterprise cyber defences through the telecom group's sales force, with a similar arrangement under discussion at Bharti Airtel as carriers hunt new income beyond data pipes and cloud resale.",
+    category: "industry",
+    companyOrSector: "Telecom / Cybersecurity",
+    publishedAt: "2026-12-12T10:50:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("jio-palo-alto-cybersecurity-cosell-december-2026"),
+    keyTakeaways: [
+      "Palo Alto Networks and Jio Platforms agreed a multi-year co-sell deal with shared revenue on enterprise cybersecurity solutions, reports said after chief executive Nikesh Arora's India visit last week.",
+      "Bharti Airtel is discussing a comparable partnership; its Airtel Business unit already books roughly one-fifth of consolidated revenue and has pushed cloud, IoT and security lines including the Airtel Xtelify cloud stack.",
+      "Telcos globally, including AT&T's managed offerings with Palo Alto, are bundling security with connectivity to compete with hyperscalers that sell native cloud firewalls.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian enterprises often buy firewalls and threat-detection tools through systems integrators or direct vendor reps. Palo Alto Networks has now signed a multi-year co-sell agreement with Jio Platforms under which the Reliance-owned telecom and digital group will market Palo Alto's enterprise cybersecurity stack to corporate customers, with revenue shared between the partners, according to reporting on 12 December 2026. The talks followed Palo Alto chief executive Nikesh Arora's visit to India last week. People familiar with the matter said Bharti Airtel is in parallel discussions for a similar pact. Neither Jio nor Airtel commented publicly before press time. The arrangement sits alongside Palo Alto's existing Indian channel of distributors such as Redington and IT services firms including TCS, Infosys and Wipro.",
+      "What does this mean?",
+      "When AI workloads and ransomware incidents rise together, chief information officers want single invoices that combine bandwidth, secure access and cloud policies. Telecom operators already own billing relationships with banks, manufacturers and government departments, so attaching a Palo Alto subscription looks like an upsell rather than a new vendor onboarding. For Palo Alto, carrier shelves reach mid-market firms that rarely buy through global systems integrators. For Jio and potentially Airtel, security margins can diversify revenue away from price-competitive mobile data. Hyperscalers such as Microsoft Azure and Amazon Web Services still bundle security into cloud contracts, but they lack last-mile fibre and private 5G installs that carriers can wrap into managed services.",
+      "Why should I care?",
+      "If you procure IT for a multi-location Indian company, compare whether a carrier-bundled Palo Alto quote beats your incumbent SI deal on support hours and escalation paths. Competitors in the cybersecurity channel may respond with sharper distributor incentives. Enterprise buyers should read data-localisation and logging clauses carefully when the telco sits in the middle. Investors in listed telecom and IT names should track attachment rates on quarterly enterprise revenue calls rather than headline MOU language. Watch formal product launch pages from Jio Platforms, any Airtel Business press note, and competitor moves from Fortinet or Zscaler tying up with Tata Communications or Vodafone Idea.",
+    ],
+  },
+  {
+    slug: "baazar-style-west-bengal-warehouse-december-2026",
+    title: "Baazar Style Retail locked in 18 acres for a five-lakh-square-foot hub",
+    summary:
+      "Baazar Style Retail said on 11 December 2026 that West Bengal's industrial development corporation granted in-principle land to its Konnect Style subsidiary for an eastern India warehousing and logistics centre sized near five lakh square feet to feed its affordable apparel and general merchandise stores in tier-II and tier-III towns.",
+    category: "industry",
+    companyOrSector: "Retail / Logistics",
+    publishedAt: "2026-12-12T10:20:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("baazar-style-west-bengal-warehouse-december-2026"),
+    keyTakeaways: [
+      "Konnect Style Retail, a wholly owned unit, received in-principle approval from WBIDC for about 18.29 acres to build a warehouse of roughly five lakh square feet.",
+      "Chairman Shreyans Surana said the hub will consolidate inventory and improve replenishment as Baazar Style expands its Style Baazar and Express Baazaar formats in smaller cities.",
+      "The Kolkata-founded retailer targets tier-II, tier-III and tier-IV markets with low-ticket apparel, footwear and home essentials rather than metro malls.",
+    ],
+    body: [
+      "What's going on here?",
+      "Discounters that sell sub-Rs 500 apparel live or die on how fast they restock hundreds of small-town stores without holding excess working capital in each shop backroom. Baazar Style Retail, which runs Style Baazar and Express Baazaar outlets, said on 11 December 2026 that its wholly owned subsidiary Konnect Style Retail secured in-principle allotment of about 18.29 acres from the West Bengal Industrial Development Corporation. The planned warehouse will span roughly five lakh square feet and act as a central node for the company's cluster-based expansion across eastern India. Management described the site as the supply-chain backbone for the next store-opening phase rather than a one-off land purchase.",
+      "What does this mean?",
+      "When inventory sits in one large hub, buyers can pool slow-moving SKUs and chase local taste with faster transfers instead of duplicating safety stock in every district. That matters for Baazar Style because its pitch is affordable fashion and general merchandise in markets where mall capacity is thin. Land allotment is in-principle, so construction timelines, state incentives and financing still need to close. Competing value retailers and quick-commerce dark stores are also racing for eastern logistics space near Kolkata and the Bangladesh border trade routes. A dedicated hub can lower per-unit freight if store density in the cluster rises, but fixed rent on five lakh square feet presses margins until occupancy improves.",
+      "Why should I care?",
+      "If you follow listed small-town retail or consumption themes, treat land approval as capacity option value rather than immediate earnings. Suppliers of fixtures, RFID tagging and warehouse automation may bid for the build-out. Shoppers in West Bengal and neighbouring states could see wider size curves if replenishment cadence improves. Investors in Baazar Style shares, which had already run up sharply in 2026, should weigh execution risk against the strategic logic. Watch WBIDC final lease terms, capex guidance in the next quarterly filing, store-opening counts in the east cluster, and whether competitors such as V-Mart or jot-form kirana chains respond with their own regional hubs.",
+    ],
+  },
+  {
+    slug: "cocacola-nyte-don-wellness-drink-december-2026",
+    title: "Coca-Cola India will sell Manforce-linked wellness cans on quick commerce",
+    summary:
+      "Coca-Cola India and Mankind Consumer Products launched Nyte Don, a Rs 100 canned adult wellness beverage co-branded with the Manforce condom line, selling first through quick-commerce apps, traditional trade and select pharmacies in Uttar Pradesh, Bihar and Delhi-NCR before a phased national roll-out.",
+    category: "industry",
+    companyOrSector: "FMCG / Beverages",
+    publishedAt: "2026-12-12T10:05:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("cocacola-nyte-don-wellness-drink-december-2026"),
+    keyTakeaways: [
+      "Nyte Don is positioned as a can-only adult wellness drink, explicitly not marketed to buyers under 18, with Mankind Pharma's consumer arm handling manufacture alongside Coca-Cola India's distribution muscle.",
+      "Launch pricing is set at Rs 100 per can with initial availability on quick-commerce platforms as well as kirana and pharmacy outlets in Uttar Pradesh, Bihar and Delhi-NCR.",
+      "The partnership extends Mankind's Manforce brand into beverages while giving Coca-Cola a niche SKU beyond cola and juices in a market where functional drinks are growing faster than sparkling soda.",
+    ],
+    body: [
+      "What's going on here?",
+      "Large beverage companies in India have spent years hunting growth outside core cola as sugar taxes and health labels push urban shoppers toward alternatives. On 11 December 2026 Coca-Cola India announced a partnership with Mankind Consumer Products to make and sell Nyte Don, an adult wellness drink sold only in cans and linked in marketing to Mankind's Manforce condom brand. Each can is priced at Rs 100. Distribution starts on quick-commerce platforms, in traditional retail and at selected pharmacies across Uttar Pradesh, Bihar and Delhi-NCR, with a phased expansion planned nationwide. Both companies said the product is not aimed at anyone under 18.",
+      "What does this mean?",
+      "Quick-commerce channels reward brands that fit impulse baskets and cold-chain delivery slots, which is why Coca-Cola flagged the can format as suited to how younger urban adults shop today. For Mankind, the tie-up stretches a pharmacy-born brand into nightlife and convenience occasions without opening standalone beverage plants at scale. Regulatory and advertising scrutiny on adult-positioned products will be tighter than for ordinary energy drinks, so label claims and influencer posts will matter for renewals on app storefronts. Competitors in ayurvedic and protein shots may respond with their own celebrity or sub-brand launches. Volume will be tiny next to Coke's core SKUs, but it tests whether multinational supply chains can handle edgy local partnerships.",
+      "Why should I care?",
+      "If you track FMCG or listed consumer names, read Nyte Don as a distribution experiment rather than a profit pool on day one. Quick-commerce operators gain differentiated cold SKUs that can lift basket size in late-night order windows. Pharmacists and kirana owners in the launch states should expect aisle placement negotiations and age-verification questions from local authorities. Investors in Coca-Cola India proxy plays or Mankind Pharma should watch repeat rates after the novelty fades. Follow state food regulator advisories, expansion timelines beyond the initial three markets, and whether rivals such as Red Bull India or home-grown stamina brands lobby on advertising norms.",
+    ],
+  },
+  {
+    slug: "irdai-hdfc-ergo-loan-premium-penalty-december-2026",
+    title: "IRDAI fined HDFC Ergo Rs 2 crore for overcharging loan-linked insurance",
+    summary:
+      "The Insurance Regulatory and Development Authority of India imposed a Rs 2 crore penalty on HDFC Ergo General Insurance in an 11 December 2026 order, finding premiums on loan-linked policies sold through HDFC Bank ran up to 70% above filed rates and that joint promotional payments to the bank amounted to disguised commissions.",
+    category: "industry",
+    companyOrSector: "Insurance / Banking",
+    publishedAt: "2026-12-12T09:40:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("irdai-hdfc-ergo-loan-premium-penalty-december-2026"),
+    keyTakeaways: [
+      "IRDAI's 11 December order penalised HDFC Ergo for charging loan-linked Sarv Suraksha Plan premiums materially above approved tariffs on gold and personal loans routed via HDFC Bank.",
+      "The regulator said joint promotional agreements between the insurer and the bank functioned as hidden distributor pay, distorting the cost borrowers saw at the counter.",
+      "The Rs 2 crore fine adds to a string of IRDAI actions on claim transparency and commission structures across health and general insurers in 2026.",
+    ],
+    body: [
+      "What's going on here?",
+      "When you take a gold or personal loan at a bank branch, the credit officer often offers a bundled insurance policy marketed as protection for the borrower. IRDAI said in an order dated 11 December 2026 that HDFC Ergo General Insurance charged customers premiums on those loan-linked Sarv Suraksha policies at rates up to 70% higher than the tariffs the insurer had filed with the regulator. The authority also found payments from HDFC Ergo to HDFC Bank under joint promotional agreements that it treated as undisclosed commissions rather than arm's-length marketing support. IRDAI imposed a Rs 2 crore monetary penalty on the insurer.",
+      "What does this mean?",
+      "Filed premium tables exist so borrowers can compare policies; when actual quotes drift far above approved rates, the extra cost effectively finances bank and insurer margins without clear disclosure. IRDAI has been tightening both health claim letters and distributor pay across 2026, and this order extends that scrutiny to credit-linked general insurance sold at the counter. Banks earn fee income when insurance attachments rise, so lower permitted commissions can make some loan products less lucrative and push branches to sharpen comparisons with standalone term covers. Competing insurers may audit their own bancassurance files before regulators arrive.",
+      "Why should I care?",
+      "If you are shopping for a personal or gold loan, ask for the insurance premium grid in writing and compare it with a standalone policy quote before you sign the bundle. Borrowers already repaying credit-linked covers should check whether refunds or repricing are available after regulatory orders. Investors in HDFC Bank or HDFC Ergo should watch management commentary on bancassurance yields in upcoming results. Policy readers should track whether IRDAI publishes model key-fact statements for loan counters. Follow any insurer appeals, HDFC Bank's revised promotional agreements, and parallel orders on other lenders still selling high-attachment credit life products.",
+    ],
+  },
+  {
     slug: "sun-pharma-organon-close-december-2026",
     title: "Sun Pharma closed its $11.75 billion purchase of Organon",
     summary:
@@ -19680,6 +19800,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "cca-post-quantum-digital-certificates-december-2026": "policy",
+  "jio-palo-alto-cybersecurity-cosell-december-2026": "companies",
+  "baazar-style-west-bengal-warehouse-december-2026": "companies",
+  "cocacola-nyte-don-wellness-drink-december-2026": "companies",
+  "irdai-hdfc-ergo-loan-premium-penalty-december-2026": "policy",
   "sun-pharma-organon-close-december-2026": "companies",
   "vedanta-visl-amalgamation-december-2026": "companies",
   "reliance-kgd6-settlement-december-2026": "companies",
