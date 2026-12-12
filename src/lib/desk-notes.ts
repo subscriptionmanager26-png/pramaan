@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "rubicon-pithampur-fda-eir-december-2026",
+    title: "Rubicon Research closed a US FDA inspection at its Pithampur plant",
+    summary:
+      "Rubicon Research said on 12 December 2026 that the US Food and Drug Administration issued an Establishment Inspection Report for its Pithampur, Madhya Pradesh manufacturing site, formally ending a June inspection that had yielded two procedural observations and clearing the path for a 2027 commercial ramp at the facility it bought last year.",
+    category: "industry",
+    companyOrSector: "Pharmaceuticals / Regulation",
+    publishedAt: "2026-12-12T17:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("rubicon-pithampur-fda-eir-december-2026"),
+    keyTakeaways: [
+      "The FDA delivered an Establishment Inspection Report on 11 December 2026 for Rubicon's Pithampur plant after a 29 June to 3 July inspection, its first at that site since Rubicon acquired the facility.",
+      "The company had disclosed a Form 483 with two procedural observations when the inspection ended; the EIR marks formal closure without a data-integrity flag on the latest update.",
+      "Management said commercial output from Pithampur should scale in calendar 2027, in line with earlier guidance, while noting two other FDA closure letters in India and Canada this financial year.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian contract manufacturers live on US export orders, and a clean FDA close at a newly bought plant removes a common bottleneck before batch revenue can start. Rubicon Research said in a 12 December 2026 exchange filing that it received an Establishment Inspection Report from the US FDA for its Pithampur unit on 11 December, wrapping up a pre-approval inspection conducted from 29 June to 3 July 2026. It was the first FDA visit to Pithampur since Rubicon acquired the site last year. When the inspection ended in July, Rubicon reported a Form 483 with two procedural observations. The EIR amounts to the regulator signing off on that visit. The company said it is the third unannounced FDA inspection it has closed in 2026-27, after similar outcomes at Satara in Maharashtra and an R&D site in Toronto.",
+      "What does this mean?",
+      "For specialty formulations, an EIR is the paperwork foreign buyers and partners look for before they shift commercial volumes from an older site. Rubicon tied the Pithampur closure to a ramp in calendar 2027, unchanged from prior guidance, so investors should treat the news as timing confirmation rather than a surprise capacity reveal. Procedural observations are less severe than data-integrity findings, but sponsors still audit remediation. Competing Indian API and formulation exporters are racing to add US-facing capacity after several years of heightened inspection activity, so each cleared plant tightens the bench for global generic supply chains.",
+      "Why should I care?",
+      "If you hold Rubicon or follow small-cap pharma exporters, map the Pithampur timeline against management's capex and customer announcements rather than day-to-day share moves. Hospital buyers abroad rarely switch suppliers overnight, but procurement teams do refresh approved vendor lists when EIRs land. Watch quarterly revenue from new US filings linked to Pithampur, any repeat FDA visits in 2027, and peer updates from other Madhya Pradesh SEZ manufacturers chasing similar approvals.",
+    ],
+  },
+  {
+    slug: "bajaj-finance-fd-rate-hike-december-2026",
+    title: "Bajaj Finance lifted fixed deposit rates by up to 35 basis points",
+    summary:
+      "Bajaj Finance raised interest on fresh and renewing fixed deposits by up to 35 basis points from 12 December 2026, letting regular customers earn up to 8.10% on 31 to 60 month tenures and senior citizens up to 8.60% on renewals with the extra 10 basis point loyalty top-up.",
+    category: "industry",
+    companyOrSector: "NBFC / Household finance",
+    publishedAt: "2026-12-12T17:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bajaj-finance-fd-rate-hike-december-2026"),
+    keyTakeaways: [
+      "Revised FD rates apply from 12 December 2026 on deposits between Rs 15,000 and Rs 3 crore, with the steepest 35 basis point increase on 31 to 60 month buckets.",
+      "Senior citizens can earn up to 8.50% on fresh long tenures and 8.60% if they renew, thanks to a standing 40 basis point spread plus a 10 basis point renewal bump.",
+      "The NBFC's deposit programme carries AAA ratings from CRISIL and ICRA and continues to offer loans against FDs instead of forced premature withdrawals.",
+    ],
+    body: [
+      "What's going on here?",
+      "After the Reserve Bank of India tightened policy this winter, savers began hunting for yields that keep pace with inflation without taking equity risk. Bajaj Finance said on 12 December 2026 that it increased fixed deposit rates by up to 35 basis points across tenures. On 31 to 60 month deposits, regular customers now earn 8.10% annually cumulatively, while senior citizens receive 8.50%. Shorter 12 to 17 month money pays 7.10% for regular depositors and 7.50% for seniors. Renewing customers get an extra 10 basis points, lifting the long-tenure senior rate to 8.60%. The changes apply to new bookings and renewals between Rs 15,000 and Rs 3 crore. Non-cumulative monthly payout options were also revised upward.",
+      "What does this mean?",
+      "Non-bank finance companies compete with banks and post-office schemes for household savings that fund their lending books. When a large NBFC re-prices deposits sharply on longer maturities, it signals confidence it can deploy the money at spreads that cover the higher coupon. Senior-citizen-heavy books are especially sensitive to a few basis points because many retirees ladder FDs for monthly cash flow. Bajaj Finance emphasized capital protection and predictable returns in its statement, a pitch that resonates when mutual fund volatility spikes. Competing NBFCs and private banks may follow with their own table revisions to avoid deposit flight.",
+      "Why should I care?",
+      "If you park retirement savings in FDs, compare Bajaj's renewed senior rate against your bank's super-senior schemes and remember NBFC deposits, even AAA rated, sit outside the small Rs 5 lakh bank deposit insurance umbrella. Check whether your existing Bajaj FD matures soon enough to capture the renewal top-up. For stock investors, higher deposit costs can compress lending margins unless asset yields reset too. Watch rival rate cards from HDFC Bank and Shriram Finance, system-wide NBFC borrowing costs after the RBI hike, and Bajaj Finance's next quarterly update on deposit growth versus loan disbursements.",
+    ],
+  },
+  {
+    slug: "hdfc-life-irdai-icici-pru-mf-stake-december-2026",
+    title: "IRDAI cleared ICICI Prudential Mutual Fund to buy up to 9.95% of HDFC Life",
+    summary:
+      "HDFC Life said on 12 December 2026 that the Insurance Regulatory and Development Authority of India approved ICICI Prudential Mutual Fund to acquire up to 9.95% of its equity through scheme purchases, with the consent valid for six months from an 11 December IRDAI letter.",
+    category: "industry",
+    companyOrSector: "Insurance / Asset management",
+    publishedAt: "2026-12-12T16:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("hdfc-life-irdai-icici-pru-mf-stake-december-2026"),
+    keyTakeaways: [
+      "IRDAI issued approval on 11 December 2026 for ICICI Prudential Mutual Fund to buy as much as 9.95% of HDFC Life's paid-up equity via its schemes.",
+      "The regulatory nod remains valid for six months, after which the fund house would need fresh clearance if it still intends to build or hold a large stake.",
+      "HDFC Life separately plans up to Rs 500 crore of subordinated debt; IRDAI approvals for both capital and institutional shareholding are watched closely in life insurers.",
+    ],
+    body: [
+      "What's going on here?",
+      "Life insurers need long-dated capital and stable shareholders because liabilities stretch decades. HDFC Life told exchanges on 12 December 2026 that IRDAI approved ICICI Prudential Mutual Fund to acquire up to 9.95% of its paid-up equity share capital through purchases by its various mutual fund schemes. The regulator's letter is dated 11 December and the approval runs for six months. Mutual funds must seek insurance-regulator consent before crossing prescribed ownership thresholds in insurers, separate from ordinary stock exchange disclosures. The filing lands weeks after HDFC Life's board cleared a plan to raise up to Rs 500 crore via subordinated non-convertible debentures to shore up solvency capital.",
+      "What does this mean?",
+      "When a leading fund house gets permission to size up in a listed insurer, it usually reflects pipeline demand from balanced and equity savings schemes that want financials exposure without stock-picking single banks. For HDFC Life, patient mutual fund money can deepen liquidity and support index inclusion, but large buying still depends on scheme mandate limits and relative valuations versus peers such as SBI Life and ICICI Prudential Life. IRDAI's six-month window forces funds to act or reapply, which prevents stale clearance letters from lingering. The rule book treats insurer equity as a strategic holding even for passive managers, hence the dedicated approval track.",
+      "Why should I care?",
+      "If you own HDFC Life shares or hold ICICI Prudential MF schemes, watch monthly portfolio disclosures for incremental buying and any rival insurer stake approvals. Policyholders are largely unaffected, though institutional backing can support product innovation spending over time. Investors should read the trade alongside HDFC Life's subordinated debt issue and sector solvency ratios after the recent rate cycle. Track IRDAI filings from other AMCs, block deals if the stake builds quickly, and HDFC Life's next embedded value report for signs that capital is being deployed into growth or dividends.",
+    ],
+  },
+  {
+    slug: "prestige-falcon-city-thane-december-2026",
+    title: "Prestige opened phase one of its Falcon City project in Thane",
+    summary:
+      "Prestige Group launched phase one of Prestige Falcon City on Kolshet-Balkum Road in Thane on 12 December 2026, pitching 1,229 homes across four towers with Rs 1.62 crore entry pricing and more than Rs 2,500 crore gross development value as part of a Rs 6,000 crore, 14-acre master plan.",
+    category: "industry",
+    companyOrSector: "Residential real estate",
+    publishedAt: "2026-12-12T16:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("prestige-falcon-city-thane-december-2026"),
+    keyTakeaways: [
+      "Phase 1 offers 2, 3 and 4 BHK flats across four towers with carpet areas from about 709 to 1,525 square feet and list prices from Rs 1.62 crore.",
+      "The Thane phase is the first Falcon City-branded launch outside Bengaluru, where Prestige already runs a completed mixed-use Falcon City with apartments and a mall.",
+      "Amenities include roughly five acres of landscaped open space, an 80,000 square foot clubhouse, and a three-level high-street retail strip branded Forum Walk.",
+    ],
+    body: [
+      "What's going on here?",
+      "Mumbai's suburban buyers still pay a premium for large master-planned townships with retail and open space when central city prices bite. Prestige Group said on 12 December 2026 that it launched phase one of Prestige Falcon City at Kolshet-Balkum Road in central Thane. The phase comprises 1,229 apartments in four towers, with carpet areas from about 709 to 1,525 square feet and base prices from Rs 1.62 crore. Management pegged phase one gross development value above Rs 2,500 crore within an overall Rs 6,000 crore investment across 14 acres. Chairman Irfan Razack positioned Thane as the first Falcon City rollout beyond the group's successful Bengaluru development, with Chennai and Gurugram slated to follow.",
+      "What does this mean?",
+      "National developers use flagship brand names to signal consistent delivery standards when they enter new metros, which matters in Thane where local builders compete fiercely on payment plans. Bundling high-street retail and clubhouse space aims to keep residents spending on-site and justify ticket sizes above vanilla tower projects. Connectivity claims lean on the Eastern Express Highway, Thane station and upcoming metro corridors, the usual checklist for commuters working in Mumbai. Launch timing before year-end lets Prestige capture 2026 booking numbers while mortgage rates are still absorbing the RBI's recent hikes. Competitors such as Lodha and Raymond will watch absorption at the Rs 1.6 crore plus entry point.",
+      "Why should I care?",
+      "If you are shopping for a Mumbai suburban home, compare Prestige's payment schedule, floor-rise charges and completion timelines against nearer micromarket launches. Brokers should track how much inventory moves in the first 90 days because Prestige's pipeline elsewhere depends on brand momentum. Investors in Prestige Estates shares should treat the launch as execution on guided launch guidance rather than immediate cash flow. Watch RERA quarterly updates for Thane, mortgage subsidy chatter, and whether Falcon City Gurugram or Chennai filings accelerate after this debut.",
+    ],
+  },
+  {
+    slug: "fcra-ngo-foreign-donor-disclosure-december-2026",
+    title: "Indian NGOs must now name foreign donors routed through overseas platforms",
+    summary:
+      "A June 2026 change to foreign donation rules requires Indian charities filing this year's FC-4 form by 31 December 2026 to disclose the name, email, country and address of ultimate donors when money arrives via overseas intermediaries such as Benevity or GlobalGiving, including crypto converted abroad, or risk SBI prior clearance delays.",
+    category: "industry",
+    companyOrSector: "Regulation / Civil society",
+    publishedAt: "2026-12-12T15:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("fcra-ngo-foreign-donor-disclosure-december-2026"),
+    keyTakeaways: [
+      "The home ministry's amended FCRA rules, applied retrospectively to 2025-26 inflows, require NGOs to list actual donors behind foreign pooling vehicles on the FC-4 annual return due 31 December 2026.",
+      "Several cross-border platforms refuse to break donor privacy, leaving nonprofits to file that data is unavailable and attach refusal evidence, with some fearing prior-reference scrutiny on future credits.",
+      "State Bank of India must seek home ministry clearance before releasing foreign contributions to NGOs on a prior reference category list, tightening the gateway for watched charities.",
+    ],
+    body: [
+      "What's going on here?",
+      "Thousands of Indian nonprofits rely on small-dollar donations from abroad that arrive through donor-advised funds and crowdfunding sites rather than direct bank wires. Reporting in December 2026 described a compliance squeeze as the 31 December deadline approaches for FC-4 filings covering 2025-26. An amendment issued in June 2026, applied retrospectively, instructs FCRA-registered organisations to report the name, email, country and address of each ultimate foreign donor when contributions pass through overseas aggregators such as Benevity, GlobalGiving or Fidelity Charitable. Consultants said many intermediaries refuse to unmask donors, citing privacy promises, so charities may have to declare missing data and upload proof of refusal. A parallel worry involves crypto gifts converted to dollars offshore before landing in Indian accounts, which regulators say are harder to trace.",
+      "What does this mean?",
+      "The Foreign Contribution (Regulation) Act route requires NGOs to bank foreign donations through SBI, which must obtain home ministry clearance before crediting accounts placed on a prior reference category watch list. Treating pooling vehicles as the legal donor no longer suffices; authorities want the person or entity behind the grant. Boards fear that platforms which decline to share details could push partner NGOs closer to prior reference treatment, slowing or blocking future remittances. Organisations that depend on diaspora micro-donations may need to steer supporters toward direct FCRA-compliant transfers, even if conversion rates fall. The retrospective start date means 2025-26 gifts already received must be unpacked under the new standard.",
+      "Why should I care?",
+      "If you donate to Indian charities from overseas, expect outreach emails asking for identity details you previously withheld from platforms. Nonprofit employees and volunteers should read their organisation's FC-4 draft this week and escalate stuck Benevity or GlobalGiving tickets. Companies with corporate social responsibility mandates that route grants through US intermediaries need legal sign-off on disclosure risk. Watch home ministry FAQs before 31 December, any SBI notices to flagged NGOs, and parliamentary debate if retrospective FCRA enforcement draws court challenges.",
+    ],
+  },
+  {
     slug: "cca-post-quantum-digital-certificates-december-2026",
     title: "India will stop certifying websites with keys that quantum computers could break",
     summary:
@@ -19800,6 +19920,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "rubicon-pithampur-fda-eir-december-2026": "companies",
+  "bajaj-finance-fd-rate-hike-december-2026": "policy",
+  "hdfc-life-irdai-icici-pru-mf-stake-december-2026": "policy",
+  "prestige-falcon-city-thane-december-2026": "companies",
+  "fcra-ngo-foreign-donor-disclosure-december-2026": "policy",
   "cca-post-quantum-digital-certificates-december-2026": "policy",
   "jio-palo-alto-cybersecurity-cosell-december-2026": "companies",
   "baazar-style-west-bengal-warehouse-december-2026": "companies",
