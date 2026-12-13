@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "tata-iveco-pimk-fleet-order-december-2026",
+    title: "Iveco won a 280-truck fleet order in Europe under Tata",
+    summary:
+      "Bulgarian logistics firm PIMK ordered 280 Iveco trucks on 13 December 2026, mixing diesel S-Way rigs with LNG and CNG units, with deliveries through mid-2027 and a bundled maintenance contract, giving Tata Motors its first visible large fleet win after completing the Iveco takeover in October.",
+    category: "industry",
+    companyOrSector: "Commercial vehicles / Tata Motors",
+    publishedAt: "2026-12-13T16:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("tata-iveco-pimk-fleet-order-december-2026"),
+    keyTakeaways: [
+      "PIMK's renewal order covers 180 diesel heavy-duty trucks, 50 LNG units and 50 CNG trucks, with no battery-electric models in the mix, and will lift its Iveco fleet above 1,000 vehicles after phased deliveries start with 20 units.",
+      "Industry estimates put the vehicle package near $30 million to $34 million before fleet discounts, plus recurring service revenue from Iveco's 2XL maintenance contract.",
+      "Tata closed the Iveco acquisition on 30 October 2026 with an 89.4% stake for about €3.43 billion; management has said some European platforms could later feed India through semi-knocked-down routes.",
+    ],
+    body: [
+      "What's going on here?",
+      "Fleet operators renew trucks when freight routes stay busy even if headlines focus on electric pilots. Reporting on 13 December 2026 said Bulgaria's PIMK ordered 280 trucks from Iveco, the Italian commercial vehicle business Tata Motors now controls after its October 2026 takeover. The basket includes 180 diesel S-Way heavy-duty units, 50 liquefied natural gas trucks and 50 compressed natural gas trucks. Deliveries begin with 20 vehicles and run into mid-2027, taking PIMK's Iveco count above 1,000 units across European and domestic lanes. Financial terms were not disclosed, though trade estimates pegged the hardware near $30 million to $34 million before volume discounts. PIMK also signed Iveco's long maintenance contract, which ties uptime service revenue to the metal sale.",
+      "What does this mean?",
+      "The order shows large European hauliers still buy multi-fuel diesels and gas trucks for route-specific economics rather than betting entirely on electrics. For Tata, repeat business from an existing Iveco customer validates dealer and service relationships acquired in the deal, even if negotiations began before closing. Natural-gas variants matter for emission-sensitive corridors where battery range is still thin. Service contracts can steady cash flow after the upfront capex cycle on a €3.4 billion acquisition. Tata executives have discussed feeding Indian commercial markets with selected Iveco technology over time, but near-term proof points are orders like this on Iveco's home turf.",
+      "Why should I care?",
+      "If you supply components to Iveco or Tata's commercial division, watch whether PIMK-style maintenance bundles pull more parts volume than one-off sales. Indian fleet buyers comparing total cost of ownership should note that gas and diesel still dominate large European renewals. Investors in Tata Motors should read integration updates alongside order intake in Europe, not only domestic wholesales. Follow further fleet awards under Tata ownership, currency impact on euro debt, and any SKD assembly announcements for India.",
+    ],
+  },
+  {
+    slug: "tvs-flex-fuel-two-wheelers-fy28-december-2026",
+    title: "TVS Motor will start selling flex-fuel bikes from FY28",
+    summary:
+      "TVS Motor Company said on 13 December 2026 it will begin delivering flex-fuel two-wheelers in financial year 2028, adding ethanol-capable variants alongside petrol and electric models rather than replacing existing line-ups, following Hero MotoCorp's early flex-fuel Splendor launches.",
+    category: "industry",
+    companyOrSector: "Two-wheelers / Fuel policy",
+    publishedAt: "2026-12-13T16:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("tvs-flex-fuel-two-wheelers-fy28-december-2026"),
+    keyTakeaways: [
+      "Incoming CEO Peyman Kargar, speaking ahead of a 27 January 2027 leadership change, said flex-fuel models shown earlier will reach customers in FY28 across multiple nameplates, with Apache and Raider among platforms already demonstrated.",
+      "Hero MotoCorp has sold an estimated 15,000 to 20,000 flex-fuel two-wheelers since rolling E20 to E85-capable Splendor and HF Deluxe variants, while carmakers including Maruti Suzuki and Toyota have added flex-fuel passenger options.",
+      "TVS reiterated a multi-energy strategy covering petrol, flex-fuel, electric scooters where it leads India, and a hybrid line under study, while targeting overseas sales to reach 40% of volume by 2030.",
+    ],
+    body: [
+      "What's going on here?",
+      "Ethanol blending mandates and retail fuel availability are pushing Indian vehicle makers to certify engines that tolerate higher ethanol mixes. On 13 December 2026 a senior TVS Motor Company executive said the firm will supply flex-fuel two-wheelers starting in financial year 2028. Peyman Kargar, currently president of international business and CEO designate from 27 January 2027, told reporters the company had already showcased flex-fuel technology on popular motorcycles including Apache and Raider. He said the variants will augment, not replace, petrol models. Hero MotoCorp moved earlier with flex-fuel Splendor and HF Deluxe trims, with industry estimates of roughly 15,000 to 20,000 flex-fuel units sold so far. Passenger brands have followed with flex-fuel Wagon R and Innova Hycross offerings, so two-wheeler volume players are catching up to keep showroom choice wide.",
+      "What does this mean?",
+      "Flex-fuel bikes let rural and semi-urban riders use petrol-ethanol blends where pumps stock them, reducing dependence on imported crude pricing for a slice of trips. For TVS, adding ethanol-capable trims protects share in states promoting higher blend targets without walking away from petrol or electric investments. Engineering and homologation work spreads across several models, so a FY28 start implies certifications underway now. Dealer networks will need training on fuel compatibility and warranty terms. If oil marketing companies expand E85 availability, flex-fuel hardware could become a checklist feature like Bharat Stage emissions, not a niche trim.",
+      "Why should I care?",
+      "If you ride daily in districts with strong ethanol supply, ask showrooms which trims will accept E85 before FY28 launches land. Fleet and delivery riders should compare per-kilometre costs across petrol, flex, and electric options TVS already sells. Investors should track whether flex programmes cannibalise petrol margins or open subsidy-linked demand. Watch Hero and TVS wholesale mix, oil company blend rollout calendars, and homologation filings on upcoming Apache and Raider variants.",
+    ],
+  },
+  {
+    slug: "meity-cyber-budget-fifteen-percent-december-2026",
+    title: "Centre told ministries to spend at least 15% of IT budgets on cyber",
+    summary:
+      "Electronics and IT Secretary S Krishnan said in a 13 December 2026 interview that every central government department must allocate at least 15% of its information technology budget to cybersecurity, and urged states and large firms to adopt similar floors as AI shortens the window between finding and exploiting software flaws.",
+    category: "industry",
+    companyOrSector: "Cybersecurity / IT services",
+    publishedAt: "2026-12-13T16:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("meity-cyber-budget-fifteen-percent-december-2026"),
+    keyTakeaways: [
+      "Krishnan described the 15% floor as an internal government rule, creating a baseline spend line for departments that previously treated security as discretionary atop general IT projects.",
+      "Trade reporting tied the policy push to AI-driven vulnerability discovery and Cognizant's pitch that closing critical flaws manually can take 55 to 70 days, widening demand for remediation services.",
+      "Analyst commentary named Wipro and HCLTech among large Indian IT firms with higher cyber exposure, with Persistent and Coforge among mid-tier names building practices.",
+    ],
+    body: [
+      "What's going on here?",
+      "Government technology buys are shifting from buying laptops and data centres to paying for defence layers as attacks get faster. In an interview carried on 13 December 2026, Ministry of Electronics and Information Technology Secretary S Krishnan said the Centre now requires each department to spend at least 15% of its IT budget on cybersecurity. He asked state governments and large enterprises to consider similar thresholds to build resilience and give domestic security startups a reference market. The same day, industry reporting linked the urgency to artificial intelligence tools that surface software vulnerabilities quickly while many enterprises still close critical flaws manually over multi-week cycles. Indian IT services firms already market unified cyber platforms to global clients; a domestic spending rule adds a public-sector pipeline at home.",
+      "What does this mean?",
+      "When security spend is a fixed slice of IT budgets rather than a project add-on, chief information officers must plan recurring contracts for monitoring, patch management and incident response. That favours vendors who can blend managed services with engineering benches, a model Indian IT majors know from global banking clients. The 15% rule does not by itself pick winners, but it raises the floor for security software, consulting and staffing across ministries handling tax, health, and infrastructure data. Startups selling niche detection or identity tools may find pilot doors open if they meet government procurement norms. Remediation work, where humans verify and fix code after scanners flag risks, could offset slower growth in legacy application maintenance if agencies modernise vulnerable systems at the same time.",
+      "Why should I care?",
+      "If you sell cyber tools or services in India, map central ministry refresh cycles and state IT tenders that copy the Centre's ratio. Enterprise IT leaders outside government should benchmark their own security share of spend against the 15% reference when boards ask about AI-era risk. Investors in Indian IT can compare disclosed cyber revenue mix across Wipro, HCLTech, LTIMindtree, Persistent and Coforge rather than treating cyber as a vague label. Watch MeitY procurement circulars, state adoption statements, and quarterly order bookings on security-led deals in FY28 budgets.",
+    ],
+  },
+  {
+    slug: "maruti-supplier-fire-haryana-december-2026",
+    title: "Maruti warned Haryana car plants may slow after a supplier fire",
+    summary:
+      "Maruti Suzuki India Ltd said in a 12 December 2026 exchange filing that a fire at a component supplier disrupted parts flow and may hit production at Gurugram, Manesar and Kharkhoda, while its Gujarat plant keeps running, with the company still assessing impact as it carries about 2.25 lakh pending bookings.",
+    category: "industry",
+    companyOrSector: "Passenger vehicles / Auto supply chain",
+    publishedAt: "2026-12-13T15:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("maruti-supplier-fire-haryana-december-2026"),
+    keyTakeaways: [
+      "The fire struck on 12 December 2026 at a supplier's premises, stopping component shipments to Maruti's three Haryana factories that together can build well over 1.9 million cars a year; Gujarat's 750,000-unit Hansalpur line is unaffected.",
+      "Maruti said it will disclose further details after completing a production impact assessment; monthly output has run between about 2.06 lakh and 2.60 lakh units recently.",
+      "The alert lands while industry retail sales hit a November record on festive demand, though dealers warn high inventories and affordability pressure may cool growth ahead.",
+    ],
+    body: [
+      "What's going on here?",
+      "Carmakers depend on tier-one and tier-two suppliers for wiring, plastics, and modules; one burned shop floor can idle assembly lines hundreds of kilometres away. Maruti Suzuki India Ltd told stock exchanges late on 12 December 2026 that a fire at a supplier site stopped component deliveries. Production at Gurugram, Manesar and Kharkhoda in Haryana is likely to be affected while managers size the gap. The company's Gujarat plant at Hansalpur continues normal operations. Maruti promised a follow-up filing once it finishes assessing how many days or shifts it may lose. At the end of November the market leader still carried about 2.25 lakh unfulfilled customer bookings, so even a short Haryana outage can push waiting periods on popular trims. Industry data showed record November vehicle retail, led by strong rural and festive buying, but dealer bodies have cautioned that stacked inventory and tighter EMIs could soften demand into the new year.",
+      "What does this mean?",
+      "Supply shocks matter most when demand is hot because showrooms cannot substitute finished cars from another plant if the missing part is Haryana-specific. Maruti may prioritize high-margin models or exports once parts return, leaving some entry variants waiting longer. Rivals Hyundai, Tata and Mahindra could pick up walk-in buyers if Maruti delivery dates slip, though swapping brands is not automatic for buyers locked into financing. The supplier involved was not named in the initial filing; investors will watch whether the stoppage is a single component or a broader cluster. Insurance and business continuity clauses between Maruti and its vendor base will determine who bears restart costs.",
+      "Why should I care?",
+      "If you have a booked Maruti, call your dealer for revised delivery estimates rather than assuming festive throughput continues unchanged. Component manufacturers elsewhere should expect expedited audits from other OEMs after this headline. Investors should treat one supplier event as a near-term production risk, not a demand collapse, unless follow-up filings show multi-week outages. Watch Maruti's supplemental exchange disclosure, weekly wholesale numbers, and any named supplier recovery timeline.",
+    ],
+  },
+  {
+    slug: "adani-green-tarali-probe-december-2026",
+    title: "Maharashtra will probe Adani Green's Tarali pumped-storage fee filing",
+    summary:
+      "Chief Minister Devendra Fadnavis said on 12 December 2026 the state will investigate whether Adani Green Energy underpaid mandatory forest-related charges on its private-land Tarali pumped storage project near Satara by citing survey costs instead of the full project value, after the company rejected media allegations as misreading a site investigation filing.",
+    category: "industry",
+    companyOrSector: "Renewable energy / State regulation",
+    publishedAt: "2026-12-13T13:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("adani-green-tarali-probe-december-2026"),
+    keyTakeaways: [
+      "Fadnavis said the Satara project sits on non-forest land yet still needs forest department approvals, with rules requiring fees at 4% of project cost rather than 1% of detailed project report preparation costs the company allegedly offered.",
+      "He alleged Adani Green understated total project cost and sought split payments not permitted under procedure; ASSOCHAM has asked Maharashtra to compare its 4% rate with 2% levied elsewhere.",
+      "Adani Green told exchanges the online filing covered only preliminary site investigation near ₹56.75 crore while the wildlife board assessed total project cost at about ₹5,675 crore on private land away from Koyna sanctuary buffers.",
+    ],
+    body: [
+      "What's going on here?",
+      "Large pumped storage projects need wildlife and forest clearances even when turbines sit on private plots, because reservoirs and access roads can affect habitats nearby. Maharashtra Chief Minister Devendra Fadnavis said at a public forum on 12 December 2026 that the government will investigate Adani Green Energy Ltd's application for the Tarali pumped storage project in Satara district. He argued the company was required to pay charges equal to 4% of project cost for forest department approvals but proposed paying about 1% tied to detailed project report preparation expenses because no forest land is involved. He further alleged the promoter understated overall project cost and sought to pay part now and part later, which he said rules do not allow. Industry lobby ASSOCHAM has urged the state to review whether the 4% levy should match lower rates elsewhere. Adani Green's spokesperson said an earlier online submission reflected only site survey costs while statutory bodies considered a ₹5,675 crore total on private land outside notified tiger corridors.",
+      "What does this mean?",
+      "Renewable developers face two bills at once: construction economics and compliance payments that scale with declared project value. If investigators find fee understatement, Tarali could face penalties or delayed approvals regardless of merit on land classification. Maharashtra's 4% charge is a fiscal choice; developers will lobby for parity with other states to protect returns on long-gestation storage assets. Pumped storage underpins grid flexibility as solar capacity rises, so delays hit not only the promoter but state planners balancing evening peak demand. The dispute is procedural as much as environmental, centred on which rupee base applies at which approval stage.",
+      "Why should I care?",
+      "If you invest in listed renewable names, track whether probes stay administrative or trigger consent withdrawals that delay commissioning schedules. Power buyers and discom planners should note storage timelines may slip when state politics meets clearance ledgers. Communities near Satara should watch reservoir and transmission routes once investigations conclude. Follow state investigation outcomes, any ASSOCHAM fee revision, wildlife board minutes, and Adani Green's next clearance filings for the full project cost base.",
+    ],
+  },
+  {
     slug: "india-gold-bridal-heavier-jewellery-december-2026",
     title: "Wedding shoppers are choosing heavier gold sets again",
     summary:
@@ -20016,6 +20136,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "tata-iveco-pimk-fleet-order-december-2026": "companies",
+  "tvs-flex-fuel-two-wheelers-fy28-december-2026": "companies",
+  "meity-cyber-budget-fifteen-percent-december-2026": "policy",
+  "maruti-supplier-fire-haryana-december-2026": "companies",
+  "adani-green-tarali-probe-december-2026": "policy",
   "india-gold-bridal-heavier-jewellery-december-2026": "companies",
   "india-raw-sugar-duty-free-imports-december-2026": "policy",
   "social-worth-fibe-ipo-december-2026": "markets",

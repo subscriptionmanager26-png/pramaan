@@ -4348,6 +4348,53 @@ def tvs_motor_international_capacity_december(d: ImageDraw.ImageDraw) -> None:
     d.polygon([(1050, 200), (1120, 260), (1050, 320)], fill=GOLD)
 
 
+def tata_iveco_pimk_fleet_order_december(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([100, 380, 520, 520], fill=BLUE)
+    d.rectangle([140, 320, 480, 380], fill=RED)
+    d.ellipse([200, 340, 260, 400], fill=INK)
+    d.ellipse([360, 340, 420, 400], fill=INK)
+    for i, col in enumerate([RED, YELLOW, BLUE]):
+        d.rectangle([700 + i * 90, 440 - i * 40, 760 + i * 90, 520], fill=col)
+    d.polygon([(980, 200), (1120, 260), (980, 320)], fill=GOLD)
+
+
+def tvs_flex_fuel_two_wheelers_fy28_december(d: ImageDraw.ImageDraw) -> None:
+    d.ellipse([160, 380, 280, 520], outline=INK, width=6)
+    d.ellipse([360, 380, 480, 520], outline=INK, width=6)
+    d.line([(220, 420), (420, 420)], fill=RED, width=8)
+    d.rounded_rectangle([700, 220, 820, 520], radius=20, fill=YELLOW)
+    d.rectangle([840, 280, 900, 460], fill=BLUE)
+    d.polygon([(980, 360), (1080, 300), (1080, 420)], fill=RED)
+
+
+def meity_cyber_budget_fifteen_percent_december(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([120, 200, 500, 560], fill=BLUE)
+    d.polygon([(200, 260), (420, 260), (420, 500), (200, 500)], outline=GOLD, width=4)
+    pct = 0.15
+    d.rectangle([200, 500 - int(240 * pct), 420, 500], fill=RED)
+    for i, h in enumerate([80, 120, 160, 200, 240]):
+        x = 640 + i * 70
+        d.rectangle([x, 560 - h, x + 50, 560], fill=[YELLOW, BLUE, RED, YELLOW, BLUE][i])
+
+
+def maruti_supplier_fire_haryana_december(d: ImageDraw.ImageDraw) -> None:
+    d.rounded_rectangle([140, 280, 460, 520], radius=12, fill=RED)
+    d.polygon([(300, 200), (340, 280), (260, 280)], fill=YELLOW)
+    d.rectangle([640, 360, 1120, 520], fill=BLUE)
+    d.line([(640, 440), (1120, 440)], fill=GOLD, width=3)
+    d.line([(800, 360), (800, 520)], fill=GOLD, width=3)
+    d.polygon([(1000, 320), (1080, 280), (1060, 360)], fill=INK)
+
+
+def adani_green_tarali_probe_december(d: ImageDraw.ImageDraw) -> None:
+    d.polygon([(300, 520), (200, 380), (400, 380)], fill=BLUE)
+    d.rectangle([260, 300, 340, 380], fill=YELLOW)
+    d.ellipse([720, 400, 900, 520], fill=RED)
+    d.arc([700, 380, 920, 540], 200, 340, fill=GOLD, width=5)
+    d.rectangle([980, 220, 1060, 480], fill=BLUE)
+    d.line([(1020, 220), (1020, 480)], fill=GOLD, width=4)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -4473,3 +4520,8 @@ if __name__ == "__main__":
     save("social-worth-fibe-ipo-december-2026", social_worth_fibe_ipo)
     save("sammaan-capital-board-chair-december-2026", sammaan_capital_board_chair)
     save("india-gold-bridal-heavier-jewellery-december-2026", india_gold_bridal_heavier_jewellery)
+    save("tata-iveco-pimk-fleet-order-december-2026", tata_iveco_pimk_fleet_order_december)
+    save("tvs-flex-fuel-two-wheelers-fy28-december-2026", tvs_flex_fuel_two_wheelers_fy28_december)
+    save("meity-cyber-budget-fifteen-percent-december-2026", meity_cyber_budget_fifteen_percent_december)
+    save("maruti-supplier-fire-haryana-december-2026", maruti_supplier_fire_haryana_december)
+    save("adani-green-tarali-probe-december-2026", adani_green_tarali_probe_december)
