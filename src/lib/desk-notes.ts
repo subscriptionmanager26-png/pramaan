@@ -26,6 +26,102 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "spicejet-statutory-auditors-resign-december-2026",
+    title: "SpiceJet's statutory auditors quit and could not verify the books",
+    summary:
+      "SpiceJet Ltd said on 13 December 2026 that its audit committee is processing the resignation of Kalyaniwalla and Mistry LLP as statutory auditors after the firm reported it could not obtain enough evidence from management, while the committee found no hidden reason beyond those disclosure gaps and asked the board to appoint replacements.",
+    category: "industry",
+    companyOrSector: "Aviation / Corporate governance",
+    publishedAt: "2026-12-13T23:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("spicejet-statutory-auditors-resign-december-2026"),
+    keyTakeaways: [
+      "The airline told exchanges on 13 December 2026 that Kalyaniwalla and Mistry LLP resigned as statutory auditors and cited inability to gather sufficient audit evidence because of issues obtaining information from management.",
+      "The audit committee said it saw no material reason for the resignation beyond the issues the auditors already disclosed, and recommended the board appoint new statutory auditors to fill the vacancy.",
+      "The update lands while Bombay Stock Exchange trading in SpiceJet shares remains suspended over delayed quarterly filings and the Directorate General of Civil Aviation has limited new bookings pending maintenance record reviews.",
+    ],
+    body: [
+      "What's going on here?",
+      "When auditors cannot finish work, they either qualify the accounts or leave. SpiceJet Ltd filed an exchange update on 13 December 2026 saying its audit committee met on the resignation of Kalyaniwalla and Mistry LLP as statutory auditors. The firm told the company it could not obtain sufficient audit evidence, pointing to problems getting required information from management. The committee recorded that conclusion and said it found no material reason for the departure beyond those stated issues. It recommended the board appoint statutory auditors to fill the vacancy. The notice is the latest governance marker for an airline already under listing strain. Trading on the Bombay Stock Exchange has been halted after missed compliant results for earlier quarters, and regulators have pressed the carrier on maintenance documentation and booking limits while it works through capital and debt talks.",
+      "What does this mean?",
+      "A statutory auditor exit mid-crisis narrows the paths to restoring normal listing compliance. A replacement firm must accept engagement risk, plan fieldwork on shortened timelines, and decide whether prior periods need restatement. Lenders, lessors and government agencies often read auditor departures alongside prior disclaimer opinions as a signal that internal record keeping still lags operational recovery efforts. For more than four lakh mostly retail shareholders, the development does not by itself extend the trading freeze, but it shows the March and June account clean-up is not a paperwork formality. Bondholders watching UK court processes and promoter fund raises will price the news into recovery scenarios even if passenger charters continue on a reduced schedule.",
+      "Why should I care?",
+      "If you hold SpiceJet shares, treat auditor change as a gating item on any return to regular exchange trading rather than as background noise. Creditors should ask whether new auditors receive uncensored access to maintenance, fuel vendor and deposit data before sizing forbearance. Ticket buyers should still weigh regulatory caps on new bookings when planning travel. Investors in other listed airlines can use the episode as a checklist for how quickly boards replace auditors after qualified or delayed filings. Watch the exchange filing on appointed replacement auditors, board meeting dates, and whether BSE links revocation to signed audited accounts for the overdue quarters.",
+    ],
+  },
+  {
+    slug: "shriram-finance-fd-rate-hike-december-2026",
+    title: "Shriram Finance raised fixed deposit rates by up to 40 basis points",
+    summary:
+      "Shriram Finance increased interest on fixed deposits up to Rs 10 crore by 15 to 40 basis points from 15 December 2026, lifting its top cumulative rate to 8.25% on 36 to 60 month money and stacking extra spreads for senior citizens, women depositors and renewals.",
+    category: "industry",
+    companyOrSector: "NBFC / Household savings",
+    publishedAt: "2026-12-13T21:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("shriram-finance-fd-rate-hike-december-2026"),
+    keyTakeaways: [
+      "The revised schedule applies from 15 December 2026 on deposits up to Rs 10 crore, with the largest 40 basis point increase taking the 36 to 60 month cumulative rate from 7.85% to 8.25%.",
+      "Senior citizens receive an extra 0.50% over the card rate, women depositors an extra 0.05%, and customers renewing matured deposits an additional 0.15% on top of revised coupons.",
+      "The hike follows a similar deposit table revision at Bajaj Finance earlier in the week as non-bank lenders compete for household savings after policy rates stayed elevated.",
+    ],
+    body: [
+      "What's going on here?",
+      "Retail savers have been repricing term deposits as inflation and tax rules push them to hunt for predictable coupons. Shriram Finance said on 13 December 2026 it will raise fixed deposit interest rates by 15 to 40 basis points across maturities for deposits up to Rs 10 crore, effective 15 December. The steepest move sits on 36 to 60 month tenures, where the cumulative annual rate moves to 8.25%. Shorter buckets such as 12 months and 18 to 23 months climb by 25 basis points to 7.25% and 7.50% respectively. A digital-only 15 month product rises 15 basis points to 7.65%. Minimum booking stays at Rs 5,000 in multiples of Rs 1,000. Senior citizens at or above 60 years earn an extra 0.50% on eligible deposits, women customers an extra 0.05%, and those who renew matured FDs pick up another 0.15%. The table change lands days after Bajaj Finance lifted its own long-tenure rates, signalling a broader NBFC push to keep deposit inflows before March quarter lending targets.",
+      "What does this mean?",
+      "NBFCs fund vehicle loans, gold loans and small-business credit partly with retail FD books that are not covered by bank deposit insurance. When a large truck-finance lender lifts coupons on five-year money, it usually expects wholesale borrowing costs and on-book loan yields to justify the spread. Senior-citizen-heavy franchises feel the change quickly because many customers ladder maturities for monthly income. Competing banks and housing finance companies may refresh boards to avoid losing sticky retirement money. For Shriram, higher deposit costs can compress margins unless asset pricing reprices in step, a trade-off boards accept when liquidity buffers thin after festive disbursements.",
+      "Why should I care?",
+      "If you ladder FDs for household income, compare Shriram's long-tenure senior rate against Bajaj Finance, HDFC Bank and post-office schemes, and read credit ratings before moving balances. Remember NBFC deposits sit outside the Rs 5 lakh bank insurance ring fence even when issuers carry AAA grades. Borrowers indirectly feel the shift if lenders pass higher funding costs into loan rates. Watch whether other NBFCs match the 36 to 60 month 8.25% mark, Shriram's next quarterly update on deposit growth, and system liquidity commentary from the Reserve Bank of India after the winter policy week.",
+    ],
+  },
+  {
+    slug: "fly91-navi-mumbai-base-december-2026",
+    title: "FLY91 will open a Navi Mumbai base as it doubles its fleet",
+    summary:
+      "Regional airline FLY91 plans to open its third operating base at Navi Mumbai, after Goa and Hyderabad, as managing director Manoj Chacko said on 13 December 2026 the carrier will grow from six ATR-72 aircraft to twelve by the end of next year with new routes from the alternative Mumbai airport.",
+    category: "industry",
+    companyOrSector: "Aviation / Regional connectivity",
+    publishedAt: "2026-12-13T20:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("fly91-navi-mumbai-base-december-2026"),
+    keyTakeaways: [
+      "FLY91 began flying in March 2024 with two turboprops and now serves fourteen cities from six ATR-72s, with Chacko targeting twelve aircraft by December 2027 through dry leases and its own order book.",
+      "Navi Mumbai becomes the third crew and aircraft base and will add two or three destinations beyond current Sindhudurg and Goa links that connect onward to Lakshadweep.",
+      "The airline raised Rs 63 crore in August 2026 for expansion and ordered 40 ATR-72s in September, the largest regional batch for the airframe maker, with deliveries slated from late 2027.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's regional push depends on turboprops that can use shorter runways and still feed leisure and business districts. FLY91, which launched in March 2024 with two ATR-72 aircraft, now operates six planes across fourteen cities. Chief executive Manoj Chacko told reporters on 13 December 2026 that the airline will open a third base at Navi Mumbai after Mopa in Goa and Hyderabad, and plans to reach twelve aircraft by the end of 2027. Two more planes are due before March 2027 from dry leases and pending deliveries on its order book. Chacko said Navi Mumbai already hosts flights to Sindhudurg and Goa with onward service toward Lakshadweep and has seen healthy loads without the ground delays that plague the older Mumbai airport. The base should support two or three additional destinations as the fleet expands. The growth plan follows a Rs 63 crore fundraise in August 2026 and a September order for 40 ATR-72s slated to arrive between late 2027 and 2032.",
+      "What does this mean?",
+      "Alternative airports only reshape connectivity when airlines station aircraft and crews locally rather than merely tagging quick turns from distant bases. Navi Mumbai gives FLY91 a Maharashtra hub that can capture corporate and weekend traffic seeking punctuality. Doubling the fleet within a year raises pilot pipeline, maintenance contracts and route profitability questions, but Chacko said staffing and training pipelines are in place. Alliance Air, IndiGo and other ATR operators will watch fare and frequency choices on overlapping western India sectors. State tourism boards in Sindhudurg and Lakshadweep benefit if connections thicken, though seaplane and ferry links still matter for the islands.",
+      "Why should I care?",
+      "If you live in Navi Mumbai or along the Konkan coast, compare FLY91 schedules against road and rail options as new routes appear. Business travellers weighing Mumbai meetings should note on-time performance claims at the secondary airport when congestion returns at the main terminal. Lessors and ATR suppliers can read the fleet plan as one data point in India's continued turboprop demand. Watch route announcements from the new base, regulatory approvals for additional night slots, and whether the carrier meets its twelve-aircraft target without diluting load factors on existing sectors.",
+    ],
+  },
+  {
+    slug: "india-banks-small-language-models-december-2026",
+    title: "Indian lenders are betting on small in-house language models",
+    summary:
+      "Bajaj Finance said it will build its own small language model over the next 18 to 24 months while Kotak Mahindra Bank's technology chief highlighted on-premises SLMs for fraud checks and service queries, reflecting a broader shift among Indian banks toward cheaper, controllable AI instead of generic large models.",
+    category: "industry",
+    companyOrSector: "BFSI / Technology",
+    publishedAt: "2026-12-13T20:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-banks-small-language-models-december-2026"),
+    keyTakeaways: [
+      "Bajaj Finance vice chairman Rajeev Jain told investors the NBFC will combine proprietary data and open-source building blocks in a multimodal small language model to widen AI use and control inference cost over 18 to 24 months.",
+      "Kotak Mahindra Bank chief technology officer Nilesh Chaudhari said SLMs can run inside bank infrastructure so customer data stays on premises while handling focused tasks such as suspicious transaction alerts and service resolution.",
+      "Brokerage platform Dhan rolled out an in-house real-time charting stack in December 2026 using Amazon Web Services tooling, executing more than 100 orders in under six milliseconds as a proof point for edge deployment.",
+    ],
+    body: [
+      "What's going on here?",
+      "Large language models attract headlines, but regulated lenders worry about token bills, data residency and hallucinations on payment prompts. Reporting on 13 December 2026 traced how Indian banks and large NBFCs are pivoting toward small language models tuned for narrow tasks. At Bajaj Finance's investor day, vice chairman Rajeev Jain said the firm will spend the next 18 to 24 months building its own SLM, blending institutional data with proprietary and open-source components in a multimodal stack. Jain argued for AI closer to the point of execution to cut central inference spend and speed decisions. Kotak Mahindra Bank chief technology officer Nilesh Chaudhari told the same reporting cycle that SLMs can live inside bank servers, keeping sensitive customer information from external clouds while still fine-tuning models for fraud alerts and query handling. Separately, brokerage platform Dhan showcased an in-house charting application built with Amazon Web Services agents that routed more than 100 trades in under six milliseconds, illustrating how capital markets firms also chase specialised models over general chatbots.",
+      "What does this mean?",
+      "Banks run thousands of repetitive, policy-driven workflows that need precise reading of loan documents, KYC forms and complaint text rather than creative writing. Smaller models trained on those corpora can be cheaper per interaction and easier to audit than giant frontier models. Building in-house also lets boards answer regulator questions about where data travels, a live issue as India's digital personal data rules mature alongside RBI supervision of third-party tech vendors. The trade-off is engineering talent and GPU capacity, which still concentrate at a handful of IT services partners. A portfolio of micro-models for fraud, collections and human-resource queries may replace one-size-fits-all chat rollouts.",
+      "Why should I care?",
+      "If you work in fintech sales, expect RFPs to emphasise on-prem or virtual-private-cloud deployment and model cards instead of generic GPT integrations. Retail customers may see faster fraud blocks or clearer chat answers without noticing the underlying model size. Investors in Indian IT should track which vendors win SLM implementation work versus legacy core banking upgrades. Watch Bajaj Finance progress reports on its SLM timeline, RBI guidance on AI in financial services, and whether public sector banks publish similar edge-AI pilots in the winter quarter.",
+    ],
+  },
+  {
     slug: "tata-iveco-pimk-fleet-order-december-2026",
     title: "Iveco won a 280-truck fleet order in Europe under Tata",
     summary:
@@ -20136,6 +20232,10 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "spicejet-statutory-auditors-resign-december-2026": "companies",
+  "shriram-finance-fd-rate-hike-december-2026": "policy",
+  "fly91-navi-mumbai-base-december-2026": "companies",
+  "india-banks-small-language-models-december-2026": "policy",
   "tata-iveco-pimk-fleet-order-december-2026": "companies",
   "tvs-flex-fuel-two-wheelers-fy28-december-2026": "companies",
   "meity-cyber-budget-fifteen-percent-december-2026": "policy",

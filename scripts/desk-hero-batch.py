@@ -4246,6 +4246,53 @@ def zydus_guselkumab_biosimilar_december_2026(d: ImageDraw.ImageDraw) -> None:
     d.line([(1020, 400), (1140, 400)], fill=GOLD, width=4)
 
 
+def spicejet_statutory_auditors_resign_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Empty ledger column with auditor exit doorway."""
+    d.rectangle([100, 200, 480, 560], fill=BLUE)
+    for y in range(240, 520, 56):
+        d.rectangle([140, y, 440, y + 28], fill=CREAM)
+    d.rectangle([140, 320, 440, 348], fill=RED)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.polygon([(740, 560), (800, 320), (860, 560)], fill=YELLOW, outline=RED, width=3)
+    d.rectangle([900, 280, 1100, 520], fill=RED)
+    d.line([(940, 320), (1060, 480)], fill=CREAM, width=12)
+
+
+def shriram_finance_fd_rate_hike_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Rising FD ladder bars with senior shield badge."""
+    for i, h in enumerate([140, 220, 300, 400]):
+        x = 120 + i * 85
+        d.rectangle([x, 560 - h, x + 60, 560], fill=[RED, BLUE, YELLOW, GOLD][i])
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.polygon([(760, 480), (820, 360), (880, 480)], fill=BLUE)
+    d.ellipse([800, 300, 860, 360], fill=YELLOW)
+    d.rectangle([960, 380, 1140, 520], fill=RED)
+
+
+def fly91_navi_mumbai_base_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Twin turboprops at coastal second-airport pier."""
+    d.polygon([(160, 520), (280, 380), (400, 520)], fill=BLUE)
+    d.rectangle([300, 400, 380, 480], fill=YELLOW)
+    d.ellipse([220, 500, 280, 560], fill=INK)
+    d.polygon([(420, 520), (540, 380), (660, 520)], fill=RED)
+    d.ellipse([480, 500, 540, 560], fill=INK)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rectangle([720, 440, 1140, 520], fill=GOLD)
+    d.polygon([(760, 440), (800, 360), (840, 440)], fill=BLUE)
+
+
+def india_banks_small_language_models_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Compact chip inside vault beside broad cloud outline."""
+    d.rounded_rectangle([120, 280, 420, 520], radius=24, fill=BLUE)
+    for gx in range(180, 360, 40):
+        for gy in range(340, 460, 40):
+            d.rectangle([gx, gy, gx + 24, gy + 24], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.ellipse([720, 240, 1100, 520], outline=RED, width=6)
+    d.line([(860, 280), (860, 480)], fill=RED, width=4)
+    d.rectangle([780, 360, 940, 400], fill=CREAM)
+
+
 def cumi_infineon_sic_wafers_december_2026(d: ImageDraw.ImageDraw) -> None:
     """Wafer disc with cold-split chevrons and EV power arc."""
     d.ellipse([160, 260, 440, 540], outline=BLUE, width=10)
@@ -4525,3 +4572,7 @@ if __name__ == "__main__":
     save("meity-cyber-budget-fifteen-percent-december-2026", meity_cyber_budget_fifteen_percent_december)
     save("maruti-supplier-fire-haryana-december-2026", maruti_supplier_fire_haryana_december)
     save("adani-green-tarali-probe-december-2026", adani_green_tarali_probe_december)
+    save("spicejet-statutory-auditors-resign-december-2026", spicejet_statutory_auditors_resign_december_2026)
+    save("shriram-finance-fd-rate-hike-december-2026", shriram_finance_fd_rate_hike_december_2026)
+    save("fly91-navi-mumbai-base-december-2026", fly91_navi_mumbai_base_december_2026)
+    save("india-banks-small-language-models-december-2026", india_banks_small_language_models_december_2026)
