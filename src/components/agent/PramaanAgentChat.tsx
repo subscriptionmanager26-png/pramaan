@@ -29,7 +29,7 @@ import { formatBytes, MAX_FILE_BYTES } from "@/lib/agent/file-limits";
 import { isValidThreadId } from "@/lib/agent/thread-id";
 import { applyStreamEvent } from "@/lib/agent/apply-stream-event";
 import { parseSseFrame, parseStreamEvent } from "@/lib/agent/sse";
-import { readChatCache, writeChatCache } from "@/lib/agent/chat-cache";
+import { readChatCache, writeChatCache, type ChatCacheMode } from "@/lib/agent/chat-cache";
 import { mergeChatMessages } from "@/lib/agent/merge-chat-messages";
 import { isGhostTurn, isTimeoutFailure, stripGhostTurns } from "@/lib/agent/sanitize-chat-messages";
 import { reportAgentClientEvent } from "@/lib/agent/client-telemetry";
@@ -118,6 +118,8 @@ export function PramaanAgentChat() {
   const [fileLibrary, setFileLibrary] = useState<JobAttachment[]>([]);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  /** True until the first server load of the open thread finishes and nothing cached could be shown. */
+  const [historyLoading, setHistoryLoading] = useState(false);
   const libraryLoaded = useRef(false);
   const loadedThreadRef = useRef<string | null>(null);
   /** Id chosen for the current draft send (before URL updates). */
@@ -139,17 +141,21 @@ export function PramaanAgentChat() {
     [threads, threadId],
   );
 
-  const persistMessages = useCallback((tid: string, list: AgentMessage[]) => {
-    if (!tid) return;
-    void getPocketedgeSupabase()
-      .auth.getSession()
-      .then(({ data }) => {
-        writeChatCache(data.session?.user?.id || "", tid, list);
-      })
-      .catch(() => {
-        writeChatCache("", tid, list);
-      });
-  }, []);
+  const cacheMode: ChatCacheMode = directMode ? "direct" : "agent";
+  const persistMessages = useCallback(
+    (tid: string, list: AgentMessage[]) => {
+      if (!tid) return;
+      void getPocketedgeSupabase()
+        .auth.getSession()
+        .then(({ data }) => {
+          writeChatCache(data.session?.user?.id || "", tid, list, cacheMode);
+        })
+        .catch(() => {
+          writeChatCache("", tid, list, cacheMode);
+        });
+    },
+    [cacheMode],
+  );
 
   /** Never replace local turns with an empty server snapshot (indexing lag / mid-send). */
   const applyServerMessages = useCallback(
@@ -226,6 +232,7 @@ export function PramaanAgentChat() {
       } finally {
         if (!stale()) {
           setReady(true);
+          setHistoryLoading(false);
           loadedThreadRef.current = threadId;
         }
       }
@@ -261,6 +268,7 @@ export function PramaanAgentChat() {
       setOrders({});
       setFileLibrary([]);
       setError(null);
+      setHistoryLoading(false);
       setAgentState("active");
       setReady(true);
       loadedThreadRef.current = draftKey;
@@ -279,6 +287,7 @@ export function PramaanAgentChat() {
 
     // First send already promotes the URL — onSend owns messages + stream until settled.
     if (promoted) {
+      setHistoryLoading(false);
       loadedThreadRef.current = threadId;
       return () => {
         if (loadGenRef.current === gen) loadGenRef.current += 1;
@@ -290,8 +299,11 @@ export function PramaanAgentChat() {
     setFileLibrary([]);
     setError(null);
     setBusy(false);
-    // Direct mode keeps its own history; never seed it from the personal-agents cache.
-    const seeded = directMode ? [] : stripGhostTurns(readChatCache("", threadId) ?? []);
+    // Paint the last-seen history (per mode: Fast AI and personal-agents keep separate histories) at once;
+    // the server copy replaces it below. Only an uncached thread shows the loading skeleton.
+    const cachedSeed = readChatCache("", threadId, cacheMode);
+    const seeded = cachedSeed ? (directMode ? cachedSeed : stripGhostTurns(cachedSeed)) : [];
+    setHistoryLoading(cachedSeed === null);
     setMessages((prev) => {
       if (prev.some((m) => m.status === "working")) return prev;
       return seeded.length ? seeded : [];
@@ -309,7 +321,8 @@ export function PramaanAgentChat() {
         const { data } = await getPocketedgeSupabase().auth.getSession();
         if (loadGenRef.current !== gen) return;
         const uid = data.session?.user?.id || "";
-        const cached = directMode ? [] : stripGhostTurns(readChatCache(uid, threadId) ?? []);
+        const fromStore = readChatCache(uid, threadId, cacheMode) ?? [];
+        const cached = directMode ? fromStore : stripGhostTurns(fromStore);
         if (cached.length) {
           setMessages((prev) => mergeChatMessages(prev, cached));
         }
@@ -330,7 +343,7 @@ export function PramaanAgentChat() {
       // Invalidate only if this effect's gen is still current (Strict Mode / deps change).
       if (loadGenRef.current === gen) loadGenRef.current += 1;
     };
-  }, [isDraft, threadId, reloadChat, draftNonce, advisorId, directMode]);
+  }, [isDraft, threadId, reloadChat, draftNonce, advisorId, directMode, cacheMode]);
 
   useEffect(() => {
     if (!threadId || isDraft || directMode) return;
@@ -965,7 +978,7 @@ export function PramaanAgentChat() {
 
   const hasConversation = thread.length > 0;
   /** Greeting only for a true draft — never flash "new chat" while on ?t= or mid-send. */
-  const showEmptyHome = hasAgent && !hasConversation && !busy;
+  const showEmptyHome = hasAgent && !hasConversation && !busy && !historyLoading;
   const greetName = auth.displayName?.split(/\s+/)[0] || "there";
 
   if (!ready) {
@@ -1119,7 +1132,8 @@ export function PramaanAgentChat() {
                     getAuthHeaders={authHeaders}
                   />
                 ))}
-                {!hasConversation ? (
+                {!hasConversation && historyLoading ? <HistorySkeleton /> : null}
+                {!hasConversation && !historyLoading ? (
                   <div className="space-y-3 py-8 text-center">
                     <p className="text-sm text-ink-2">{error || "No messages in this chat yet."}</p>
                     {error ? (
@@ -1159,6 +1173,27 @@ export function PramaanAgentChat() {
         )}
         getAuthHeaders={authHeaders}
       />
+    </div>
+  );
+}
+
+/** Placeholder shaped like a short exchange, shown only while an uncached chat's history loads. */
+function HistorySkeleton() {
+  return (
+    <div className="space-y-8 py-2" role="status" aria-live="polite">
+      <span className="sr-only">Loading earlier messages…</span>
+      <div className="flex justify-end">
+        <div className="h-10 w-2/5 animate-pulse rounded-2xl bg-paper-2" />
+      </div>
+      <div className="space-y-2">
+        <div className="h-4 w-11/12 animate-pulse rounded bg-paper-2" />
+        <div className="h-4 w-4/5 animate-pulse rounded bg-paper-2" />
+        <div className="h-4 w-3/5 animate-pulse rounded bg-paper-2" />
+      </div>
+      <div className="flex justify-end">
+        <div className="h-10 w-1/3 animate-pulse rounded-2xl bg-paper-2" />
+      </div>
+      <p className="text-center text-xs text-ink-2">Loading earlier messages…</p>
     </div>
   );
 }
