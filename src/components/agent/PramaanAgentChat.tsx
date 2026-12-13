@@ -19,6 +19,10 @@ import {
 import { aiTeamPreviewEnabled } from "@/lib/agent/ai-team-preview";
 import {
   aiDirectChatAvailable,
+  directAccessServerSnapshot,
+  directAccessSnapshot,
+  rememberDirectAccess,
+  subscribeDirectAccess,
   directModeServerSnapshot,
   directModeSnapshot,
   subscribeDirectMode,
@@ -60,14 +64,19 @@ export function PramaanAgentChat() {
   const auth = usePocketedgeAuth();
   const advisorId = activeAdvisorId ?? DEFAULT_ADVISOR_ID;
   const advisor = getAdvisor(advisorId);
-  const [directAllowed, setDirectAllowed] = useState(false);
+  // Starts from the last probe result so an allowed account paints on the fast path; the probe corrects it.
+  const directAllowed = useSyncExternalStore(subscribeDirectAccess, directAccessSnapshot, directAccessServerSnapshot);
   useEffect(() => {
     if (!aiDirectChatAvailable()) return;
     let cancelled = false;
     void pocketedgeAuthHeaders()
       .then((headers) => fetch("/api/ai/chat?access=1", { headers, cache: "no-store" }))
       .then((res) => {
-        if (!cancelled) setDirectAllowed(res.ok);
+        // Only a definite answer changes it: a 401 (session not ready yet), 5xx or network blip keeps the
+        // remembered value. Sign-out clears it in usePocketedgeAuth.
+        if (!cancelled && (res.ok || res.status === 403 || res.status === 404)) {
+          rememberDirectAccess(res.ok);
+        }
       })
       .catch(() => undefined);
     return () => {

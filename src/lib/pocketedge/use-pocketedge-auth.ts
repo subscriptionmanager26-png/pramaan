@@ -4,6 +4,7 @@ import type { User } from "@supabase/supabase-js";
 import { useCallback, useEffect, useState } from "react";
 
 import { clearChatCache, noteChatCacheUser } from "@/lib/agent/chat-cache";
+import { rememberDirectAccess } from "@/lib/ai-direct/client-flag";
 import { hydratePocketedgeSessionFromCookie } from "@/lib/pocketedge/client-auth";
 import { getPocketedgeSupabase, pocketedgeAuthConfigured } from "@/lib/pocketedge/supabase-browser";
 
@@ -92,6 +93,7 @@ export function usePocketedgeAuth() {
     const supabase = getPocketedgeSupabase();
     await supabase.auth.signOut();
     clearChatCache();
+    rememberDirectAccess(false);
     setUser(null);
     setProfile(null);
   }, []);
