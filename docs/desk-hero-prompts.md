@@ -1706,6 +1706,14 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Abstract electrolyser stack |
 | Metaphor left | Hydrogen molecule joining renewable input pipe |
 
+### `india-gold-bridal-heavier-jewellery-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Cheaper bullion, heavier bridal tickets |
+| Subject right | Generic jewellery storefront |
+| Metaphor left | Few faint footprints beside one large ascending gram bar |
+
 ### `lupin-us-antitrust-settlement-december-2026`
 
 | Field | Value |

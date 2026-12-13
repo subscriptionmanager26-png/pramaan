@@ -26,6 +26,30 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-gold-bridal-heavier-jewellery-december-2026",
+    title: "Wedding shoppers are choosing heavier gold sets again",
+    summary:
+      "Trade reporting on 12 December 2026 said a roughly 30% correction in domestic gold prices from January peaks is pulling bridal buyers back toward traditional 22-carat sets, with jewellers citing rising gram weights and November volumes up more than 25% even as everyday shoppers still buy lighter lines.",
+    category: "industry",
+    companyOrSector: "Gold jewellery / Consumer demand",
+    publishedAt: "2026-12-12T21:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-gold-bridal-heavier-jewellery-december-2026"),
+    keyTakeaways: [
+      "Benchmark 22-carat gold fell from about ₹1.65 lakh per 10 grams to near ₹1.16 lakh, reversing the shift toward lightweight and 18-carat designs that dominated when prices climbed past ₹1.80 lakh in January.",
+      "Kalyan Jewellers and Senco Gold executives told reporters they expect 10% to 15% volume growth as the same wedding budget buys more metal, while India Bullion and Jewellers Association data pointed to November jewellery volumes rising more than 25%.",
+      "In parts of central India, heavier pieces now make up about 65% of sales versus a 50:50 split at the price peak, though lab-grown diamond lines on 18-carat gold still draw contemporary bridal buyers.",
+    ],
+    body: [
+      "What's going on here?",
+      "When bullion prices surged through early 2026, many Indian households downsized festival and wedding purchases. They chose hollow bangles, lower carat counts, or delayed heavy sets. Reporting carried on 12 December 2026 described the opposite tilt as prices cooled. Domestic gold has fallen nearly 30% from January peaks, with 22-carat benchmark rates cited around ₹1.16 lakh per 10 grams versus about ₹1.65 lakh earlier in the year. Executives at Kalyan Jewellers and Senco Gold said shoppers who trimmed bridal budgets are returning to elaborate 22-carat sets and heirloom-weight designs because the same rupee outlay now buys more grams. Senco expects jewellery volumes to rise 10% to 15%. Prithviraj Kothari of the India Bullion and Jewellers Association said November sales volumes jumped more than 25%, and that in central India heavier jewellery has risen to about 65% of store mix from an even split when prices peaked. Lightweight daily-wear lines still sell, and contemporary bridal buyers continue to pick 18-carat sets with lab-grown diamonds where design matters more than metal weight.",
+      "What does this mean?",
+      "Jewellery revenue can grow on volume even when the rupee tag on gold per gram is lower, because bridal baskets carry higher making charges and studded add-ons. Chains that pushed entry-price lightweight collections during the inflation spell may now re-merchandise counters toward traditional sets without cutting ticket size. The pattern fits a wider festive season story: consumers protect weddings and gifting while trimming discretionary SKUs elsewhere. Mint and hallmark data still matter for trust, so organised retailers with exchange programmes may gain share from unorganised counters when shoppers upgrade weight. The reversal is not universal; budget brides still mix carats to balance design and cost.",
+      "Why should I care?",
+      "If you are planning a wedding purchase, compare gram weight and making charges across chains now that bullion has eased; delaying may mean paying more if global prices rebound. Investors in listed jewellers should read volume and same-store growth alongside revenue, because top-line can rise from heavier weights even if gold prices stay flat. Kirana gold loan borrowers face different math than bridal buyers, but household sentiment on discretionary metal often moves together. Watch December quarter buyer-count disclosures from Titan, Kalyan and Senco, wholesale bullion trends in Mumbai, and any import-duty changes that could re-raise retail tags.",
+    ],
+  },
+  {
     slug: "india-raw-sugar-duty-free-imports-december-2026",
     title: "India opened duty-free raw sugar imports with no volume cap until July 2027",
     summary:
@@ -19992,6 +20016,7 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-gold-bridal-heavier-jewellery-december-2026": "companies",
   "india-raw-sugar-duty-free-imports-december-2026": "policy",
   "social-worth-fibe-ipo-december-2026": "markets",
   "sammaan-capital-board-chair-december-2026": "companies",

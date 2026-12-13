@@ -1092,6 +1092,18 @@ def titan_jewellery_buyer_push(d: ImageDraw.ImageDraw) -> None:
         d.rectangle([x, 560 - h, x + 55, 560], fill=[RED, YELLOW, RED, BLUE][i])
 
 
+def india_gold_bridal_heavier_jewellery(d: ImageDraw.ImageDraw) -> None:
+    """Cheaper bullion, heavier bridal tickets."""
+    d.rectangle([680, 200, 1150, 560], fill=BLUE)
+    for i in range(3):
+        d.ellipse([740 + i * 110, 300, 820 + i * 110, 380], fill=GOLD)
+    for i, h in enumerate([60, 100, 180, 280]):
+        x = 120 + i * 70
+        d.rectangle([x, 560 - h, x + 50, 560], fill=[RED, YELLOW, BLUE, RED][i])
+        if i < 2:
+            d.ellipse([x + 10, 560 - h - 20, x + 40, 560 - h + 10], outline=INK, width=2)
+
+
 def lg_appliances_q2(d: ImageDraw.ImageDraw) -> None:
     d.rounded_rectangle([120, 200, 420, 520], radius=16, fill=BLUE)
     for i in range(5):
@@ -4460,3 +4472,4 @@ if __name__ == "__main__":
     save("india-raw-sugar-duty-free-imports-december-2026", india_raw_sugar_duty_free_imports)
     save("social-worth-fibe-ipo-december-2026", social_worth_fibe_ipo)
     save("sammaan-capital-board-chair-december-2026", sammaan_capital_board_chair)
+    save("india-gold-bridal-heavier-jewellery-december-2026", india_gold_bridal_heavier_jewellery)
