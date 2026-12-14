@@ -1,9 +1,12 @@
 /**
  * Client side of the direct-AI prototype flag. The toggle shows only when the build has
  * NEXT_PUBLIC_AI_DIRECT_CHAT=1; the server route also needs AI_DIRECT_CHAT=1.
- * The personal-agents path stays the default: direct mode is opt-in per browser.
+ * Direct mode is the default for accounts the server allows (the toggle opts out per browser);
+ * everyone else stays on the personal-agents path, whatever is stored here.
  */
 const STORAGE_KEY = "pe:ai-direct-mode";
+/** Last access-probe result, so the first paint of an allowed account starts on the fast path. */
+const ACCESS_KEY = "pe:ai-direct-allowed";
 
 export function aiDirectChatAvailable(): boolean {
   return process.env.NEXT_PUBLIC_AI_DIRECT_CHAT === "1";
@@ -11,9 +14,10 @@ export function aiDirectChatAvailable(): boolean {
 
 export function readDirectModePreference(): boolean {
   try {
-    return window.localStorage.getItem(STORAGE_KEY) === "1";
+    // Unset = on; "0" = the user switched Fast AI off in this browser.
+    return window.localStorage.getItem(STORAGE_KEY) !== "0";
   } catch {
-    return false;
+    return true;
   }
 }
 
@@ -23,8 +27,7 @@ const listeners = new Set<() => void>();
 export function writeDirectModePreference(on: boolean) {
   memoryValue = on;
   try {
-    if (on) window.localStorage.setItem(STORAGE_KEY, "1");
-    else window.localStorage.removeItem(STORAGE_KEY);
+    window.localStorage.setItem(STORAGE_KEY, on ? "1" : "0");
   } catch {
     // Private mode / blocked storage: the toggle still works for this page view.
   }
@@ -45,5 +48,42 @@ export function directModeSnapshot(): boolean {
 }
 
 export function directModeServerSnapshot(): boolean {
+  return false;
+}
+
+let accessMemory: boolean | null = null;
+const accessListeners = new Set<() => void>();
+
+/** Remember the server's answer to the access probe (and forget it on sign-out with `false`). */
+export function rememberDirectAccess(allowed: boolean) {
+  if (accessMemory === allowed) return;
+  accessMemory = allowed;
+  try {
+    if (allowed) window.localStorage.setItem(ACCESS_KEY, "1");
+    else window.localStorage.removeItem(ACCESS_KEY);
+  } catch {
+    // ignore
+  }
+  for (const l of accessListeners) l();
+}
+
+export function subscribeDirectAccess(listener: () => void) {
+  accessListeners.add(listener);
+  return () => {
+    accessListeners.delete(listener);
+  };
+}
+
+export function directAccessSnapshot(): boolean {
+  if (!aiDirectChatAvailable()) return false;
+  if (accessMemory !== null) return accessMemory;
+  try {
+    return window.localStorage.getItem(ACCESS_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+
+export function directAccessServerSnapshot(): boolean {
   return false;
 }

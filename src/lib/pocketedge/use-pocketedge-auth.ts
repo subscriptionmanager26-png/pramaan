@@ -3,6 +3,8 @@
 import type { User } from "@supabase/supabase-js";
 import { useCallback, useEffect, useState } from "react";
 
+import { clearChatCache, noteChatCacheUser } from "@/lib/agent/chat-cache";
+import { rememberDirectAccess } from "@/lib/ai-direct/client-flag";
 import { hydratePocketedgeSessionFromCookie } from "@/lib/pocketedge/client-auth";
 import { getPocketedgeSupabase, pocketedgeAuthConfigured } from "@/lib/pocketedge/supabase-browser";
 
@@ -65,6 +67,8 @@ export function usePocketedgeAuth() {
       session = (await supabase.auth.getSession()).data.session;
     }
     const u = session?.user ?? null;
+    // Cached chat history belongs to one account: drop it when nobody, or someone else, is signed in.
+    noteChatCacheUser(u?.id ?? null);
     setUser(u);
     if (u) await loadProfile(u.id);
     else setProfile(null);
@@ -88,6 +92,8 @@ export function usePocketedgeAuth() {
   const signOut = useCallback(async () => {
     const supabase = getPocketedgeSupabase();
     await supabase.auth.signOut();
+    clearChatCache();
+    rememberDirectAccess(false);
     setUser(null);
     setProfile(null);
   }, []);
