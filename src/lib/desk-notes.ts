@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "petronet-qatar-lng-cut-2027-december-2026",
+    title: "Qatar will ship only two-thirds of Petronet's LNG in 2027",
+    summary:
+      "Petronet LNG told exchanges on 14 December 2026 that QatarEnergy cut its 2027 annual delivery schedule by one-third after Gulf war damage to production sites, leaving about 5 million tonnes against 7.5 million tonnes contracted and forcing pass-through force majeure notices to BPCL, GAIL and Indian Oil.",
+    category: "industry",
+    companyOrSector: "Energy / Gas importers",
+    publishedAt: "2026-12-14T18:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("petronet-qatar-lng-cut-2027-december-2026"),
+    keyTakeaways: [
+      "Petronet's 14 December 2026 filing said QatarEnergy applied a one-third reduction on the 2027 annual contract quantity because of damage to Qatar's LNG production facilities and continuing force majeure linked to Strait of Hormuz disruption.",
+      "The importer expects about 5 million metric tonnes in 2027 versus a contracted 7.5 million tonnes, and said it cannot yet estimate the material financial impact while hostilities persist.",
+      "Petronet declared force majeure downstream to Bharat Petroleum, GAIL and Indian Oil and offered extra regasification slots as it negotiates full volume restoration when shipping normalises.",
+    ],
+    body: [
+      "What's going on here?",
+      "City gas and fertiliser plants in India still depend on long-term Qatari liquefied natural gas sailing through the Strait of Hormuz. QatarEnergy declared force majeure on exports in March 2026 after conflict damaged production trains, and only a trickle of cargoes has reached Indian shores since. On Monday 14 December 2026 Petronet LNG Ltd, the country's largest gas importer, told stock exchanges that QatarEnergy's annual delivery programme for contract year 2027 applies a one-third cut on the contracted quantity because of ongoing facility damage. Petronet expects to receive about 5 million metric tonnes next year instead of 7.5 million. The filing said force majeure continues while hostilities block normal passage through the strait. Petronet passed equivalent force majeure notices to its customers Bharat Petroleum Corp, GAIL (India) and Indian Oil Corp, and said it is offering additional unloading and regasification capacity to soften the shortfall. Reporting the same day noted India has received only a handful of Qatari cargoes since late February.",
+      "What does this mean?",
+      "A scheduled one-third volume gap is more concrete than open-ended force majeure language because it forces downstream buyers to line up spot cargoes or domestic molecules twelve months ahead. Petronet's terminals at Dahej and Kochi feed fertiliser makers, city gas distributors and power plants that assumed steady Qatari molecules in their models. When the importer cannot deliver, buyers hunt LNG on the spot market at volatile premiums or ration gas to industrial users. Petronet said it is in talks to restore full volumes once Hormuz shipping normalises, but the filing concedes impact cannot be quantified while the conflict continues. Reuters separately reported some European and Asian buyers hear partial recovery signals for 2027, underscoring how uneven the supplier's messaging looks across contracts.",
+      "Why should I care?",
+      "If you pay a piped gas bill or buy urea for farms, watch whether your distributor cites LNG cost pass-through in the next tariff filing. CFOs at chemical and ceramic plants should stress-test energy budgets with five million tonnes of Qatari supply instead of seven and a half. Investors in Petronet, GAIL and city gas names should separate terminal utilisation from spot trading gains. Follow Petronet exchange updates on force majeure, ministry statements on strategic LNG reserves, QatarEnergy recovery timelines, and whether other term suppliers such as the United States or UAE sign incremental Indian deals.",
+    ],
+  },
+  {
+    slug: "india-november-cpi-617-december-2026",
+    title: "November inflation was 6.17%, a touch below what economists expected",
+    summary:
+      "Government data on 14 December 2026 showed India's consumer price index rose 6.17% in November from a year earlier, up from 6.09% in October but below the 6.3% Reuters poll median, as food inflation reached 9.04% and traders marked down further Reserve Bank of India hikes.",
+    category: "industry",
+    companyOrSector: "Macro / Household budgets",
+    publishedAt: "2026-12-14T17:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-november-cpi-617-december-2026"),
+    keyTakeaways: [
+      "The statistics ministry said on 14 December 2026 that headline CPI inflation was 6.17% in November versus 6.09% in October, the highest run of prints since the index series was revamped in January 2026.",
+      "Food inflation accelerated to 9.04% from 8.94% in October, while the headline number still came in softer than the 6.3% median forecast in a Reuters survey of economists.",
+      "Indian government bond yields fell about 2.5 basis points after the release as traders leaned toward at most one more 25 basis point Reserve Bank of India hike rather than another half-point move.",
+    ],
+    body: [
+      "What's going on here?",
+      "Grocery and fuel bills still set the tone for how fast the Reserve Bank of India lifts borrowing costs for everyone else. On Monday 14 December 2026 the government published November consumer price data. Headline inflation was 6.17% from a year earlier, picking up from 6.09% in October and marking the strongest reading since the CPI basket was overhauled in January 2026. Food prices rose 9.04%, faster than October's 8.94%. Economists polled by Reuters had expected 6.3%, so the print landed slightly below consensus. The release arrives days after the RBI surprised markets with a 50 basis point repo rate increase to 6% and kept a calibrated tightening stance. Governor Sanjay Malhotra has said further moves depend on incoming data.",
+      "What does this mean?",
+      "Inflation above 6% keeps real interest rates negative for savers even after last week's hike, which is why several economists still pencil in more tightening. At the same time, a sub-consensus print gives the RBI room to pause after one additional quarter-point move, a view treasury officials quoted in market reporting voiced on Monday. Bond yields on the 2036 benchmark slipped roughly 2.5 basis points as prices rose, and overnight index swap rates edged lower, signalling investors trimmed bets on back-to-back half-point hikes. Food still dominates the story: weak monsoon and reservoir levels mean staples can stay firm even when global crude retreats. Households already told the RBI they expect double-digit inflation over the next year, so one softer headline month may not change shopping behaviour quickly.",
+      "Why should I care?",
+      "If you are renewing a home loan or corporate overdraft, compare quotes now and again after the February or April policy meetings. Shoppers should still budget for expensive vegetables and pulses even when the headline rate misses forecasts. Fixed-income investors can watch whether fund managers extend duration after the inflation surprise. Track December CPI in mid-January, RBI speeches on terminal rates, food ministry buffer releases, and monsoon outlook updates that could lock inflation above 6% for a third straight quarter.",
+    ],
+  },
+  {
+    slug: "myntra-ed-ecommerce-penalty-december-2026",
+    title: "Enforcement Directorate warned Myntra it could face a $535 million penalty",
+    summary:
+      "Reuters reported on 14 December 2026 that India's Enforcement Directorate issued a show-cause notice to Walmart-owned fashion retailer Myntra alleging it routed inventory through a dummy wholesale company to bypass rules barring foreign-owned marketplaces from selling directly to shoppers, with a potential fine of up to three times the $178 million foreign investment cited.",
+    category: "industry",
+    companyOrSector: "E-commerce / Regulation",
+    publishedAt: "2026-12-14T17:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("myntra-ed-ecommerce-penalty-december-2026"),
+    keyTakeaways: [
+      "Reuters said the Enforcement Directorate's July 2026 show-cause notice accuses Myntra of selling goods to a shell wholesaler controlled by its own employees, which then listed the inventory on Myntra.com during 2010-15, evading India's ban on foreign-funded inventory e-commerce.",
+      "The agency warned of a penalty up to three times the roughly $178 million foreign investment involved, about $535 million, while Myntra's annual revenue was near $565 million in the year to March.",
+      "Early investors including Tiger Global and Accel also received notices alleging inadequate due diligence, with a Delhi High Court hearing set for Myntra to respond by 17 December 2026.",
+    ],
+    body: [
+      "What's going on here?",
+      "India allows foreign-owned platforms such as Amazon and Flipkart to run marketplaces that connect third-party sellers with buyers, but not to hold inventory and sell directly to consumers. That line exists to shield neighbourhood retailers. Reuters reported on 14 December 2026 that the Enforcement Directorate, India's financial crime investigation agency, alleges Myntra breached those rules between 2010 and 2015 by creating a wholesale entity staffed with its own people, buying stock from vendors, and funnelling every unit through that company before it reached shoppers on Myntra.com. The agency's internal case document, cited by Reuters, describes the wholesaler's share capital at about $1,000 while foreign investors put in roughly $178 million. In July 2026 the directorate issued a show-cause notice warning Myntra could pay a penalty of up to three times that sum, near $535 million. The notice also names early backers Tiger Global and Accel, saying they failed to exercise due diligence. Myntra has until 17 December 2026 to file a formal reply after a Delhi High Court hearing in November, Reuters said. Walmart acquired Myntra through Flipkart in 2014.",
+      "What does this mean?",
+      "Marketplace operators cannot treat wholesale subsidiaries as a loophole if regulators view control, staff overlap and pass-through volumes as proof the platform still owns the inventory risk. A fine sized at three times historical foreign inflows would sting a fashion e-commerce business whose revenue is only slightly above the threatened amount, and liability may ultimately sit with Walmart-controlled Flipkart because later investors exited. The case also signals that decade-old structures are back on the table, not only current seller practices that antitrust authorities examine. Competing platforms will refresh compliance files on vendor relationships and inventory-based models such as quick commerce, even though this notice covers an earlier era.",
+      "Why should I care?",
+      "If you sell apparel on Indian marketplaces, watch whether platforms tighten seller onboarding or push more inventory risk back to brands. Shoppers rarely see enforcement drama until discounts shrink, but heavy fines can slow investment in logistics and private labels. Investors in Walmart or Indian e-commerce adjacents should model regulatory fines separately from operating losses. Follow Myntra's December reply, any Delhi High Court orders, parallel Competition Commission reviews of Amazon and Flipkart, and policy debates on allowing inventory models for foreign retailers.",
+    ],
+  },
+  {
+    slug: "kp-group-battery-park-gujarat-december-2026",
+    title: "KP Group broke ground on a ₹5,000 crore battery and storage park",
+    summary:
+      "KP Group said on 14 December 2026 it began building an integrated lithium iron phosphate cell and battery energy storage assembly campus in Gujarat's Bharuch district through subsidiary Sun Drops Energia, targeting 5 GWh each in phase one with in-house cell chemistry and up to 10 GWh at full scale.",
+    category: "industry",
+    companyOrSector: "Renewables / Manufacturing",
+    publishedAt: "2026-12-14T16:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("kp-group-battery-park-gujarat-december-2026"),
+    keyTakeaways: [
+      "The Ajamnagar site in Bharuch will host both LFP cell production and battery energy storage system assembly, with KPI Green Energy exchange filings citing about ten months to start BESS work and eighteen months for cells in the first ₹5,000 crore phase.",
+      "Vice-chairman Sunil Maheshwari told BusinessLine the group is developing its own cell formulation rather than licensing Chinese technology, while importing specialised manufacturing machinery.",
+      "The campus includes a 50 MWh R&D pilot line for chemistries such as sodium-ion, with Gujarat's Vibrant Gujarat agreement backing roughly 2,500 direct jobs in phase one.",
+    ],
+    body: [
+      "What's going on here?",
+      "Solar developers in India increasingly need local batteries to store midday power for evening grids. On Monday 14 December 2026 KP Group said it broke ground on an integrated battery manufacturing and energy storage park at Ajamnagar in Gujarat's Bharuch district. The first phase, routed through listed unit KPI Green Energy's subsidiary Sun Drops Energia, carries about ₹5,000 crore of investment for 5 gigawatt-hours of battery energy storage assembly and 5 GWh of lithium iron phosphate cell output. Vice-chairman Sunil Maheshwari told BusinessLine the group is formulating cells in-house rather than importing Chinese recipes, though high-precision equipment will still come from overseas. Exchange filings put BESS assembly roughly ten months away and cell lines at about eighteen months. A research block with a 50 megawatt-hour pilot line will test sodium-ion and other chemistries. The project stems from a Vibrant Gujarat pact and aims for 85% to 90% local content in cell production at full build-out of 10 GWh in each segment.",
+      "What does this mean?",
+      "Integrated cell and pack plants reduce dollar dependence compared with importing cells and only bolting modules domestically, but they require steady demand from solar farms, data centres and discoms signing storage contracts. KP Group already operates more than 10 gigawatts of renewable projects, giving an internal anchor customer while it courts third-party buyers. Competing conglomerates and public sector undertakings are racing for production-linked incentive quotas on advanced chemistry cells, so execution speed and yield rates matter as much as groundbreaking photos. Machinery imports mean forex and commissioning risk even when formulations stay Indian.",
+      "Why should I care?",
+      "If you bid for solar-plus-storage tenders, track whether local cell supply shortens delivery schedules versus imported packs. Engineering graduates in Gujarat may see hiring for the 2,500 direct jobs flagged for phase one. Investors in KPI Green Energy should read capex funding plans and tie-in with the group's power portfolio. Watch Karnataka and Gujarat policy tweaks on storage mandates, ministry lists of approved cell suppliers, and whether Reliance, Tata or Adani groups announce overlapping gigafactory milestones.",
+    ],
+  },
+  {
+    slug: "agilitas-hoka-premium-fitness-december-2026",
+    title: "Virat Kohli-backed Agilitas plans 50 stores and brings HOKA to India",
+    summary:
+      "Agilitas Sports, founded by former Puma India executives with backing from cricketer Virat Kohli, told Reuters on 14 December 2026 it will open at least 50 stores next fiscal year and launch Deckers-owned HOKA running shoes in India, betting affluent shoppers will keep paying up for premium fitness gear.",
+    category: "industry",
+    companyOrSector: "Consumer / Sportswear",
+    publishedAt: "2026-12-14T16:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("agilitas-hoka-premium-fitness-december-2026"),
+    keyTakeaways: [
+      "Chief executive Abhishek Ganguly told Reuters the company will open 15 to 20 dedicated HOKA shops over two to three years and stock HOKA in multi-brand Kit stores from January 2027 alongside Nike, Adidas and Kohli's One8 label.",
+      "Agilitas targets at least 50 new stores in the next financial year as it shifts retail toward 70% to 75% of revenue from about 30% today, up from three outlets currently with seven more due soon.",
+      "Tracxn data cited in the report showed revenue of about ₹1,015 crore in 2024-25, up 40% year on year, while contract manufacturing arm Mochiko still supplies global brands including New Balance and Puma.",
+    ],
+    body: [
+      "What's going on here?",
+      "Urban Indians are spending more on organised fitness, from running clubs to branded footwear, even when mass-market volumes wobble. Agilitas Sports, a 2023 venture led by former Puma India leaders and backed by cricketer Virat Kohli, told Reuters in interviews published 14 December 2026 that it will open at least 50 stores in the coming financial year. The company plans to introduce Deckers Outdoor's HOKA brand, known for chunky premium running shoes, through 15 to 20 exclusive shops over two to three years and via its The Kit multi-brand format from January 2027. Agilitas currently runs three stores and expects seven more within months. Contract manufacturing through Mochiko Shoes still provides about 70% of revenue by supplying Adidas, Puma and New Balance, but management wants consumer-facing sales at 70% to 75% within five to six years. Tracxn figures in the story put 2024-25 revenue near ₹1,015 crore, up about 40%, with a net loss of ₹861 crore.",
+      "What does this mean?",
+      "Bringing HOKA signals confidence that upper-income runners will pay global prices despite memory-chip inflation that recently cooled smartphone discounts. Nike, New Balance and ASICS are already widening India storefronts and local production, so Agilitas is racing to secure mall corners and athlete marketing before shelves crowd. Owning retail margin can outweigh wholesale distribution when shoppers trade up, but heavy store rollouts raise rent and working capital needs while the group is still loss-making. Kohli's stake helps marketing credibility yet does not remove inventory risk if premium hype fades.",
+      "Why should I care?",
+      "If you follow consumer stocks, premium sportswear is a live read on whether affluent urban demand stays durable after festival quarters. Mall investors should note anchor tenants chasing fitness categories. Shoppers hunting HOKA or limited drops should expect January launches in Kit stores before stand-alone doors arrive. Watch Agilitas fundraising disclosures, Deckers' India pricing, comparable store sales from Nike India filings, and whether mass smartphone weakness spills into footwear or stays isolated at the premium end.",
+    ],
+  },
+  {
     slug: "indigo-microsoft-azure-outage-december-2026",
     title: "IndiGo cancelled about 270 flights after a Microsoft Azure storage outage",
     summary:
@@ -20424,6 +20544,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "petronet-qatar-lng-cut-2027-december-2026": "policy",
+  "india-november-cpi-617-december-2026": "policy",
+  "myntra-ed-ecommerce-penalty-december-2026": "policy",
+  "kp-group-battery-park-gujarat-december-2026": "companies",
+  "agilitas-hoka-premium-fitness-december-2026": "companies",
   "indigo-microsoft-azure-outage-december-2026": "companies",
   "rbi-ferr-forex-hedging-volumes-december-2026": "policy",
   "hal-coast-guard-dornier-sensors-december-2026": "companies",

@@ -4475,6 +4475,61 @@ def adani_green_tarali_probe_december(d: ImageDraw.ImageDraw) -> None:
     d.line([(1020, 220), (1020, 480)], fill=GOLD, width=4)
 
 
+def petronet_qatar_lng_cut_2027_december(d: ImageDraw.ImageDraw) -> None:
+    """Shrinking LNG flow through a narrowed strait gateway."""
+    d.polygon([(100, 400), (380, 300), (420, 520), (140, 560)], fill=BLUE)
+    d.rectangle([200, 340, 320, 420], fill=YELLOW)
+    d.polygon([(620, 260), (680, 200), (740, 260), (680, 320)], fill=RED)
+    d.rectangle([760, 320, 1120, 380], fill=BLUE)
+    d.rectangle([760, 420, 1000, 480], fill=YELLOW)
+    d.line([(680, 280), (760, 350)], fill=GOLD, width=5)
+    d.arc([850, 180, 1150, 520], 250, 330, fill=GOLD, width=6)
+
+
+def india_november_cpi_617_december(d: ImageDraw.ImageDraw) -> None:
+    """Grocery basket weight vs policy lever."""
+    d.rounded_rectangle([120, 220, 420, 520], radius=24, fill=RED)
+    d.ellipse([200, 300, 340, 420], fill=YELLOW)
+    for i, h in enumerate([100, 140, 190, 260]):
+        x = 700 + i * 85
+        d.rectangle([x, 560 - h, x + 55, 560], fill=[BLUE, YELLOW, RED, BLUE][i])
+    d.line([(680, 560), (1180, 560)], fill=INK, width=2)
+    d.polygon([(900, 200), (980, 260), (900, 320)], fill=GOLD)
+
+
+def myntra_ed_ecommerce_penalty_december(d: ImageDraw.ImageDraw) -> None:
+    """Marketplace facade vs blocked direct shelf."""
+    d.rectangle([100, 200, 500, 560], fill=BLUE)
+    d.rectangle([160, 280, 440, 480], fill=CREAM)
+    d.line([(300, 280), (300, 480)], fill=RED, width=8)
+    d.rectangle([640, 240, 1120, 520], fill=YELLOW)
+    for y in range(280, 500, 50):
+        d.rectangle([680, y, 1080, y + 28], fill=BLUE if y % 100 else RED)
+    d.polygon([(560, 380), (640, 340), (640, 420)], fill=GOLD)
+
+
+def kp_group_battery_park_gujarat_december(d: ImageDraw.ImageDraw) -> None:
+    """Storage tank and cell stack rising on plain."""
+    d.rectangle([140, 360, 280, 560], fill=RED)
+    d.rectangle([300, 300, 460, 560], fill=BLUE)
+    d.rectangle([180, 320, 240, 380], fill=YELLOW)
+    for i in range(4):
+        x = 700 + i * 100
+        d.rectangle([x, 400 - i * 30, x + 70, 560], fill=[YELLOW, RED, BLUE, YELLOW][i])
+    d.line([(680, 560), (1180, 560)], fill=GOLD, width=3)
+    d.polygon([(600, 440), (680, 400), (680, 480)], fill=GOLD)
+
+
+def agilitas_hoka_premium_fitness_december(d: ImageDraw.ImageDraw) -> None:
+    """Premium sole lift vs many basic footprints."""
+    d.ellipse([180, 360, 420, 520], fill=BLUE)
+    d.rounded_rectangle([240, 400, 360, 480], radius=40, fill=YELLOW)
+    for i, r in enumerate([12, 16, 20]):
+        d.ellipse([760 + i * 50, 480, 760 + i * 50 + r * 2, 480 + r * 2], fill=RED)
+    d.polygon([(900, 300), (1000, 240), (1100, 300), (1000, 360)], fill=RED)
+    d.line([(900, 300), (1100, 300)], fill=GOLD, width=4)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -4612,3 +4667,8 @@ if __name__ == "__main__":
     save("shriram-finance-fd-rate-hike-december-2026", shriram_finance_fd_rate_hike_december_2026)
     save("fly91-navi-mumbai-base-december-2026", fly91_navi_mumbai_base_december_2026)
     save("india-banks-small-language-models-december-2026", india_banks_small_language_models_december_2026)
+    save("petronet-qatar-lng-cut-2027-december-2026", petronet_qatar_lng_cut_2027_december)
+    save("india-november-cpi-617-december-2026", india_november_cpi_617_december)
+    save("myntra-ed-ecommerce-penalty-december-2026", myntra_ed_ecommerce_penalty_december)
+    save("kp-group-battery-park-gujarat-december-2026", kp_group_battery_park_gujarat_december)
+    save("agilitas-hoka-premium-fitness-december-2026", agilitas_hoka_premium_fitness_december)
