@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "black-box-hyperscaler-fibre-order-december-2026",
+    title: "Black Box won a roughly ₹5,000 crore US hyperscaler fibre contract",
+    summary:
+      "Black Box Ltd said on 13 December 2026 it secured its largest single project order, worth more than $500 million, from a leading global hyperscaler for mission-critical fibre connectivity at a US data centre campus, with about $300 million booked as new business and another $200 million under interim authorisation over a 24 to 36 month execution window.",
+    category: "industry",
+    companyOrSector: "Digital infrastructure / exports",
+    publishedAt: "2026-12-14T05:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("black-box-hyperscaler-fibre-order-december-2026"),
+    keyTakeaways: [
+      "The company told exchanges the contract covers high-density, low-latency network services aimed at AI and cloud workloads, lifting disclosed order backlog toward its $1.3 billion to $1.4 billion target for financial year 2027.",
+      "Black Box reported $637 million of order bookings in the first half of financial year 2027 and ended September with a $1.04 billion backlog, up 88% year on year.",
+      "Management said the customer is a hyperscaler it has served for more than a decade, framing the win as validation of engineering scale rather than a one-off tender.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian engineers sell more than software licenses into the global cloud build-out. Black Box Ltd, the Essar-linked digital infrastructure firm, filed on 13 December 2026 that it won its largest-ever single project award at over $500 million, roughly ₹5,000 crore, from a leading global hyperscaler. The work covers mission-critical fibre connectivity and network services for a major US data centre aimed at high-bandwidth AI and cloud loads. About $300 million counts as fresh order intake immediately, while another $200 million sits under interim authorisation pending conversion to a definitive contract. Execution spans 24 to 36 months. Chief executive Sanjeev Verma said the award reflects a partnership of more than ten years. The filing arrives after a first half in which order bookings reached $637 million and closing backlog touched $1.04 billion, 88% higher than a year earlier. Black Box reiterated guidance for $1.3 billion to $1.4 billion of backlog by March 2027.",
+      "What does this mean?",
+      "Hyperscalers increasingly contract specialists for campus fibre and low-latency switching rather than relying on generic construction bids alone. Multi-year revenue visibility helps vendors plan cable procurement, skilled crews and cross-border working capital even when equity markets focus on quarterly margins. For India's listed infrastructure names, US AI capex is a real export lane distinct from domestic tower rollouts. The order does not by itself guarantee margin expansion; execution risk, currency moves and pass-through materials still matter on a 30-month timeline.",
+      "Why should I care?",
+      "If you work in telecom engineering or data-centre supply chains, watch whether Black Box and peers hire field teams fast enough to avoid slippage penalties on US sites. Investors comparing Indian IT integrators with hard-hat connectivity players should separate recurring maintenance revenue from lumpy project bookings. Policymakers tracking services exports may cite such contracts as proof that project engineering competes globally even when product headlines stay domestic. Follow interim authorisation conversions, quarterly backlog disclosures, and customer concentration notes in the next annual report.",
+    ],
+  },
+  {
+    slug: "patanjali-foods-buyback-board-december-2026",
+    title: "Patanjali Foods will consider its first share buyback on 16 December",
+    summary:
+      "Patanjali Foods Ltd told exchanges on 13 December 2026 that its board will meet on Wednesday, 16 December to consider a share repurchase proposal, which would be the FMCG company's first buyback since Patanjali Ayurved folded food operations into the former Ruchi Soya shell and renamed the listed entity in June 2022.",
+    category: "industry",
+    companyOrSector: "FMCG / Consumer brands",
+    publishedAt: "2026-12-14T04:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("patanjali-foods-buyback-board-december-2026"),
+    keyTakeaways: [
+      "The meeting notice lands after shares fell 15.5% on 12 December to ₹333.5, leaving the stock down about 40% in calendar 2026 from prior highs.",
+      "Buyback rules allow repurchases of up to 10% of paid-up equity with board approval and up to 25% with shareholder approval; reporting pegged a board-only ceiling near ₹1,344 crore versus about ₹1,100 crore of cash and short-term investments at 30 September.",
+      "Promoters held 68.25% at the September quarter, with Life Insurance Corporation of India at 9.13% and more than 2.3 lakh small retail accounts holding under 3% combined.",
+    ],
+    body: [
+      "What's going on here?",
+      "Listed consumer companies usually telegraph capital return only when cash builds and the share price lags operating progress. Patanjali Foods Ltd filed on Sunday evening, 13 December 2026, that directors will meet on 16 December to consider a share buyback. If approved, it would be the first repurchase since the 2019 insolvency rescue that moved Patanjali's food portfolio into Ruchi Soya and the June 2022 rename. The notice follows a sharp single-session sell-off on 12 December, when the stock closed 15.5% lower at ₹333.5. Securities law lets boards authorise buybacks up to 10% of paid-up capital, with higher amounts needing a general meeting. Commentators estimated a board-level cap near ₹1,344 crore against cash and short-term investments of a little over ₹1,100 crore at the September quarter. Promoters still own 68.25%. Life Insurance Corporation of India holds 9.13%. Retail holders number more than 2.3 lakh accounts with modest combined weight. Since 2022 the company paid cash dividends and issued bonus shares in 2025.",
+      "What does this mean?",
+      "A buyback at depressed prices can signal that insiders see value, but it also shrinks liquidity in a stock that already trades with a narrow public float outside the promoter block. Management must choose between returning cash, funding pantry expansion, or absorbing working capital as edible-oil costs move. Creditors and rating analysts will watch whether repurchase debt is ruled out and whether the plan respects minimum public shareholding norms after the promoter-heavy register. Competitors in branded staples will read the decision as a confidence marker only if accompanied by volume and margin commentary, not as a substitute for shelf growth.",
+      "Why should I care?",
+      "If you hold Patanjali Foods as a retail investor, read the 16 December outcome for price, size and route, open-market versus tender, before assuming a floor under the stock. Mutual fund holders with small weights should check whether active managers treat buybacks as exit liquidity or reason to add. Grocery shoppers are largely untouched, though a confident cash return can coincide with brand marketing refresh. Watch the board resolution, exchange disclosures on record dates, and whether promoters participate or abstain to preserve public float.",
+    ],
+  },
+  {
+    slug: "india-canada-auto-components-zero-duty-december-2026",
+    title: "India's Canada trade deal clears zero-duty access for most auto parts exports",
+    summary:
+      "Commerce ministry statements on 13 December 2026 and reporting on the concluded India-Canada Comprehensive Economic Partnership Agreement said Canadian tariffs on most Indian auto components would fall to zero, opening a market that absorbed less than 0.6% of India's $24 billion of fiscal 2026 component exports even as wiring, forging and precision gear makers already supply North American factories.",
+    category: "industry",
+    companyOrSector: "Auto components / Trade policy",
+    publishedAt: "2026-12-14T01:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-canada-auto-components-zero-duty-december-2026"),
+    keyTakeaways: [
+      "Negotiations concluded in Ottawa on 12 December 2026; Canada will eliminate duties on 97.77% of tariff lines while India offers preferential access on 84% of lines, with completely built vehicles kept outside concession lists.",
+      "Industry data cited in reporting put India's component exports at $24 billion in fiscal 2026, of which Canada accounted for about $139 million, while average Canadian auto tariffs on the category run near 5.1% and peak at 25%.",
+      "Names with existing North American plants, including Samvardhana Motherson International, Bharat Forge, Suprajit Engineering and forgings peers, were flagged as early beneficiaries on wiring harnesses, control cables and machined parts.",
+    ],
+    body: [
+      "What's going on here?",
+      "Trade pacts change landed costs long before consumers notice new car prices. India and Canada concluded talks on a Comprehensive Economic Partnership Agreement in Ottawa on 12 December 2026, and New Delhi's commerce ministry said on 13 December that Indian auto components, pharmaceuticals, chemicals and machinery would enter Canada at zero duty under the accord. Reporting on the auto slice noted Canada's existing duties on the broader automobile and parts basket average 5.1% and climb to 25% on some lines. India's component makers shipped about $24 billion overseas in fiscal 2026, but Canada took only $139 million, well under 1% of the total. Suppliers such as Samvardhana Motherson International, Bharat Forge and Suprajit Engineering already serve Ford, General Motors, Honda, Stellantis and Toyota factories in Ontario, where more than 1.2 million vehicles rolled off lines in 2025. Canada agreed to drop tariffs on 97.77% of tariff lines covering 99.64% of trade value. India will reciprocate on 84% of lines. Finished cars stay excluded. Legal scrubbing and signatures are slated for 2027, with customs cooperation side letters aimed at faster clearance.",
+      "What does this mean?",
+      "For tier-one exporters with North American footprints, a tariff edge on India-made harnesses, fasteners and forged shafts can re-open bids for aftermarket and niche original equipment lots where validation cycles are shorter. Gains are not automatic: rules of origin, product-level schedules and existing duty-free entry for some lines still require legal text. The pact does not reroute India-made parts into the United States, which remains under separate regional content rules. Smaller Canadian exposure also means even doubling shipments would not replace US or German demand, but it diversifies country risk for vendors burned by single-market concentration.",
+      "Why should I care?",
+      "If you manage procurement for a global automaker's Canadian plant, refresh supplier tenders once tariff schedules are published rather than assuming yesterday's landed cost still holds. Investors in component stocks should treat the headline as a margin tailwind only where management already passed customer audits. Policy readers must separate this goods chapter from the parallel pulse and investment narratives in the wider deal. Watch ratification timelines in both parliaments, product annex leaks for remaining protected lines, and first customs entries showing preferential certificates in 2027.",
+    ],
+  },
+  {
     slug: "spicejet-statutory-auditors-resign-december-2026",
     title: "SpiceJet's statutory auditors quit and could not verify the books",
     summary:
@@ -20232,6 +20304,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "black-box-hyperscaler-fibre-order-december-2026": "companies",
+  "patanjali-foods-buyback-board-december-2026": "companies",
+  "india-canada-auto-components-zero-duty-december-2026": "policy",
   "spicejet-statutory-auditors-resign-december-2026": "companies",
   "shriram-finance-fd-rate-hike-december-2026": "policy",
   "fly91-navi-mumbai-base-december-2026": "companies",

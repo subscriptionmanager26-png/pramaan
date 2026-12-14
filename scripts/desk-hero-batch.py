@@ -4246,6 +4246,39 @@ def zydus_guselkumab_biosimilar_december_2026(d: ImageDraw.ImageDraw) -> None:
     d.line([(1020, 400), (1140, 400)], fill=GOLD, width=4)
 
 
+def black_box_hyperscaler_fibre_order_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Fibre arcs into stacked data blocks for hyperscale campus."""
+    d.rectangle([100, 220, 460, 540], fill=BLUE)
+    for i in range(4):
+        d.rectangle([150, 260 + i * 70, 410, 300 + i * 70], fill=YELLOW if i % 2 else CREAM)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for x in range(640, 1120, 90):
+        d.arc([x, 320, x + 80, 480], 200, 340, fill=RED, width=5)
+    d.rectangle([900, 260, 1140, 500], fill=RED)
+    d.polygon([(960, 260), (1020, 200), (1080, 260)], fill=GOLD)
+
+
+def patanjali_foods_buyback_board_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Pantry shelf with shares flowing back into company vault."""
+    d.rectangle([100, 240, 480, 540], fill=YELLOW)
+    for y in range(280, 500, 50):
+        d.rectangle([140, y, 440, y + 28], fill=BLUE)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rounded_rectangle([720, 360, 1140, 520], radius=20, fill=RED)
+    d.polygon([(780, 340), (860, 280), (940, 340)], fill=BLUE)
+    d.polygon([(1020, 300), (1060, 260), (1100, 300), (1060, 340)], fill=GOLD)
+
+
+def india_canada_auto_components_zero_duty_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Gear stack with tariff steps falling to flat lane."""
+    d.ellipse([180, 300, 380, 500], fill=BLUE)
+    d.ellipse([220, 340, 340, 460], fill=YELLOW)
+    for i, h in enumerate([200, 150, 100, 40]):
+        d.rectangle([640 + i * 70, 560 - h, 690 + i * 70, 560], fill=[RED, BLUE, YELLOW, GOLD][i])
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.line([(960, 200), (1140, 200)], fill=RED, width=8)
+
+
 def spicejet_statutory_auditors_resign_december_2026(d: ImageDraw.ImageDraw) -> None:
     """Empty ledger column with auditor exit doorway."""
     d.rectangle([100, 200, 480, 560], fill=BLUE)
@@ -4572,6 +4605,9 @@ if __name__ == "__main__":
     save("meity-cyber-budget-fifteen-percent-december-2026", meity_cyber_budget_fifteen_percent_december)
     save("maruti-supplier-fire-haryana-december-2026", maruti_supplier_fire_haryana_december)
     save("adani-green-tarali-probe-december-2026", adani_green_tarali_probe_december)
+    save("black-box-hyperscaler-fibre-order-december-2026", black_box_hyperscaler_fibre_order_december_2026)
+    save("patanjali-foods-buyback-board-december-2026", patanjali_foods_buyback_board_december_2026)
+    save("india-canada-auto-components-zero-duty-december-2026", india_canada_auto_components_zero_duty_december_2026)
     save("spicejet-statutory-auditors-resign-december-2026", spicejet_statutory_auditors_resign_december_2026)
     save("shriram-finance-fd-rate-hike-december-2026", shriram_finance_fd_rate_hike_december_2026)
     save("fly91-navi-mumbai-base-december-2026", fly91_navi_mumbai_base_december_2026)

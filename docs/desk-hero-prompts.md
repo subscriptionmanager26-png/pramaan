@@ -1802,6 +1802,30 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Generic beverage can |
 | Metaphor left | Factory-to-phone distribution arrows |
 
+### `black-box-hyperscaler-fibre-order-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Hyperscale AI campuses need owned fibre backhaul |
+| Subject right | Abstract data-centre block stack |
+| Metaphor left | Fibre arcs feeding high-bandwidth lanes |
+
+### `patanjali-foods-buyback-board-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Listed FMCG returns cash via first buyback vote |
+| Subject left | Branded pantry shelf |
+| Metaphor right | Shares flowing into company vault |
+
+### `india-canada-auto-components-zero-duty-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Auto parts tariff steps fall on Canada route |
+| Subject left | Gear / forging motif |
+| Metaphor right | Descending duty bars to flat lane |
+
 ### `irdai-hdfc-ergo-loan-premium-penalty-december-2026`
 
 | Field | Value |
