@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "indigo-microsoft-azure-outage-december-2026",
+    title: "IndiGo cancelled about 270 flights after a Microsoft Azure storage outage",
+    summary:
+      "A global Microsoft Azure disruption that began on 13 December 2026 hit reservation infrastructure IndiGo relies on, forcing India's largest airline to scrap roughly 270 Monday flights while traders' bodies called for backup systems and wider aviation scrutiny.",
+    category: "industry",
+    companyOrSector: "Aviation / Digital infrastructure",
+    publishedAt: "2026-12-14T11:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("indigo-microsoft-azure-outage-december-2026"),
+    keyTakeaways: [
+      "Reporting on 14 December 2026 said IndiGo cancelled about 270 flights, roughly 12% of its daily schedule, after Azure storage failures disrupted booking and operations systems hosted on the cloud.",
+      "Microsoft said the incident started around 17:30 UTC on 13 December, traced preliminary cause to failures in storage management software after a configuration change, and found no evidence of a cyberattack.",
+      "The Chamber of Trade and Industry asked the civil aviation ministry and DGCA for an inquiry, mandatory domestic backup for critical airline IT, and passenger compensation beyond ticket refunds.",
+    ],
+    body: [
+      "What's going on here?",
+      "Airline schedules now hinge on a handful of cloud regions operated outside India. On 13 December 2026 Microsoft reported a widespread Azure outage tied to storage clusters across multiple geographies. IndiGo, which runs passenger reservations on Azure, cancelled about 270 flights on Monday 14 December according to wire and trade reporting, while adjusting the rest of its 2,200-plus daily departures. Microsoft said it stopped the triggering change and began restoring virtual machines and storage, with a large share recovered by Monday. IndiGo posted on social media that systems were back up and services were stabilising, though passengers were advised to recheck status before airport trips. The Chamber of Trade and Industry wrote to Civil Aviation Minister Ram Mohan Naidu seeking a Directorate General of Civil Aviation probe, backup mandates for critical aviation IT, and reimbursement of hotel and taxi costs, not only fares.",
+      "What does this mean?",
+      "When a single carrier holds roughly two-thirds of domestic seat capacity, a reservation freeze ripples through business travel, tourism and cargo connections faster than a mechanical snag at one hub. Cloud contracts bundle compute, storage and disaster recovery, but outages still propagate when core storage layers fail. Airlines saved capital by renting capacity instead of running twin data centres, yet that choice concentrates operational risk on vendor uptime and cross-border connectivity. Regulators may pressure operators to document failover playbooks, though mandating on-premise replicas raises cost and still needs skilled staff to switch traffic. Rivals with separate reservation stacks can absorb spillover only if spare aircraft and crews exist, which is limited on peak Mondays.",
+      "Why should I care?",
+      "If you hold a ticket during peak season, keep mobile boarding passes and backup confirmations offline and monitor airline apps rather than assuming an SMS will arrive. Corporate travel desks should revisit force-majeure clauses with vendors that depend on the same hyperscaler region. Investors in aviation and IT services should separate one-day cancellations from balance-sheet damage while watching whether regulators impose backup rules that lift recurring tech spend. Follow DGCA statements, IndiGo on-time performance statistics for the week, Microsoft's final incident report, and any ministry guidance on cloud dependency for scheduled carriers.",
+    ],
+  },
+  {
+    slug: "rbi-ferr-forex-hedging-volumes-december-2026",
+    title: "Corporate rupee hedging fell sharply after the RBI's new forex reserve rule",
+    summary:
+      "Reuters reporting on 14 December 2026 said the Reserve Bank of India's October requirement that banks hold a 20% foreign-exchange risk reserve on importer hedges has cut average daily corporate derivatives volumes and narrowed the gap between forward purchases and sales to the lowest level since mid-2025.",
+    category: "industry",
+    companyOrSector: "FX markets / Corporates",
+    publishedAt: "2026-12-14T11:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("rbi-ferr-forex-hedging-volumes-december-2026"),
+    keyTakeaways: [
+      "The RBI's October 2026 foreign exchange risk reserve rule applies to derivative contracts used to buy foreign currency against the rupee for current-account hedging, with banks passing reserve costs to importers via higher hedging charges.",
+      "Average daily rupee options volume by corporates fell to $366 million in October and November 2026 from $856 million in January through September, while corporate forward transactions dropped to about $3.7 billion from $5 billion, per clearing data cited by Reuters.",
+      "The spread between average daily forward purchases and sales narrowed to its lowest since mid-2025 as some firms prepaid foreign liabilities instead of rolling hedges, shifting demand from forwards toward spot markets.",
+    ],
+    body: [
+      "What's going on here?",
+      "Regulators can cool dollar demand without touching the spot rate directly. In October 2026 the Reserve Bank of India told banks to maintain a 20% foreign exchange risk reserve on derivative contracts used to buy foreign currency against the rupee for hedging current-account payments. Banks finance that parked liquidity and pass the charge to importers. Reporting on 14 December 2026, citing clearing statistics and market participants, said average daily corporate rupee options turnover fell to $366 million in October and November from $856 million in the first nine months of 2026. Corporate forward activity averaged about $3.7 billion a day versus roughly $5 billion earlier. The gap between forward purchases and sales narrowed to the lowest since mid-2025. Some treasuries prepaid overseas debt rather than renew hedges, pushing flow into spot rupees. The tool arrived when the currency was under pressure near 97 per dollar; the rupee later recovered toward 92.30, with cheaper oil and portfolio inflows helping.",
+      "What does this mean?",
+      "Higher hedging fees make importers think twice before locking future dollar costs, which reduces visible derivatives turnover even if underlying import bills stay due. Exporters selling forward dollars face a thinner pool on the other side, which can widen quoted premia when volatility returns. Prepaying foreign loans shifts risk off the forward book but drains cash that might have funded inventory or capex. Banks also trimmed derivative participation, with monthly spot-to-forward volumes falling to about $45 billion in November, the lowest since May 2025. The policy trades short-term rupee stability for less transparent corporate risk management, because open unhedged exposure may rise off-exchange.",
+      "Why should I care?",
+      "If you manage procurement for a manufacturer with dollar imports, compare all-in hedge quotes after the reserve charge and model whether partial natural hedges from exports still suffice. Finance heads with foreign currency borrowings should stress-test repayment if the rupee weakens while forwards stay expensive. Mutual fund investors in exporting IT or pharmaceutical names should not confuse steady spot rates with unchanged hedge ratios on the ground. Watch RBI communication on FERR, monthly clearing-house turnover releases, forward premium curves, and any extension of the reserve rule to other derivative purposes.",
+    ],
+  },
+  {
+    slug: "hal-coast-guard-dornier-sensors-december-2026",
+    title: "HAL won a ₹6.5 billion contract to upgrade coast guard Dornier sensors",
+    summary:
+      "Hindustan Aeronautics Ltd said on 14 December 2026 that India's Ministry of Defence signed a ₹6.5 billion deal for electro-optical infrared systems on 32 Indian Coast Guard Dornier aircraft, replacing older equipment with lighter digital kits suited to day-night surveillance.",
+    category: "industry",
+    companyOrSector: "Defence / Aerospace",
+    publishedAt: "2026-12-14T10:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("hal-coast-guard-dornier-sensors-december-2026"),
+    keyTakeaways: [
+      "The ministry contract covers procurement, installation and integration of upgraded EO/IR payloads on 32 Dornier planes flown by the Indian Coast Guard, with HAL's Kanpur division as contractor.",
+      "The new sensors replace CoMPASS-III gear with a fully digital, lighter package usable in poor weather for reconnaissance, surveillance, target acquisition and ranging.",
+      "The defence ministry estimated 30,000 to 35,000 man-hours of work during execution, with progressive fitment of locally made components on the fleet.",
+    ],
+    body: [
+      "What's going on here?",
+      "Coastal patrol aircraft depend on stable sensor suites to spot fishing violations, distress calls and smuggling routes across long maritime beats. On 14 December 2026 Hindustan Aeronautics Ltd informed exchanges that the Ministry of Defence signed a ₹6.5 billion contract, about $70 million, to equip 32 Indian Coast Guard Dornier aircraft with upgraded electro-optical infrared systems. Defence Secretary Rajesh Kumar Singh attended the signing in New Delhi. HAL's Kanpur unit will supply, install and integrate the equipment, replacing CoMPASS-III pods with a digital, lighter package that works day and night in poor weather. The ministry listed missions including reconnaissance, intelligence, surveillance, target acquisition and ranging. It expects 30,000 to 35,000 man-hours of labour over the programme and progressive use of domestically made components on the airframes.",
+      "What does this mean?",
+      "Sensor refresh cycles keep ageing fixed-wing fleets useful without buying new hulls, which matters when shipbuilding budgets compete with aircraft capital outlays. Digital EO/IR chains feed cleaner imagery into mission consoles and reduce weight compared with earlier analogue turrets, improving endurance on patrol sorties. For HAL investors, coast guard orders add steady engineering revenue alongside fighter and helicopter lines, though timing of revenue recognition follows installation milestones rather than signature day. Local content rules push subcontracting to Indian optics and electronics vendors, spreading employment but adding qualification risk on maritime-qualified parts.",
+      "Why should I care?",
+      "If you supply precision optics, stabilised gimbals or onboard processors, coast guard modernisation programmes can offer multiyear visibility once you clear defence quality gates. Exporters of maritime patrol equipment should watch how India's kit choices compare with off-the-shelf imports on price and support. Defence budget trackers should tie this line item to broader coastal security spending rather than general HAL order hype. Follow HAL exchange filings on delivery schedules, indigenous content percentages, and follow-on contracts for other surveillance aircraft types.",
+    ],
+  },
+  {
+    slug: "tvs-moto2-reeds-racing-stake-december-2026",
+    title: "TVS Motor bought half of Italy's 2025 Moto2 champions for €1.2 million",
+    summary:
+      "TVS Motor Company said in a 14 December 2026 exchange filing that its Singapore unit paid €1.2 million for a 50% stake in Italy's REDS S.r.l., the Moto2 team that won the 2025 constructors' title, rebranding as TVS REDS Racing from the 2027 season.",
+    category: "industry",
+    companyOrSector: "Two-wheelers / Motorsport",
+    publishedAt: "2026-12-14T10:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("tvs-moto2-reeds-racing-stake-december-2026"),
+    keyTakeaways: [
+      "TVS Motor (Singapore) Pte Ltd acquired 50% of REDS S.r.l. for €1.2 million cash, making TVS the only Indian manufacturer with an ownership stake in the Moto2 World Championship from 2027.",
+      "REDS, which competed as REDS Fantic Racing in 2025, won that season's Moto2 Teams' Championship; rider Barry Baltus finished third in the riders' standings.",
+      "Chairman Sudarshan Venu said track learning would feed future products and could open a pathway for Indian riders into world championship grids.",
+    ],
+    body: [
+      "What's going on here?",
+      "Global two-wheeler brands treat grand prix racing as a rolling laboratory for chassis tuning, electronics and brand heat. TVS Motor Company disclosed on 14 December 2026 that its wholly owned Singapore subsidiary bought a 50% stake in Italian team REDS S.r.l. for €1.2 million in cash. REDS won the 2025 Moto2 Teams' World Championship while racing as REDS Fantic Racing. From the 2027 season the squad will compete as TVS REDS Racing, with TVS as co-owner and title sponsor sharing sporting and technical decisions. The team is registered in Noale, near Venice. TVS said the target became an associate on closing day, needed no regulatory approvals, and is not a related-party deal. Chairman Sudarshan Venu framed the purchase as a step that will transfer racing lessons into road products and give Indian riders a clearer route to world-level grids.",
+      "What does this mean?",
+      "Equity ownership differs from paying sponsor decals because TVS will co-direct engineering choices and share data pipelines from race weekends. Moto2 sits a rung below MotoGP but still stresses brakes, tyres and electronics at speeds retail buyers never see, which helps premium motorcycle credibility in export markets. The ticket price is modest for a listed OEM with international volume ambitions, so financial risk is less about the €1.2 million stake than about annual race budgets and results pressure. Competitors Hero and Bajaj already invest in domestic and international race programmes; TVS now holds a European team asset rather than only one-make domestic series.",
+      "Why should I care?",
+      "If you buy performance motorcycles or follow export branding, watch whether TVS transfers race-derived parts into Apache or Raider line-ups after 2027. Young riders and academies may see more scholarship pathways if the team keeps Indian talent on development rosters. Investors should treat the deal as marketing and R&D spend with long payoff, not near-term earnings accretion. Follow 2027 entry lists, TVS exchange updates on associate accounting, and team results as a proxy for brand momentum in ASEAN and European showrooms.",
+    ],
+  },
+  {
+    slug: "india-two-wheeler-abs-mandate-december-2026",
+    title: "Draft rules would make anti-lock brakes mandatory on new two-wheelers",
+    summary:
+      "Reporting on 14 December 2026 said draft road-safety norms from the Ministry of Road Transport and Highways would require anti-lock braking on two-wheelers, pressuring Hero MotoCorp and TVS Motor shares in morning trade while suppliers such as Endurance Technologies scale ABS capacity ahead of April and October 2028 implementation dates for new and existing models.",
+    category: "industry",
+    companyOrSector: "Two-wheelers / Auto components",
+    publishedAt: "2026-12-14T09:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-two-wheeler-abs-mandate-december-2026"),
+    keyTakeaways: [
+      "Draft MoRTH timelines would apply tougher braking rules from April 2028 on newly launched two-wheeler models and from October 2028 on continuing models, according to reporting tied to exchange filings on 14 December 2026.",
+      "Market updates linked the proposal to sharp slides in Hero MotoCorp and TVS Motor shares, while braking supplier Endurance Technologies rallied on expectations of higher ABS volumes.",
+      "Endurance had guided for a sharp ABS volume increase in financial year 2026 and was expanding annual ABS manufacturing capacity toward 15.4 lakh units with Bajaj Auto and Royal Enfield programmes.",
+    ],
+    body: [
+      "What's going on here?",
+      "Safety mandates rewrite component bills long before showrooms must comply. On 14 December 2026 market wire reports said the Ministry of Road Transport and Highways circulated draft rules requiring anti-lock braking systems on two-wheelers, with April 2028 as the deadline for newly launched models and October 2028 for existing nameplates. Traders treated the headline as a near-term cost shock for mass-market OEMs, sending Hero MotoCorp and TVS Motor shares lower in early trade while component maker Endurance Technologies rose on expectations of extra ABS demand. Endurance has been scaling ABS output, with management earlier citing rapid volume growth and capacity additions tied to programmes for Bajaj Auto and Royal Enfield. The proposal sits alongside other Monday auto sector news, including ongoing production worries at Maruti Suzuki linked to a supplier fire, but the ABS draft is a distinct regulatory turn.",
+      "What does this mean?",
+      "ABS adds hardware, sensors and calibration work per vehicle, which OEMs either absorb or pass through list prices on entry-level commuters where buyers are sensitive to ₹2,000-5,000 swings. Large suppliers with dual-channel ABS approvals gain share when mandates arrive because homologation timelines favour incumbents. Dealers may push pre-registrations before rules bite, but the 2028 effective dates give engineers time to redesign brake packages. Road safety advocates argue ABS cuts wet-road crash severity; manufacturers worry about retrofit complexity on the cheapest trims that dominate rural volumes.",
+      "Why should I care?",
+      "If you plan to buy a commuter motorcycle before 2028, compare trim sheets for ABS availability even before the mandate, because resale values may favour equipped bikes. Investors in OEMs should model margin sensitivity on entry-level mix, not only premium models that already carry ABS. Component shareholders should verify order books against stated capacity ramps and customer concentration. Watch the formal gazette notification, homologation timelines from testing agencies, and OEM price circulars once the draft becomes final.",
+    ],
+  },
+  {
     slug: "black-box-hyperscaler-fibre-order-december-2026",
     title: "Black Box won a roughly ₹5,000 crore US hyperscaler fibre contract",
     summary:
@@ -20304,6 +20424,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "indigo-microsoft-azure-outage-december-2026": "companies",
+  "rbi-ferr-forex-hedging-volumes-december-2026": "policy",
+  "hal-coast-guard-dornier-sensors-december-2026": "companies",
+  "tvs-moto2-reeds-racing-stake-december-2026": "companies",
+  "india-two-wheeler-abs-mandate-december-2026": "policy",
   "black-box-hyperscaler-fibre-order-december-2026": "companies",
   "patanjali-foods-buyback-board-december-2026": "companies",
   "india-canada-auto-components-zero-duty-december-2026": "policy",
