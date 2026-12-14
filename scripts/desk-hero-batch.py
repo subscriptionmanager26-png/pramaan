@@ -4530,6 +4530,56 @@ def agilitas_hoka_premium_fitness_december(d: ImageDraw.ImageDraw) -> None:
     d.line([(900, 300), (1100, 300)], fill=GOLD, width=4)
 
 
+def india_november_trade_deficit_record_december(d: ImageDraw.ImageDraw) -> None:
+    """Import arrow outweighs export bar on the scale."""
+    d.line([(300, 560), (300, 200)], fill=GOLD, width=4)
+    d.rectangle([200, 360, 280, 560], fill=BLUE)
+    d.rectangle([320, 280, 400, 560], fill=RED)
+    d.polygon([(700, 480), (900, 380), (1100, 480), (900, 580)], fill=YELLOW)
+    d.line([(900, 380), (900, 580)], fill=INK, width=2)
+
+
+def vedanta_lanjigarh_bauxite_crunch_december(d: ImageDraw.ImageDraw) -> None:
+    """Emptying ore hopper feeding a stalled refinery stack."""
+    d.polygon([(140, 200), (260, 160), (380, 200), (380, 420), (140, 420)], fill=RED)
+    d.rectangle([200, 280, 320, 400], fill=CREAM)
+    d.rectangle([480, 320, 560, 560], fill=BLUE)
+    d.rectangle([580, 400, 680, 560], fill=BLUE)
+    d.ellipse([720, 440, 1100, 560], fill=YELLOW)
+    d.arc([740, 420, 1080, 540], 0, 180, fill=GOLD, width=5)
+
+
+def kotak_mahindra_bank_cloud_suspension_december(d: ImageDraw.ImageDraw) -> None:
+    """Shield over paused payment rails."""
+    d.rounded_rectangle([140, 260, 460, 520], radius=20, fill=BLUE)
+    d.polygon([(300, 220), (380, 260), (300, 300)], fill=YELLOW)
+    for y in range(320, 480, 40):
+        d.line([(180, y), (420, y)], fill=CREAM, width=3)
+    d.rectangle([640, 300, 1120, 360], fill=RED)
+    d.rectangle([640, 400, 1000, 460], fill=GOLD)
+    d.ellipse([980, 200, 1100, 320], outline=BLUE, width=6)
+
+
+def sebi_dormant_demat_safeguards_december(d: ImageDraw.ImageDraw) -> None:
+    """Frozen vault door on a long-idle account ledger."""
+    d.rectangle([120, 220, 480, 560], fill=BLUE)
+    d.ellipse([250, 340, 350, 440], fill=YELLOW)
+    d.line([(300, 340), (300, 440)], fill=RED, width=10)
+    d.rectangle([640, 260, 1120, 320], fill=GOLD)
+    d.rectangle([640, 360, 1050, 420], fill=RED)
+    d.rectangle([640, 460, 980, 520], fill=BLUE)
+
+
+def ultratech_cement_273_mtpa_expansion_december(d: ImageDraw.ImageDraw) -> None:
+    """Rising kiln towers on a construction horizon."""
+    for i, h in enumerate([200, 280, 360, 440]):
+        x = 140 + i * 90
+        d.rectangle([x, 560 - h, x + 60, 560], fill=[RED, BLUE, YELLOW, RED][i])
+    d.polygon([(720, 520), (820, 240), (920, 520)], fill=BLUE)
+    d.polygon([(960, 520), (1040, 300), (1120, 520)], fill=YELLOW)
+    d.line([(680, 560), (1180, 560)], fill=GOLD, width=3)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -4672,3 +4722,8 @@ if __name__ == "__main__":
     save("myntra-ed-ecommerce-penalty-december-2026", myntra_ed_ecommerce_penalty_december)
     save("kp-group-battery-park-gujarat-december-2026", kp_group_battery_park_gujarat_december)
     save("agilitas-hoka-premium-fitness-december-2026", agilitas_hoka_premium_fitness_december)
+    save("india-november-trade-deficit-record-december-2026", india_november_trade_deficit_record_december)
+    save("vedanta-lanjigarh-bauxite-crunch-december-2026", vedanta_lanjigarh_bauxite_crunch_december)
+    save("kotak-mahindra-bank-cloud-suspension-december-2026", kotak_mahindra_bank_cloud_suspension_december)
+    save("sebi-dormant-demat-safeguards-december-2026", sebi_dormant_demat_safeguards_december)
+    save("ultratech-cement-273-mtpa-expansion-december-2026", ultratech_cement_273_mtpa_expansion_december)

@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-november-trade-deficit-record-december-2026",
+    title: "India's trade gap hit a record $49.6 billion in November",
+    summary:
+      "Commerce ministry data released on 14 December 2026 showed India's overall trade deficit widened to $49.63 billion in November from about $40 billion in October, as goods imports ran well ahead of the 11.2% rise in merchandise exports and blew past economist polls near $33 billion.",
+    category: "industry",
+    companyOrSector: "Macro / Trade",
+    publishedAt: "2026-12-14T23:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-november-trade-deficit-record-december-2026"),
+    keyTakeaways: [
+      "The Ministry of Commerce and Industry said on 14 December 2026 that India's trade deficit reached $49.63 billion in November 2026 versus roughly $40 billion in October, exceeding Bloomberg and Reuters survey medians near $32.5 billion to $33.5 billion.",
+      "Merchandise exports were $42.08 billion, up 11.2% year on year, while overall exports including services were estimated at $79.48 billion as import bills climbed faster.",
+      "The print lands the same week November CPI printed at 6.17% and the rupee remains sensitive to oil and portfolio flows, sharpening focus on how New Delhi funds a wider external gap.",
+    ],
+    body: [
+      "What's going on here?",
+      "Import bills shape how much foreign exchange India spends on crude, electronics and industrial inputs, and that flow shows up in everyday prices and credit conditions. On Monday 14 December 2026 the Ministry of Commerce and Industry published November trade figures. The overall trade deficit widened to $49.63 billion from about $40 billion in October. That gap topped economist surveys that clustered near $33 billion. Merchandise exports reached $42.08 billion, up 11.2% over November 2025. When services are added, total exports were estimated at $79.48 billion. Imports grew faster enough to push the deficit to a record level for the series in the release. The data arrived alongside November consumer inflation at 6.17% and active debate on whether the Reserve Bank of India will tighten again after its December half-point hike.",
+      "What does this mean?",
+      "A wider deficit means more dollars leave the country than arrive through goods and services sales, so the rupee and bond markets watch whether remittances, software exports and portfolio inflows can offset the gap. Strong merchandise export growth still shows overseas demand for Indian goods, but when imports rise faster the current account needs either cheaper oil, slower gold buying, or more foreign capital. Historically, deficits above $40 billion in a single month prompt talk of duty tweaks, export incentives, and currency management. Exporters gain when global orders hold up; manufacturers importing chips and machinery face higher landed costs if the rupee weakens to absorb the imbalance.",
+      "Why should I care?",
+      "If you import components or pay dollar-linked invoices, budget extra margin on hedges when monthly deficits surprise to the upside. Exporters should still pursue orders but watch shipping and credit insurance costs. Savers should not treat one month as a crisis, yet a string of wide gaps can mean higher borrowing costs if foreign portfolio investors demand more yield. Track December trade data, RBI forex reserve weekly statistics, crude import volumes, and any commerce ministry steps on non-essential imports or export credit.",
+    ],
+  },
+  {
+    slug: "vedanta-lanjigarh-bauxite-crunch-december-2026",
+    title: "Vedanta warned its lone alumina refinery could run out of bauxite in days",
+    summary:
+      "Vedanta Ltd told the Supreme Court on 14 December 2026 that its Lanjigarh alumina refinery in Odisha could exhaust ore within about two days after bauxite shipments from state miner Odisha Mining Corp fell nearly 79% in early December amid a long pricing dispute now before the apex court.",
+    category: "industry",
+    companyOrSector: "Metals / Aluminium",
+    publishedAt: "2026-12-14T22:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("vedanta-lanjigarh-bauxite-crunch-december-2026"),
+    keyTakeaways: [
+      "Wire reporting on 14 December 2026 said Vedanta sought an urgent Supreme Court hearing because its only alumina refinery might run out of raw material within two days while Odisha Mining Corp rejected an offer to pay prevailing market prices before resolving the legal dispute.",
+      "Commodity data firm BigMint estimated bauxite deliveries to Vedanta dropped almost 79% in early December versus mid-November levels.",
+      "The stand-off follows a terminated 2004 cost-plus supply deal and a ₹3,540 crore demand from Odisha Mining that the Odisha High Court upheld in October 2026.",
+    ],
+    body: [
+      "What's going on here?",
+      "Aluminium smelters need steady alumina feed, and Vedanta's eastern refinery at Lanjigarh is the bottleneck for roughly 1.85 million tonnes of annual smelter capacity. On Monday 14 December 2026 reporting said Vedanta Ltd appeared before the Supreme Court seeking a quick hearing on bauxite supplies from Odisha Mining Corp, a state-owned miner. The company argued its refinery could run out of ore within about two days. Vedanta offered to pay prevailing market prices for immediate deliveries; the miner declined, saying the court should settle the pricing fight first. The dispute traces to a 2004 agreement that entitled Vedanta to 150 million tonnes of bauxite at cost plus a 50% margin. Mining law changes in June 2023 ended that arrangement and triggered a ₹3,540 crore claim for past supplies, which the Odisha High Court backed on 1 October 2026. Vedanta appealed. BigMint data cited in coverage put bauxite shipments down almost 79% in early December from mid-November.",
+      "What does this mean?",
+      "When ore stops moving, refineries cut utilisation and smelters import alumina or slow potlines, raising cash costs and power use per tonne. Market-price buys could unblock stocks temporarily but bite margins if global alumina prices spike. State miners balance royalty revenue, local job politics, and court orders, so court timelines matter as much as spot offers. Downstream users in wire, foil and auto sheets feel price pressure if Indian primary metal tightens. The episode is separate from Vedanta's earlier iron and steel subsidiary merger plan but shows how ore linkage still governs aluminium economics.",
+      "Why should I care?",
+      "Procurement teams buying aluminium sheet or extrusions should ask suppliers about refinery run-rates and import reliance if Lanjigarh slows. Investors in Vedanta Aluminium Metal Ltd and parent Vedanta Ltd should treat ore security as a production risk alongside global LME prices. Policy readers should watch whether Odisha and other mineral states move faster on auctioned linkage after court rulings. Follow Supreme Court hearing dates, weekly bauxite dispatch data, alumina import tenders, and any interim supply orders.",
+    ],
+  },
+  {
+    slug: "kotak-mahindra-bank-cloud-suspension-december-2026",
+    title: "Kotak Mahindra Bank paused net banking after spotting suspicious cloud activity",
+    summary:
+      "Kotak Mahindra Bank said on 14 December 2026 it restored digital channels after temporarily shutting net banking, mobile apps and UPI late on 13 December when security tools flagged suspicious activity in parts of its cloud infrastructure, adding it has not found customer data loss or financial harm so far.",
+    category: "industry",
+    companyOrSector: "Banking / Digital services",
+    publishedAt: "2026-12-14T22:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("kotak-mahindra-bank-cloud-suspension-december-2026"),
+    keyTakeaways: [
+      "The bank's 14 December 2026 statement said a disruption began late on 13 December after monitoring detected suspicious activity in portions of its cloud setup, leading it to suspend net banking, mobile banking and UPI as a precaution.",
+      "Kotak said it worked with its cloud provider to investigate, hardened controls, and had restored affected services by Monday while continuing to review logs.",
+      "Coverage the same day linked the episode to a broader debate among Indian lenders and corporates about hybrid hosting after the Microsoft Azure outage that cancelled hundreds of IndiGo flights.",
+    ],
+    body: [
+      "What's going on here?",
+      "Retail and small business customers now expect UPI and mobile transfers around the clock, so even a few hours of downtime shows up in missed EMIs and vendor payments. Kotak Mahindra Bank said on Monday 14 December 2026 that it fully restored banking services that were disrupted from late Sunday. The lender temporarily suspended net banking, mobile applications and UPI after its security systems detected suspicious activity in parts of the cloud infrastructure it uses. Kotak stressed the pause was proactive. It said assessment so far showed no evidence of financial loss or compromised customer data. The bank worked with its cloud service provider through the night to contain the issue and bring channels back. The incident landed in the same news cycle as commentary that India's Azure-dependent airlines and hospitals are revisiting backup sites after last week's global cloud outage.",
+      "What does this mean?",
+      "Regulated banks already run fraud monitoring, but cloud-hosted cores concentrate failure modes: one provider issue can knock out multiple payment rails at once. Kotak's response pattern, detect, isolate, restore, is what supervisors want, yet customers still bear the inconvenience. Competitors with on-premise cores may market resilience, while banks on public cloud argue cost and speed of security patches outweigh duplicate data centres. The Reserve Bank of India's past guidance on business continuity and third-party risk makes such events testable in audits. Unlike the IndiGo case, this involved security alerts rather than a hyperscaler-wide storage fault, but both stories push boards to ask whether critical workloads have manual fallbacks.",
+      "Why should I care?",
+      "If you bank with Kotak or any lender on cloud stacks, keep alternate payment options and branch timings handy during known maintenance windows. Small firms paying salaries via UPI should confirm settlement once channels return. Investors should separate one-day operational risk from asset quality unless fraud losses emerge. Watch whether RBI or Indian Banks' Association issue fresh cloud resilience checklists, Kotak's follow-up disclosures, and whether peers accelerate hybrid pilots after this and the Azure airline disruption.",
+    ],
+  },
+  {
+    slug: "sebi-dormant-demat-safeguards-december-2026",
+    title: "SEBI wants tougher rules on demat accounts that sit idle for years",
+    summary:
+      "The Securities and Exchange Board of India proposed on 14 December 2026 aligning dormant demat rules with trading accounts, freezing withdrawals from demat accounts idle for three years after a two-year dormancy clock, and closing empty accounts after seven years, following fraud cases that exploited inactive holders.",
+    category: "industry",
+    companyOrSector: "Markets regulation / Retail investors",
+    publishedAt: "2026-12-14T21:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sebi-dormant-demat-safeguards-december-2026"),
+    keyTakeaways: [
+      "SEBI's 14 December 2026 consultation proposes treating demat accounts as dormant after 24 months without transactions, matching trading accounts instead of the current 12-month demat threshold.",
+      "Accounts that stay dormant for three continuous years would face debit freezes while credits continue; zero-balance demat accounts with no activity for seven years could be closed.",
+      "The regulator widened the list of qualifying transactions, including successful IPO bids and mutual fund purchases, so active investors are not wrongly labelled dormant.",
+    ],
+    body: [
+      "What's going on here?",
+      "Millions of Indians opened demat accounts during the 2021 market boom, and many sit barely used, which fraudsters target when passwords go stale. On Monday 14 December 2026 the Securities and Exchange Board of India released a consultation paper after reviewing cases where inactive demat accounts were misused. SEBI proposed standard inactivity rules across trading and demat accounts. A demat account would turn dormant after 24 continuous months without transactions, aligning with trading accounts and relaxing today's 12-month demat trigger. Qualifying activity would expand to include successful IPO applications and mutual fund purchases so investors who only apply for new listings are not marked inactive. If an account remains dormant for three more years, debits would freeze while credits still land, blocking share transfers out. Zero-balance demat accounts with no activity for seven years could be closed. Comments are open until 4 January.",
+      "What does this mean?",
+      "Brokers and depositories must upgrade systems to track dormancy clocks consistently and send alerts before freezes. Honest long-term holders who forgot about small positions may need a simple reactivation step, while fraud routes that relied on abandoned accounts should get harder. Closing empty seven-year accounts reduces junk records but requires clear communication so someone returning after a long break knows how to reopen. The package sits alongside other SEBI moves on broker surveillance and error-trade profits, showing a push to harden retail market plumbing rather than tighten IPO pricing alone.",
+      "Why should I care?",
+      "If you opened a demat account during the meme-stock rush and rarely trade, log in before debit freezes hit and confirm your mobile and email alerts work. Investors holding paper certificates converted years ago should check whether shares still sit in an old inactive account. Fintechs marketing instant demat onboarding may add more frequent nudges to transact or verify identity. Watch final SEBI norms after the consultation, depository circulars on reactivation, and whether brokers charge fees to wake dormant accounts.",
+    ],
+  },
+  {
+    slug: "ultratech-cement-273-mtpa-expansion-december-2026",
+    title: "UltraTech approved ₹13,779 crore to add 30 million tonnes of cement capacity",
+    summary:
+      "UltraTech Cement's board on 14 December 2026 signed off on ₹13,779 crore of greenfield and brownfield projects to add 30 million tonnes per annum of grey cement capacity by FY29–FY31, lifting group capacity toward 272.9 million tonnes as chairman Kumar Mangalam Birla cited 7–8% annual demand growth through FY30.",
+    category: "industry",
+    companyOrSector: "Construction / Materials",
+    publishedAt: "2026-12-14T21:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("ultratech-cement-273-mtpa-expansion-december-2026"),
+    keyTakeaways: [
+      "Exchange filings on 14 December 2026 said the board approved ₹13,779 crore to add 30 mtpa of grey cement capacity in India, commissioning in phases between FY29 and FY31 at an estimated ₹4,593 per tonne, roughly $48 per tonne.",
+      "Including an existing 32.8 mtpa build-out, Indian grey cement capacity would reach about 267.5 mtpa and global capacity 272.9 mtpa, up from 204.7 mtpa today.",
+      "The company said national cement demand is projected to grow 7–8% annually from about 463 million tonnes in FY26 to more than 620 million tonnes by FY30, driven by housing and infrastructure.",
+    ],
+    body: [
+      "What's going on here?",
+      "Cement demand tracks housing starts, highways and factory floors, so large capex announcements read as bets on India's build cycle. On Monday 14 December 2026 UltraTech Cement Ltd said its board approved ₹13,779 crore to add 30 million tonnes per annum of grey cement capacity through greenfield and brownfield projects. Plants are slated to come online in phases between FY29 and FY31 at an estimated capital cost of ₹4,593 per tonne. UltraTech already runs 204.7 mtpa in India and is building another 32.8 mtpa, including India Cements assets, due by FY28. After the new tranche, Indian grey capacity would reach about 267.5 mtpa and global capacity 272.9 mtpa. Chairman Kumar Mangalam Birla said in the filing that roads, railways, ports, homes and factories anchor demand, with national consumption projected to rise from roughly 463 million tonnes in FY26 to more than 620 million tonnes by FY30. The company cited per-capita use near 324 kg in FY26 and recent utilisation around 90% in peak season.",
+      "What does this mean?",
+      "Adding scale at sub-$50-a-tonne capital cost signals confidence that volume growth will absorb new kilns without crushing prices for long periods. UltraTech can spread energy and freight costs across a larger base, while regional players may face tougher competition in districts where new lines land. The plan also ties to blended cement and green power investments the company highlighted to curb carbon intensity per tonne. Rivals such as Adani Cement and JSW Cement are expanding too, so the story is industry-wide capacity chasing the same infrastructure pipeline. Near-term margins still depend on petcoke and diesel, which UltraTech flagged as volatile earlier in the quarter.",
+      "Why should I care?",
+      "Home buyers and contractors should expect ample cement supply in major corridors over the next three to four years, though local bag prices still move with fuel and logistics. Workers in project sites tied to new plants may see regional hiring in Odisha, Madhya Pradesh and other host states. Investors comparing cement names should weigh execution risk on ₹13,779 crore against volume guidance and debt metrics. Track environment clearances, quarterly commissioning milestones, and whether housing loan growth keeps pace with the capacity wave.",
+    ],
+  },
+  {
     slug: "petronet-qatar-lng-cut-2027-december-2026",
     title: "Qatar will ship only two-thirds of Petronet's LNG in 2027",
     summary:
@@ -20544,6 +20664,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-november-trade-deficit-record-december-2026": "policy",
+  "vedanta-lanjigarh-bauxite-crunch-december-2026": "companies",
+  "kotak-mahindra-bank-cloud-suspension-december-2026": "companies",
+  "sebi-dormant-demat-safeguards-december-2026": "policy",
+  "ultratech-cement-273-mtpa-expansion-december-2026": "companies",
   "petronet-qatar-lng-cut-2027-december-2026": "policy",
   "india-november-cpi-617-december-2026": "policy",
   "myntra-ed-ecommerce-penalty-december-2026": "policy",
