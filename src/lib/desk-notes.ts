@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "ixigo-yatra-corporate-travel-december-2026",
+    title: "Ixigo agreed to buy control of Yatra's India travel business",
+    summary:
+      "Le Travenues Technology Ltd, which runs ixigo, said on 14 December 2026 it would pay ₹110 per share in cash for up to 62.66% of Yatra Online Ltd, including a ₹960 crore first tranche for 55.59% and a SEBI-mandated open offer for as much as 26% of voting shares.",
+    category: "industry",
+    companyOrSector: "Travel / Corporate services",
+    publishedAt: "2026-12-15T05:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("ixigo-yatra-corporate-travel-december-2026"),
+    keyTakeaways: [
+      "Yatra Online Inc said on 14 December 2026 that subsidiaries would sell up to 62.66% of listed Yatra India to ixigo for roughly ₹1,081 crore before the open offer, with the first closing targeted by 15 April 2027.",
+      "The buyers pitched 1,340-plus corporate clients and more than 80,000 hotel tie-ups at Yatra against ixigo's consumer rail, air and bus apps, with plans to layer AI on approvals and expense workflows.",
+      "Nasdaq-listed Yatra also outlined a liquidation path to distribute net cash to its US shareholders and delist after the sale, subject to shareholder votes where holders representing more than 50.1% already promised support.",
+    ],
+    body: [
+      "What's going on here?",
+      "Corporate travel desks still run on negotiated fares, hotel blocks and audit-friendly invoices, while consumer apps win on price discovery and fast refunds. On Sunday 14 December 2026 Yatra Online Inc announced a share purchase agreement to sell control of NSE-listed Yatra Online Ltd to Le Travenues Technology Ltd, the parent of ixigo. The deal values the India business at ₹110 per share in cash. At the first closing ixigo would buy a 55.59% stake for about ₹960 crore and become promoter. SEBI takeover rules require a matching open offer for up to 26% of expanded voting capital at the same price, which could add roughly ₹449 crore if fully accepted. A second seller may offload up to 7.06% after the offer, depending on headroom below the 75% public-float threshold. Filings peg maximum cash outlay near ₹1,408 crore if every open-offer share tenders. Yatra's US parent board also approved a plan to return remaining cash to Nasdaq shareholders and exit US listing once the India sale closes.",
+      "What does this mean?",
+      "India's online travel market is splitting between rail-first apps, airline-led loyalty programs and TMC-style corporate desks. Ixigo had leaned on trains and buses; Yatra built depth with large enterprise accounts and managed hotel inventory. Combined, they can cross-sell consumer tech into corporate workflows and feed hotel supply into leisure apps without rebuilding a TMC from scratch. Integration risk sits in culture and systems: Yatra runs policy-heavy accounts, ixigo markets to mass travellers. Regulators will watch whether public float at Yatra stays above statutory minimums after the open offer. For employees and corporate buyers, continuity clauses and escrow holdbacks matter as much as headline price. Rivals such as MakeMyTrip and Cleartrip must reassure enterprise clients that their own AI roadmaps remain funded.",
+      "Why should I care?",
+      "If you manage company travel policy, expect renewal talks to mention consolidated platforms, data sharing, and whether AI-assisted approvals actually cut reimbursement loops. Corporate card and expense software vendors may see new partnership pitches from the combined group. Investors holding Yatra India shares must decide whether ₹110 cash beats waiting for synergy stories. US holders of Yatra Online should read the proxy on liquidation timing rather than assuming immediate payouts. Watch open-offer acceptance ratios, competition commission filings if thresholds trip, and whether Yatra's promoter group signs non-compete terms. Track ixigo exchange disclosures on financing for the cash consideration and any rival counterbid before the April 2027 long-stop date.",
+    ],
+  },
+  {
+    slug: "nvidia-ltn-compute-equity-stake-december-2026",
+    title: "Nvidia bought about 14% of L&T's LTN Compute AI unit",
+    summary:
+      "Larsen and Toubro told exchanges on 14 December 2026 that Nvidia Corp invested about ₹219 crore for a 14.04% stake in LTN Compute, the Vyomai.AI subsidiary that builds AI-ready data centre capacity in India.",
+    category: "industry",
+    companyOrSector: "Engineering / AI infrastructure",
+    publishedAt: "2026-12-15T05:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("nvidia-ltn-compute-equity-stake-december-2026"),
+    keyTakeaways: [
+      "L&T's filing on 14 December 2026 said Nvidia subscribed to new shares in LTN Compute for roughly ₹2.19 billion at a price that values the unit's expanded equity.",
+      "LTN Compute already runs accelerated computing campuses, including a Chennai site where L&T in November disclosed a large multi-year order to deploy NVIDIA B300 processors for an inference provider.",
+      "The equity tie-up signals chip supply and design alignment as Indian groups chase hyperscale and enterprise AI workloads that need local power, cooling and fibre.",
+    ],
+    body: [
+      "What's going on here?",
+      "Training and serving AI models needs racks of graphics processors, reliable power and skilled operators, not only software licenses. Larsen and Toubro said on 14 December 2026 that US chip designer Nvidia Corp invested about ₹219 crore for a 14.04% stake in LTN Compute Pvt Ltd. LTN sits under Vyomai.AI, the group's push into AI infrastructure. The investment is equity, not a customer order, so Nvidia becomes a shareholder in the entity building data halls rather than only a supplier of chips. The disclosure landed in the same month that L&T announced a separate large contract to add NVIDIA B300 capacity at its Chennai campus for an unnamed inference infrastructure client. Together, the stories show L&T pitching integrated build-and-operate campuses while securing both customer demand and strategic backing from the GPU maker.",
+      "What does this mean?",
+      "Global chip vendors sometimes take small stakes to align roadmaps, prioritise allocations and co-market reference designs. For L&T, minority capital from Nvidia can reassure enterprise clients that future GPU generations will slot into its halls. For Nvidia, a foothold in an Indian builder helps counter localisation pushes and power constraints that make pure imports harder. The stake does not by itself guarantee export orders, but it tightens the relationship beyond transactional chip sales. Competitors such as Tata Communications, Reliance and standalone colocation firms must answer how they source GPUs and capital for expansion. Policymakers watching data localisation and AI sovereignty will note when foreign silicon owners hold equity in domestic shells.",
+      "Why should I care?",
+      "If you buy cloud or colocation services in India, ask providers whether GPU pools are contracted directly with chipmakers or through intermediaries, and how equity partnerships affect allocation during shortages. Investors in L&T should treat Vyomai as a capital-intensive adjacency: equity inflows reduce funding pressure but dilute upside inside the subsidiary. Startups renting inference capacity should compare Chennai and other campuses on power tariffs, latency to end users and contractual pass-through on chip upgrades. Watch further L&T filings on LTN Compute revenue, additional Vyomai fundraising, and whether other hyperscalers demand similar strategic stakes before signing long leases.",
+    ],
+  },
+  {
+    slug: "lalbaba-engineering-ipo-december-2026",
+    title: "Lalbaba Engineering is raising ₹680 crore to double tube capacity",
+    summary:
+      "Kolkata-based Lalbaba Engineering Ltd opened a ₹967 crore IPO on 10 December 2026 with a ₹400–422 price band, earmarking ₹265 crore to expand its Haldia seamless-tube plant and ₹250 crore to repay debt.",
+    category: "industry",
+    companyOrSector: "Engineering / Seamless tubes",
+    publishedAt: "2026-12-15T04:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("lalbaba-engineering-ipo-december-2026"),
+    keyTakeaways: [
+      "The issue combines a ₹680 crore fresh issue with a ₹287 crore promoter offer for sale and was scheduled to close on 14 December 2026 with listing tentatively on 17 December.",
+      "Anchor investors including SBI Mutual Fund, HDFC Mutual Fund and BlackRock funds subscribed to about ₹290 crore ahead of the retail book, per exchange data cited in coverage.",
+      "The company plans to lift cold-finished seamless tube capacity from 85,000 metric tonnes a year to 235,000 tonnes at Haldia, targeting rails, precision forgings and infrastructure orders.",
+    ],
+    body: [
+      "What's going on here?",
+      "Seamless tubes feed boilers, railways and heavy engineering projects where welded pipe cannot meet pressure specs. Lalbaba Engineering Ltd, a Kolkata manufacturer of seamless tubes, precision forgings and rail systems, brought public investors into that capacity chase. Its IPO opened on 10 December 2026 and was set to close on 14 December 2026. The price band runs ₹400 to ₹422 per share, implying roughly ₹5,000 crore post-issue valuation at the top. The ₹967 crore issue mixes a ₹680 crore fresh issue with a ₹287 crore offer for sale by promoters. Before the retail round, anchor books reportedly raised about ₹290 crore from institutions including SBI Mutual Fund, HDFC Mutual Fund and BlackRock vehicles. Net fresh proceeds are earmarked mainly for a ₹265 crore expansion at the Haldia plant and ₹250 crore of debt repayment, with the balance for general corporate purposes.",
+      "What does this mean?",
+      "Capacity additions in industrial pipe are cyclical bets on railways, power and defence capex. Lalbaba's prospectus cited FY26 profit of about ₹71 crore on revenue near ₹1,094 crore, up sharply year on year, which gives investors a recent earnings base but still leaves the story tied to execution timelines for the new lines. Paying down debt alongside expansion reduces interest drag if tube prices soften. For customers, a larger domestic seamless supplier can shorten lead times versus imports when global alloy prices spike. The IPO also tests whether mid-sized manufacturers can still access primary markets while larger IPOs crowd headlines.",
+      "Why should I care?",
+      "Procurement teams in railways, EPC contractors and forge shops should map alternate suppliers before project bids lock tube specs. Investors comparing industrial IPOs should read utilization assumptions for the added 150,000 tonnes and how promoters price the parallel offer for sale. Lenders to the sector may tighten covenants if listing proceeds chiefly retire debt rather than fund working capital. After listing, follow quarterly ramp data from Haldia, order book disclosures on rail and forging contracts, and whether international seamless prices compress margins in FY27.",
+    ],
+  },
+  {
     slug: "india-november-trade-deficit-record-december-2026",
     title: "India's trade gap hit a record $49.6 billion in November",
     summary:
@@ -20664,6 +20736,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "ixigo-yatra-corporate-travel-december-2026": "companies",
+  "nvidia-ltn-compute-equity-stake-december-2026": "policy",
+  "lalbaba-engineering-ipo-december-2026": "markets",
   "india-november-trade-deficit-record-december-2026": "policy",
   "vedanta-lanjigarh-bauxite-crunch-december-2026": "companies",
   "kotak-mahindra-bank-cloud-suspension-december-2026": "companies",

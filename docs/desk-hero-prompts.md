@@ -1826,6 +1826,30 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject left | Gear / forging motif |
 | Metaphor right | Descending duty bars to flat lane |
 
+### `ixigo-yatra-corporate-travel-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Corporate travel platforms consolidate under one owner |
+| Subject right | Departure board / suitcase motif |
+| Metaphor left | Merging route arcs into corporate client blocks |
+
+### `nvidia-ltn-compute-equity-stake-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Chip maker takes equity in domestic AI campus builder |
+| Subject right | Server rack / data-flow motif |
+| Metaphor left | Capital pipe into rising GPU capacity blocks |
+
+### `lalbaba-engineering-ipo-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | IPO funds seamless tube capacity expansion |
+| Subject right | Factory / tube coil silhouette |
+| Metaphor left | Rising capacity bar stack |
+
 ### `irdai-hdfc-ergo-loan-premium-penalty-december-2026`
 
 | Field | Value |
