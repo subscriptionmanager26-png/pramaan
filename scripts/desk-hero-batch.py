@@ -4580,6 +4580,36 @@ def ultratech_cement_273_mtpa_expansion_december(d: ImageDraw.ImageDraw) -> None
     d.line([(680, 560), (1180, 560)], fill=GOLD, width=3)
 
 
+def india_us_interim_trade_deal_signed_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Two linked harbours with tariff bars narrowing between them."""
+    d.rectangle([80, 380, 520, 560], fill=BLUE)
+    d.rectangle([760, 380, 1200, 560], fill=BLUE)
+    d.polygon([(300, 380), (360, 320), (420, 380)], fill=YELLOW)
+    d.polygon([(980, 380), (1040, 320), (1100, 380)], fill=YELLOW)
+    for i, w in enumerate([360, 400, 440]):
+        d.rectangle([560 + i * 24, 480 - i * 40, 720 - i * 24, 480], fill=[RED, GOLD, YELLOW][i])
+    d.line([(520, 200), (760, 200)], fill=GOLD, width=4)
+
+
+def india_motor_insurance_four_section_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Four stacked premium blocks beside a generic car silhouette."""
+    for i, col in enumerate([RED, BLUE, YELLOW, GOLD]):
+        d.rectangle([120, 200 + i * 90, 420, 260 + i * 90], fill=col)
+    d.rounded_rectangle([640, 280, 1120, 520], radius=24, outline=INK, width=4)
+    d.ellipse([740, 460, 840, 520], fill=BLUE)
+    d.ellipse([960, 460, 1060, 520], fill=BLUE)
+
+
+def oyo_prism_ipo_fully_subscribed_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Hotel key tag with bid book filling to the offer line."""
+    d.rounded_rectangle([140, 240, 460, 520], radius=20, fill=RED)
+    d.ellipse([270, 300, 330, 360], fill=YELLOW)
+    d.rectangle([290, 360, 310, 480], fill=GOLD)
+    d.rectangle([640, 200, 1120, 240], fill=GOLD)
+    d.rectangle([640, 280, 1100, 520], fill=BLUE)
+    d.line([(640, 360), (1120, 360)], fill=CREAM, width=6)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -4727,3 +4757,6 @@ if __name__ == "__main__":
     save("kotak-mahindra-bank-cloud-suspension-december-2026", kotak_mahindra_bank_cloud_suspension_december)
     save("sebi-dormant-demat-safeguards-december-2026", sebi_dormant_demat_safeguards_december)
     save("ultratech-cement-273-mtpa-expansion-december-2026", ultratech_cement_273_mtpa_expansion_december)
+    save("india-us-interim-trade-deal-signed-december-2026", india_us_interim_trade_deal_signed_december_2026)
+    save("india-motor-insurance-four-section-december-2026", india_motor_insurance_four_section_december_2026)
+    save("oyo-prism-ipo-fully-subscribed-december-2026", oyo_prism_ipo_fully_subscribed_december_2026)

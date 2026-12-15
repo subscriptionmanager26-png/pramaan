@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-us-interim-trade-deal-signed-december-2026",
+    title: "Modi and Trump signed an interim India-US trade agreement at the G20",
+    summary:
+      "Prime Minister Narendra Modi and US President Donald Trump signed an interim bilateral trade accord on the sidelines of the G20 summit in Florida on 14 December 2026, with New Delhi pledging up to $500 billion of US purchases over five years while both sides prepare domestic steps before full implementation.",
+    category: "industry",
+    companyOrSector: "Trade / Policy",
+    publishedAt: "2026-12-15T11:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-us-interim-trade-deal-signed-december-2026"),
+    keyTakeaways: [
+      "India's commerce ministry said the interim pact aims to lift bilateral goods and services trade toward $500 billion by 2030, with India planning large imports of US energy, aircraft, engines, graphics processors and data-centre equipment over five years.",
+      "New Delhi said sensitive farm lines such as dairy, meat, poultry and cereals stay protected, while Washington agreed to remove some national-security tariffs on eligible Indian aircraft and parts and to soften duties on a limited volume of auto components.",
+      "Reporting on 15 December cited an expected 17% US tariff band on many eligible Indian exports versus higher threatened rates, though final text and entry-into-force timelines were still being worked through in both capitals.",
+    ],
+    body: [
+      "What's going on here?",
+      "Export rules shape where factories hire and what landed prices US buyers see on Indian shirts, shrimp and industrial parts. After nearly two years of on-off talks, Prime Minister Narendra Modi and US President Donald Trump signed an interim bilateral trade agreement on 14 December 2026 during the G20 leaders meeting in Florida. India's Ministry of Commerce and Industry said the deal is the first installment of a broader pact and targets $500 billion of annual bilateral trade by 2030. New Delhi committed to buy up to $500 billion of US goods over five years, listing energy products, commercial aircraft and engines, graphics processors, coking coal and data-centre hardware among the categories. In return India said it would cut or zero out tariffs on a wide range of US industrial and agricultural goods while keeping politically sensitive dairy, meat, poultry and cereal markets fenced. US officials said India also agreed to open or ease access in several service and procurement areas that Washington had flagged. Both governments noted the signed text still faces parliamentary and executive steps at home before duties actually change at the border.",
+      "What does this mean?",
+      "For apparel, leather, seafood and component suppliers, the practical question is the all-in US duty on a container, not the ceremony on stage. Wire reports on 15 December said Indian officials expect many eligible exports to face roughly a 17% US tariff, below the 25% level markets had feared, with about half of India's shipment mix potentially remaining duty-free depending on product lines. That math matters against Bangladesh, Vietnam and China, which face different US rates on overlapping categories. Separate trade press on the same morning said Washington would drop additional Section 232 charges on certain Indian aircraft and parts, which helps aerospace exporters quote US customers without a security surcharge layered on top. The purchase pledge cuts the other way: energy and aircraft orders send dollars outward and will be watched by the Reserve Bank of India and bond investors already tracking a record goods trade deficit. None of this instantly rewrites plant shifts; companies still need legal text, customs codes and implementation notices.",
+      "Why should I care?",
+      "If you run an export desk for textiles, marine products or auto parts, ask your customs broker for the precise HS lines covered and the date duties step down before you reprice US contracts. Importers of US machinery, LNG or GPUs should watch whether purchase MoUs translate into firm orders and how rupee funding is arranged. Households feel this indirectly through fuel and electronics prices, not overnight. Investors should treat Tuesday's exporter stock rallies as a first reaction: several analysts said equity gains faded once traders noticed missing published tariff tables. Follow US Trade Representative notices on the excess-capacity probe, India's notification of tariff cuts on US goods, and commerce ministry sector briefings on textiles, agriculture and aerospace. Ratification timing in both legislatures will decide when the deal moves from handshake to invoice.",
+    ],
+  },
+  {
+    slug: "india-motor-insurance-four-section-december-2026",
+    title: "Car and bike policies now split premiums into four visible sections",
+    summary:
+      "New motor insurance rules for private cars and two-wheelers took effect on 15 December 2026, forcing insurers to show separate premiums for third-party liability, own-damage, personal accident and add-on covers so owners can see what they pay for each piece of protection.",
+    category: "industry",
+    companyOrSector: "Insurance / Motor",
+    publishedAt: "2026-12-15T10:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-motor-insurance-four-section-december-2026"),
+    keyTakeaways: [
+      "Regulators rolled out a four-part policy structure from 15 December 2026 for private cars and two-wheelers after Supreme Court directions in National Insurance Company Ltd versus Smt. Thungala Dhana Laxmi and Others.",
+      "Insurers must quote and bill third-party motor liability, own-damage, compulsory personal-accident cover and optional add-ons as distinct lines rather than a single bundled number.",
+      "The change is meant to let owners drop or adjust own-damage and add-on layers while keeping mandatory third-party protection, especially on older vehicles where full bundles felt expensive.",
+    ],
+    body: [
+      "What's going on here?",
+      "Motor policies in India bundle legal third-party cover with damage protection and optional extras, which made it hard to see which rupees paid for accident liability versus dent repair. From 15 December 2026, new rules require insurers to split private car and two-wheeler policies into four visible sections: third-party liability, own-damage, personal accident cover and add-ons such as zero-depreciation or roadside help. Regulators framed the move after the Supreme Court pushed for clearer pricing in National Insurance Company Ltd versus Smt. Thungala Dhana Laxmi and Others, a case about how compulsory packages were sold to vehicle owners. Companies must show each section's premium on quotes and renewal notices instead of one opaque total.",
+      "What does this mean?",
+      "Third-party cover remains mandatory if you want to drive legally on public roads; the reform changes transparency, not that baseline obligation. Own-damage, which pays for repairs to your car or bike, becomes easier to compare or drop on older vehicles where premiums approached market value. Personal accident and add-on sections can be toggled with clearer trade-offs, which may slow blanket upselling at dealership counters. Insurers will retool policy documents and agent scripts; banks that bundle motor cover with auto loans must align renewal emails to the new layout. The shift does not by itself cut rates, but it makes voluntary trims visible, similar to how health insurers now itemise room-rent and co-pay riders.",
+      "Why should I care?",
+      "If you renew car or bike insurance this month, read all four lines before auto-paying last year's bundle. Owners of older hatchbacks or commuter bikes may save by keeping third-party mandatory cover while dropping own-damage if they self-insure minor repairs. Fleet managers should audit broker templates so compliance teams can prove mandated covers stay in force. Watch Insurance Regulatory and Development Authority circulars on grace periods for legacy policies, whether digital apps display sections before payment, and any court follow-ups if insurers market stripped-down quotes that omit compulsory pieces.",
+    ],
+  },
+  {
+    slug: "oyo-prism-ipo-fully-subscribed-december-2026",
+    title: "Oyo parent Prism's IPO was fully booked on its last subscription day",
+    summary:
+      "Oravel Stays Ltd, marketed as Prism and parent of the Oyo hotel platform, received bids for about 1.55 billion shares against 1.54 billion on offer as of the morning of 15 December 2026, the final day of its roughly $360 million listing.",
+    category: "industry",
+    companyOrSector: "Markets / Hospitality",
+    publishedAt: "2026-12-15T09:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("oyo-prism-ipo-fully-subscribed-december-2026"),
+    keyTakeaways: [
+      "Exchange data cited by Reuters on 15 December 2026 showed Prism's initial public offering fully subscribed on day three of bidding, with about 1.55 billion shares tendered versus 1.54 billion shares available.",
+      "The offer, sized near $360.25 million, had earlier raised about $162.45 million from anchor investors including Singapore's GIC and India's Life Insurance Corporation.",
+      "The issue was scheduled to close on 15 December 2026 after opening on 11 December, following a ₹12 to ₹13 per share price band set earlier in the month.",
+    ],
+    body: [
+      "What's going on here?",
+      "Public market listings test whether long private fundraising stories can convert into repeatable quarterly numbers. Oravel Stays Ltd, the company behind Oyo and branded Prism in marketing materials, saw its initial public offering fully covered on the last subscription day, 15 December 2026. Reuters quoted exchange data showing bids for roughly 1.55 billion shares against 1.54 billion offered as of mid-morning. The IPO is sized at about $360.25 million and had already pulled roughly $162.45 million from anchor investors earlier in the week, including Singapore's GIC and Life Insurance Corporation of India. Retail and institutional books opened on 11 December after the company fixed a ₹12 to ₹13 price band in regulatory filings at the start of the month.",
+      "What does this mean?",
+      "Full subscription on the final day suggests baseline institutional and retail demand cleared the issue, but it does not reveal how far bids sat above the band or how much room anchors left for other funds. Oyo's prospectus narrative leans on asset-light hotel aggregation, franchise recovery after the pandemic years and debt repayment at overseas subsidiaries rather than founder cash-outs. For competing consumer internet listings waiting behind Prism, the bid count sets a reference on appetite for hospitality exposure versus quick-commerce or fintech debuts that dominated 2026 headlines. Hotels and franchise partners will watch whether fresh equity eases delayed payments to property owners, a friction point in past cycles.",
+      "Why should I care?",
+      "If you applied for shares, wait for the registrar's allotment file and listing date rather than leaning on grey-market hints alone. Hotel franchisees should track post-listing working-capital disclosures to see if owner payouts speed up. Employees holding ESOPs need the final issue price to translate paper grants into rupees on listing day. Even if you skip the IPO, Prism's clearance keeps hospitality in the same window as other large primary issues fighting for the same institutional rupees. Follow the basis-of-allotment announcement, first-day trading volume versus the ₹12 floor, and any revised leverage targets in the listing prospectus.",
+    ],
+  },
+  {
     slug: "ixigo-yatra-corporate-travel-december-2026",
     title: "Ixigo agreed to buy control of Yatra's India travel business",
     summary:
@@ -20736,6 +20808,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-us-interim-trade-deal-signed-december-2026": "policy",
+  "india-motor-insurance-four-section-december-2026": "policy",
+  "oyo-prism-ipo-fully-subscribed-december-2026": "markets",
   "ixigo-yatra-corporate-travel-december-2026": "companies",
   "nvidia-ltn-compute-equity-stake-december-2026": "policy",
   "lalbaba-engineering-ipo-december-2026": "markets",
