@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "ambrane-bis-power-bank-licence-december-2026",
+    title: "A hyphen on a power bank label just halted sales at India's market leader",
+    summary:
+      "Reuters reported on 15 December 2026 that Bureau of Indian Standards cancelled Ambrane's only power-bank licence after inspectors found a label mismatch, forcing the Haryana-based brand to stop production and pulling roughly 480 models off Amazon and Flipkart.",
+    category: "industry",
+    companyOrSector: "Consumer electronics / Product standards",
+    publishedAt: "2026-12-15T22:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("ambrane-bis-power-bank-licence-december-2026"),
+    keyTakeaways: [
+      "BIS cancelled Ambrane's sole registration for power banks after a retail label read \"PB 65\" with extra wording while the approved licence listed only \"PB-65\", Reuters cited director Sachin Railhan calling it a typing error on 15 December 2026.",
+      "The company makes more than 2.5 million power banks a year and Counterpoint data cited in the story put its India share near 27%, ahead of Xiaomi and boAt.",
+      "Ambrane's website showed all power banks out of stock on Tuesday while it appealed to reinstate the licence; since 2015 every power bank model sold in India needs BIS registration after safety testing.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian shoppers buying portable chargers online expect a BIS mark because regulators treat lithium packs as safety-critical. Reporting on Tuesday 15 December 2026 said Ambrane, which Reuters described as the country's largest power bank brand, halted factory output in Haryana and stopped sales after BIS cancelled its only licence for the category. Inspectors flagged that one model's retail label read \"PB 65\" and \"65W BoostedSpeed PD Technology\" while the government licence listed the product only as \"PB-65\". The gap was a hyphen and extra marketing words. Ambrane director Sachin Railhan told Reuters it was a typing mistake on the label even though the unit had passed laboratory safety tests. The public registration database shows the 2017 grant as cancelled, and the company's site listed its roughly 480 SKUs out of stock. Ambrane has appealed for reinstatement.",
+      "What does this mean?",
+      "BIS enforcement is literal: a single non-compliant label can void an entire category registration, not just one stock-keeping unit. For a dominant private-label seller, that means every listing on Amazon and Flipkart goes dark at once because the law binds registration to the legal product name, not the factory's intent. Rivals Xiaomi, boAt and smaller importers can pick up shelf space while Ambrane argues paperwork, which is why market share leaders still face sudden revenue gaps. Counterpoint expects India's power bank shipments to grow about 8% in 2026, so demand does not pause when one supplier stops. The episode also reminds brands that fast model refreshes multiply label-review risk when one licence backs hundreds of variants.",
+      "Why should I care?",
+      "If you already ordered an Ambrane pack, watch the seller's refund or substitute policy because fulfilment may stall until BIS restores the licence or redirects you to another registered brand. If you are sourcing electronics for resale, audit label art against the exact licence spelling before print runs. Investors in consumer hardware should treat certification databases as live risk monitors, not archive paperwork. Follow BIS's appeal outcome, whether peers face similar inspections during the festive accessory season, and Ambrane's restock timing on major marketplaces.",
+    ],
+  },
+  {
+    slug: "sebi-avadhut-sathe-recovery-notices-december-2026",
+    title: "Sebi is now chasing ₹10.3 crore in penalties from Avadhut Sathe's trading academy",
+    summary:
+      "On 15 December 2026 Sebi issued recovery notices demanding ₹6.18 crore from Avadhut Sathe Trading Academy and ₹4.12 crore from founder Avadhut Sathe after they failed to pay fines tied to an October order on unregistered investment advice, warning of asset attachment within 15 days.",
+    category: "industry",
+    companyOrSector: "Capital markets regulation",
+    publishedAt: "2026-12-15T23:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sebi-avadhut-sathe-recovery-notices-december-2026"),
+    keyTakeaways: [
+      "Recovery notices dated 15 December 2026 sought ₹6.18 crore from the academy and ₹4.12 crore from Sathe, including the original ₹6 crore and ₹4 crore penalties plus interest and costs from Sebi's October finding on unregistered advisory services.",
+      "Sebi warned it could attach movable and immovable property, freeze bank accounts, appoint a receiver, or seek arrest if dues are not paid within 15 days of receipt.",
+      "A Mumbai special court separately took cognisance on 19 November 2026 of alleged non-compliance with an earlier impounding order linked to the same investigation.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's market regulator can escalate from adjudication orders to coercive recovery when fines stay unpaid. On Tuesday 15 December 2026 Sebi published recovery notices against Avadhut Sathe Trading Academy and founder Avadhut Sathe after they did not pay penalties from an October ruling that found unregistered investment advisory and research analyst services sold through paid programmes, sessions and WhatsApp groups. The notices demanded ₹6.18 crore from the academy and ₹4.12 crore from Sathe, covering the core ₹6 crore and ₹4 crore fines plus interest and recovery costs. Sebi said pay within 15 days or face attachment of property and bank accounts, possible arrest, or appointment of a receiver. Reporting the same week noted a special court in Mumbai issued summons on 19 November 2026 over alleged failure to comply with an earlier impounding direction tied to the probe. The October order already directed roughly ₹546 crore of participant refunds plus market-access curbs, a separate line from these penalty recoveries.",
+      "What does this mean?",
+      "Recovery machinery turns paper penalties into cash-or-assets events. Fifteen-day windows compress timelines for operators who hoped appeals would pause payments. Attachment powers mean rental flats, studio gear, or brokerage balances can move into enforcement without a fresh trial. For retail investors awaiting refunds from the October order, penalty recovery does not automatically accelerate their own cheques, but it shows the regulator is using every tool after publicity-heavy education brands drew scrutiny. Competing tip sellers may see higher compliance spend on registrations or lower marketing aggression. Courts layering criminal summons onto civil recovery raises personal risk for promoters who treated workshops as informal coaching rather than licensed advice.",
+      "Why should I care?",
+      "If you bought courses from this academy, track both refund compliance from the October directions and whether recovery actions freeze accounts that might hold consumer money. Before signing up with any influencer pitch, verify Sebi's public register of investment advisers and research analysts. Financial entrepreneurs should budget for legal registration rather than assuming scale buys forgiveness. Watch whether Sathe pays within the notice window, which properties Sebi targets if not, and whether similar recovery notices hit other education brands after this high-profile case.",
+    ],
+  },
+  {
+    slug: "philips-tata-diagnostic-imaging-local-december-2026",
+    title: "Philips and Tata firms want to build diagnostic imaging gear in India",
+    summary:
+      "Philips, Tata Elxsi and Tata AutoComp signed a non-binding pact on 15 December 2026 to explore local manufacturing of diagnostic imaging systems, combining Dutch medtech know-how with Tata engineering and factory capacity amid fresh medical-device production incentives.",
+    category: "industry",
+    companyOrSector: "Healthcare / Manufacturing",
+    publishedAt: "2026-12-15T22:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("philips-tata-diagnostic-imaging-local-december-2026"),
+    keyTakeaways: [
+      "The three companies announced on 15 December 2026 a memorandum of understanding to study a localised imaging platform that blends hardware, software, artificial intelligence and services; definitive deals still need approvals.",
+      "Philips would contribute imaging and AI expertise, Tata AutoComp manufacturing and supplier networks, and Tata Elxsi medical product design and engineering.",
+      "Philips India chief Bharath Sesha cited the government's PLI 2.0 push for medical devices as supportive policy for deeper domestic production.",
+    ],
+    body: [
+      "What's going on here?",
+      "Hospitals importing MRI, CT and other scanners pay premiums in dollars and wait on spare parts when rupee moves or shipping snarls. On Tuesday 15 December 2026 Philips, Tata Elxsi Ltd and Tata AutoComp said they signed a non-binding memorandum to explore making diagnostic imaging systems in India. The joint statement described an initial goal of a localised platform that folds together equipment, software, artificial intelligence and after-sales service. Philips would bring imaging and AI depth, Tata AutoComp factory skills and vendor ties, and Tata Elxsi product design and compliance engineering. Executives framed the talks around rising demand from expanding insurance cover, new hospital builds and middle-class health spending. Philips India leadership welcomed the medical-device production-linked incentive 2.0 scheme as policy tailwind. The MoU does not commit capital until definitive agreements and board approvals land.",
+      "What does this mean?",
+      "Global medtech brands localise when import duties, service contracts and data-sovereignty rules make in-country plants competitive. A Philips-Tata triangle shortens the path from engineering drawings to stamped sheet metal without forcing Philips to greenfield every supplier relationship. Tata Elxsi's medtech practice can adapt global blueprints to Indian voltage, humidity and regulator filings, while AutoComp's auto supply chain experience translates to precision machining and cable harnesses. If talks mature, private hospital chains could negotiate service-level agreements in rupees and shorten downtime when coils fail. Domestic rivals and hospital groups that already assemble imaging subsystems may face a better-capitalised competitor. Policy risk sits in how fast PLI disbursements arrive versus capex schedules.",
+      "Why should I care?",
+      "If you run a diagnostic centre, ask vendors about domestic content road maps before signing decade-long lease-finance on imported tubes. Insurance and corporate health buyers should model whether local plants eventually trim per-scan tariffs outside tier-one cities. Investors in Tata Group industrials or listed hospital chains should watch for binding joint-venture terms, not headline MoUs. Follow PLI 2.0 rule notifications, any Competition Commission review, and whether Philips transfers software source access or keeps service revenue abroad.",
+    ],
+  },
+  {
+    slug: "nykaa-82-east-acquisition-december-2026",
+    title: "Nykaa agreed to buy 55% of Deepika Padukone's skincare label 82° East",
+    summary:
+      "FSN E-Commerce Ventures Ltd, which runs Nykaa, told exchanges on 15 December 2026 its board approved acquiring up to 55% of DPKA Universal Consumer Ventures, the company behind actress-backed skincare brand 82° East, for up to about ₹40.4 crore.",
+    category: "industry",
+    companyOrSector: "Consumer / E-commerce",
+    publishedAt: "2026-12-15T21:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("nykaa-82-east-acquisition-december-2026"),
+    keyTakeaways: [
+      "Nykaa's 15 December 2026 filing said the deal values the 55% stake in DPKA Universal Consumer Ventures at up to ₹404 million for the 82° East brand portfolio.",
+      "The transaction is a related-party style beauty consolidation: Nykaa already distributes many third-party labels on its app and wants owned margin in premium skincare.",
+      "Exchange alerts described the approval as a majority stake purchase in the celebrity-backed venture without disclosing completion timing.",
+    ],
+    body: [
+      "What's going on here?",
+      "Beauty marketplaces earn thin logistics margins on other people's bottles but fatter returns on house labels they control end to end. On Tuesday 15 December 2026 FSN E-Commerce Ventures Ltd, parent of Nykaa, said its board cleared buying up to 55% of DPKA Universal Consumer Ventures Pvt Ltd, which operates Deepika Padukone-backed skincare line 82° East. Exchange filings put the consideration cap near ₹404 million. Alerts summarised the move as Nykaa taking majority control of the celebrity brand rather than a mere distribution tie-up. Nykaa already sells hundreds of external cosmetics; owning 82° East lets it capture formulation margin and lock marketing stories inside its own app rails. The deal size is modest versus Nykaa's balance sheet, signalling a tuck-in to deepen prestige skincare shelves.",
+      "What does this mean?",
+      "When platforms buy creator brands, they convert influencer traffic into recurring private-label revenue instead of paying commission on each tube. Padukone's audience gives launch heat, while Nykaa's fulfilment and sampling infrastructure can widen tier-two reach if the chemistry portfolio travels well in Indian humidity. Competitors from Tira to Myntra's beauty push may answer with their own celebrity or dermatologist partnerships, lifting customer acquisition costs sector-wide. For suppliers, another owned label means shelf space fights intensify during festive gift sets. Investors should treat the price tag as strategic option value: success depends on repeat purchase rates, not opening-week headlines.",
+      "Why should I care?",
+      "If you shop on Nykaa, expect heavier promotion of 82° East bundles and cross-sells after closing; compare ingredient lists against independent dermatology brands before switching routines. Small beauty founders should prepare for tougher listing negotiations as the platform competes with its own SKUs. Shareholders should read the definitive agreement for earn-outs, inventory commitments, and whether Padukone stays as brand ambassador with skin-in-the-game equity. Watch post-deal revenue disclosure in quarterly filings and whether Nykaa repeats the playbook with other creator lines.",
+    ],
+  },
+  {
+    slug: "india-auto-january-2027-price-hikes-december-2026",
+    title: "Car makers are raising showroom prices again from January 2027",
+    summary:
+      "Maruti Suzuki India Ltd said on 15 December 2026 it will lift prices on select models by up to ₹30,000 from January 2027, its fifth increase this financial year, joining Tata Motors, Mahindra, Hyundai, Kia and JSW MG in passing commodity inflation to buyers.",
+    category: "industry",
+    companyOrSector: "Automobiles / Consumer",
+    publishedAt: "2026-12-15T21:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-auto-january-2027-price-hikes-december-2026"),
+    keyTakeaways: [
+      "Maruti's 15 December 2026 exchange filing announced model-wise hikes up to ₹30,000 ex-showroom Delhi effective January 2027 after earlier increases in June, August, September and November 2026.",
+      "The company cited sustained input-cost pressure despite internal cost-reduction efforts and said it needed to pass part of the burden to customers.",
+      "Reporting the same day listed Tata Motors, Mahindra & Mahindra, Hyundai Motor India, Kia India and JSW MG Motor India as also planning January price revisions on similar commodity grounds.",
+    ],
+    body: [
+      "What's going on here?",
+      "Carmakers usually nudge list prices in small steps so festive discount seasons can absorb part of the shock. On Tuesday 15 December 2026 Maruti Suzuki India Ltd told exchanges it will raise prices on select models by up to ₹30,000 ex-showroom in Delhi from January 2027. The filing called the move its fifth such announcement within financial year 2027 after June, August, September and November rounds, with earlier hikes ranging up to ₹30,000 or a 0.31% weighted average in November. Management said metals, logistics and other inputs kept climbing even after internal cost cuts, so a portion had to reach buyers. Wire copy the same afternoon said Tata Motors, Mahindra & Mahindra, Hyundai Motor India, Kia India and JSW MG Motor India also planned January increases on comparable commodity pressure, making the adjustment an industry pattern rather than a single-company surprise.",
+      "What does this mean?",
+      "Layered hikes matter for household budgets because on-road prices stack registration, insurance and accessory charges on top of ex-showroom moves. When every major OEM shifts together, dealers face less pressure to absorb metals inflation through discounts, especially if loan rates stay elevated after Reserve Bank of India tightening in 2026. Buyers who deferred purchases hoping for post-festival cuts may instead see January quotations jump on hatchbacks and SUVs alike. Fleet and ride-hail operators should rerun per-kilometre models on small cars where list prices move fastest. The industry is betting volume momentum from recent wholesale records can carry modest sticker inflation, but margin recovery at automakers still depends on mix shifting toward SUVs and hybrids.",
+      "Why should I care?",
+      "If you have a booking deposit, ask the dealer whether the January list applies to your VIN or is protected under the old price. Compare finance offers because higher principal changes EMI even when interest rates hold. Investors in auto ancillaries should track December retail registrations for demand elasticity after cumulative hikes breach 1% on several portfolios. Watch January circulars from each OEM, steel and aluminium spot moves, and whether Maruti adds another hike before March 2027 if commodities stay hot.",
+    ],
+  },
+  {
     slug: "grasim-gip-renewables-capital-december-2026",
     title: "BlackRock's infra arm is putting another ₹15 billion into Aditya Birla Renewables",
     summary:
@@ -20904,6 +21024,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "ambrane-bis-power-bank-licence-december-2026": "policy",
+  "sebi-avadhut-sathe-recovery-notices-december-2026": "policy",
+  "philips-tata-diagnostic-imaging-local-december-2026": "companies",
+  "nykaa-82-east-acquisition-december-2026": "companies",
+  "india-auto-january-2027-price-hikes-december-2026": "companies",
   "grasim-gip-renewables-capital-december-2026": "companies",
   "india-november-unemployment-47-december-2026": "policy",
   "india-psu-bond-frontload-december-2026": "markets",
