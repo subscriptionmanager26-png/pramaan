@@ -4610,6 +4610,41 @@ def oyo_prism_ipo_fully_subscribed_december_2026(d: ImageDraw.ImageDraw) -> None
     d.line([(640, 360), (1120, 360)], fill=CREAM, width=6)
 
 
+def grasim_gip_renewables_capital_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Wind turbine and sun disc with capital flow chevrons."""
+    d.polygon([(200, 520), (280, 200), (360, 520)], fill=BLUE)
+    d.rectangle([255, 520, 305, 600], fill=INK)
+    d.ellipse([620, 160, 820, 360], fill=YELLOW)
+    for i in range(4):
+        d.polygon([(900 + i * 40, 480), (940 + i * 40, 440), (980 + i * 40, 480)], fill=GOLD)
+
+
+def india_november_unemployment_47_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Workforce queue narrowing with a falling step line."""
+    for i, h in enumerate([380, 340, 300, 260]):
+        d.rectangle([120 + i * 100, 600 - h, 180 + i * 100, 600], fill=[RED, BLUE, YELLOW, GOLD][i])
+    d.line([(640, 520), (720, 460), (820, 430), (920, 400), (1020, 380)], fill=BLUE, width=6)
+
+
+def india_psu_bond_frontload_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Calendar pages stacking into a bond coupon strip."""
+    for i in range(5):
+        d.rectangle([100 + i * 18, 180 + i * 24, 480 + i * 18, 520 + i * 24], outline=GOLD, width=2)
+    d.rectangle([640, 220, 1120, 280], fill=RED)
+    d.rectangle([640, 320, 1080, 380], fill=BLUE)
+    d.rectangle([640, 420, 1040, 480], fill=YELLOW)
+
+
+def axis_bank_moodys_xg_rating_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Bank column without a government umbrella shield."""
+    d.rectangle([180, 200, 460, 600], fill=BLUE)
+    d.rectangle([220, 240, 420, 320], fill=YELLOW)
+    for y in range(360, 560, 50):
+        d.rectangle([240, y, 400, y + 24], fill=CREAM)
+    d.line([(700, 600), (700, 220)], fill=GOLD, width=4)
+    d.ellipse([760, 220, 1100, 400], outline=RED, width=8)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -4760,3 +4795,7 @@ if __name__ == "__main__":
     save("india-us-interim-trade-deal-signed-december-2026", india_us_interim_trade_deal_signed_december_2026)
     save("india-motor-insurance-four-section-december-2026", india_motor_insurance_four_section_december_2026)
     save("oyo-prism-ipo-fully-subscribed-december-2026", oyo_prism_ipo_fully_subscribed_december_2026)
+    save("grasim-gip-renewables-capital-december-2026", grasim_gip_renewables_capital_december_2026)
+    save("india-november-unemployment-47-december-2026", india_november_unemployment_47_december_2026)
+    save("india-psu-bond-frontload-december-2026", india_psu_bond_frontload_december_2026)
+    save("axis-bank-moodys-xg-rating-december-2026", axis_bank_moodys_xg_rating_december_2026)

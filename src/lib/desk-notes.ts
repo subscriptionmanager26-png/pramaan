@@ -26,6 +26,102 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "grasim-gip-renewables-capital-december-2026",
+    title: "BlackRock's infra arm is putting another ₹15 billion into Aditya Birla Renewables",
+    summary:
+      "Grasim Industries Ltd told exchanges on 15 December 2026 that Global Infrastructure Partners will invest ₹8.2 billion through preference shares and ₹6.8 billion via debentures in Aditya Birla Renewables, while Grasim itself will subscribe ₹600 crore of equity as the group funds wind and solar growth toward India's 500-gigawatt non-fossil target.",
+    category: "industry",
+    companyOrSector: "Renewable energy / Capital markets",
+    publishedAt: "2026-12-15T17:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("grasim-gip-renewables-capital-december-2026"),
+    keyTakeaways: [
+      "Board filings on 15 December 2026 approved GIP EM Star investing ₹820 crore in compulsorily convertible preference shares and ₹680 crore in optionally convertible debentures carrying 7.5% interest in Aditya Birla Renewables.",
+      "Grasim plans a separate ₹599.99 crore equity subscription at ₹10.15 per share, which would lift its stake in the renewables unit toward roughly 80% after shareholder approvals.",
+      "The capital follows GIP's earlier ₹20 billion entry and sits alongside Grasim's Sprng Energy acquisition track, which expanded operating solar and wind capacity toward 9.3 gigawatts.",
+    ],
+    body: [
+      "What's going on here?",
+      "Large wind and solar portfolios need steady equity and long-dated debt because tariffs are fixed for years while panels and turbines are paid for upfront. On Tuesday 15 December 2026 Grasim Industries Ltd, the Aditya Birla Group flagship, said its board cleared a fresh capital package for subsidiary Aditya Birla Renewables Ltd. BlackRock-managed Global Infrastructure Partners, already a minority investor, will put ₹8.2 billion into compulsorily convertible preference shares and ₹6.8 billion into optionally convertible debentures priced at ₹1 lakh each with 7.5% interest. Grasim separately approved subscribing about ₹600 crore of new equity at ₹10.15 per share. Exchange summaries of the filing said Grasim's equity stake could rise to about 80% once allotments complete, subject to Aditya Birla Renewables shareholder votes and amendments to an existing shareholders' agreement involving Essel Mining and Industries Ltd.",
+      "What does this mean?",
+      "Global infra funds often prefer hybrid capital in renewables because project cash flows are predictable but construction timelines slip. Preference and debenture layers let GIP earn a coupon while waiting for conversion into equity when plants stabilise, rather than relying solely on listed Grasim shares. For Grasim, bringing in another ₹15 billion at the holdco level reduces pressure to fund the entire Sprng integration from cement and chemicals cash flows alone. The group has pitched Aditya Birla Renewables as a multi-gigawatt platform after agreeing to buy Shell-linked Sprng Energy assets, so fresh capital signals boards expect execution risk, not just ribbon-cutting. Competing developers such as ReNew, Tata Power renewables and NTPC Green must still line up their own equity partners as auction pipelines stay crowded.",
+      "Why should I care?",
+      "If you invest in listed renewables or utilities, compare how much of each company's expansion is equity-funded versus project debt, because hybrid rounds can dilute upside inside unlisted subsidiaries. Corporate buyers signing long-term power purchase agreements should ask whether counterparties have balance-sheet room to finish plants on schedule. Bond investors in Grasim should watch whether fresh capital stays inside Aditya Birla Renewables or triggers guarantees upstream. Employees in project development teams may see hiring in engineering and land acquisition as gigawatts move from auction wins to commissioning. Follow Aditya Birla Renewables shareholder meeting dates, Competition Commission filings tied to the Sprng closing, and quarterly disclosures on utilisation of the new GIP instruments.",
+    ],
+  },
+  {
+    slug: "india-november-unemployment-47-december-2026",
+    title: "India's unemployment rate eased to 4.7% in November",
+    summary:
+      "Government data released on 15 December 2026 put the national unemployment rate for people aged 15 and above at 4.7% in November, down from 4.9% in October and slightly below the 4.9% median forecast in a Reuters poll of economists.",
+    category: "industry",
+    companyOrSector: "Labour market / Policy",
+    publishedAt: "2026-12-15T16:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-november-unemployment-47-december-2026"),
+    keyTakeaways: [
+      "The Ministry of Statistics release on 15 December 2026 showed the headline unemployment rate at 4.7% in November versus 4.9% in October for workers aged 15 and above.",
+      "Reuters said its poll had expected 4.9%, so the print came in marginally stronger than economist forecasts.",
+      "The monthly update lands after the Periodic Labour Force Survey had already shown third-quarter joblessness easing on rural sowing activity earlier in the autumn.",
+    ],
+    body: [
+      "What's going on here?",
+      "Monthly unemployment readings help households and businesses judge whether hiring is keeping pace with new graduates and migrants entering cities. On Tuesday 15 December 2026 the government published labour indicators for November 2026. The unemployment rate for people aged 15 and above fell to 4.7% from 4.9% in October. Wire services reported that a Reuters poll of economists had centred on 4.9%, so the outcome looked marginally better than expected. The release follows Periodic Labour Force Survey data earlier in the quarter that had shown rural fields absorbing seasonal workers during kharif sowing, while urban joblessness stayed firmer. Monthly prints move faster than quarterly surveys but can bounce with harvest calendars and festival hiring.",
+      "What does this mean?",
+      "A two-tenths drop in one month does not prove a jobs boom, yet it suggests employers did not shed workers broadly as borrowing costs rose through the Reserve Bank of India's recent hikes. Rural strength often reflects farm and informal work that may not show up in formal payroll data, so urban consumers and services firms should still read city vacancy trends separately. For policymakers, a sub-5% headline rate during a tight monetary cycle reduces immediate pressure to launch short-term employment schemes, but it does not answer questions on wages or hours worked. Retailers planning year-end promotions may take comfort that more households had some earned income in November than in October, even if discretionary budgets remain squeezed by food inflation above 6%.",
+      "Why should I care?",
+      "If you manage hiring, treat the November dip as one data point alongside your own applicant pipelines rather than a macro all-clear. Home loan borrowers should still budget for higher EMIs after RBI moves, because job prints rarely offset rate pass-through quickly. Investors in consumer and staffing names should pair this release with the next PLFS quarterly breakdown for urban versus rural splits. Watch December and January readings for post-harvest softening, ministry commentary on gig workers, and whether services exporters add headcount after the India-US trade signing. A rebound toward 5% would remind markets that labour markets lag policy tightening.",
+    ],
+  },
+  {
+    slug: "india-psu-bond-frontload-december-2026",
+    title: "State firms are rushing roughly $4 billion of bond sales before rates climb again",
+    summary:
+      "Merchant bankers told Reuters on 15 December 2026 that Indian state-owned companies plan about $4 billion of debt issues in December to lock in funding costs ahead of expected Reserve Bank of India hikes and heavier state borrowing in the January-March quarter.",
+    category: "industry",
+    companyOrSector: "Bond markets / PSUs",
+    publishedAt: "2026-12-15T16:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-psu-bond-frontload-december-2026"),
+    keyTakeaways: [
+      "Reuters quoted bankers on 15 December 2026 saying PSU issuers want to raise nearly $4 billion this month before borrowing costs potentially rise further in the March quarter.",
+      "REC Ltd and Power Finance Corporation Ltd alone were slated to sell about ₹140 billion of long-dated bonds during the week, after already tapping markets following the RBI's latest 50-basis-point hike.",
+      "Export-Import Bank of India raised ₹40 billion on 15 December, part of a broader calendar where highly rated corporates also planned roughly ₹185 billion of shorter paper.",
+    ],
+    body: [
+      "What's going on here?",
+      "When policy rates climb twice in two months, treasury teams at government-owned lenders and utilities race to sell bonds before investors demand higher coupons. Reporting on Tuesday 15 December 2026 cited merchant bankers saying India's state-run companies intend to raise close to $4 billion through debt sales in December. The rush aims to secure funding ahead of an expected busy January-March period when states typically borrow heavily and analysts foresee more Reserve Bank of India tightening after 75 basis points of hikes in two months, including a half-point move earlier in December. State-run REC Ltd and Power Finance Corporation Ltd were preparing about ₹140 billion of long-duration issues during the week, following a ₹65 billion raise immediately after the latest policy decision. Export-Import Bank of India completed a ₹40 billion sale the same day. Highly rated non-bank lenders also lined up roughly ₹185 billion of shorter-term debt, which could lift overall private placement volumes toward a third consecutive calendar year above ₹10 trillion, according to Prime Database figures cited in the story.",
+      "What does this mean?",
+      "PSU bond yields often track state government securities because insurers, mutual funds and banks buy both from the same liquidity pool. Front-loading supply in December can temporarily satisfy investor demand for long AAA paper, especially when the yield curve for top-rated names stays inverted, rewarding longer tenors. For power-sector borrowers, cheaper locked-in funding flows into transmission and generation loans that downstream discoms and developers repay over decades. If RBI hikes again in early 2027, issuers who waited would pay more, which is why chief executives quoted on bond platforms described delay itself as a risk. Heavy supply can still nudge yields wider for a few sessions, so treasurers balance timing against investor appetite.",
+      "Why should I care?",
+      "If you buy corporate bond funds or direct PSU notes, expect a crowded primary market this month and compare new issue spreads to secondary trading levels before bidding. Home loan borrowers will not feel these trades directly, but sustained PSU issuance can keep long gilt yields elevated, influencing bank fixed-deposit and lending rates with a lag. Equity investors in NBFCs and infra financiers should watch whether REC and PFC pass lower funding costs to project loans or keep margins as risk spreads widen. Follow auction calendars for state borrowing, RBI liquidity operations, and whether December PSU deals price inside or outside recent benchmarks.",
+    ],
+  },
+  {
+    slug: "axis-bank-moodys-xg-rating-december-2026",
+    title: "Moody's assigned Axis Bank its first standalone senior debt rating",
+    summary:
+      "Moody's Ratings said on 15 December 2026 it assigned Axis Bank Ltd a Baa3.xg issuer rating for senior unsecured debt without government support, a first-time assessment of how the private lender's balance sheet would stand on its own in a stress scenario.",
+    category: "industry",
+    companyOrSector: "Banks / Credit ratings",
+    publishedAt: "2026-12-15T15:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("axis-bank-moodys-xg-rating-december-2026"),
+    keyTakeaways: [
+      "Moody's announced on 15 December 2026 a new Baa3.xg issuer rating on Axis Bank's senior unsecured obligations, explicitly excluding extraordinary government support.",
+      "The .xg suffix is Moody's framework for judging a bank's intrinsic credit strength apart from public-sector rescue assumptions.",
+      "The agency left other Axis Bank ratings unchanged in the same action.",
+    ],
+    body: [
+      "What's going on here?",
+      "Global investors lending to Indian banks often ask how a lender would fare if public support were not assumed. On Monday 15 December 2026 Moody's Ratings published a first-time XG issuer rating of Baa3.xg for Axis Bank Ltd, covering senior unsecured debt and similar obligations without factoring in extraordinary government backing. Moody's uses the .xg scale to separate stand-alone franchise strength from ratings that embed sovereign support. The agency noted other existing ratings and assessments on Axis Bank were unaffected in the same release. Axis is among the larger private-sector banks competing for retail deposits, cards and corporate loans after several years of balance-sheet repair following legacy asset quality issues.",
+      "What does this mean?",
+      "A stand-alone investment-grade label gives overseas bond desks a clearer hook for comparing Axis with other private banks and with state-owned peers that often carry higher ratings because of implied sovereign support. It does not by itself lower funding costs, but it can widen the investor base for future senior unsecured issuances or supranational swaps tied to explicit stand-alone metrics. Rating agencies have been nudging Indian banks toward granular disclosure as bad-loan cycles ease and capital buffers rise. For Axis shareholders, the action is a third-party check that management's capital and liquidity stacks look adequate on an intrinsic basis, though macro risks such as unsecured retail delinquencies still sit in forward outlook paragraphs.",
+      "Why should I care?",
+      "If you hold Axis Bank equity or bonds, read the full Moody's report for outlook language on unsecured retail and small-business books rather than stopping at the headline grade. Corporate treasurers comparing credit lines across banks can use stand-alone ratings when deciding how much exposure to concentrate with one counterparty. Depositors should remember that retail balances are subject to local deposit insurance limits regardless of rating labels. Watch whether Axis taps international bond markets referencing the new scale, how rival private banks respond with their own XG requests, and quarterly updates on capital adequacy after RBI's recent rate hikes.",
+    ],
+  },
+  {
     slug: "india-us-interim-trade-deal-signed-december-2026",
     title: "Modi and Trump signed an interim India-US trade agreement at the G20",
     summary:
@@ -20808,6 +20904,10 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "grasim-gip-renewables-capital-december-2026": "companies",
+  "india-november-unemployment-47-december-2026": "policy",
+  "india-psu-bond-frontload-december-2026": "markets",
+  "axis-bank-moodys-xg-rating-december-2026": "markets",
   "india-us-interim-trade-deal-signed-december-2026": "policy",
   "india-motor-insurance-four-section-december-2026": "policy",
   "oyo-prism-ipo-fully-subscribed-december-2026": "markets",
