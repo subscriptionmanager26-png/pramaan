@@ -26,6 +26,102 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "infosys-six-hour-office-attendance-december-2026",
+    title: "Infosys told staff they need six hours in the office each working day",
+    summary:
+      "Reuters reported on 16 December 2026 that Infosys will count a day toward attendance only when employees spend at least six hours at a company office, up from 3.5 hours, with the rule effective 1 January 2027 alongside a clarified ten-days-a-month base-location requirement that excludes leave and holidays.",
+    category: "industry",
+    companyOrSector: "IT services / Workplace policy",
+    publishedAt: "2026-12-16T11:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("infosys-six-hour-office-attendance-december-2026"),
+    keyTakeaways: [
+      "An internal memo seen by Reuters on 16 December 2026 said Infosys will require a minimum of six hours per day in office for attendance credit from 1 January 2027, replacing an earlier 3.5-hour threshold.",
+      "The memo reaffirmed ten working days per month at an employee's designated base location and said holidays and approved leave will not count toward that monthly tally.",
+      "Tata Consultancy Services and Cognizant have tightened return-to-office rules in recent months, citing training and collaboration; Infosys reports third-quarter results on 13 January.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian software exporters hired aggressively during the pandemic when engineers could work from home. Since 2024, several large vendors have been pulling staff back to campuses, partly to mentor fresh graduates and partly to curb off-hours consulting. According to an internal Infosys Ltd memo reviewed by Reuters and reported on Tuesday 16 December 2026, the Bengaluru-based company will raise its minimum in-office time for attendance credit to six hours per day from 1 January 2027. The previous floor was 3.5 hours. The note did not specify which employee grades the change covers. It also restated an existing rule that staff work ten days each month from their assigned base city, and clarified that holidays and leave days no longer count toward that monthly count. Infosys did not respond to Reuters's after-hours email. Peer firms Tata Consultancy Services and Cognizant have issued similar attendance tightening in 2026.",
+      "What does this mean?",
+      "Office minimums change commute budgets, childcare plans, and how much real estate a company needs per thousand employees. Doubling the counted hours pushes more days toward full shifts, which makes hybrid schedules harder to sustain for teams that had been commuting only for half-days. For fresh hires, more face time can speed apprenticeship, but it also raises attrition risk if rivals keep lighter rules. Infosys reports fiscal third-quarter earnings on 13 January 2027, so investors will soon see whether utilisation or wage pressure moved with the policy. The shift does not by itself signal new client demand; it is an operating choice about how work is organised.",
+      "Why should I care?",
+      "If you work at Infosys or a rival IT firm, read your own HR circular before planning January travel. Commuters should budget extra hours at campus gates and parking lots. Corporate tenants in Bengaluru, Pune, and Hyderabad may see steadier weekday footfall even if total headcount growth stays muted. Watch whether Wipro or HCLTech copy the six-hour bar, whether attrition ticks up in campus-heavy locations, and what management says on the January earnings call about utilisation and real-estate costs.",
+    ],
+  },
+  {
+    slug: "india-december-flash-pmi-december-2026",
+    title: "India's private economy grew at its fastest pace in seven months",
+    summary:
+      "HSBC's flash India composite PMI compiled with S&P Global rose to 58.2 in December 2026 from 56.6 in November, the strongest reading since May, as factories and services both accelerated even though hiring stayed modest and business confidence slipped to a five-month low.",
+    category: "industry",
+    companyOrSector: "Macro / Activity survey",
+    publishedAt: "2026-12-16T10:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-december-flash-pmi-december-2026"),
+    keyTakeaways: [
+      "The flash composite PMI printed 58.2 in December 2026 versus 56.6 in November, beating a Reuters poll median near 56.5 and marking the highest level since May.",
+      "Manufacturing rose to 56.5 from 55.7 while services climbed to 57.6 from 56.0; new orders grew at the fastest pace in just over a year and export orders hit the quickest expansion since April.",
+      "Firms still hired only modestly, unfinished work piled up at the fastest rate since July 2025, selling-price inflation hit a four-month high, and business confidence was the weakest in five months.",
+    ],
+    body: [
+      "What's going on here?",
+      "Purchasing managers' surveys arrive weeks before official industrial production and payroll prints, giving an early read on orders and pricing. On Wednesday 16 December 2026, HSBC's flash India composite PMI, compiled with S&P Global, rose to 58.2 from November's 56.6, the strongest private-sector growth pace in seven months and above economists' median forecast of 56.5 in a Reuters poll. Readings above 50 signal expansion. Manufacturing improved to 56.5 from 55.7, its best showing since February, with faster output and domestic orders. Services advanced to 57.6 from 56.0, the highest since May, and export bookings in both sectors accelerated. Reporting tied some export strength to recent trade deals with the United States and Canada that may open shelf space for Indian goods.",
+      "What does this mean?",
+      "Stronger orders without matching hiring mean firms are running hotter on existing teams. Backlogs built at the quickest rate since July 2025, a sign that delivery timelines could stretch if demand persists into the March quarter. Selling prices rose at a four-month high and above the survey's long-run average, led by services, while input costs stayed comparatively mild. That mix can feed retail inflation when November CPI already printed 6.17%, above the Reserve Bank of India's 4% medium-term target for a sixth month. Yet business confidence hit a five-month low, suggesting managers see growth today but worry about rate hikes, oil prices, or margin pressure tomorrow.",
+      "Why should I care?",
+      "If you run a shop or factory, treat the backlog signal as a prompt to confirm supplier lead times before promising festive deliveries. Households should expect service bills to keep firming while goods inflation may lag. Policymakers will read the price components alongside CPI when debating further repo moves. Watch the final December PMI revision, November IIP when it lands, and whether exporters sustain the overseas order bounce into January after currency moves.",
+    ],
+  },
+  {
+    slug: "maharashtra-drought-farmer-relief-december-2026",
+    title: "Maharashtra rolled out a ₹1.27 lakh crore drought relief package for farmers",
+    summary:
+      "Chief Minister Devendra Fadnavis told the state assembly on 15 December 2026 that Maharashtra will spend about ₹57,557 crore on drought assistance across 316 talukas, including ₹2,000 monthly transfers from January to May 2027, and separately waive roughly ₹69,450 crore of pending farm electricity bills.",
+    category: "industry",
+    companyOrSector: "State policy / Agriculture",
+    publishedAt: "2026-12-16T10:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("maharashtra-drought-farmer-relief-december-2026"),
+    keyTakeaways: [
+      "Reporting on 15–16 December 2026 said the relief plan covers 316 drought-affected talukas with direct transfers of ₹2,000 per month for five months starting January 2027 plus crop damage compensation under revised disaster norms.",
+      "Fadnavis also announced a waiver of about ₹69,450 crore in outstanding electricity dues for agricultural pumps up to 7.5 horsepower and free power for larger farm pumps.",
+      "State-owned lenders including Bank of Maharashtra sold off sharply on 16 December as investors weighed how much farm forbearance could squeeze rural credit metrics.",
+    ],
+    body: [
+      "What's going on here?",
+      "When monsoon rain fails across wide swathes of Maharashtra, state governments face simultaneous pressure to support farm incomes and keep the power distribution companies solvent. Addressing the legislative assembly on Monday 15 December 2026, Chief Minister Devendra Fadnavis outlined a drought package worth about ₹57,557 crore for farmers in 316 affected talukas. The plan includes monthly direct transfers of ₹2,000 from January through May 2027, revised crop-loss compensation under central disaster funding rules, and other rural supports reported in wire copies on 16 December. Separately, the government said it would waive roughly ₹69,450 crore of accumulated electricity bills for agricultural pumps up to 7.5 horsepower and supply free power to larger farm connections. The twin announcements aim to ease cash flow for households that irrigate winter crops and livestock.",
+      "What does this mean?",
+      "Waiving tens of thousands of crore in power arrears shifts losses from farmers to state utilities and, ultimately, to state budgets or tariff payers elsewhere. Monthly transfers act like a short income bridge, but they do not replace lost harvest income if soil moisture stays poor into 2027. For banks with heavy rural Maharashtra books, the package can cut repayment capacity even as politicians promise forbearance on electricity. Investors in state-run lenders reacted on Wednesday by selling shares such as Bank of Maharashtra, which fell about 11.5% in early trade according to market reports, even though the policy event is fiscal rather than a change in any one bank's capital.",
+      "Why should I care?",
+      "If you farm in the affected talukas, check local administration websites for enrollment dates on transfers and compensation claims before the January payout window. Urban taxpayers and industrial power users should watch whether Maharashtra adjusts cross-subsidies later in the year. Lender bondholders should track non-performing asset trends in public-sector banks with large state exposure. Follow the state's funding plan for the waivers, any central assistance requests, and whether other drought-hit states copy the electricity amnesty.",
+    ],
+  },
+  {
+    slug: "ajax-veerya-attachments-acquisition-december-2026",
+    title: "Ajax Engineering agreed to pay ₹913 crore for equipment attachment maker Veerya",
+    summary:
+      "Ajax Engineering Ltd's board approved on 16 December 2026 an all-cash deal to buy Veerya Attachments Pvt Ltd, paying ₹913 crore for an initial 85% stake with the balance priced after audited FY27 results, extending the concrete-equipment maker into exported construction and mining attachments.",
+    category: "industry",
+    companyOrSector: "Industrial equipment / M&A",
+    publishedAt: "2026-12-16T11:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("ajax-veerya-attachments-acquisition-december-2026"),
+    keyTakeaways: [
+      "Exchange filings on 16 December 2026 said Ajax will acquire 29.75 lakh shares representing 85% of Veerya for ₹913 crore within 45 days of signing, with the remaining 15% to close after June 2027 based on FY27 audited accounts.",
+      "Veerya reported turnover of about ₹292 crore and profit after tax of ₹72 crore in FY26, up from ₹177.4 crore revenue in FY25, building custom attachments for construction, agriculture, mining and material handling.",
+      "Ajax makes self-loading concrete mixers and batching plants; it described the target as among India's leading attachment exporters and said no regulatory approvals are required.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian capital goods makers have been looking abroad for niches where engineering skill beats labour cost. On Wednesday 16 December 2026, Ajax Engineering Ltd said its board approved acquiring 100% of Veerya Attachments Pvt Ltd in an all-cash transaction. The first tranche buys 85% for ₹913 crore within 45 days of executing the share purchase agreement. The remaining 15% will be priced using Veerya's audited results for fiscal 2027, with completion expected after 30 June 2027. Veerya, incorporated in 2021, manufactures heavy equipment attachments and precision-machined parts for construction, agriculture, forestry, mining and demolition clients. It reported about ₹292 crore of turnover and ₹72 crore profit after tax in FY26. Ajax builds self-loading concrete mixers, batching plants and pumps in Karnataka and cast the deal as a move into a larger global attachments market.",
+      "What does this mean?",
+      "Attachments ride on the same OEM boom as excavators and loaders but carry export margins when designs are proprietary. Ajax gains customers and tool paths it would take years to replicate organically, while Veerya gets balance-sheet capacity to scale foundry and machining lines. Paying roughly three times revenue for a fast-growing exporter signals confidence that Western buyers will keep sourcing from India despite freight and currency swings. Because management said no government approvals are needed, closing risk is mostly integration and working-capital alignment. Competitors in foundry and hydraulics may face a more aggressive bidder on large export contracts.",
+      "Why should I care?",
+      "If you supply forgings or hydraulics to either company, expect purchase managers to consolidate vendors after the first closing. Investors in mid-cap industrials should compare the valuation paid with other attachment peers before chasing the stock move. Equipment renters should watch whether Ajax bundles attachments with mixer sales in domestic tenders. Track the 45-day closing timeline, Veerya's FY27 audit used for the second tranche, and any leverage Ajax takes to fund the ₹913 crore upfront payment.",
+    ],
+  },
+  {
     slug: "jio-credit-bofa-cci-clearance-december-2026",
     title: "India's antitrust watchdog cleared Bank of America for a near-50% stake in Jio Credit",
     summary:
@@ -21048,6 +21144,10 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "infosys-six-hour-office-attendance-december-2026": "companies",
+  "india-december-flash-pmi-december-2026": "policy",
+  "maharashtra-drought-farmer-relief-december-2026": "policy",
+  "ajax-veerya-attachments-acquisition-december-2026": "companies",
   "jio-credit-bofa-cci-clearance-december-2026": "policy",
   "ambrane-bis-power-bank-licence-december-2026": "policy",
   "sebi-avadhut-sathe-recovery-notices-december-2026": "policy",

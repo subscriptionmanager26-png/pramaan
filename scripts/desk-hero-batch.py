@@ -4645,6 +4645,45 @@ def axis_bank_moodys_xg_rating_december_2026(d: ImageDraw.ImageDraw) -> None:
     d.ellipse([760, 220, 1100, 400], outline=RED, width=8)
 
 
+def infosys_six_hour_office_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Office tower with ascending hour blocks."""
+    d.rectangle([160, 200, 480, 580], fill=BLUE)
+    for i in range(4):
+        d.rectangle([200, 520 - i * 70, 440, 560 - i * 70], fill=[RED, YELLOW, GOLD, CREAM][i])
+    d.ellipse([720, 280, 920, 480], fill=YELLOW)
+    d.line([(820, 300), (820, 460)], fill=INK, width=6)
+    d.line([(760, 380), (880, 380)], fill=INK, width=6)
+
+
+def india_december_flash_pmi_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Rising PMI bars beside factory and services icons."""
+    for i, h in enumerate([200, 280, 360, 440]):
+        d.rectangle([120 + i * 80, 580 - h, 180 + i * 80, 580], fill=[RED, BLUE, YELLOW, GOLD][i])
+    d.rectangle([640, 360, 800, 560], fill=BLUE)
+    d.rectangle([860, 300, 1100, 560], fill=RED)
+    d.polygon([(920, 320), (1040, 360), (920, 400)], fill=YELLOW)
+
+
+def maharashtra_drought_farmer_relief_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Dry field motif with relief envelope and power line."""
+    d.rectangle([100, 400, 520, 580], fill=YELLOW)
+    for x in range(140, 500, 60):
+        d.line([(x, 400), (x, 340)], fill=GOLD, width=3)
+    d.rounded_rectangle([640, 220, 1000, 420], radius=16, fill=RED)
+    d.rectangle([680, 480, 1120, 520], fill=BLUE)
+    d.ellipse([760, 500, 800, 540], fill=YELLOW)
+    d.ellipse([1000, 500, 1040, 540], fill=YELLOW)
+
+
+def ajax_veerya_attachments_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Excavator bucket merging with gear exports."""
+    d.polygon([(180, 520), (280, 280), (380, 520)], fill=BLUE)
+    d.rectangle([240, 520, 320, 600], fill=INK)
+    d.polygon([(700, 360), (900, 300), (1100, 380), (900, 440)], fill=RED)
+    d.ellipse([840, 340, 960, 420], fill=YELLOW)
+    d.rectangle([720, 460, 1080, 520], fill=GOLD)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -4799,3 +4838,7 @@ if __name__ == "__main__":
     save("india-november-unemployment-47-december-2026", india_november_unemployment_47_december_2026)
     save("india-psu-bond-frontload-december-2026", india_psu_bond_frontload_december_2026)
     save("axis-bank-moodys-xg-rating-december-2026", axis_bank_moodys_xg_rating_december_2026)
+    save("infosys-six-hour-office-attendance-december-2026", infosys_six_hour_office_december_2026)
+    save("india-december-flash-pmi-december-2026", india_december_flash_pmi_december_2026)
+    save("maharashtra-drought-farmer-relief-december-2026", maharashtra_drought_farmer_relief_december_2026)
+    save("ajax-veerya-attachments-acquisition-december-2026", ajax_veerya_attachments_december_2026)
