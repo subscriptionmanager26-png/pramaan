@@ -4684,6 +4684,44 @@ def ajax_veerya_attachments_december_2026(d: ImageDraw.ImageDraw) -> None:
     d.rectangle([720, 460, 1080, 520], fill=GOLD)
 
 
+def hindalco_rio_tinto_mahan_smelter_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Smelter pots with technology pipe from global partner."""
+    d.rectangle([120, 320, 500, 580], fill=BLUE)
+    for i in range(5):
+        d.ellipse([160 + i * 70, 360, 210 + i * 70, 410], fill=RED if i % 2 else YELLOW)
+    d.rectangle([640, 200, 760, 560], fill=GOLD)
+    d.polygon([(820, 280), (1120, 220), (1120, 520), (820, 580)], fill=BLUE)
+    d.line([(640, 380), (820, 400)], fill=RED, width=8)
+
+
+def maruti_bpcl_fuel_station_service_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Pump canopy with service bay chevrons."""
+    d.polygon([(100, 420), (480, 280), (480, 320), (100, 460)], fill=RED)
+    d.rectangle([140, 460, 440, 580], fill=BLUE)
+    d.rectangle([640, 360, 900, 580], fill=YELLOW)
+    d.polygon([(920, 500), (1100, 440), (1100, 480), (920, 540)], fill=GOLD)
+    d.ellipse([980, 520, 1060, 580], fill=INK)
+
+
+def sudeep_pharma_battery_materials_dahej_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Cell stack with rising capacity blocks."""
+    d.rounded_rectangle([140, 260, 320, 560], radius=20, fill=BLUE)
+    d.rounded_rectangle([200, 300, 280, 520], radius=12, fill=YELLOW)
+    for i, h in enumerate([160, 240, 320, 400]):
+        d.rectangle([560 + i * 90, 580 - h, 620 + i * 90, 580], fill=[RED, BLUE, YELLOW, GOLD][i])
+    d.rectangle([560, 200, 980, 240], fill=RED)
+
+
+def gmdc_gnfc_coal_gasification_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Coal block feeding syngas pipe into chemical stacks."""
+    d.rectangle([120, 400, 280, 580], fill=INK)
+    d.polygon([(300, 480), (520, 420), (520, 540), (300, 580)], fill=RED)
+    d.line([(520, 480), (700, 480)], fill=GOLD, width=10)
+    d.rectangle([700, 280, 820, 560], fill=BLUE)
+    d.rectangle([860, 320, 960, 520], fill=YELLOW)
+    d.ellipse([1000, 360, 1120, 480], fill=RED)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -4842,3 +4880,7 @@ if __name__ == "__main__":
     save("india-december-flash-pmi-december-2026", india_december_flash_pmi_december_2026)
     save("maharashtra-drought-farmer-relief-december-2026", maharashtra_drought_farmer_relief_december_2026)
     save("ajax-veerya-attachments-acquisition-december-2026", ajax_veerya_attachments_december_2026)
+    save("hindalco-rio-tinto-mahan-smelter-december-2026", hindalco_rio_tinto_mahan_smelter_december_2026)
+    save("maruti-bpcl-fuel-station-service-december-2026", maruti_bpcl_fuel_station_service_december_2026)
+    save("sudeep-pharma-battery-materials-dahej-december-2026", sudeep_pharma_battery_materials_dahej_december_2026)
+    save("gmdc-gnfc-coal-gasification-december-2026", gmdc_gnfc_coal_gasification_december_2026)

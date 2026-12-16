@@ -26,6 +26,102 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "hindalco-rio-tinto-mahan-smelter-december-2026",
+    title: "Hindalco and Rio Tinto agreed to explore adding 375,000 tonnes of smelter capacity",
+    summary:
+      "On 16 December 2026, Hindalco Industries and Rio Tinto signed a non-binding memorandum to study a joint venture that would expand primary aluminium smelting at Hindalco's Mahan plant in Madhya Pradesh by roughly 375,000 tonnes a year, with Rio Tinto taking a minority stake and licensing its smelting technology.",
+    category: "industry",
+    companyOrSector: "Metals / Aluminium",
+    publishedAt: "2026-12-16T17:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("hindalco-rio-tinto-mahan-smelter-december-2026"),
+    keyTakeaways: [
+      "Exchange and company statements on 16 December 2026 said the proposed Mahan expansion would add about 375,000 tonnes per annum of primary aluminium smelting capacity.",
+      "Rio Tinto would hold a minority stake in the joint venture and license smelting technology; Hindalco would supply integrated manufacturing and shared infrastructure at Singrauli.",
+      "The MoU is non-binding. Definitive agreements, investment splits, and regulatory approvals are still under discussion.",
+    ],
+    body: [
+      "What's going on here?",
+      "India still imports a meaningful share of primary aluminium even as auto, grid, and packaging demand rises. Smelters need both cheap power and proven cell technology to expand without blowing out capex. On Wednesday 16 December 2026, Hindalco Industries, the Aditya Birla Group metals flagship, and Anglo-Australian miner Rio Tinto announced a memorandum of understanding to explore a strategic joint venture at Hindalco's existing Mahan smelter complex in Singrauli district, Madhya Pradesh. The companies said the study targets roughly 375,000 tonnes per year of additional primary smelting capacity. Rio Tinto would take a minority equity stake and license its smelting technology, while Hindalco would contribute plant infrastructure and operating know-how. The MoU also mentions possible technology exclusivity and co-investment on future India projects, but executives stressed that binding terms, capital amounts, and approvals remain open.",
+      "What does this mean?",
+      "Pairing an Indian integrated producer with a global technology licensor is a way to add tonnes without reinventing the potline design in-house. Rio Tinto gains a lower-capital path into a market tied to power grids, electric wiring, and renewable hardware, while Hindalco shores up upstream metal supply ahead of downstream rolling and recycling growth. Nothing is committed until definitive agreements and regulatory clearances land, so customers should not treat the 375,000-tonne figure as scheduled output yet. If the venture proceeds, competitors such as Vedanta and NALCO face a rival with refreshed technology at an existing power-advantaged site. Power tariffs and carbon rules at Mahan will still decide whether the metal is cost-competitive.",
+      "Why should I care?",
+      "If you buy aluminium sheet, extrusions, or cable, watch whether this expansion eventually eases import dependence or simply replaces other domestic tonnes. Power-intensive industries in Madhya Pradesh should track any state announcements on industrial electricity for the smelter belt. Investors in Hindalco should read future filings for capex guidance, Rio Tinto's stake cap, and execution timelines rather than treating the MoU as instant capacity. Watch for definitive JV documents, environmental clearances, and Hindalco's next capacity disclosure on earnings calls.",
+    ],
+  },
+  {
+    slug: "maruti-bpcl-fuel-station-service-december-2026",
+    title: "Maruti Suzuki will put service bays inside select BPCL petrol pumps",
+    summary:
+      "Maruti Suzuki India and Bharat Petroleum Corporation signed a memorandum on 16 December 2026 to open vehicle service facilities at selected BPCL fuel retail outlets, extending a network that already spans about 6,200 touchpoints across roughly 3,100 towns.",
+    category: "industry",
+    companyOrSector: "Autos / Fuel retail",
+    publishedAt: "2026-12-16T17:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("maruti-bpcl-fuel-station-service-december-2026"),
+    keyTakeaways: [
+      "An exchange filing on 16 December 2026 said Maruti Suzuki and BPCL will set up Maruti-branded service facilities at select company-owned fuel stations nationwide.",
+      "Maruti already lists about 6,200 service locations across nearly 3,100 cities and towns; BPCL is pitching its outlets as mobility hubs beyond fuel.",
+      "The companies did not disclose how many sites will launch first or a rollout calendar in the initial announcement.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian car parc keeps growing, and owners expect quick servicing without driving deep into dealer districts. Fuel retailers, meanwhile, want more reasons for cars to stop beyond a fill-up. On 16 December 2026, Maruti Suzuki India Ltd and Bharat Petroleum Corporation Ltd told exchanges they signed a memorandum of understanding to open Maruti service facilities at selected BPCL pumps. Maruti cited an existing after-sales footprint of about 6,200 service points in nearly 3,100 cities and towns. BPCL's marketing director framed the tie-up as part of a broader shift toward energy stations that also offer convenience and mobility services. Specific site counts, formats, and timing were not published in the first filing.",
+      "What does this mean?",
+      "Co-locating authorized service with highway and urban pumps can shorten wait times for routine maintenance, especially where standalone workshops are sparse. For Maruti, it is a cheaper way to add touchpoints than building full dealerships, though complex repairs will still funnel to larger service centres. For BPCL, service traffic can stabilize non-fuel income as EV penetration slowly rises in some cities. Rivals such as Indian Oil and Hindustan Petroleum have their own non-fuel partnerships, so expect similar announcements if the pilot draws footfall. Workshop capacity, spare-parts logistics, and warranty billing systems will determine whether the model scales beyond a headline MoU.",
+      "Why should I care?",
+      "If you drive a Maruti, ask your dealer whether a nearby BPCL pump will accept warranty jobs before changing your service routine. Fleet operators on national highways may shorten downtime if pump-side bays handle scheduled maintenance during refuelling stops. Competitor automakers should monitor uptake and copy the format if customer satisfaction scores rise. Watch the first list of live locations, any tariff alignment with existing Maruti service rates, and whether BPCL expands the concept to other OEM partners.",
+    ],
+  },
+  {
+    slug: "sudeep-pharma-battery-materials-dahej-december-2026",
+    title: "Sudeep Pharma pledged ₹1,200 crore for a Dahej battery materials plant",
+    summary:
+      "Sudeep Pharma said on 16 December 2026 that subsidiary Sudeep Advanced Materials signed a Gujarat government memorandum for about ₹1,200 crore of investment toward up to 200,000 tonnes per year of battery materials capacity at Dahej, with a 25,000-tonne first phase under construction for a June 2027 start.",
+    category: "industry",
+    companyOrSector: "Battery materials / Chemicals",
+    publishedAt: "2026-12-16T17:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sudeep-pharma-battery-materials-dahej-december-2026"),
+    keyTakeaways: [
+      "The 16 December 2026 filing said Sudeep Advanced Materials signed a Vibrant Gujarat MoU for roughly ₹1,200 crore at Dahej targeting 200,000 MTPA of battery materials across phases.",
+      "Phase one with 25,000 MTPA is already under construction, with production expected by June 2027, according to company statements.",
+      "Management said the subsidiary is among the first firms outside China to scale commercial battery-material technology, branching out from pharmaceutical excipients.",
+    ],
+    body: [
+      "What's going on here?",
+      "Cell makers and EV assemblers want local cathode and specialty chemical supply to cut shipping risk and currency exposure. Gujarat's petrochemical belt has become a default address for large chemical investments. On Wednesday 16 December 2026, Vadodara-based Sudeep Pharma Ltd said its wholly owned unit, Sudeep Advanced Materials Pvt Ltd, signed a memorandum with the Gujarat government under the Vibrant Gujarat platform. The plan targets about ₹1,200 crore of spending at Dahej for battery materials manufacturing with a headline capacity of up to 200,000 metric tonnes per year across phases. Phase one, sized at 25,000 MTPA, is already under construction, with production slated for June 2027. The parent built its name in pharma excipients and now describes the project as a diversification into energy-storage inputs.",
+      "What does this mean?",
+      "Announced tonnage is aspirational until each phase is financed, permitted, and sold to battery customers. Still, adding domestic precursor and specialty chemical capacity can shorten lead times for Indian pack makers that today import much of their bill of materials. Competing excipient and fine-chemical firms may scout similar MoUs if state incentives stay attractive. Quality certification and long-term offtake contracts will matter more than ground-breaking photos. Failure to secure automotive-grade qualifications would leave the plant reliant on industrial or export niches with thinner margins.",
+      "Why should I care?",
+      "If you source cells or packs in India, track Sudeep's qualification timelines against your 2027 model launches. Chemical engineers and plant operators in Gujarat may see hiring waves if construction stays on the June 2027 target. Investors should treat the ₹1,200 crore figure as a capex envelope subject to phase gates, not a single-year spend. Watch environmental clearances, customer tie-ups with battery OEMs, and whether peers such as Tata Chemicals or specialty importers respond with their own capacity adds.",
+    ],
+  },
+  {
+    slug: "gmdc-gnfc-coal-gasification-december-2026",
+    title: "GMDC and GNFC will spend a year studying coal-to-chemicals via gasification",
+    summary:
+      "Gujarat Mineral Development Corporation and Gujarat Narmada Valley Fertilizers and Chemicals signed a memorandum on 16 December 2026 to assess a coal-to-chemicals value chain using gasification technology, with a one-year joint study before any investment decision.",
+    category: "industry",
+    companyOrSector: "PSU chemicals / Coal",
+    publishedAt: "2026-12-16T16:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("gmdc-gnfc-coal-gasification-december-2026"),
+    keyTakeaways: [
+      "Exchange intimation on 16 December 2026 said GMDC and GNFC will explore a coal-to-chemicals route through gasification and evaluate the full value chain over the next year.",
+      "GMDC mines lignite and other minerals in Gujarat; GNFC produces fertilizers and industrial chemicals including at complexes tied to feedstock imports.",
+      "The MoU is exploratory. Plant location, coal supply, capital cost, and offtake contracts are not fixed in the initial disclosure.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's chemicals industry still leans on imported feedstocks, while policymakers push cleaner use of domestic coal through gasification instead of burning it as-is. State-owned miners and fertilizer producers occasionally team up to test whether synergy beats standalone projects. On 16 December 2026, Gujarat Mineral Development Corporation Ltd and Gujarat Narmada Valley Fertilizers and Chemicals Ltd informed exchanges they signed a memorandum to explore a coal-to-chemicals value chain based on gasification. The partners committed to a one-year assessment of technology options, logistics, and economics before deciding whether to invest. GMDC supplies lignite and other minerals inside Gujarat; GNFC runs fertilizer and chemical plants that depend on steady feedstock and gas availability.",
+      "What does this mean?",
+      "Gasification can convert solid fuel into syngas for ammonia, methanol, or other intermediates, but plants are capital heavy and sensitive to coal quality and carbon rules. A joint study lets GNFC test feed security without immediately booking multiyear capex, while GMDC looks for higher-value outlets beyond raw fuel sales. National policy already nudges coal gasification through various central schemes, so a Gujarat proof-of-concept could attract state subsidies if economics work. Rivals in petrochemicals will watch whether the study favors imported technology licensors or domestic engineering partners. None of this shortens GNFC's near-term urea or caprolactam supply chains until steel is on the ground.",
+      "Why should I care?",
+      "Farmers and industrial buyers of GNFC products should not expect price changes from an MoU alone. If you invest in PSU miners or fertilizer names, treat the announcement as option value, not earnings guidance. Policy readers should compare this study with Coal India and other state gasification pilots to see whether Gujarat commits capital in 2027 budgets. Watch the partners' study conclusions, any site announcement, and central clearances on coal allotment before assuming new chemical tonnes.",
+    ],
+  },
+  {
     slug: "infosys-six-hour-office-attendance-december-2026",
     title: "Infosys told staff they need six hours in the office each working day",
     summary:
@@ -21144,6 +21240,10 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "hindalco-rio-tinto-mahan-smelter-december-2026": "companies",
+  "maruti-bpcl-fuel-station-service-december-2026": "companies",
+  "sudeep-pharma-battery-materials-dahej-december-2026": "companies",
+  "gmdc-gnfc-coal-gasification-december-2026": "companies",
   "infosys-six-hour-office-attendance-december-2026": "companies",
   "india-december-flash-pmi-december-2026": "policy",
   "maharashtra-drought-farmer-relief-december-2026": "policy",

@@ -1858,6 +1858,38 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Bank counter / policy scroll |
 | Metaphor left | Premium bar above approved dotted line |
 
+### `hindalco-rio-tinto-mahan-smelter-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Licensed smelting tech adds primary aluminium tonnes |
+| Subject right | Stylised smelter potline |
+| Metaphor left | Technology pipe from partner block |
+
+### `maruti-bpcl-fuel-station-service-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | After-sales service moves to fuel retail forecourts |
+| Subject right | Generic fuel pump canopy |
+| Metaphor left | Service bay chevrons beside pump |
+
+### `sudeep-pharma-battery-materials-dahej-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Domestic battery chemical capacity scales in phases |
+| Subject right | Abstract cell cross-section |
+| Metaphor left | Rising MTPA capacity blocks |
+
+### `gmdc-gnfc-coal-gasification-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Coal gasification feedstock for downstream chemicals |
+| Subject right | Coal block / mine motif |
+| Metaphor left | Syngas pipe into reactor stacks |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.
