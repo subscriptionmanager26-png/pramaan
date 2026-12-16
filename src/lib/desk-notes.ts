@@ -26,6 +26,30 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "jio-credit-bofa-cci-clearance-december-2026",
+    title: "India's antitrust watchdog cleared Bank of America for a near-50% stake in Jio Credit",
+    summary:
+      "The Competition Commission of India approved on 15 December 2026 a plan for a Bank of America subsidiary to take up to 49.9% of Jio Credit, the lending unit of Jio Financial Services, on terms worth up to about ₹18,268 crore through shares and warrants agreed in August.",
+    category: "industry",
+    companyOrSector: "Financial services / Regulation",
+    publishedAt: "2026-12-16T01:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("jio-credit-bofa-cci-clearance-december-2026"),
+    keyTakeaways: [
+      "CCI cleared NB Holdings Corporation, a wholly owned Bank of America unit, to acquire up to 49.90% of Jio Credit after an August 2026 framework that caps the package near ₹18,268.22 crore, about $1.9 billion, via equity and warrants.",
+      "Reporting on 15 December 2026 noted Jio Credit reached assets under management of roughly ₹30,667 crore within two years of launch, while the proposed price sits near 2.5 times estimated net worth.",
+      "The clearance is a minority investment that leaves Jio Financial in control; CCI's detailed order and the first share subscription tranche are still pending.",
+    ],
+    body: [
+      "What's going on here?",
+      "Foreign banks cannot casually buy large chunks of Indian lenders. Every sizable deal needs competition scrutiny and central-bank fit tests. On Tuesday 15 December 2026 India's Competition Commission approved a plan for NB Holdings Corporation, a wholly owned unit of Bank of America, to take up to 49.9% of Jio Credit, the consumer-lending arm of Jio Financial Services Ltd. The terms were framed in August 2026: up to ₹18,268.22 crore, roughly $1.9 billion, through a mix of equity shares and warrants that convert later, so not all cash moves on day one. Exchange filings describe the stake landing at 49.90% after conversion. Reporting the same week said Jio Credit crossed about ₹30,667 crore of assets under management by 30 June 2026, within two years of starting operations. CCI's full order text is still to be published.",
+      "What does this mean?",
+      "The clearance shows regulators will let a global bank buy a large minority in a young NBFC-style lender when the Indian promoter keeps control. Warrants let Bank of America scale exposure as Jio Credit grows without forcing an immediate ₹18,000 crore equity cheque. Paying a premium to book value signals confidence in loan origination on Jio's digital rails, but also prices in execution risk on collections and funding costs. For rivals in unsecured and secured retail credit, deeper foreign capital at Jio raises the bar on balance-sheet firepower. For Bank of America, the stake is tiny against its $300 billion-plus market value, but it is a toehold in India's consumer-finance boom rather than a near-term earnings driver. Competition law clearance is one gate; RBI fit-and-proper norms and actual warrant conversion schedule are the next checks.",
+      "Why should I care?",
+      "If you borrow from fintech-linked lenders, watch whether well-funded balance sheets translate into tighter pricing or faster approvals once subscriptions close. Investors in Jio Financial should track CCI's detailed order, the first tranche of share issuance, and loan-book growth versus cost of funds in quarterly filings. Competing NBFCs may need to answer with their own capital partners or accept slower scale. Follow RBI comments on foreign ownership in lending, any protest from domestic banks on level playing field, and Jio Credit's disclosed NPA trends after the stake money lands.",
+    ],
+  },
+  {
     slug: "ambrane-bis-power-bank-licence-december-2026",
     title: "A hyphen on a power bank label just halted sales at India's market leader",
     summary:
@@ -21024,6 +21048,7 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "jio-credit-bofa-cci-clearance-december-2026": "policy",
   "ambrane-bis-power-bank-licence-december-2026": "policy",
   "sebi-avadhut-sathe-recovery-notices-december-2026": "policy",
   "philips-tata-diagnostic-imaging-local-december-2026": "companies",
