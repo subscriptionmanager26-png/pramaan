@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-eu-fta-brussels-signed-december-2026",
+    title: "India and the European Union signed a trade pact in Brussels",
+    summary:
+      "Prime Minister Narendra Modi and EU leaders formalised the India-European Union free trade agreement in Brussels on 16 December 2026, with the European Commission saying most European goods will face lower Indian tariffs and wine duties will cap at 30% instead of up to 140%.",
+    category: "industry",
+    companyOrSector: "Trade policy / India-EU",
+    publishedAt: "2026-12-16T22:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-eu-fta-brussels-signed-december-2026"),
+    keyTakeaways: [
+      "Wire reports on 16 December 2026 said Modi signed the long-negotiated India-EU FTA alongside European Council and Commission presidents in Brussels.",
+      "The European Commission said tariffs on most European exports to India will be lowered or removed, with wine import duties capped at 30% versus levels that reached about 140%.",
+      "Olive oil tariffs into India are set to be scrapped under the pact text cited in reporting, while the Commission projected EU exports to India could rise about 54% by 2037 versus current levels.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian exporters and European consumer-goods makers have waited years for a single rule book covering goods, services and investment between the two markets. On Wednesday 16 December 2026, Prime Minister Narendra Modi joined European Council President Antonio Costa and European Commission President Ursula von der Leyen in Brussels to sign the India-European Union free trade agreement. Von der Leyen called it a landmark deal in public remarks carried by global wires. The European Commission said the pact will lower or eliminate tariffs on the vast majority of products traded between the regions. Examples cited include cutting India's wine import duties to a 30% ceiling from rates that ran as high as about 140%, and removing tariffs of up to 40% on olive oil. The Commission estimated EU exports to India could increase by roughly 54% by 2037 compared with today's volumes. The agreement still needs consent from the European Parliament and domestic ratification steps on both sides before every clause is fully enforceable.",
+      "What does this mean?",
+      "For importers of European wine, cheese, machinery and branded apparel, phased duty relief can change landed costs versus suppliers from other regions once customs notifications match the signed text. Indian exporters of textiles, engineering goods, pharmaceuticals and IT services typically care more about rules of origin and sanitary certificates than headline tariff tables, but lower European barriers can open shelf space if paperwork is ready on day one. Provisional application, which EU law often uses to start tariff cuts before every legislature finishes, could shorten the lag between signature and first port-level changes. Retailers and distributors still need product-level classification work; a signed text does not by itself retag every harmonised code at the border.",
+      "Why should I care?",
+      "If you source European inputs or sell into EU supermarkets, ask your customs broker which tariff lines in your product codes are scheduled to change and whether cumulation rules let you blend Indian and EU content. Shoppers watching premium wine or olive oil prices should track Indian finance ministry notifications mirroring the concessions. Logistics firms and certification agencies often see tender activity when large FTAs go live. Watch European Parliament debate calendars, Official Journal publication of schedules, and Indian customs circulars before you reprice long-term supply contracts.",
+    ],
+  },
+  {
+    slug: "reliance-repsol-ongc-venezuela-december-2026",
+    title: "Reliance Industries is set to join Repsol and ONGC in a Venezuelan oil project",
+    summary:
+      "Three people close to the talks told Reuters on 16 December 2026 that Reliance Industries expects to sign with Spain's Repsol and Oil and Natural Gas Corporation to develop heavy crude in Venezuela's Orinoco Belt, splitting a production sharing contract three ways.",
+    category: "industry",
+    companyOrSector: "Oil & gas / Refining",
+    publishedAt: "2026-12-16T21:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("reliance-repsol-ongc-venezuela-december-2026"),
+    keyTakeaways: [
+      "Reuters reported on 16 December 2026 that Reliance Industries could sign as soon as Wednesday to enter the Petrocarabobo heavy oil project with Repsol and ONGC.",
+      "The deal would convert the prior joint venture structure into a production sharing contract with Repsol, Reliance and ONGC each holding about one-third, according to two sources.",
+      "Reliance has been a long-standing buyer of Venezuelan heavy crude for its Jamnagar refining complex while ONGC and Repsol already held minority stakes in the original venture configuration.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian refiners built deep conversion units to run Venezuelan heavy grades, but upstream ownership in the Orinoco Belt has swung with sanctions, law changes and PDVSA's finances. On Wednesday 16 December 2026, Reuters cited three sources saying Reliance Industries is expected to join Spain's Repsol and state-run ONGC in developing the Petrocarabobo heavy crude project in Venezuela, with signatures possible the same day. Reliance has imported large volumes of Venezuelan crude for years yet stayed out of equity production until now. Under the prior joint venture, Venezuela's PDVSA held 60% while Repsol, ONGC and Malaysia's Petronas each held 11% and smaller Indian firms held the rest. Adding Reliance is expected to reshape the vehicle into a production sharing contract with Repsol, Reliance and ONGC each taking roughly one-third, two sources said. Venezuela has signed dozens of oil contracts after rewriting its hydrocarbon law in January to ease private operating terms.",
+      "What does this mean?",
+      "Upstream equity gives Reliance more influence over barrels that feed Jamnagar's cokers, though political risk and payment routes remain central. ONGC and Repsol gain a refining customer as partner rather than only as buyer, which can align field spending with offtake. Production sharing contracts shift some fiscal risk to investors while promising a share of output when fields deliver. None of this guarantees near-term volume; Orinoco projects need heavy capex and stable logistics. Rival Indian refiners without equity ties still depend on spot markets or other term contracts if Venezuelan flows shift.",
+      "Why should I care?",
+      "If you trade heavy crude or run west coast refineries, watch whether the pact unlocks incremental barrels bound for India or mostly reshuffles existing contracts. Engineering and oilfield services firms with Latin America desks may see bidding if work programmes restart. Investors in Reliance, ONGC or Repsol should read eventual exchange filings for capex guidance, sanction exposure and accounting treatment rather than treating signature day as production day. Follow official announcements from the companies, U.S. and EU sanction guidance, and shipment data from Jamnagar.",
+    ],
+  },
+  {
+    slug: "bhim-bank-upi-backend-december-2026",
+    title: "BHIM wants to run the UPI engine inside more bank apps",
+    summary:
+      "NPCI BHIM Services said on 16 December 2026 it is in advanced talks with three to four lenders to license its payments stack after powering about one million daily UPI transactions for Canara Bank, while average ticket sizes on the BHIM app fell 30-40% as small everyday payments grew.",
+    category: "industry",
+    companyOrSector: "Payments / UPI",
+    publishedAt: "2026-12-16T21:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bhim-bank-upi-backend-december-2026"),
+    keyTakeaways: [
+      "Managing director Lalitha Nataraj told reporters in Ahmedabad on 16 December 2026 that BHIM is negotiating with three to four banks to supply backend UPI technology, building on Canara Bank's live integration.",
+      "Canara Bank's app processes close to one million UPI transactions a day using BHIM's processing layer, according to company statements cited in trade press.",
+      "BHIM said its platform handled about 290 million transactions in November 2026, up from 147 million a year earlier, while average ticket size fell 30-40% as small-value payments gained share.",
+    ],
+    body: [
+      "What's going on here?",
+      "Most Indians pay through a handful of large third-party UPI apps, while state-owned banks want their own mobile channels to keep customers without rebuilding every switch from scratch. NPCI BHIM Services operates the BHIM consumer app and also sells payment rails to lenders. On Wednesday 16 December 2026, chief executive Lalitha Nataraj told reporters in Ahmedabad that the company is in advanced discussions with three to four banks to plug BHIM's backend into their apps, following a partnership with Canara Bank that already routes close to one million UPI transactions a day. Nataraj said BHIM does not aim to win market share by battling PhonePe or Google Pay head on; instead it wants federated growth through bank partnerships and by distributing banks' loans and cards on its app. Company data showed monthly transaction volumes rising to about 290 million in November 2026 from 147 million a year earlier, with value handled at roughly ₹30,520 crore.",
+      "What does this mean?",
+      "Licensing a shared stack can shorten time to market for mid-sized banks that lack scale to match big-tech payment budgets. If more lenders adopt the same processor, interoperability for users stays intact while competition shifts to front-end loyalty and deposit products. BHIM's falling average ticket size, down 30-40% over the past year, suggests users are paying tea stalls and rides rather than only rent-sized transfers, which is how the National Payments Corporation of India wants digital cash to behave. Market share for the standalone BHIM app remains near 1.2% with about 15 million monthly actives, so backend deals matter more than consumer rankings.",
+      "Why should I care?",
+      "If you bank with a state-owned lender, ask whether your app's UPI reliability improves when the BHIM stack goes live and whether rewards stay on your bank's channel instead of a third-party wallet. Merchants should still compare merchant discount rates and dispute processes, which vary by acquirer, not just by UPI rail. Fintech vendors competing for bank contracts face a government-backed alternative pitch. Watch which banks sign, uptime disclosures, and whether BHIM's small-ticket growth translates into higher deposit or loan cross-sell.",
+    ],
+  },
+  {
+    slug: "am-naik-lt-legacy-december-2026",
+    title: "AM Naik, who guarded Larsen and Toubro's independence, died at 84",
+    summary:
+      "Anil Manibhai Naik, who led Larsen and Toubro from near-hostile takeover battles into a diversified engineering and technology conglomerate, died on 16 December 2026 after a nearly six-decade career with the company.",
+    category: "industry",
+    companyOrSector: "Engineering / Infrastructure",
+    publishedAt: "2026-12-16T22:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("am-naik-lt-legacy-december-2026"),
+    keyTakeaways: [
+      "Business press on 16 December 2026 reported that Naik died at 84 after joining L&T as a junior engineer in 1965 and serving as chairman and managing director from 2003 until he moved to a non-executive role in 2017.",
+      "Naik is widely credited with repelling takeover approaches from major industrial groups between the late 1980s and early 2000s and with expanding L&T into IT services, defence, shipbuilding and heavy engineering at Hazira.",
+      "He handed operational leadership to SN Subrahmanyan after a long-planned succession and stepped down as chairman in 2023, ending a 58-year association with the company.",
+    ],
+    body: [
+      "What's going on here?",
+      "Larsen and Toubro is one of the few Indian conglomerates that stayed professionally run without a founding family controlling stake, partly because leaders fought to keep it that way. Anil Manibhai Naik, known as AM Naik, died on Wednesday 16 December 2026 at age 84, company and media statements said. He joined L&T in 1965 as a junior engineer, became chairman and managing director in 2003, and later served as non-executive chairman until 2023. Obituaries recalled repeated takeover threats from prominent business groups in the 1980s and 2000s that he helped block, preserving an employee-and-institution culture at the engineering major. Under his tenure L&T pushed beyond construction into information technology services, defence manufacturing, shipbuilding and the Hazira heavy engineering complex in Gujarat. He planned succession early, mentoring SN Subrahmanyan for years before handing over day-to-day control in 2017.",
+      "What does this mean?",
+      "Naik's death is a symbolic break for corporate India even though L&T has been under Subrahmanyan's operational leadership for nearly a decade. Governance mechanisms he put in place, including cross-holdings and trust structures, are part of why analysts still treat L&T as a standalone play rather than a proxy for any single promoter family. Near-term projects, from metros to defence orders, do not pause for obituaries, but culture and talent pipelines he shaped still influence how the firm bids on mega infrastructure. Competitors such as Adani Infrastructure or Tata Projects face the same public-sector client budgets without L&T losing its bench overnight.",
+      "Why should I care?",
+      "If you hold L&T shares or bonds, the investment case remains tied to order inflows, execution on defence and hydrocarbon projects, and IT subsidiary performance, not to a sudden leadership vacuum. Employees and suppliers should expect continuity messages from the current board emphasizing Subrahmanyan's mandate. Students of Indian corporate history will note how Naik combined long hours with philanthropy in education and healthcare. Watch L&T's tribute communications, any charitable foundation announcements, and whether institutional investors revisit governance disclosures in coming quarters.",
+    ],
+  },
+  {
+    slug: "atlanta-electricals-getco-transformers-december-2026",
+    title: "Atlanta Electricals won a ₹305 crore Gujarat grid transformer order",
+    summary:
+      "Atlanta Electricals said on 16 December 2026 it received a letter of intent worth about ₹305 crore including GST from Gujarat Energy Transmission Corporation for 127 power transformers totalling 2,100 MVA, with phased deliveries starting within three to six months.",
+    category: "industry",
+    companyOrSector: "Power equipment / Transmission",
+    publishedAt: "2026-12-16T22:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("atlanta-electricals-getco-transformers-december-2026"),
+    keyTakeaways: [
+      "The 16 December 2026 filing said GETCO's order covers 88 units of 15 MVA and 39 units of 20 MVA, 66/11.55 kV transformers, including eight natural ester oil units alongside mineral oil sets.",
+      "Deliveries of 15 MVA units are scheduled to start within three months and 20 MVA units within six months under GETCO tender E-3100 on a variable price basis.",
+      "A formal letter of award follows after verification of type test reports, the company said.",
+    ],
+    body: [
+      "What's going on here?",
+      "State transmission utilities keep ordering transformers as industrial load and renewable evacuation strains existing 66 kV networks in Gujarat and elsewhere. Atlanta Electricals Ltd, a Vadodara-based maker of power, auto and inverter-duty transformers, told exchanges on Wednesday 16 December 2026 that Gujarat Energy Transmission Corporation issued a letter of intent worth roughly ₹305.08 crore including goods and services tax. The package covers 127 power transformers with combined capacity of 2,100 megavolt-amperes, split between 88 units rated 15 MVA and 39 units at 20 MVA at 66/11.55 kV. Eight units use natural ester oil rather than conventional mineral oil. Supplies are tied to GETCO's variable-price tender E-3100. Atlanta said 15 MVA deliveries begin within three months and 20 MVA sets within six months, subject to type test clearance before a formal award letter.",
+      "What does this mean?",
+      "Large transformer orders stretch shop floors for a year and signal that GETCO expects load growth on distribution feeders serving factories and solar parks. Natural ester units cost more upfront but ease fire risk and environmental compliance on congested substation sites. Variable-price contracts pass some commodity volatility back to the vendor, so copper and steel trends will matter to margins. Rivals such as CG Power, Siemens Energy India and Kirloskar Electric compete for similar state tenders; a Gujarat win helps Atlanta defend share in its home market. Nothing in the LOI changes tariff regulations for end users, but delayed deliveries would slow grid upgrades.",
+      "Why should I care?",
+      "If you operate factories in Gujarat, transformer lead times affect how quickly DISCOMs can upgrade feeders when you apply for new load. Investors in Atlanta Electricals should treat the LOI as backlog visibility until the letter of award and type tests close. EPC contractors bundling substations should confirm GETCO delivery slots before promising energisation dates to clients. Watch the formal award, manufacturing progress updates, and whether other state transcos publish similar 66 kV bids this quarter.",
+    ],
+  },
+  {
     slug: "hindalco-rio-tinto-mahan-smelter-december-2026",
     title: "Hindalco and Rio Tinto agreed to explore adding 375,000 tonnes of smelter capacity",
     summary:
@@ -21240,6 +21360,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-eu-fta-brussels-signed-december-2026": "policy",
+  "reliance-repsol-ongc-venezuela-december-2026": "companies",
+  "bhim-bank-upi-backend-december-2026": "policy",
+  "am-naik-lt-legacy-december-2026": "companies",
+  "atlanta-electricals-getco-transformers-december-2026": "companies",
   "hindalco-rio-tinto-mahan-smelter-december-2026": "companies",
   "maruti-bpcl-fuel-station-service-december-2026": "companies",
   "sudeep-pharma-battery-materials-dahej-december-2026": "companies",

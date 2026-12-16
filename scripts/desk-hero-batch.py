@@ -4722,6 +4722,53 @@ def gmdc_gnfc_coal_gasification_december_2026(d: ImageDraw.ImageDraw) -> None:
     d.ellipse([1000, 360, 1120, 480], fill=RED)
 
 
+def india_eu_fta_brussels_signed_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Two landmass silhouettes with lowering tariff steps between."""
+    d.polygon([(120, 200), (480, 160), (480, 560), (120, 520)], fill=BLUE)
+    d.polygon([(800, 180), (1160, 220), (1160, 580), (800, 540)], fill=RED)
+    for i, w in enumerate([200, 280, 360]):
+        d.rectangle([520 + i * 50, 500 - i * 80, 560 + i * 50, 500], fill=YELLOW)
+    d.line([(540, 500), (700, 500)], fill=GOLD, width=6)
+    d.polygon([(680, 320), (720, 300), (760, 320), (720, 340)], fill=GOLD)
+
+
+def reliance_repsol_ongc_venezuela_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Heavy crude droplet split three ways along pipeline."""
+    d.ellipse([140, 300, 340, 500], fill=INK)
+    d.polygon([(360, 400), (620, 360), (620, 440), (360, 480)], fill=RED)
+    for x, c in [(700, BLUE), (900, YELLOW), (1040, RED)]:
+        d.rectangle([x, 300, x + 80, 520], fill=c)
+        d.line([(620, 400), (x, 400)], fill=GOLD, width=4)
+
+
+def bhim_bank_upi_backend_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Bank facade with small payment tiles flowing out."""
+    d.rectangle([120, 220, 460, 580], fill=BLUE)
+    d.rectangle([180, 280, 400, 520], fill=CREAM)
+    for i in range(6):
+        d.rectangle([640 + (i % 3) * 100, 320 + (i // 3) * 120, 700 + (i % 3) * 100, 380 + (i // 3) * 120], fill=[RED, YELLOW, GOLD][i % 3])
+    d.line([(460, 400), (640, 400)], fill=GOLD, width=8)
+
+
+def am_naik_lt_legacy_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Shield over industrial crane silhouette."""
+    d.polygon([(200, 520), (300, 200), (400, 520)], fill=GOLD)
+    d.rectangle([260, 260, 340, 380], fill=BLUE)
+    d.rectangle([700, 360, 780, 580], fill=RED)
+    d.polygon([(780, 360), (1080, 280), (1080, 420), (780, 500)], fill=YELLOW)
+    d.line([(740, 580), (740, 420), (820, 360)], fill=INK, width=6)
+
+
+def atlanta_electricals_getco_transformers_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Transformer coils with stacked MVA blocks."""
+    d.rectangle([140, 320, 360, 560], fill=BLUE)
+    for i in range(4):
+        d.ellipse([180, 360 + i * 45, 320, 400 + i * 45], outline=GOLD, width=4)
+    for i, h in enumerate([140, 220, 300, 380]):
+        d.rectangle([560 + i * 85, 580 - h, 620 + i * 85, 580], fill=[RED, YELLOW, BLUE, RED][i])
+    d.polygon([(1000, 400), (1140, 340), (1140, 460), (1000, 520)], fill=GOLD)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -4884,3 +4931,8 @@ if __name__ == "__main__":
     save("maruti-bpcl-fuel-station-service-december-2026", maruti_bpcl_fuel_station_service_december_2026)
     save("sudeep-pharma-battery-materials-dahej-december-2026", sudeep_pharma_battery_materials_dahej_december_2026)
     save("gmdc-gnfc-coal-gasification-december-2026", gmdc_gnfc_coal_gasification_december_2026)
+    save("india-eu-fta-brussels-signed-december-2026", india_eu_fta_brussels_signed_december_2026)
+    save("reliance-repsol-ongc-venezuela-december-2026", reliance_repsol_ongc_venezuela_december_2026)
+    save("bhim-bank-upi-backend-december-2026", bhim_bank_upi_backend_december_2026)
+    save("am-naik-lt-legacy-december-2026", am_naik_lt_legacy_december_2026)
+    save("atlanta-electricals-getco-transformers-december-2026", atlanta_electricals_getco_transformers_december_2026)
