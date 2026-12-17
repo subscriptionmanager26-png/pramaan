@@ -4820,6 +4820,55 @@ def welspun_corp_us_pipe_order_december_2026(d: ImageDraw.ImageDraw) -> None:
     d.polygon([(1000, 360), (1140, 400), (1000, 440)], fill=BLUE)
 
 
+def tvs_family_mediation_declined_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Split pillar vs handshake crossed out."""
+    d.rectangle([140, 160, 220, 580], fill=BLUE)
+    d.rectangle([380, 160, 460, 580], fill=BLUE)
+    d.line([(100, 200), (500, 540)], fill=RED, width=10)
+    d.ellipse([700, 280, 1100, 480], outline=GOLD, width=6)
+    d.line([(750, 520), (1050, 240)], fill=RED, width=12)
+    d.polygon([(900, 140), (980, 200), (900, 260)], fill=YELLOW)
+
+
+def sail_government_ofs_seven_percent_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Steel ingot slices flowing to public hands."""
+    for i in range(4):
+        d.rectangle([100, 400 + i * 40, 420, 430 + i * 40], fill=[RED, GOLD, BLUE, YELLOW][i])
+    d.polygon([(480, 280), (560, 360), (480, 440), (400, 360)], fill=BLUE)
+    for i, h in enumerate([80, 140, 200]):
+        d.rectangle([700 + i * 100, 560 - h, 760 + i * 100, 560], fill=[YELLOW, RED, BLUE][i])
+    d.arc([640, 180, 1180, 520], 200, 340, fill=GOLD, width=5)
+
+
+def voltamp_getco_transformers_order_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Transformer coils + grid lines."""
+    for cx in (200, 320):
+        d.ellipse([cx - 70, 260, cx + 70, 400], outline=RED, width=6)
+        d.ellipse([cx - 40, 290, cx + 40, 370], outline=GOLD, width=4)
+    d.rectangle([500, 300, 620, 520], fill=BLUE)
+    d.line([(680, 200), (1150, 200), (1150, 500), (680, 500)], fill=GOLD, width=3)
+    d.line([(680, 350), (1150, 350)], fill=YELLOW, width=2)
+
+
+def india_fmcg_cfo_succession_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Musical chairs as stepped blocks."""
+    for i in range(4):
+        x = 120 + i * 130
+        d.rectangle([x, 480 - i * 50, x + 90, 520], fill=[RED, BLUE, YELLOW, GOLD][i])
+    d.polygon([(720, 520), (800, 420), (880, 520), (800, 620)], fill=BLUE)
+    d.polygon([(920, 520), (1000, 420), (1080, 520), (1000, 620)], fill=RED)
+    d.line([(760, 420), (1040, 420)], fill=GOLD, width=4)
+
+
+def ptc_industries_iaf_1000kg_bomb_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Aerodynamic form + Make in India motif."""
+    d.polygon([(180, 500), (280, 280), (380, 500)], fill=RED)
+    d.rectangle([250, 300, 310, 480], fill=BLUE)
+    d.ellipse([700, 300, 900, 500], fill=YELLOW)
+    d.rectangle([740, 360, 860, 440], fill=CREAM)
+    d.polygon([(1000, 200), (1140, 260), (1000, 320)], fill=BLUE)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -4992,3 +5041,8 @@ if __name__ == "__main__":
     save("india-dredging-fleet-investment-niti-december-2026", india_dredging_fleet_investment_niti_december_2026)
     save("philippine-airlines-india-return-december-2026", philippine_airlines_india_return_december_2026)
     save("welspun-corp-us-pipe-order-december-2026", welspun_corp_us_pipe_order_december_2026)
+    save("tvs-family-mediation-declined-december-2026", tvs_family_mediation_declined_december_2026)
+    save("sail-government-ofs-seven-percent-december-2026", sail_government_ofs_seven_percent_december_2026)
+    save("voltamp-getco-transformers-order-december-2026", voltamp_getco_transformers_order_december_2026)
+    save("india-fmcg-cfo-succession-december-2026", india_fmcg_cfo_succession_december_2026)
+    save("ptc-industries-iaf-1000kg-bomb-december-2026", ptc_industries_iaf_1000kg_bomb_december_2026)

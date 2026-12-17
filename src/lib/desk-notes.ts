@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "tvs-family-mediation-declined-december-2026",
+    title: "Venu and Sudarshan Venu declined mediation in Lakshmi Venu's TVS inheritance case",
+    summary:
+      "Reporting on 17 December 2026 said Venu Srinivasan and Sudarshan Venu rejected the Madras High Court's push to settle through mediation, so Dr Lakshmi Venu's partition fight over VS Trust holdings in TVS Motor, TVS Holdings and related assets moves into contested interim hearings while her counsel cites stakes worth roughly ₹1 lakh crore on her side's estimate.",
+    category: "industry",
+    companyOrSector: "TVS Group / Corporate governance",
+    publishedAt: "2026-12-17T17:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("tvs-family-mediation-declined-december-2026"),
+    keyTakeaways: [
+      "After a 3 December 2026 suggestion to use mediation, Lakshmi Venu and Mallika Srinivasan agreed while Venu and Sudarshan declined by the 10 December deadline, according to reporting on 17 December.",
+      "Lakshmi's counsel has said VS Trust holds 66.55% of TVS Holdings, which in turn holds about half of TVS Motor, and has asked for trust deed disclosure and status quo over family-held shares.",
+      "The dispute also touches a proposed TVS Motor acquisition of STPL Trading for ₹530 crore, which Lakshmi's side has questioned; the court had listed further interim hearings for 16 December.",
+    ],
+    body: [
+      "What's going on here?",
+      "When India's large promoter families disagree, courts often nudge them toward a retired judge as mediator before freezing share transfers. The Venu Srinivasan branch of the TVS group has been locked in that process since Lakshmi Venu filed for partition in late November 2026, seeking what she calls her share of coparcenary wealth held through the VS Trust and allied structures. On 10 December 2026 the Madras High Court had asked whether the family would mediate. Lakshmi and her mother Mallika Srinivasan agreed. Venu Srinivasan and Sudarshan Venu, who chairs TVS Motor, declined by the deadline, wire copy on 17 December reported. Hearings on Lakshmi's interim application then continued without a mediated settlement. Her lawyers want status quo on shares held by the father and son and access to trust documents they say have been withheld.",
+      "What does this mean?",
+      "Mediation was the last low-drama off-ramp before affidavits, document demands and possible interim orders shape how VS Trust votes its blocks in listed companies. The trust sits atop TVS Holdings and, through it, a large slice of TVS Motor. Lakshmi's team has also raised the proposed purchase of STPL Trading by TVS Motor at ₹530 crore, arguing asset moves while partition is live can affect the pool under dispute. None of those claims has been ruled on yet, and the ₹1 lakh crore figure cited in court filings is her side's estimate, not a judicial valuation. Minority shareholders still own the operating businesses, but headline risk rises whenever beneficial ownership of control stakes is contested in open court.",
+      "Why should I care?",
+      "If you hold TVS Motor, TVS Holdings or Sundaram-Clayton, treat governance headlines as a timeline risk rather than an immediate change in dividends. Watch Madras High Court orders on interim protection, any disclosure of amended trust deeds, and whether TVS Motor proceeds with related-party deals while suits are pending. Family disputes of this scale can drag for years; the practical watch item is whether operating boards stay focused on product launches and capital allocation. Lakshmi had already sent a partition notice in November; this week's turn is that the court's mediation route is closed.",
+    ],
+  },
+  {
+    slug: "sail-government-ofs-seven-percent-december-2026",
+    title: "The government will sell up to 7% of SAIL at a floor price of ₹148",
+    summary:
+      "Department of Investment and Public Asset Management secretary Arunish Chawla said on 16 December 2026 that India will divest up to 7% of Steel Authority of India through an offer for sale, potentially raising about ₹4,279 crore at a ₹148 per share floor, cutting the Centre's holding from about 65% to near 58% with 10% of the tranche reserved for retail investors.",
+    category: "industry",
+    companyOrSector: "Steel / Disinvestment",
+    publishedAt: "2026-12-17T17:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sail-government-ofs-seven-percent-december-2026"),
+    keyTakeaways: [
+      "DIPAM's 16 December announcement pegged the OFS size at up to 7% of SAIL with a floor of ₹148 per share and about ₹4,279 crore of potential receipts at that price.",
+      "Roughly 10% of the offer is reserved for retail investors and 500,000 shares are earmarked for employees, per the secretary's social media post.",
+      "Disinvestment receipts have reached about ₹55,757 crore in FY27 to date, with the government indicating it may exceed the ₹80,000 crore budget estimate once the IDBI strategic sale and other asset moves close.",
+    ],
+    body: [
+      "What's going on here?",
+      "New Delhi still meets part of its fiscal math by selling slices of state-owned companies on the stock exchange rather than running full privatisations every quarter. On 16 December 2026 Department of Investment and Public Asset Management secretary Arunish Chawla said the government will launch an offer for sale of up to 7% in Steel Authority of India Ltd. The floor price is ₹148 per share. At that level the tranche could fetch about ₹4,279 crore. The Centre owns roughly 65% of SAIL today; a full sell-down of the announced size would leave it near 58%. Ten per cent of the shares on offer are set aside for retail bidders and 500,000 shares for employees. Chawla did not fix the opening date in the public post, so investors should wait for the formal OFS notice on exchange websites.",
+      "What does this mean?",
+      "An OFS adds floating stock and signals that steel remains on the divestment calendar even when global metal prices swing. For SAIL, more public float can improve index eligibility and trading depth, but it does not by itself change blast-furnace economics or coking-coal costs. For the exchequer, the deal is one leg of a busy year: receipts from stake sales and monetisation already run above ₹62,000 crore before this block, and officials expect the IDBI strategic sale and other pipelines to push totals past the budgeted ₹80,000 crore target. Retail reservation is the usual nudge for small shareholders to subscribe at the floor rather than only leaving the book to institutions.",
+      "Why should I care?",
+      "If you own SAIL or trade steel indices, read the OFS timetable, cut-off prices and whether the issue needs greenshoe demand from underwriters before committing. Policy watchers tracking fiscal consolidation should pair this receipt with steel sector capex and dividend policies, because divestment cash is one-off while operations fund recurring spending. Competitors such as JSW Steel and Tata Steel are not direct OFS subjects, but a successful SAIL book builds confidence for the next names in the DIPAM queue. Watch the exchange circular for bid windows and any revision to the floor price.",
+    ],
+  },
+  {
+    slug: "voltamp-getco-transformers-order-december-2026",
+    title: "Voltamp Transformers received a ₹341 crore Gujarat grid transformer order",
+    summary:
+      "Voltamp Transformers Ltd said on 17 December 2026 it received a letter of intent worth about ₹341.46 crore excluding GST from Gujarat Energy Transmission Corporation for power transformers, with execution due within 16 months, extending a run of state utility wins as India adds transmission capacity.",
+    category: "industry",
+    companyOrSector: "Electrical equipment / Power grid",
+    publishedAt: "2026-12-17T16:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("voltamp-getco-transformers-order-december-2026"),
+    keyTakeaways: [
+      "The 17 December letter of intent covers design, manufacture, testing and supply of multiple transformer ratings for GETCO under tender specs, with a 16-month execution window.",
+      "The company said promoters and group entities have no interest in the awarding body and the contract is not a related-party transaction.",
+      "Voltamp reported September-quarter revenue up about 42% year on year to ₹684 crore, though EBITDA margin compressed to 15.5% from 19.4% on mix and cost pressure.",
+    ],
+    body: [
+      "What's going on here?",
+      "State transmission utilities order large transformers years before new solar parks or industrial loads connect to the grid. Voltamp Transformers Ltd, a heavy electrical equipment maker, said on Thursday 17 December 2026 that Gujarat Energy Transmission Corporation issued a letter of intent for roughly ₹341.46 crore excluding goods and services tax. The work spans design, manufacturing, testing and supply of power transformers across several ratings listed in the tender. Delivery and execution must finish within sixteen months. Voltamp noted that promoters and promoter-group firms have no stake in GETCO and that the deal is outside related-party rules. The win follows other utility orders in a year when India's transmission build-out and renewable evacuation projects keep bidder lists crowded.",
+      "What does this mean?",
+      "Transformer orders book revenue over multi-quarter manufacturing cycles, so today's letter of intent feeds FY28 shipments more than tomorrow's cash flow. Voltamp's September-quarter revenue already rose sharply year on year, but margins narrowed as input costs and product mix shifted. A ₹341 crore GETCO package strengthens backlog visibility for investors watching whether premium pricing on complex units can offset copper and steel spikes. Competitors such as Transformers and Rectifiers, Bharat Bijlee and multinational JV plants compete on the same state tenders, so win rates and on-time commissioning matter as much as headline rupee values.",
+      "Why should I care?",
+      "If you follow India's power-equipment chain, pair this order with Gujarat's renewable and industrial load growth, because transmission upgrades often precede generation announcements by states. Voltamp shareholders should track advance payments, dispatch milestones and any raw-material escalation clauses over the sixteen-month window. Grid planners in other states may cite GETCO awards when sizing their own tender pipelines. Watch exchange filings on order formalisation, capacity utilisation commentary on the next earnings call, and parallel awards to peers that indicate pricing discipline in the sector.",
+    ],
+  },
+  {
+    slug: "india-fmcg-cfo-succession-december-2026",
+    title: "Four consumer companies reshuffled CFOs in one December week",
+    summary:
+      "Between 2 and 8 December 2026 Jubilant FoodWorks, Godrej Consumer Products, United Spirits and Procter and Gamble Hygiene and Health Care announced finance leadership changes, including Suman Hegde leaving Jubilant for Godrej, Kaleeswaran Arunachalam moving from Crompton to United Spirits, and Pradeep Jain shifting to a global Diageo role, leaving Crompton and Jubilant still hunting permanent successors.",
+    category: "industry",
+    companyOrSector: "Consumer goods / Corporate leadership",
+    publishedAt: "2026-12-17T16:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-fmcg-cfo-succession-december-2026"),
+    keyTakeaways: [
+      "Jubilant FoodWorks disclosed CFO Suman Hegde's resignation on 7 December; Godrej Consumer named her successor effective 11 January 2027 after interim CFO Vishal Kedia's stint following CEO Sudhir Sitapati's August exit.",
+      "United Spirits said CFO Pradeep Jain will take a global Diageo finance role from 1 February 2027, with Crompton's Kaleeswaran Arunachalam joining as CFO-designate on 14 December and assuming the post from February.",
+      "Crompton's December CFO exit filing preceded a nearly 9% share slide; Jubilant had not named a permanent finance chief in its initial exchange release.",
+    ],
+    body: [
+      "What's going on here?",
+      "Finance heads at listed consumer companies now split time between factory inflation, quick-commerce mix and investor calls on strategy, so when one moves, peers often reshuffle in the same fortnight. On 7 December 2026 Jubilant FoodWorks told the exchanges that chief financial officer Suman Hegde resigned for an external opportunity, with her last day set for 8 January 2027 and no successor named in that filing. On 8 December Godrej Consumer Products said Hegde would become its CFO from 11 January, ending Vishal Kedia's interim run that began after managing director Sudhir Sitapati resigned abruptly in August. The same week United Spirits disclosed that CFO Pradeep Jain would move into a global Diageo role from 1 February 2027, while Kaleeswaran Arunachalam joined from Crompton Greaves as CFO-designate. Crompton had announced Arunachalam's departure on 2 December, and its shares fell sharply the next session. Procter and Gamble Hygiene and Health Care also elevated Razane Jamaleddine to CFO on 1 February as part of an internal Asia succession.",
+      "What does this mean?",
+      "Each move is separate legally, but boards share a talent pool. Hegde's jump from Jubilant to Godrej fills a chair left empty when the prior CFO became CEO, while Crompton must rely on interim leadership until it hires a permanent replacement. Markets read unplanned CFO exits as governance gaps: Crompton and Godrej both saw sharp price reactions when finance chiefs left without a same-day successor. Jain's promotion shows multinational parents still pull Indian finance talent into global roles, which creates backfill demand at United Spirits and downstream at Crompton. For quick-service and branded staples firms, the CFO seat now routinely owns strategy and investor relations alongside books, widening the skill set recruiters seek.",
+      "Why should I care?",
+      "If you own Jubilant, Godrej, United Spirits or Crompton, watch whether boards announce dated succession plans rather than long interim periods. Credit investors should ask if treasury and hedging authority stayed documented while titles changed. Job seekers in corporate finance can read the week as evidence that consumer and spirits majors poach across rivals when interim stints end. Follow Jubilant's next filing for a named CFO, Crompton's permanent hire, and Godrej's separate CEO structure plan for India and international businesses.",
+    ],
+  },
+  {
+    slug: "ptc-industries-iaf-1000kg-bomb-december-2026",
+    title: "The Indian Air Force picked PTC Industries to prototype a 1,000 kg aerial bomb",
+    summary:
+      "PTC Industries said it received a project sanction order from the Indian Air Force under the Defence Ministry's Make-II route to design, develop and manufacture prototypes of a complete 1,000 kg aerial bomb, building on prior DRDO work on 250 kg and 500 kg variants and marking a step from components toward integrated munitions.",
+    category: "industry",
+    companyOrSector: "Defence manufacturing",
+    publishedAt: "2026-12-17T16:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("ptc-industries-iaf-1000kg-bomb-december-2026"),
+    keyTakeaways: [
+      "The sanction order under DAP 2020 Make-II covers engineering, integration and qualification of a 1,000 kg aerial bomb prototype for the IAF.",
+      "PTC has earlier supplied DRDO programmes on 250 kg and 500 kg bomb bodies and casts precision aerospace and defence parts through unit Aerolloy Technologies.",
+      "Make-II projects let services fund development with industry before serial orders, aligning with local-content goals for munitions and castings.",
+    ],
+    body: [
+      "What's going on here?",
+      "Defence procurement in India increasingly funds private firms to prototype weapons before competitive production batches. PTC Industries Ltd said it received a Project Sanction Order from the Indian Air Force to develop a complete 1,000 kilogram aerial bomb under the Ministry of Defence Make-II initiative, formalised through an agreement tied to the Defence Acquisition Procedure 2020. The Kanpur-based manufacturer will handle design, development, prototype manufacture, integration and qualification activities. Chairman Sachin Agarwal said the award moves the company beyond discrete components into an integrated system role. PTC already contributed to Defence Research and Development Organisation programmes on 250 kg and 500 kg aerial bombs. Subsidiary Aerolloy Technologies supplies titanium, superalloy castings and precision machining for aerospace and defence customers.",
+      "What does this mean?",
+      "Heavier aerial bombs require metallurgy, fuse safety and airframe release compatibility that few Indian private firms certify end to end. A Make-II sanction pays for prototypes and tests while the service retains oversight, reducing some upfront risk compared with speculative product development. Success would put PTC in a narrow supplier set for air-delivered munitions, though serial orders still depend on trials and competitive bidding. The programme sits beside other indigenous ammunition investments, including separate private-sector plant plans for medium-calibre production announced elsewhere this month.",
+      "Why should I care?",
+      "If you track defence indigenisation stocks, compare PTC's progression from castings to full bomb integration with peers bidding on ammunition and missile subsystems. Investors should treat the sanction as a development milestone, not guaranteed multi-year revenue, until flight trials and production clearances complete. Customers watching Air Force modernisation should note that local bomb prototyping supports inventory depth without naming foreign vendors in public filings. Follow PTC exchange updates on trial schedules, Aerolloy capacity additions, and any follow-on production contracts after prototype acceptance.",
+    ],
+  },
+  {
     slug: "us-biosimilar-interchangeability-bill-december-2026",
     title: "A US Senate bill would let pharmacists swap biosimilars without extra FDA labels",
     summary:
@@ -21600,6 +21720,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "tvs-family-mediation-declined-december-2026": "companies",
+  "sail-government-ofs-seven-percent-december-2026": "policy",
+  "voltamp-getco-transformers-order-december-2026": "companies",
+  "india-fmcg-cfo-succession-december-2026": "companies",
+  "ptc-industries-iaf-1000kg-bomb-december-2026": "companies",
   "us-biosimilar-interchangeability-bill-december-2026": "policy",
   "unimech-semiconductor-bengaluru-december-2026": "companies",
   "india-dredging-fleet-investment-niti-december-2026": "policy",
