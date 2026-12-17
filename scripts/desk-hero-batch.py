@@ -4869,6 +4869,58 @@ def ptc_industries_iaf_1000kg_bomb_december_2026(d: ImageDraw.ImageDraw) -> None
     d.polygon([(1000, 200), (1140, 260), (1000, 320)], fill=BLUE)
 
 
+def india_windfall_tax_diesel_atf_cut_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Falling export levy bars beside fuel droplet."""
+    for i, h in enumerate([400, 260, 140, 80]):
+        x = 140 + i * 100
+        d.rectangle([x, 560 - h, x + 70, 560], fill=[RED, BLUE, YELLOW, GOLD][i])
+    d.ellipse([720, 300, 900, 480], fill=BLUE)
+    d.polygon([(810, 240), (860, 300), (760, 300)], fill=RED)
+    d.line([(680, 560), (1100, 560)], fill=INK, width=2)
+
+
+def mumbai_airport_iata_slot_meeting_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Terminal silhouette + calendar block for mediation."""
+    d.rectangle([120, 200, 480, 560], fill=BLUE)
+    for y in range(260, 520, 70):
+        d.rectangle([160, y, 440, y + 40], fill=CREAM)
+    d.rectangle([700, 220, 900, 420], fill=YELLOW)
+    d.rectangle([740, 280, 860, 360], fill=RED)
+    d.polygon([(1000, 480), (1060, 420), (1120, 480)], fill=GOLD)
+
+
+def shalimar_infra_market_share_swap_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Paint can morphing into concrete blocks."""
+    d.rounded_rectangle([120, 280, 260, 520], radius=20, fill=RED)
+    d.rectangle([180, 200, 200, 280], fill=BLUE)
+    for i, x in enumerate([360, 420, 480]):
+        d.rectangle([x, 360 - i * 40, x + 90, 540], fill=[BLUE, YELLOW, RED][i])
+    d.polygon([(760, 520), (880, 360), (1000, 520)], fill=GOLD)
+    d.rectangle([820, 400, 940, 440], fill=CREAM)
+
+
+def kec_international_orders_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Transmission towers + stacked order ledger."""
+    d.line([(200, 560), (200, 240)], fill=BLUE, width=8)
+    d.line([(140, 300), (260, 300)], fill=BLUE, width=6)
+    d.line([(160, 380), (240, 380)], fill=BLUE, width=6)
+    d.polygon([(200, 220), (260, 260), (140, 260)], fill=RED)
+    for i in range(4):
+        y = 280 + i * 70
+        d.rectangle([700, y, 1100, y + 40], fill=[YELLOW, BLUE, RED, GOLD][i])
+
+
+def rbi_nbfc_indirect_ownership_draft_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Chain of boxes: investor, intermediary, NBFC."""
+    d.rectangle([100, 320, 280, 460], fill=RED)
+    d.rectangle([500, 280, 680, 500], fill=BLUE)
+    d.rectangle([900, 320, 1100, 460], fill=YELLOW)
+    d.line([(280, 390), (500, 390)], fill=GOLD, width=4)
+    d.line([(680, 390), (900, 390)], fill=GOLD, width=4)
+    d.polygon([(390, 370), (430, 390), (390, 410)], fill=GOLD)
+    d.polygon([(790, 370), (830, 390), (790, 410)], fill=GOLD)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -5046,3 +5098,8 @@ if __name__ == "__main__":
     save("voltamp-getco-transformers-order-december-2026", voltamp_getco_transformers_order_december_2026)
     save("india-fmcg-cfo-succession-december-2026", india_fmcg_cfo_succession_december_2026)
     save("ptc-industries-iaf-1000kg-bomb-december-2026", ptc_industries_iaf_1000kg_bomb_december_2026)
+    save("india-windfall-tax-diesel-atf-cut-december-2026", india_windfall_tax_diesel_atf_cut_december_2026)
+    save("mumbai-airport-iata-slot-meeting-december-2026", mumbai_airport_iata_slot_meeting_december_2026)
+    save("shalimar-infra-market-share-swap-december-2026", shalimar_infra_market_share_swap_december_2026)
+    save("kec-international-orders-december-2026", kec_international_orders_december_2026)
+    save("rbi-nbfc-indirect-ownership-draft-december-2026", rbi_nbfc_indirect_ownership_draft_december_2026)

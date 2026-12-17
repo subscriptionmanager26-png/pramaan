@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-windfall-tax-diesel-atf-cut-december-2026",
+    title: "India cut the windfall tax on diesel exports and scrapped the levy on jet fuel",
+    summary:
+      "A government order effective 17 December 2026 lowered the special additional excise duty on diesel exports to ₹0.50 per litre from ₹8 and reduced the aviation turbine fuel export levy to zero from ₹7.50, leaving petrol export duty unchanged at zero while refiners keep adjusting margins against domestic pump caps.",
+    category: "industry",
+    companyOrSector: "Oil refining / export policy",
+    publishedAt: "2026-12-17T20:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-windfall-tax-diesel-atf-cut-december-2026"),
+    keyTakeaways: [
+      "The fortnightly notification dated 17 December 2026 set diesel export windfall tax at ₹0.50 per litre versus ₹8 previously and ATF export duty at zero versus ₹7.50.",
+      "Petrol export windfall tax remains at zero under the same order cited in Thursday market bulletins.",
+      "India resets these export duties every two weeks based on product spreads over domestic reference prices, a tool used since mid-2022.",
+    ],
+    body: [
+      "What's going on here?",
+      "When global diesel and jet fuel prices run far above what Indian pump caps allow at home, refiners earn thick margins on exports. New Delhi skims part of that spread through a windfall tax reviewed every fortnight. On 17 December 2026 the finance ministry issued its latest revision. The special additional excise duty on diesel shipped overseas falls to ₹0.50 per litre from ₹8. The levy on aviation turbine fuel exports goes to zero from ₹7.50. Petrol export duty stays at zero. The change took effect the same day. Thursday wire round-ups paired the order with other pre-open headlines, but the notification itself is the policy turn.",
+      "What does this mean?",
+      "A sharp cut in export duties lets integrated refiners keep more of the international product price when diesel and ATF spreads are favourable, which can support marketing margins after weeks of tighter levies. Domestic pump prices still follow their own formula; the windfall tax does not directly cut what you pay for diesel at the neighbourhood outlet. Airlines buying ATF on import parity may see indirect relief when export economics free up refinery barrels for the domestic pool, though carriers still negotiate supply contracts separately. The fortnightly rhythm means this setting can change again before year-end if crude or product cracks move.",
+      "Why should I care?",
+      "If you run a trucking fleet, watch pump diesel more than export tax tables; export duty cuts flow through to road prices only if refiners pass savings into domestic marketing. Air travellers should read airline surcharge notices rather than assume an immediate ticket change from one ministry order. Investors in Reliance Industries, ONGC's refining arm or other exporters should compare marketing margin guidance on the next results call with these duty levels. Follow the next fortnightly windfall notification, gross refining margin estimates from brokers, and any OMC comment on export versus domestic barrel allocation.",
+    ],
+  },
+  {
+    slug: "mumbai-airport-iata-slot-meeting-december-2026",
+    title: "Civil aviation officials will meet IATA on 21 December over Mumbai summer slots",
+    summary:
+      "The Ministry of Civil Aviation scheduled a 4 pm meeting in New Delhi on 21 December 2026 with International Air Transport Association leaders and foreign airline slot delegates after twelve carriers were denied historical Mumbai slots for Summer 2027 amid Terminal 1 redevelopment and capacity moves to Navi Mumbai.",
+    category: "industry",
+    companyOrSector: "Aviation policy / Mumbai airports",
+    publishedAt: "2026-12-17T20:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("mumbai-airport-iata-slot-meeting-december-2026"),
+    keyTakeaways: [
+      "Wire reporting on 17 December said MoCA called the meeting after Gulf and West Asian airlines challenged Mumbai International Airport Ltd's refusal of historical slots for the Summer 2027 schedule starting late March 2027.",
+      "Twelve foreign carriers, including Qatar Airways, Saudia and Gulf Air, operate about sixteen daily Mumbai departures to fourteen international destinations affected by the dispute.",
+      "Airline representatives warned home-country regulators could consider reciprocal curbs on Indian carriers if historical slot rights are not restored or reassigned at Navi Mumbai.",
+    ],
+    body: [
+      "What's going on here?",
+      "Mumbai's main airport is trying to rebuild Terminal 1 while keeping flights moving, and foreign airlines say the slot coordinator stripped their summer 2027 timings without enough consultation. Reporting on Thursday 17 December 2026 said the Ministry of Civil Aviation will host International Air Transport Association officials and heads of slot delegations from affected Middle Eastern carriers at 4 pm on 21 December in New Delhi. The session follows MIAL's decision to deny historical slots to twelve international airlines for the Summer 2027 season as it plans to shift about five million passengers to Navi Mumbai during terminal work. Carriers had asked for government intervention earlier in December. IATA had requested confirmations of attendees by mid-month. Several airlines are still selling Summer 2027 tickets without clarity on which airport or slot set will apply.",
+      "What does this mean?",
+      "Historical slots are take-off and landing timings an airline keeps if it used them in prior seasons; losing them forces route cuts or a move to the newer Navi Mumbai field across the harbour. Domestic carriers that accepted shifts may face less disruption than Gulf connectors that built Mumbai hubs on premium traffic. The Airline Operators Committee has questioned whether the airport obtained ministry approval before rejecting requests. Threatened reciprocal action in foreign jurisdictions raises stakes for Air India and IndiGo international expansion, not only for the twelve protesting airlines. A ministry-brokered compromise could restore some Mumbai timings, accelerate Navi Mumbai readiness, or delay terminal demolition again.",
+      "Why should I care?",
+      "If you book Emirates, Qatar Airways or similar Mumbai connections for April 2027 onward, wait for meeting outcomes before locking non-refundable fares or ground transport. Corporate travel desks should keep backup routings via Delhi or Bengaluru in policy until slot lists are republished. Investors in airport and airline equities should treat the 21 December meeting as a policy catalyst rather than a settled schedule. Watch MoCA statements after the session, any revised slot publication on the airport coordinator website, and Navi Mumbai security and road milestones that foreign carriers cite before accepting moves.",
+    ],
+  },
+  {
+    slug: "shalimar-infra-market-share-swap-december-2026",
+    title: "Shalimar Paints bought control of Hella Infra Market in a ₹4,054 crore share swap",
+    summary:
+      "On 17 December 2026 Shalimar Paints Ltd completed a ₹4,054.02 crore preferential share swap to take a 15.71% stake in building-materials platform Hella Infra Market, won board control through a governance pact, proposed renaming itself Infra Market, and installed Hella co-founder Aaditya Sharda as chief executive.",
+    category: "industry",
+    companyOrSector: "Construction materials / corporate restructuring",
+    publishedAt: "2026-12-17T19:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("shalimar-infra-market-share-swap-december-2026"),
+    keyTakeaways: [
+      "Shalimar allotted about 39.79 crore equity shares and 7.9 crore compulsorily convertible preference shares at ₹85 each to acquire Hella securities valued at ₹267 per equity share, lifting its paid-up capital from ₹27.13 crore to ₹106.71 crore.",
+      "The board approved a proposed amalgamation with Hella Infra Market effective 1 April 2027, subject to shareholders, exchanges and regulators, alongside a name change from Shalimar Paints to Infra Market.",
+      "Aaditya Sharda became CEO on 17 December 2026 while co-founder Souvik Sengupta takes over as chief financial officer from 18 December; Hella reported ₹19,839 crore consolidated revenue in FY26.",
+    ],
+    body: [
+      "What's going on here?",
+      "Listed paint companies with thin market caps sometimes become shells that carry a faster-growing business in through a reverse merger. Shalimar Paints Ltd, a legacy coatings name, told exchanges on 17 December 2026 that it completed a ₹4,054.02 crore share-swap to buy a 15.71% stake in Hella Infra Market Ltd and related securities from existing investors. It issued preferential equity and compulsorily convertible preference shares at ₹85 each while valuing Hella equity at ₹267 per share. A governance agreement gives Shalimar the right to nominate a majority of Hella's board, establishing control. The board the same day cleared a plan to rename the listed entity Infra Market, subject to regulatory approvals, and to merge Hella into Shalimar with an appointed date of 1 April 2027. Hella co-founder Aaditya Sharda steps in as chief executive, replacing the prior managing director in a reshuffled role, and fellow co-founder Souvik Sengupta becomes CFO from 18 December.",
+      "What does this mean?",
+      "Hella Infra Market sells ready-mix concrete, aggregates, blocks and allied construction inputs across India and overseas hubs, with FY26 consolidated revenue near ₹19,839 crore. Parking that business inside a listed shell gives the group currency for acquisitions and working-capital markets that a private unicorn would access more slowly. Paint shareholders are effectively pivoting to infrastructure distribution; dilution is large relative to the old capital base. Competitors such as JSW, UltraTech and regional concrete players still set local pricing; this deal changes ownership structure more than day-one market share. Integration risk sits in systems, credit policies and promoter alignment until the amalgamation closes.",
+      "Why should I care?",
+      "If you hold Shalimar Paints shares, read the forthcoming shareholder notices on the merger, name change and related-party approvals before voting. Contractors buying through Hella's network should watch whether credit terms or digital ordering change under listed-company disclosure rules. Investors comparing construction-material platforms should benchmark Hella's revenue growth and leverage against other roll-ups. Track Securities and Exchange Board of India observations on the preferential allotment, competition clearance for the merger, and quarterly updates on whether the combined entity keeps Hella's growth guidance.",
+    ],
+  },
+  {
+    slug: "kec-international-orders-december-2026",
+    title: "KEC International booked ₹2,135 crore of new transmission and civil orders",
+    summary:
+      "KEC International Ltd said on 17 December 2026 it won orders worth ₹2,135 crore across transmission and distribution, civil metals and mining, and cables, including 500 kV lines in Thailand and 220 kV work in the UAE, lifting year-to-date intake above ₹17,000 crore though management had trimmed FY27 revenue growth guidance after Gulf disruptions.",
+    category: "industry",
+    companyOrSector: "Power EPC / Infrastructure",
+    publishedAt: "2026-12-17T19:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("kec-international-orders-december-2026"),
+    keyTakeaways: [
+      "The 17 December announcement spans T&D projects in East Asia-Pacific, the Middle East and the Americas plus an Indian metals-and-mining civil job and multiple cable orders domestically and overseas.",
+      "Managing director Vimal Kejriwal said year-to-date order inflow has crossed ₹17,000 crore against a roughly ₹28,000 crore target for FY27.",
+      "KEC had cut FY27 revenue growth guidance to 8-10% from 10-15% after estimating ₹500-600 crore of first-half revenue loss from prolonged West Asia conflict disruption.",
+    ],
+    body: [
+      "What's going on here?",
+      "Engineering and construction firms book revenue quarters after they win tenders, so fresh orders matter more for next year's pipeline than for tonight's cash balance. KEC International Ltd, the RPG Group power and infrastructure EPC company, said on Thursday 17 December 2026 that it secured new business worth ₹2,135 crore. Transmission and distribution wins include a 500 kilovolt line in Thailand, 220 kilovolt lines in the United Arab Emirates, and tower and hardware supply in the Americas. The civil arm picked up a metals and mining sector job in India. The cables business added domestic and export packages. Chief executive Vimal Kejriwal said the mix extends the international T&D book and strengthens buildings-and-factories civil exposure with a leading conglomerate customer. He added that order intake so far in FY27 has crossed ₹17,000 crore.",
+      "What does this mean?",
+      "Overseas T&D awards diversify geography after Gulf conflict interrupted execution earlier in the year, when KEC estimated ₹500-600 crore of lost first-half revenue and lowered full-year growth guidance to 8-10%. Margin recovery in the second half still depends on converting backlog, settling cost escalation claims, and avoiding fresh disruptions in West Asia. September-quarter revenue was about ₹5,467 crore with profit after tax near ₹29 crore and EBITDA margin near 5%. Large order headlines therefore need to be read against execution risk and working-capital stretch on overseas jobs.",
+      "Why should I care?",
+      "If you follow India's power grid supply chain, these wins sit alongside state utility transformer orders and renewable evacuation projects that keep EPC bid lists crowded. KEC shareholders should monitor quarterly revenue conversion against the ₹28,000 crore intake ambition and any commentary on Gulf project restarts. Policymakers tracking export of engineering services should note Thailand and UAE awards as data points on Indian contractor competitiveness. Watch exchange filings on order formalisation, margin guidance on the next earnings call, and peer awards that hint at pricing discipline in transmission tenders.",
+    ],
+  },
+  {
+    slug: "rbi-nbfc-indirect-ownership-draft-december-2026",
+    title: "The RBI proposed rules for buying an NBFC through a holding company",
+    summary:
+      "Draft directions released on 17 December 2026 would require prior Reserve Bank of India approval when investors gain significant shareholding or control in non-banking financial companies indirectly, for example by acquiring more than half of an intermediary entity that already owns the lender.",
+    category: "industry",
+    companyOrSector: "NBFC regulation / ownership",
+    publishedAt: "2026-12-17T19:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("rbi-nbfc-indirect-ownership-draft-december-2026"),
+    keyTakeaways: [
+      "The draft covers indirect acquisitions where an investor buys a stake in a company that holds significant shareholding or control in an NBFC, mirroring fit-and-proper scrutiny on direct stakes.",
+      "Prior RBI sign-off would be needed when an acquirer purchases more than 50% of an intermediary or gains control of that vehicle even below the 50% equity threshold.",
+      "NBFCs would have to track significant beneficial owner changes and report when outsiders take 10% or more of an entity that controls the lender.",
+    ],
+    body: [
+      "What's going on here?",
+      "Non-banking financial companies now include balance sheets large enough to sit beside mid-sized banks, and the Reserve Bank of India has been closing gaps in who can own them. On Thursday 17 December 2026 the RBI published draft amendment directions on acquisitions of significant shareholding or control in NBFCs. The text addresses indirect routes: buying the parent of a parent, or taking control of a holding company that already owns a quarter of a finance firm. Illustrative scenarios say prior approval is needed when an acquirer buys more than 50% of an intermediary entity, or buys a smaller stake but obtains control over that intermediary, treating the deal as an indirect takeover of the NBFC underneath. Registered NBFCs would also collect information when anyone crosses 10% of paid-up equity in a controller entity. The package builds on directions earlier in December that flagged a 25% direct holding threshold.",
+      "What does this mean?",
+      "Private equity and strategic buyers can no longer structure around the NBFC register alone by parking shares in an offshore or domestic holding company. Lawyers structuring MUFG-style bank stakes or sovereign wealth investments in housing finance must map both direct and indirect layers against RBI questionnaires. Sellers of stressed finance assets should expect longer timelines whenever a buyer reorganises ownership through multiple entities. The draft does not replace competition or securities approvals, but it adds a veto point similar to banking licence fit-and-proper tests. Smaller minority stakes below control thresholds remain subject to existing disclosure rules.",
+      "Why should I care?",
+      "If you invest in listed NBFCs, block deals that mention complex holding structures may now cite RBI indirect approval risk in footnotes. Borrowers are unlikely to see product changes overnight, but slower capital infusions can tighten credit at stressed names awaiting funds. Lawyers and company secretaries should read the comment window and prepare ownership charts before qualified institutional placements. Watch the final notification, whether thresholds align with Securities and Exchange Board of India takeover code definitions, and any deal announcements that test the new indirect scenarios.",
+    ],
+  },
+  {
     slug: "tvs-family-mediation-declined-december-2026",
     title: "Venu and Sudarshan Venu declined mediation in Lakshmi Venu's TVS inheritance case",
     summary:
@@ -21720,6 +21840,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-windfall-tax-diesel-atf-cut-december-2026": "policy",
+  "mumbai-airport-iata-slot-meeting-december-2026": "policy",
+  "shalimar-infra-market-share-swap-december-2026": "companies",
+  "kec-international-orders-december-2026": "companies",
+  "rbi-nbfc-indirect-ownership-draft-december-2026": "policy",
   "tvs-family-mediation-declined-december-2026": "companies",
   "sail-government-ofs-seven-percent-december-2026": "policy",
   "voltamp-getco-transformers-order-december-2026": "companies",
