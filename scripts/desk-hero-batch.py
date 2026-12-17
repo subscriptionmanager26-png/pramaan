@@ -4769,6 +4769,57 @@ def atlanta_electricals_getco_transformers_december_2026(d: ImageDraw.ImageDraw)
     d.polygon([(1000, 400), (1140, 340), (1140, 460), (1000, 520)], fill=GOLD)
 
 
+def us_biosimilar_interchangeability_bill_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Vial swap arrows between branded and generic biologic forms."""
+    d.rounded_rectangle([120, 280, 260, 520], radius=30, fill=BLUE)
+    d.rounded_rectangle([340, 280, 480, 520], radius=30, fill=RED)
+    d.polygon([(620, 400), (760, 340), (760, 460)], fill=YELLOW)
+    d.polygon([(760, 400), (900, 340), (900, 460)], fill=GOLD)
+    d.line([(500, 400), (620, 400)], fill=INK, width=6)
+    d.rectangle([960, 240, 1140, 560], fill=BLUE)
+    for y in range(280, 520, 50):
+        d.rectangle([1000, y, 1100, y + 28], fill=YELLOW if y % 100 else CREAM)
+
+
+def unimech_semiconductor_bengaluru_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Cleanroom wafer stack with CNC tool silhouette."""
+    d.rectangle([100, 220, 500, 580], fill=BLUE)
+    d.ellipse([200, 320, 400, 480], outline=GOLD, width=6)
+    d.ellipse([230, 350, 370, 450], fill=YELLOW)
+    d.rectangle([640, 300, 760, 560], fill=RED)
+    d.polygon([(780, 360), (1120, 300), (1120, 520), (780, 580)], fill=BLUE)
+    d.line([(760, 440), (780, 440)], fill=GOLD, width=8)
+
+
+def india_dredging_fleet_investment_niti_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Hopper dredger hull with deepening channel chevrons."""
+    d.polygon([(140, 520), (480, 420), (480, 560), (140, 600)], fill=BLUE)
+    d.rectangle([200, 360, 420, 420], fill=RED)
+    d.rectangle([240, 300, 380, 360], fill=YELLOW)
+    for i in range(4):
+        d.polygon([(700 + i * 80, 560), (740 + i * 80, 520 - i * 40), (780 + i * 80, 560)], fill=GOLD)
+    d.line([(680, 560), (1120, 560)], fill=INK, width=3)
+
+
+def philippine_airlines_india_return_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Archipelago to subcontinent flight arc with narrow-body jet."""
+    d.ellipse([120, 360, 360, 560], fill=BLUE)
+    d.polygon([(800, 200), (1160, 240), (1160, 480), (800, 520)], fill=RED)
+    d.polygon([(520, 400), (900, 320), (900, 380), (520, 460)], fill=YELLOW)
+    d.ellipse([860, 340, 980, 400], fill=GOLD)
+    d.line([(360, 460), (520, 430)], fill=GOLD, width=5)
+
+
+def welspun_corp_us_pipe_order_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Pipeline sections stacking into rising order blocks."""
+    for i in range(5):
+        d.rectangle([120, 520 - i * 70, 480, 560 - i * 70], fill=[BLUE, RED, YELLOW, GOLD, BLUE][i])
+    d.ellipse([200, 300, 400, 420], outline=RED, width=8)
+    for i, h in enumerate([120, 200, 280, 360]):
+        d.rectangle([640 + i * 90, 580 - h, 710 + i * 90, 580], fill=[RED, BLUE, YELLOW, GOLD][i])
+    d.polygon([(1000, 360), (1140, 400), (1000, 440)], fill=BLUE)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -4936,3 +4987,8 @@ if __name__ == "__main__":
     save("bhim-bank-upi-backend-december-2026", bhim_bank_upi_backend_december_2026)
     save("am-naik-lt-legacy-december-2026", am_naik_lt_legacy_december_2026)
     save("atlanta-electricals-getco-transformers-december-2026", atlanta_electricals_getco_transformers_december_2026)
+    save("us-biosimilar-interchangeability-bill-december-2026", us_biosimilar_interchangeability_bill_december_2026)
+    save("unimech-semiconductor-bengaluru-december-2026", unimech_semiconductor_bengaluru_december_2026)
+    save("india-dredging-fleet-investment-niti-december-2026", india_dredging_fleet_investment_niti_december_2026)
+    save("philippine-airlines-india-return-december-2026", philippine_airlines_india_return_december_2026)
+    save("welspun-corp-us-pipe-order-december-2026", welspun_corp_us_pipe_order_december_2026)

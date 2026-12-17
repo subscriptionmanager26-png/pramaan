@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "us-biosimilar-interchangeability-bill-december-2026",
+    title: "A US Senate bill would let pharmacists swap biosimilars without extra FDA labels",
+    summary:
+      "The US Senate passed the Biosimilar Red Tape Elimination Act on 11 December 2026, which would treat approved biosimilars as interchangeable with branded biologics without a separate interchangeability study, a rule change Indian exporters such as Biocon, Dr Reddy's and Zydus Lifesciences could use to speed launches and cut development spend if the House clears it before the new Congress convenes.",
+    category: "industry",
+    companyOrSector: "Pharmaceuticals / US regulation",
+    publishedAt: "2026-12-17T11:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("us-biosimilar-interchangeability-bill-december-2026"),
+    keyTakeaways: [
+      "The Senate bill passed on 11 December 2026 would deem biosimilars interchangeable upon FDA approval, ending the extra switching-study pathway that delayed pharmacy-level substitution.",
+      "Already-approved biosimilars would generally gain automatic interchangeability 60 days after enactment, with carve-outs for existing exclusivity windows.",
+      "Nuvama flagged Biocon as the largest Indian beneficiary given biosimilars share more than 60% of its revenue, with Dr Reddy's and Zydus gaining mainly through faster US uptake on partnered molecules.",
+    ],
+    body: [
+      "What's going on here?",
+      "Biologic drugs for cancer, arthritis and diabetes can cost tens of thousands of dollars a year in the United States, yet lower-cost biosimilar copies have often stayed stuck on hospital formularies because regulators treated interchangeability as a second approval hurdle. On 11 December 2026 the US Senate passed the Biosimilar Red Tape Elimination Act, which would remove the separate interchangeability designation and treat an approved biosimilar as substitutable for its reference biologic unless specific exclusivity exceptions apply. The measure still needs US House approval and presidential signature before the current Congress ends on 3 January 2027, or sponsors must reintroduce it. Indian pharmaceutical companies that manufacture or market biosimilars in the United States have watched this debate closely because switching studies add years and tens of millions of dollars before pharmacists can auto-substitute at the counter.",
+      "What does this mean?",
+      "Interchangeability is what turns a cheaper vial into volume: payers and pharmacy benefit managers negotiate harder when substitution does not need a new physician sign-off. If the bill becomes law, developers could skip redundant switching trials and redeploy that spend into manufacturing scale and payer contracts. Biocon, with most of its revenue tied to biosimilars, would see the clearest strategic upside; Dr Reddy's and Zydus would benefit more from faster share gains on partnered assets than from pipeline cost savings alone. The trade-off is fiercer price competition once entry barriers fall, which brokers warn could erode net prices over time even as launch calendars accelerate.",
+      "Why should I care?",
+      "If you hold Indian pharma exporters with US biosimilar exposure, read House progress and any conference-committee tweaks rather than treating the Senate vote as finished business. Employers and patients in the United States would not see overnight savings, but additional substitutable entrants historically trimmed net costs in crowded classes. Policy watchers should track whether the House acts before January and how the Food and Drug Administration implements a 60-day grandfathering window for products already on the shelf. Follow Biocon US launch disclosures, Dr Reddy's direct commercialisation updates, and any patent litigation between originators and biosimilar makers while the bill moves.",
+    ],
+  },
+  {
+    slug: "unimech-semiconductor-bengaluru-december-2026",
+    title: "Unimech broke ground on a ₹320 crore semiconductor equipment plant near Bengaluru",
+    summary:
+      "Unimech Aerospace and Manufacturing Ltd said on 17 December 2026 it started work on a 250,000 sq ft precision manufacturing hub at KIADB Devanahalli in Bengaluru, investing about ₹320 crore in CNC machining, cleanroom assembly and metrology aimed at global semiconductor equipment makers, with roughly 60 parts already qualified for one leading OEM.",
+    category: "industry",
+    companyOrSector: "Manufacturing / Semiconductors",
+    publishedAt: "2026-12-17T11:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("unimech-semiconductor-bengaluru-december-2026"),
+    keyTakeaways: [
+      "The ground-breaking on 17 December 2026 covers about 250,000 square feet at Devanahalli with ISO 14644-1 controlled space for module and electromechanical assembly serving semiconductor tool OEMs.",
+      "Management pegged total investment near ₹320 crore and expects more than 400 jobs across machining, welding, quality and assembly roles as the site scales multi-year customer programmes.",
+      "Unimech already supplies precision components to a major global semiconductor equipment manufacturer with about 60 qualified parts and aims to move from piece parts toward integrated modules.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's chip fabrication push needs tool makers and tier-two suppliers as much as wafer fabs. Unimech Aerospace and Manufacturing Ltd said on Thursday 17 December 2026 that it broke ground on a semiconductor manufacturing facility at the Karnataka Industrial Areas Development Board's Devanahalli general industrial area near Bengaluru. The company guides investment of about ₹320 crore across roughly 250,000 square feet, adding multi-axis CNC machining, grinding, fabrication, welding, special processes, precision metrology and electromechanical assembly. An ISO 14644-1 controlled zone will support clean manufacturing of modules and integrated systems that global tool OEMs demand. Unimech chairman Anil Kumar Puttan said the site more than doubles precision manufacturing footprint and lets the company graduate from individual components to complex assemblies. The group already qualifies about 60 parts for a leading global semiconductor equipment maker.",
+      "What does this mean?",
+      "Semiconductor capital equipment cycles run for years; suppliers that pass qualification audits early can lock into recurring part numbers that survive tool upgrades. Doubling footprint in Bengaluru places Unimech closer to India's emerging fab cluster and to engineers who already serve aerospace and defence accounts. The ₹320 crore cheque is meaningful for a mid-cap exporter but still modest against the balance sheets of global OEMs, so success will show up in programme wins and margin on assemblies, not headline capacity alone. Domestic fabs under construction will need local content where customers accept it, yet export-qualified plants still anchor revenue because tool builders source globally.",
+      "Why should I care?",
+      "If you track India's semiconductor supply chain, compare Unimech's qualification pipeline with peers such as Tata Electronics, Kaynes and foreign joint ventures bidding for fab-adjacent work. Investors in Unimech should watch capex funding, customer concentration, and whether module revenue lifts average ticket sizes versus single components. Job seekers in precision machining and metrology may see hiring across the 400-role estimate as the plant ramps. Track exchange filings on disbursements, OEM audit outcomes, and any government production-linked incentives tied to capital goods for semiconductors.",
+    ],
+  },
+  {
+    slug: "india-dredging-fleet-investment-niti-december-2026",
+    title: "NITI Aayog says India needs ₹11,400 crore of new dredgers this decade",
+    summary:
+      "A NITI Aayog report cited in wire copy on 17 December 2026 estimates India must spend about ₹11,400 crore to add eight large hopper dredgers and three high-capacity cutter suction dredgers, covering a projected 3,200 million cubic metres of capital and maintenance dredging as ports target 10,000 million tonnes per annum capacity by 2047.",
+    category: "industry",
+    companyOrSector: "Ports / Maritime infrastructure",
+    publishedAt: "2026-12-17T10:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-dredging-fleet-investment-niti-december-2026"),
+    keyTakeaways: [
+      "The 160-page NITI Aayog study projects roughly 3,200 million cubic metres of dredging demand over ten years, with annual volumes rising nearly 1.8 times from current levels.",
+      "About ₹9,600 crore would fund eight trailing suction hopper dredgers, including three jumbo units, while ₹1,800 crore would buy three large cutter suction dredgers.",
+      "More than 90% of major-port capital dredging in the past decade was executed by international firms or their Indian arms, while domestic hopper capacity trails FY35 needs by about 120,000 cubic metres.",
+    ],
+    body: [
+      "What's going on here?",
+      "Deeper drafts and wider channels decide whether mega-container ships call at Indian ports or skip to Colombo and Dubai. A NITI Aayog report titled The Role and Future of Dredging in Maritime Infrastructure Development, cited in market copy on 17 December 2026, puts the fleet gap in rupee terms: about ₹11,400 crore to induct eight trailing suction hopper dredgers and three high-capacity cutter suction dredgers. The study estimates roughly 3,200 million cubic metres of capital and maintenance dredging over the next decade, with annual demand rising nearly 1.8 times. India's maritime programme aims to lift total port handling capacity from more than 2,700 million tonnes per annum in 2025 to over 10,000 MTPA by 2047, which implies heavier maintenance dredging alone reaching about 210 million cubic metres a year by FY35. The report notes domestic owners still rely on smaller vessels while more than 90% of complex capital dredging at major ports went to international operators over the past ten years.",
+      "What does this mean?",
+      "Ports cannot absorb the next cargo wave if silt returns faster than dredgers remove it. The ₹11,400 crore figure is a procurement road map, not an approved budget line, yet it signals where policymakers want private capital and shipyards to invest. Cochin Shipyard's Godavari hopper dredger build for Dredging Corporation of India shows domestic yards can bid, but pumps, cutter heads and automation kits still import heavily. Standardised contracts and repair docks at home would matter as much as buying hulls, otherwise vessels sail to Singapore or the Middle East for dry docking. Listed names such as Dredging Corporation of India and Cochin Shipyard surface in investor talk when capex pipelines firm up.",
+      "Why should I care?",
+      "If you finance infrastructure funds or analyse port logistics stocks, treat the report as demand visibility rather than immediate orders. Exporters in bulk commodities should watch draft restrictions at their loading ports when monsoon silt spikes. Shipyard suppliers may see tender activity for jumbo hopper dredgers once ministries align funding with the NITI inventory. Track Sagarmala and major-port authority capex announcements, Shipbuilding Financial Assistance Scheme disbursements, and whether foreign dredging majors partner with Indian yards on the eight-vessel slate.",
+    ],
+  },
+  {
+    slug: "philippine-airlines-india-return-december-2026",
+    title: "Philippine Airlines flew back to Delhi and Mumbai after a 13-year gap",
+    summary:
+      "Philippine Airlines restarted India service on 17 December 2026 with three weekly Delhi and four weekly Mumbai flights from Manila on Airbus A321neo jets, citing visa-free entry for Indians, fleet growth and leisure demand plus onward links to North America and Australia.",
+    category: "industry",
+    companyOrSector: "Aviation / Leisure travel",
+    publishedAt: "2026-12-17T10:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("philippine-airlines-india-return-december-2026"),
+    keyTakeaways: [
+      "President Richard Nuttall said on 17 December 2026 the carrier returned to India with three weekly Delhi and four weekly Mumbai departures after suspending the market for 13 years.",
+      "The airline deploys 168-seat A321neo aircraft with 12 lie-flat business seats and pitches leisure traffic and connections beyond Manila.",
+      "Wire copy cited more than 60,000 Indian visitors to the Philippines in the first half of calendar 2026, up 43% year on year, after a visa-free entry scheme for Indian passport holders.",
+    ],
+    body: [
+      "What's going on here?",
+      "Foreign carriers are reopening India routes where visa rules ease and outbound holiday spend keeps climbing. Philippine Airlines said on Wednesday 17 December 2026 that it resumed flights to India after a 13-year hiatus, starting three weekly services to Delhi and four to Mumbai from Manila. President Richard Nuttall told reporters it was the right time to return, pointing to visa-free entry for Indians and a larger fleet. The airline is flying 168-seat Airbus A321neo aircraft with 12 lie-flat business seats. Nuttall argued Indian demand will outgrow even the large order books at Air India and IndiGo, leaving room for niche international capacity. Air India already operates Delhi-Manila on Boeing 787 equipment, and IndiGo has signalled Philippines plans for early 2027. General sales agent Stic Travels said tour operators are packaging offers across leisure segments.",
+      "What does this mean?",
+      "Leisure-led routes depend on bilateral traffic rights, fuel costs and whether inbound tourism boards market visa waivers. The Philippines' waiver helped Indian arrivals jump 43% year on year in the first half of 2026, giving Philippine Airlines data to justify narrow-body frequency instead of wide-body gamble. Competing non-stop options to Southeast Asia remain sparse on some city pairs, so one-stop Manila itineraries can win price-sensitive travellers heading onward to the United States or Australia. Seat counts are modest today, which limits immediate fare pressure on incumbents but adds another option in GDS screens for agents.",
+      "Why should I care?",
+      "If you book long-haul leisure travel, compare Manila connection times and baggage rules against Gulf and Southeast Asian hubs before locking summer dates. Investors in Indian aviation should read the return as evidence of outbound demand rather than a threat to domestic load factors. Tourism-linked hotel and payments names in both countries may watch booking curves on these frequencies. Track Directorate General of Civil Aviation filings if frequencies rise, IndiGo's Manila launch timing, and Philippine visitor statistics after marketing campaigns tied to visa-free entry.",
+    ],
+  },
+  {
+    slug: "welspun-corp-us-pipe-order-december-2026",
+    title: "Welspun Corp's US unit won a ₹2,200 crore pipe contract",
+    summary:
+      "Welspun Corp Ltd said on 17 December 2026 that subsidiary Welspun Tubular LLC secured a roughly ₹2,200 crore order to supply pipes in the United States, lifting its global order book to a record near ₹50,000 crore with execution from the US plant slated for financial year 2030.",
+    category: "industry",
+    companyOrSector: "Steel pipes / Energy infrastructure",
+    publishedAt: "2026-12-17T10:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("welspun-corp-us-pipe-order-december-2026"),
+    keyTakeaways: [
+      "An exchange filing on 17 December 2026 said Welspun Tubular LLC won pipe supply work worth about ₹2,200 crore to be executed from the company's US facility during FY30.",
+      "Management said the contract pushed the group's total global order book to roughly ₹50,000 crore, a record level disclosed the same day.",
+      "Earlier in December 2026 associate East Pipes Integrated Company in Saudi Arabia announced Aramco-linked contracts worth more than 466 million riyals, about ₹1,140 crore including VAT, over ten months.",
+    ],
+    body: [
+      "What's going on here?",
+      "Large-diameter pipe orders tie Indian manufacturers to North American and Middle Eastern energy transport capex years before steel ships. Welspun Corp Ltd said in a regulatory filing on Thursday 17 December 2026 that its US subsidiary Welspun Tubular LLC secured an order worth about ₹2,200 crore to supply pipes domestically. The work will run from Welspun's American mill during financial year 2030, giving visibility on utilisation and margins in that window. The company said the win took its global order book to a record near ₹50,000 crore. The disclosure follows early-December awards at Saudi associate East Pipes Integrated Company, including multiple Saudi Aramco-linked contracts topping 466 million riyals, roughly ₹1,140 crore with value-added tax, over ten months from the fourth quarter of FY27.",
+      "What does this mean?",
+      "Order books in pipe businesses are lumpy: one petrochemical or gas conduit project can swing revenue for a year. A US-base execution schedule hedges part of Welspun's exposure to India construction cycles and rupee volatility while keeping plants loaded during down years at home. Record backlog does not equal immediate earnings; investors must model timing, raw material pass-through and currency on the US entity. Competitors such as Jindal Saw and international mills bid similar packages, so welding specs and delivery track records keep customers returning.",
+      "Why should I care?",
+      "If you follow mid-cap industrials, compare Welspun's FY30 execution profile with working-capital needs as orders convert to shipments. Energy investors watching US midstream capex can treat the award as one data point on pipe demand, not a sector-wide surge. Steel traders should note potential call on plate and coil capacity when production ramps. Track quarterly order intake disclosures, US mill utilization commentary, and Saudi associate revenue recognition across FY27-FY30.",
+    ],
+  },
+  {
     slug: "kwality-walls-go-zero-acquisition-december-2026",
     title: "Kwality Wall's is buying wellness ice cream brand Go Zero",
     summary:
@@ -21480,6 +21600,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "us-biosimilar-interchangeability-bill-december-2026": "policy",
+  "unimech-semiconductor-bengaluru-december-2026": "companies",
+  "india-dredging-fleet-investment-niti-december-2026": "policy",
+  "philippine-airlines-india-return-december-2026": "companies",
+  "welspun-corp-us-pipe-order-december-2026": "companies",
   "kwality-walls-go-zero-acquisition-december-2026": "companies",
   "arkade-andheri-built-to-lease-office-december-2026": "companies",
   "apar-lessius-lamifil-belgium-december-2026": "companies",
