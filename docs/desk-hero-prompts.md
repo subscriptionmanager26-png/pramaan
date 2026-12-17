@@ -1882,6 +1882,46 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Abstract cell cross-section |
 | Metaphor left | Rising MTPA capacity blocks |
 
+### `kwality-walls-go-zero-acquisition-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Wellness ice cream bolted onto mainstream freezer network |
+| Subject right | Generic frozen dessert tub |
+| Metaphor left | Ascending ticket bar + subtle wellness leaf |
+
+### `arkade-andheri-built-to-lease-office-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Built-to-lease office adds annuity rent |
+| Subject right | Mumbai high-rise office silhouette |
+| Metaphor left | Lease income bars + key block |
+
+### `apar-lessius-lamifil-belgium-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Joint control of European conductor tech |
+| Subject right | Copper conductor coil |
+| Metaphor left | Equal partnership dial + capital pipes |
+
+### `grasim-gopalpur-chemicals-odisha-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Coastal SEZ land for integrated chemicals |
+| Subject right | Port cranes / pipeline stacks |
+| Metaphor left | Expanding acreage grid |
+
+### `pnb-sebi-pit-warning-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Insider trading compliance lapse at PSU bank |
+| Subject right | Generic bank facade |
+| Metaphor left | Sealed trading-window gate |
+
 ### `gmdc-gnfc-coal-gasification-december-2026`
 
 | Field | Value |

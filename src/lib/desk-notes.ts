@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "kwality-walls-go-zero-acquisition-december-2026",
+    title: "Kwality Wall's is buying wellness ice cream brand Go Zero",
+    summary:
+      "Kwality Wall's (India) Ltd said on 16 December 2026 it signed definitive agreements to buy a 63.67% stake in SKKY Desserts, which owns Go Zero, for about ₹429.75 crore in the first tranche on a ₹600 crore pre-money valuation, keeping founder Kiran Shah in charge while Magnum Ice Cream's Indian arm pushes into no-added-sugar tubs and bars.",
+    category: "industry",
+    companyOrSector: "FMCG / Ice cream",
+    publishedAt: "2026-12-17T01:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("kwality-walls-go-zero-acquisition-december-2026"),
+    keyTakeaways: [
+      "Exchange filings on 16 December 2026 said KWIL will pay roughly ₹429.75 crore for 63.67% of SKKY Desserts, owner of the Go Zero wellness ice cream brand, with the remaining 36.33% slated for a second tranche.",
+      "The first tranche values Go Zero at about ₹600 crore on a pre-money basis; founder Kiran Shah and his management team stay to run the business after close, expected in calendar 2027 subject to customary conditions.",
+      "Parent The Magnum Ice Cream Company cited KWIL's 42.2% organic sales growth in the September quarter and noted Indians still eat only about 600ml of ice cream per person a year versus far higher levels in the US and Turkey.",
+    ],
+    body: [
+      "What's going on here?",
+      "Mainstream ice cream makers in India are racing to catch shoppers who want indulgence without the sugar load that quick-commerce apps now make easy to compare. Kwality Wall's (India) Ltd, the listed Indian arm of The Magnum Ice Cream Company, said on Wednesday 16 December 2026 that it signed definitive agreements to acquire a controlling stake in SKKY Desserts Private Limited, which operates the Go Zero brand. The first tranche buys 63.67% of the company for about ₹429.75 crore, valuing the business near ₹600 crore on a pre-money basis. A second purchase will cover the remaining 36.33%. Closing is targeted for 2027 once regulators and counterparties complete standard steps. Founder Kiran Shah will continue to lead Go Zero, which sells no-added-sugar and lower-calorie tubs, cups, cones and bars largely through quick-commerce and select stores. Magnum Ice Cream chief executive Peter ter Kulve said Go Zero is a small but useful add-on to KWIL's portfolio in a country where per-capita consumption remains a fraction of Western levels.",
+      "What does this mean?",
+      "Wellness-positioned frozen desserts sit in a faster-growing niche than the mass tubs that dominate rural freezers. KWIL already runs Magnum, Cornetto and the heritage Kwality Wall's label with a deep freezer network; bolting on Go Zero gives a credible counter to startup labels pitching protein or sugar-free scoops without building every recipe in-house. Keeping the founder team signals the deal is more brand-and-distribution than cost synergy. The price tag is modest next to KWIL's scale, but it shows where management thinks incremental growth will come as organic volumes in the core business already jumped sharply in the latest quarter. Rival Hindustan Unilever and regional chains still compete on price packs; this move is about claim space on health halos.",
+      "Why should I care?",
+      "If you buy groceries on quick-commerce, watch whether Go Zero assortments widen inside KWIL's cold chain and whether prices move after integration. Investors in KWIL or TMICC should read eventual closing disclosures for earn-outs, brand goodwill and capex on freezer placement rather than treating the headline stake percentage as instant earnings accretion. Entrepreneurs building better-for-you snacks can expect more strategics to buy distribution instead of incubating alone. Track Competition Commission of India filings if the deal size triggers review, KWIL's post-close revenue mix, and whether Go Zero's offline store count expands beyond metro dark stores.",
+    ],
+  },
+  {
+    slug: "arkade-andheri-built-to-lease-office-december-2026",
+    title: "Arkade Developers bought Mumbai land for a ₹1,000 crore lease office",
+    summary:
+      "Arkade Developers Ltd said on 16 December 2026 its subsidiary paid about ₹116 crore for units in a Sahar cooperative housing society plot in Andheri East, Mumbai, to build roughly 2.6 lakh square feet of Grade A built-to-lease offices with an estimated ₹1,000 crore gross development value.",
+    category: "industry",
+    companyOrSector: "Real estate / Commercial",
+    publishedAt: "2026-12-17T01:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("arkade-andheri-built-to-lease-office-december-2026"),
+    keyTakeaways: [
+      "Regulatory filings on 16 December 2026 said Arkade Estates Private Ltd acquired society units on a 2,480-square-metre Andheri East parcel for about ₹116 crore including stamp duty.",
+      "Management guides about 2.6 lakh square feet of gross leasable area and roughly ₹1,000 crore of gross development value for a built-to-lease office block, Arkade's first stand-alone commercial project.",
+      "Chairman Amit Jain said the deal required a collective buyout from more than 55 families in the Sahar cooperative housing society.",
+    ],
+    body: [
+      "What's going on here?",
+      "Mumbai developers who made their names selling apartments are adding annuity rent streams as interest rates stay firm and buyers negotiate harder on residential sticker prices. Arkade Developers Ltd said on Wednesday 16 December 2026 that Arkade Estates Private Ltd, its wholly owned subsidiary, acquired units in Sahar Co-operative Housing Society Ltd at Andheri East for an estimated ₹116 crore including stamp duty. The 2,480-square-metre site will host a Grade A built-to-lease office project with about 2.6 lakh square feet of gross leasable area and management's rough ₹1,000 crore gross development value estimate. The purchase marks Arkade's entry into office development outside its residential and mixed-use footprint. Chairman Amit Jain said the transaction needed a collective buyout from more than 55 society families. Andheri East sits near the international airport with metro, suburban rail and arterial road links, one of the city's most liquid office micro-markets.",
+      "What does this mean?",
+      "Built-to-lease means Arkade intends to own the asset and sign long corporate tenants rather than sell floors to investors upfront. That shifts cash flow toward quarterly rents and cap-ex on fit-outs, which can smooth earnings when apartment sales cycles wobble. Securing a cleared society plot in Mumbai is often harder than drawing towers on paper; a successful family consolidation de-risks litigation delays. The project's size is mid-core by Mumbai standards but large for a first office bet, so leasing velocity with IT and flex operators will matter more than launch-day hoardings. Peers such as Prestige, Oberoi Realty and Blackstone-backed platforms already compete for similar tenants; Arkade must differentiate on access, efficiency specs and pricing.",
+      "Why should I care?",
+      "If you lease office space near the airport corridor, a fresh Grade A block adds negotiating leverage when renewals come due. Investors comparing mid-cap developers should watch how much debt funds this parcel and whether Arkade discloses pre-leasing before construction peaks. Construction suppliers and facility managers may see bids for MEP and façade packages. Track municipal approvals, society litigation clears, rental benchmarks in Andheri East, and Arkade's split between residential pre-sales and rental income in forthcoming results.",
+    ],
+  },
+  {
+    slug: "apar-lessius-lamifil-belgium-december-2026",
+    title: "APAR Industries is paying €60 million for half of Belgian cable maker Lessius",
+    summary:
+      "APAR Industries Ltd said on 16 December 2026 its Singapore subsidiary will buy 50% plus one share in Belgian holding company Lessius NV for €60 million upfront, gaining joint control of conductor manufacturer Lamifil NV with earnouts tied to 2028 EBITDA.",
+    category: "industry",
+    companyOrSector: "Cables / Industrials",
+    publishedAt: "2026-12-17T00:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("apar-lessius-lamifil-belgium-december-2026"),
+    keyTakeaways: [
+      "APAR said Petroleum Specialities Pte Ltd will pay €60 million upfront for 50% plus one share in Lessius NV, which owns about 97.7% of Lamifil NV, a Belgian conductor maker founded in 1929.",
+      "Seller Koramic Investments NV will remain an equal partner under a shareholders' agreement; an earnout based on calendar 2028 recurring EBITDA may adjust the price up or down within a capped formula.",
+      "Closing awaits Belgium's foreign-investment screening and other approvals, with APAR targeting the fourth quarter of financial year 2027 for completion.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian cable and speciality-chemical exporters have been buying overseas technology access as Europe and the US rebuild grids and data-centre power feeds. APAR Industries Ltd said on Wednesday 16 December 2026 that its wholly owned Singapore unit, Petroleum Specialities Pte Ltd, agreed to acquire 50% plus one share in Belgian holding company Lessius NV for €60 million upfront. Lessius controls about 97.66% of Lamifil NV, a Hemiksem-based maker of aluminium and copper conductors, specialty rods and wire products with a US subsidiary. Koramic Investments NV, the seller, will keep an equal stake through a shareholders' agreement. The deal includes a cash earnout tied to Lamifil's calendar 2028 recurring EBITDA minus net debt, with a reverse earnout that can reduce or increase the upfront price within agreed caps. Belgium's Interfederal Screening Commission must clear foreign direct investment alongside other regulators. APAR expects closing in the fourth quarter of financial year 2027, with the earnout settling in the first quarter of financial year 2030. Lessius reported consolidated turnover near €178.9 million in 2025.",
+      "What does this mean?",
+      "Joint control lets APAR share governance with a financial sponsor that knows Lamifil while importing conductor know-how for transmission upgrades and industrial clients. Lamifil's European customer base and US step-down give APAR a footprint beyond merchant exports from India. Earnouts align price with post-close performance, which matters when energy-transition capex cycles can swing order books. Wire and cable competitors in India, including polycab and regional players, face a rival with deeper R&D collaboration if integration works. The transaction does not by itself raise APAR's domestic market share until products cross-sell.",
+      "Why should I care?",
+      "If you procure conductors for utilities or renewables projects, watch whether APAR brings Lamifil specs into Indian tenders. Investors should model euro exposure, earnout volatility and goodwill rather than treating €60 million as instant EBITDA. Engineers in Hemiksem and Indian plants should expect technology-transfer committees. Track Belgian FDI clearance timelines, APAR's exchange disclosures on funding the purchase, and order-book commentary from both companies after close.",
+    ],
+  },
+  {
+    slug: "grasim-gopalpur-chemicals-odisha-december-2026",
+    title: "Grasim signed land at Gopalpur for a new chemicals project in Odisha",
+    summary:
+      "Grasim Industries Ltd said on 16 December 2026 it signed a memorandum of understanding with Tata Steel Special Economic Zone Ltd to sub-lease 50 acres at Gopalpur, Odisha, for 50 years to host an integrated chemicals project.",
+    category: "industry",
+    companyOrSector: "Chemicals / Aditya Birla Group",
+    publishedAt: "2026-12-17T00:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("grasim-gopalpur-chemicals-odisha-december-2026"),
+    keyTakeaways: [
+      "A BSE filing on 16 December 2026 said Grasim will sub-lease 50 acres inside Tata Steel's Gopalpur special economic zone for five decades to set up an integrated chemicals plant.",
+      "The parcel sits in Odisha's coastal industrial belt, where the group already runs large fibre, pulp and cement-linked businesses.",
+      "UltraTech Cement, another Aditya Birla group company, separately incorporated UTCL Portlink Ltd to operate a bulk cement terminal at Syama Prasad Mookerjee Port in Kolkata the same day.",
+    ],
+    body: [
+      "What's going on here?",
+      "Eastern India's port-linked zones are pitching long land leases to chemical and materials companies that want piped utilities and export access without greenfield port approvals. Grasim Industries Ltd, the Aditya Birla Group flagship for chemicals and textiles, said on Wednesday 16 December 2026 it signed a memorandum of understanding with Tata Steel Special Economic Zone Ltd to sub-lease 50 acres at Gopalpur in Odisha for 50 years. The filing said the land is meant for an integrated chemicals project. Financial terms beyond the lease framework were not disclosed in the exchange release. The same day UltraTech Cement, a group peer, said it incorporated UTCL Portlink Ltd to develop a bulk cement storage and bagging terminal at Syama Prasad Mookerjee Port in Kolkata, underscoring how the conglomerate is tightening logistics around eastern manufacturing hubs.",
+      "What does this mean?",
+      "An MoU is not a commissioned plant; it reserves footprint inside an operating SEZ where Tata Steel already hosts downstream users. For Grasim, coastal Odisha adds optionality next to its viscose and speciality chemical footprint while state governments compete on single-window clearances. Integrated projects typically need environmental permits, captive utilities and feedstock contracts before capex numbers hit the balance sheet. Competitors such as deep-pocketed domestic chemical majors and Middle East suppliers will watch product slate announcements to guess whether India import substitution or export push is the goal.",
+      "Why should I care?",
+      "If you supply engineering or catalyst packages to chemical plants, early MoU zones are where EPC inquiries start years before mechanical completion. Odisha residents and local contractors should track employment and pollution board hearings once definitive investment figures appear. Investors in Grasim should treat this as a land option, not near-term earnings. Watch binding lease conversion, environmental impact assessment publication, product-mix disclosures, and state incentive notifications tied to Gopalpur.",
+    ],
+  },
+  {
+    slug: "pnb-sebi-pit-warning-december-2026",
+    title: "SEBI warned PNB over insider trading lapses by its former CFO",
+    summary:
+      "Punjab National Bank told exchanges on 16 December 2026 that markets regulator SEBI issued an administrative warning over alleged violations of insider trading rules involving the bank's former chief financial officer and six designated persons, including contra trades, while PNB said there is no material financial impact.",
+    category: "industry",
+    companyOrSector: "Banking / Regulation",
+    publishedAt: "2026-12-17T00:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("pnb-sebi-pit-warning-december-2026"),
+    keyTakeaways: [
+      "PNB's 16 December 2026 filing said SEBI's Investigations Department sent an administrative warning letter dated 15 December received via the National Stock Exchange.",
+      "The bank's former CFO and designated compliance officer allegedly breached Regulation 9(3) of the insider trading rules, while six other designated persons faced findings on contra trades in the same securities.",
+      "PNB stated the warning is cautionary, has no material impact on financials or operations, and that it will take steps to address the regulator's concerns.",
+    ],
+    body: [
+      "What's going on here?",
+      "Public-sector banks remain under intense scrutiny on both asset quality and how insiders handle their own share trades around unpublished price-sensitive information. Punjab National Bank said in a stock exchange filing on Wednesday 16 December 2026 that the Securities and Exchange Board of India issued an administrative warning over alleged breaches of the SEBI (Prohibition of Insider Trading) Regulations, 2015. The letter from SEBI's Investigations Department, dated 15 December, reached PNB through the National Stock Exchange a day later. The bank said its former chief financial officer, who also served as designated compliance officer under the rules, violated Regulation 9(3) read with definitions on handling unpublished price-sensitive information. Separately, six designated persons were cited for contra trades, meaning opposite positions in the same securities within restricted windows. PNB emphasised that the communication is cautionary, does not imply monetary penalties in this disclosure, and should not materially affect financials or day-to-day operations.",
+      "What does this mean?",
+      "Administrative warnings are a step below adjudication orders but still force boards to refresh training, codes of conduct and trading window monitoring. For a large state-owned lender, reputational risk can weigh on institutional flows even when the balance sheet is unchanged. Contra-trade findings often point to process gaps: approvals, Chinese walls between treasury and corporate planning, or slow updates to designated-person lists. Other PSU banks will likely rehearse their own insider compliance reviews ahead of results seasons. The episode does not speak to credit costs or capital ratios by itself.",
+      "Why should I care?",
+      "If you are a PNB insider or vendor with access to forecasts, expect tighter preclearance and shorter trading windows. Investors should read any follow-on SEBI orders for fines or officer bans rather than extrapolating from the warning alone. Compliance officers at listed financials can use the case in board refreshers on contra-trade definitions. Track whether PNB files a structured response, changes its designated persons roster, and whether SEBI escalates to settled proceedings.",
+    ],
+  },
+  {
     slug: "india-eu-fta-brussels-signed-december-2026",
     title: "India and the European Union signed a trade pact in Brussels",
     summary:
@@ -21360,6 +21480,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "kwality-walls-go-zero-acquisition-december-2026": "companies",
+  "arkade-andheri-built-to-lease-office-december-2026": "companies",
+  "apar-lessius-lamifil-belgium-december-2026": "companies",
+  "grasim-gopalpur-chemicals-odisha-december-2026": "companies",
+  "pnb-sebi-pit-warning-december-2026": "policy",
   "india-eu-fta-brussels-signed-december-2026": "policy",
   "reliance-repsol-ongc-venezuela-december-2026": "companies",
   "bhim-bank-upi-backend-december-2026": "policy",
