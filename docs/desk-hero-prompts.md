@@ -1930,6 +1930,46 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Coal block / mine motif |
 | Metaphor left | Syngas pipe into reactor stacks |
 
+### `india-solar-cell-mandate-january-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Domestic solar cells become mandatory for more project types |
+| Subject right | Solar cell grid blocks |
+| Metaphor left | Closing gate wedge on imports |
+
+### `belrise-aercal-spain-acquisition-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Auto supplier buys European aerostructure platform |
+| Subject right | Wing section silhouette |
+| Metaphor left | Bridge bars linking India and Europe |
+
+### `india-airport-slot-reservation-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Peak slots reserved for new airlines |
+| Subject right | Runway timeline |
+| Metaphor left | Highlighted wedge slice for entrants |
+
+### `india-aircraft-manufacturing-incentive-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Subsidies to buy India-built aircraft |
+| Subject right | Generic airliner outline |
+| Metaphor left | Stepped subsidy bars |
+
+### `bpcl-gst-show-cause-notices-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Large GST disputes hit oil marketer |
+| Subject right | Fuel pump column |
+| Metaphor left | Stacked notice ledgers |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.

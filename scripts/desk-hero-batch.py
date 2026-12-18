@@ -4973,6 +4973,56 @@ def eneg_mobility_gujarat_ev_plant_december_2026(d: ImageDraw.ImageDraw) -> None
         d.ellipse([x + 70, 500, x + 100, 530], fill=INK)
 
 
+def india_solar_cell_mandate_january_2026(d: ImageDraw.ImageDraw) -> None:
+    """Solar cell + domestic supply gate closing."""
+    d.rectangle([120, 200, 440, 520], fill=YELLOW)
+    for row in range(5):
+        for col in range(4):
+            x = 140 + col * 70
+            y = 220 + row * 55
+            d.rectangle([x, y, x + 50, y + 40], fill=BLUE if (row + col) % 2 else RED)
+    d.polygon([(820, 520), (920, 220), (1020, 520)], fill=RED)
+    d.rectangle([880, 180, 960, 220], fill=GOLD)
+
+
+def belrise_aercal_spain_acquisition_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Wing section + acquisition bridge."""
+    d.polygon([(160, 420), (360, 280), (560, 420)], fill=BLUE)
+    d.line([(260, 340), (260, 480)], fill=GOLD, width=4)
+    d.rectangle([720, 360, 1120, 420], fill=RED)
+    d.rectangle([760, 460, 1080, 520], fill=YELLOW)
+    d.ellipse([940, 260, 1040, 360], fill=GOLD)
+
+
+def india_airport_slot_reservation_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Runway timeline + reserved slot wedge."""
+    d.rectangle([100, 480, 1180, 520], fill=INK)
+    d.line([(100, 480), (100, 200)], fill=GOLD, width=3)
+    for i, c in enumerate([BLUE, BLUE, BLUE, RED, YELLOW]):
+        x = 160 + i * 180
+        d.rectangle([x, 300 - i * 20, x + 120, 480], fill=c)
+    d.polygon([(900, 160), (980, 220), (900, 280)], fill=RED)
+
+
+def india_aircraft_manufacturing_incentive_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Aircraft outline + subsidy stair."""
+    d.polygon([(200, 420), (520, 300), (840, 420)], fill=BLUE)
+    d.rectangle([340, 340, 700, 380], fill=CREAM)
+    for i, h in enumerate([140, 220, 320, 400]):
+        x = 880 + i * 70
+        d.rectangle([x, 520 - h, x + 50, 520], fill=[RED, YELLOW, BLUE, GOLD][i])
+
+
+def bpcl_gst_show_cause_notices_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Fuel pump column + tax ledger stack."""
+    d.rectangle([180, 240, 280, 540], fill=RED)
+    d.rectangle([220, 280, 240, 320], fill=GOLD)
+    d.rectangle([140, 200, 320, 260], fill=BLUE)
+    for i in range(5):
+        y = 280 + i * 50
+        d.rectangle([700, y, 1100, y + 35], fill=[YELLOW, BLUE, RED, GOLD, YELLOW][i])
+
+
 def godrej_pet_food_ninja_december_2026(d: ImageDraw.ImageDraw) -> None:
     """Pet bowl + rising category wedge."""
     d.ellipse([120, 320, 420, 520], fill=BLUE)
@@ -5211,6 +5261,11 @@ if __name__ == "__main__":
     save("rcb-aditya-birla-acquisition-december-2026", rcb_aditya_birla_acquisition_december_2026)
     save("hical-premji-aerospace-capex-december-2026", hical_premji_aerospace_capex_december_2026)
     save("eneg-mobility-gujarat-ev-plant-december-2026", eneg_mobility_gujarat_ev_plant_december_2026)
+    save("india-solar-cell-mandate-january-2026", india_solar_cell_mandate_january_2026)
+    save("belrise-aercal-spain-acquisition-december-2026", belrise_aercal_spain_acquisition_december_2026)
+    save("india-airport-slot-reservation-december-2026", india_airport_slot_reservation_december_2026)
+    save("india-aircraft-manufacturing-incentive-december-2026", india_aircraft_manufacturing_incentive_december_2026)
+    save("bpcl-gst-show-cause-notices-december-2026", bpcl_gst_show_cause_notices_december_2026)
     save("godrej-pet-food-ninja-december-2026", godrej_pet_food_ninja_december_2026)
     save("national-fertilizers-nangal-urea-december-2026", national_fertilizers_nangal_urea_december_2026)
     save("oravel-stays-listing-debut-december-2026", oravel_stays_listing_december_2026)

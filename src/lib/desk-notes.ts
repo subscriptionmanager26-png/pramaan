@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-solar-cell-mandate-january-2026",
+    title: "India will require locally made solar cells in more clean-energy projects from January",
+    summary:
+      "The Ministry of New and Renewable Energy kept a 31 December 2025 cutoff in an 18 December 2026 update, so industrial open-access and net-metering projects finished after that date must use domestic solar cells listed with the government, with limited case-by-case extensions for developers already mid-build.",
+    category: "industry",
+    companyOrSector: "Renewable energy / Manufacturing policy",
+    publishedAt: "2026-12-18T17:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-solar-cell-mandate-january-2026"),
+    keyTakeaways: [
+      "Wire reports dated 18 December 2026 said MNRE reaffirmed the deadline rather than granting the one-year extension domestic panel makers had sought.",
+      "Domestic cells were already mandatory in many modules from June 2025, but industrial clean-energy projects had a grace period through 31 December 2025 that now ends.",
+      "Government disclosures put current approved domestic cell capacity near 49 gigawatts, with about 28 GW more awaiting clearance, while developers may petition for import relief only if they prove prior investment.",
+    ],
+    body: [
+      "What's going on here?",
+      "Solar developers in India still buy a large share of cells from overseas even when panels are assembled domestically. To push fabrication onshore, regulators created a two-step calendar: modules must increasingly use Indian-made cells, and certain project types face their own cutoffs. In an updated notification reported on Friday 18 December 2026, the Ministry of New and Renewable Energy said it would not extend the 31 December 2025 exemption for industrial clean-energy builds such as open-access and net-metering sites. Projects completed after that date need cells from manufacturers on the government's approved list. Developers who already committed capital may apply for individualized extensions, but the ministry framed the firm date as necessary to protect investor confidence in domestic manufacturing.",
+      "What does this mean?",
+      "Demand should tilt toward cell factories already qualified under the production-linked incentive and ALMM regimes, while developers racing to finish before year-end may rush procurement. Module makers that relied on imported cells for industrial customers must either qualify local supply or renegotiate engineering, procurement and construction timelines. The policy does not by itself cap total solar builds, but it raises input risk for anyone still priced on Chinese cells. Broker commentary in the same news window flagged a separate issue: domestic cell capacity could climb toward 90 GW by mid-2027 even as annual module demand stays closer to 45-50 GW, which would pressure unit margins for new entrants as well as veterans.",
+      "Why should I care?",
+      "If you are signing a corporate power purchase agreement tied to a post-December solar park, ask whether the contractor has locked listed domestic cells and what delay clauses cover MNRE compliance. Manufacturers should watch ALMM list updates and any extension letters MNRE grants. Households eyeing rooftop subsidies should note unrelated reports that the PM Surya Ghar portal paused fresh applications, which may affect residential flows even as industrial rules tighten. Track quarterly cell utilization rates, module price quotes for fiscal 2028 delivery, and whether parliament or state regulators add matching storage mandates.",
+    ],
+  },
+  {
+    slug: "belrise-aercal-spain-acquisition-december-2026",
+    title: "Belrise agreed to buy a Spanish aerospace supplier group for about nine hundred crore rupees",
+    summary:
+      "Automotive components maker Belrise Industries said on 18 December 2026 that its UK subsidiary will acquire Spanish holding company Audeline Investments, whose Aercal group builds aerostructures and coatings, for roughly €90.82 million in cash pending Spanish defence and commerce clearances.",
+    category: "industry",
+    companyOrSector: "Auto components / Aerospace",
+    publishedAt: "2026-12-18T17:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("belrise-aercal-spain-acquisition-december-2026"),
+    keyTakeaways: [
+      "Exchange filings on 18 December 2026 pegged the all-cash consideration at €90.82 million, or about ₹950 crore, for 100% of Audeline Investments S.L.",
+      "Audeline controls Aercal Aerospace and three Spanish subsidiaries focused on aerostructures, coatings and machining; consolidated turnover was €31.27 million in 2025.",
+      "Belrise said the deal needs Spain's foreign direct investment approval from commerce and defence ministries and should close within about six months.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian auto-parts suppliers are chasing aerospace and defence work as car platforms globalize but margins tighten at home. On Friday 18 December 2026 Belrise Industries Ltd told stock exchanges that Belrise UK Holdings Ltd signed a share purchase agreement for the entire issued capital of Audeline Investments S.L., a Spanish holding company. Consideration is €90.82 million paid in cash, with no related-party angle disclosed. Audeline owns Aercal Aerospace SA and step-down units Tecnipaint Aerocoatings, Talleres Goerri and MBC Aeroparts, which machine, coat and assemble components for aviation and defence customers primarily in Spain. Consolidated revenue was €31.27 million in calendar 2025, up from €25.74 million in 2024. Belrise classified the purchase as a strategic entry into aerospace and said closing depends on Spanish FDI and defence ministry sign-offs within roughly six months.",
+      "What does this mean?",
+      "The ticket size is modest relative to Belrise's market capitalization, but it buys certified aerostructure relationships that take years to replicate organically. Integrating Spanish plants with Belrise's Indian stamping and suspension expertise could help bid for offset-linked programs, though currency risk and European labour costs will matter. Automotive peers such as Bharat Forge and Sona BLW have used overseas acquisitions for similar reasons; execution will show up in intangible asset amortization and working capital long before revenue synergies. Investors should treat the headline as option value until order books disclose meaningful aerospace share.",
+      "Why should I care?",
+      "If you supply forgings or composites into Indian defence primes, expect more tier-one vendors scouting European machine shops for technology transfer. Belrise shareholders should read the next annual report for geographic revenue mix and any debt raised to fund the euro payment. Competitors may accelerate their own partnership hunts, keeping valuation multiples firm for niche aerostructure firms. Watch Spanish regulatory timelines, Aercal customer concentration with major OEMs, and whether Belrise links the assets to India's regional aircraft or UAV supply chain programs.",
+    ],
+  },
+  {
+    slug: "india-airport-slot-reservation-december-2026",
+    title: "India may set aside up to five percent of peak airport slots for new airlines",
+    summary:
+      "A confidential civil aviation ministry letter dated 14 December 2026, reported on 18 December 2026, proposes reserving up to 5% of take-off and landing slots at capacity-constrained airports for carriers certified after the rules begin, potentially trimming peak-hour rights held by incumbents at Delhi and Mumbai.",
+    category: "industry",
+    companyOrSector: "Aviation / Competition policy",
+    publishedAt: "2026-12-18T17:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-airport-slot-reservation-december-2026"),
+    keyTakeaways: [
+      "Reuters reported the ministry circulated a draft reserving up to 5% of slots for new entrants for as long as eight years or until they hold 5% of an airport's pool.",
+      "Authorities could trim existing airlines' peak-hour allocations to create space, departing from global slot guidelines that protect historic rights.",
+      "The letter asked airlines and airport operators, including Adani-controlled airports, to comment within 30 days.",
+    ],
+    body: [
+      "What's going on here?",
+      "Slot access at India's busiest airports acts like a moat: without peak-hour departures, a new airline cannot attract business travellers even if fares are low. Reuters said on 18 December 2026 that a 14 December civil aviation ministry letter proposes setting aside up to 5% of capacity at congested airports for carriers certified after the framework takes effect. Qualifying airlines could keep the preference for up to eight years or until they control 5% of slots at that airport, whichever comes first. Delhi and Mumbai are likely targets. If spare capacity does not exist, coordinators may reduce incumbents' peak allocations, explicitly overriding historic grandfathering that global slot handbooks normally protect. Major airlines and airport operators, including those run by Adani Airport Holdings, received the draft and were given 30 days to respond.",
+      "What does this mean?",
+      "Policy makers are trying to reconcile a stated goal of at least five airlines operating 100 aircraft each with market share concentrated between IndiGo and Air India. Forced slot surrender would raise operating costs for established networks that optimized schedules around prized morning and evening banks. Entrants, including any future carrier backed by airport operators, could gain credibility faster, though they would still need aircraft, crews and funding. The proposal is not law yet; comments may soften the 5% cap or limit hours affected. Separately reported exploratory airline partnerships do not automatically benefit unless a new certificate is issued after any final rule.",
+      "Why should I care?",
+      "If you fly weekly between metro cities, watch whether new entrants advertise peak schedules after consultations close; incumbents may reshuffle less profitable midday flights first. Corporate travel desks should model contingency plans if their preferred airline loses specific banks. Investors in listed airlines and airport operators should stress-test scenarios where slot rents effectively transfer from scale players to challengers. Track the ministry's final notification, slot coordinator publications for the winter 2027 season, and parliamentary questions on competition in domestic aviation.",
+    ],
+  },
+  {
+    slug: "india-aircraft-manufacturing-incentive-december-2026",
+    title: "The Centre is weighing a thirty-three thousand five hundred crore rupee aircraft purchase incentive",
+    summary:
+      "BusinessLine reported on 18 December 2026 that the civil aviation ministry sent the finance department a ₹33,500 crore proposal to subsidize airlines and lessors buying domestically built aircraft, covering about 300 large jets and 100 small regional planes with ownership rules attached.",
+    category: "industry",
+    companyOrSector: "Aviation manufacturing / Industrial policy",
+    publishedAt: "2026-12-18T16:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-aircraft-manufacturing-incentive-december-2026"),
+    keyTakeaways: [
+      "Sources told BusinessLine the package could include upfront capex support and interest subvention for buyers of India-assembled aircraft meeting local control tests.",
+      "The scheme contemplates support for 300 large aircraft and 100 small aircraft, with final assembly lines and GIFT City leasing called out as parallel goals.",
+      "Public comments from Civil Aviation Minister Ram Mohan Naidu have pointed to a domestic civilian airliner by 2029, aligning with Adani-Embraer and HAL-UAC discussions already on the wire.",
+    ],
+    body: [
+      "What's going on here?",
+      "India imports nearly all commercial aircraft despite assembling military jets and running a large MRO base. To anchor a factory ecosystem, the government often couples capital subsidies with guaranteed demand from state-linked airlines and lessors. On 18 December 2026 BusinessLine reported that the civil aviation ministry submitted a ₹33,500 crore incentive plan to the Department of Expenditure. The proposal would help airlines and aircraft lessors finance purchases of domestically manufactured planes, subject to ownership and control conditions designed to keep assets Indian-flagged. Targets cited include 300 large aircraft and 100 small regional jets, alongside final assembly lines onshore and leasing structures routed through Gujarat's GIFT City international finance centre. Minister Naidu has publicly repeated a goal of flying a home-built civilian aircraft by 2029, a timeline that would require firm orders long before first delivery.",
+      "What does this mean?",
+      "Money alone does not certify an airliner; buyers need proof of safety, financing and residual value support. If approved, the scheme could de-risk launch orders for ventures such as the Adani Defence partnership with Embraer on regional jets or HAL's licensed production talks for Russia's Superjet, but each platform still needs certification and supply-chain depth. Airlines may favour imports unless the subsidy closes the cost gap versus Airbus and Boeing leases already in fleet plans. Lessors will weigh exportability of Indian-assembled frames before placing GIFT City structures. The proposal sits upstream of any slot or airline ownership rule changes reported the same day, but together they signal a coordinated push to widen aviation beyond airport concessions.",
+      "Why should I care?",
+      "If you work in aerospace machining or composites, monitor ministry tender portals for component indigenization lists tied to whichever airframe wins early orders. Airline investors should ask management on forthcoming calls how much fleet capex could shift to domestic options if credits materialize. Policy watchers should compare this outlay with production-linked incentives in drones and defence already under implementation. Track Cabinet approvals, budget lines in the next Union budget, and firm purchase agreements from Air India, IndiGo or regional startups that might anchor the 300-aircraft bucket.",
+    ],
+  },
+  {
+    slug: "bpcl-gst-show-cause-notices-december-2026",
+    title: "BPCL flagged possible tax demands of about thirty-three billion rupees",
+    summary:
+      "Bharat Petroleum Corporation told exchanges on 18 December 2026 that India's GST authorities issued five show-cause notices tied to large taxpayer units, with a combined potential liability of about ₹33.06 billion that BPCL will contest.",
+    category: "industry",
+    companyOrSector: "Oil marketing / Tax",
+    publishedAt: "2026-12-18T16:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bpcl-gst-show-cause-notices-december-2026"),
+    keyTakeaways: [
+      "A stock exchange filing on 18 December 2026 said the Deputy Commissioner (State Tax)-I at the Large Taxpayers Unit issued five show-cause notices to BPCL.",
+      "BPCL disclosed an expected financial implication of ₹33.06 billion if the matters were decided against the company.",
+      "The filing did not break out product lines or assessment years; BPCL typically contests major indirect tax demands through adjudication and appellate forums.",
+    ],
+    body: [
+      "What's going on here?",
+      "State-run fuel marketers move enormous volumes through refineries, depots and retail pumps, making GST assessments a recurring friction point. On Thursday 18 December 2026 Bharat Petroleum Corporation Ltd informed the Bombay and National stock exchanges that the Deputy Commissioner (State Tax)-I at the Large Taxpayers Unit passed an order accompanied by five show-cause notices. BPCL said the total expected financial implication is ₹33.06 billion should the matters be upheld. Exchange text did not detail whether disputes involve input tax credits, product classification, inter-state transfers or marketing incentives, which are common flashpoints for oil marketing companies. BPCL did not state it would make immediate provisions beyond regulatory disclosure requirements.",
+      "What does this mean?",
+      "Show-cause notices start an administrative process; BPCL can reply, seek personal hearings and appeal unfavourable orders, so cash outflow may be years away or never materialize if prevailed. Still, investors watch headline numbers because they can affect dividend discussions at parent ministries and constrain capital spending on petrochemical upgrades or retail automation. Peer Indian Oil and Hindustan Petroleum have faced similar large-tax disputes in past years, often settling at fractions of initial demands. Bond holders focus on whether contingent liabilities shift credit metrics, though PSUs usually enjoy implicit sovereign support.",
+      "Why should I care?",
+      "If you own BPCL equity or bonds, read the next quarterly results for provisioning policy and any separate breakdown by notice. Fuel retailers should not see pump price changes from litigation alone, but governance headlines can move the stock in the short term. Tax practitioners in the energy sector will parse eventual orders for precedents on refinery pricing formulas. Track adjudication timelines, any partial deposits ordered by tribunals, and whether the government directs BPCL to treat amounts as recoverable from the exchequer given its public-sector status.",
+    ],
+  },
+  {
     slug: "godrej-pet-food-ninja-december-2026",
     title: "Godrej has put ₹100 crore into packaged pet food in Tamil Nadu",
     summary:
@@ -22080,6 +22200,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-solar-cell-mandate-january-2026": "policy",
+  "belrise-aercal-spain-acquisition-december-2026": "companies",
+  "india-airport-slot-reservation-december-2026": "policy",
+  "india-aircraft-manufacturing-incentive-december-2026": "policy",
+  "bpcl-gst-show-cause-notices-december-2026": "companies",
   "godrej-pet-food-ninja-december-2026": "companies",
   "national-fertilizers-nangal-urea-december-2026": "policy",
   "oravel-stays-listing-debut-december-2026": "markets",
