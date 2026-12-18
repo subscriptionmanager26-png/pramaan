@@ -4973,6 +4973,57 @@ def eneg_mobility_gujarat_ev_plant_december_2026(d: ImageDraw.ImageDraw) -> None
         d.ellipse([x + 70, 500, x + 100, 530], fill=INK)
 
 
+def godrej_pet_food_ninja_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Pet bowl + rising category wedge."""
+    d.ellipse([120, 320, 420, 520], fill=BLUE)
+    d.ellipse([160, 360, 380, 480], fill=CREAM)
+    d.polygon([(760, 520), (860, 280), (960, 520)], fill=YELLOW)
+    d.polygon([(900, 520), (1040, 200), (1180, 520)], fill=RED)
+    d.rectangle([700, 140, 760, 200], fill=BLUE)
+
+
+def national_fertilizers_nangal_urea_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Granule stack + pipeline to field blocks."""
+    for row in range(4):
+        for col in range(3):
+            x = 140 + col * 70
+            y = 360 + row * 40
+            d.ellipse([x, y, x + 50, y + 30], fill=YELLOW if (row + col) % 2 else GOLD)
+    d.rectangle([620, 220, 1180, 280], fill=BLUE)
+    d.rectangle([620, 340, 1100, 400], fill=RED)
+    d.line([(680, 280), (680, 520)], fill=GOLD, width=4)
+    d.rectangle([660, 480, 1120, 560], fill=BLUE)
+
+
+def oravel_stays_listing_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Hotel key + listing price steps."""
+    d.rounded_rectangle([140, 260, 360, 520], radius=20, fill=RED)
+    d.ellipse([220, 300, 280, 360], fill=GOLD)
+    d.rectangle([200, 380, 300, 500], fill=CREAM)
+    for i, h in enumerate([120, 180, 260]):
+        x = 720 + i * 100
+        d.rectangle([x, 560 - h, x + 70, 560], fill=[BLUE, YELLOW, RED][i])
+
+
+def raymond_defence_subsidiary_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Suit silhouette + shield motif."""
+    d.polygon([(280, 200), (360, 280), (340, 540), (220, 540), (200, 280)], fill=BLUE)
+    d.rectangle([240, 360, 320, 540], fill=CREAM)
+    d.polygon([(880, 260), (980, 320), (980, 480), (880, 540), (780, 480), (780, 320)], fill=RED)
+    d.line([(940, 360), (940, 440)], fill=GOLD, width=6)
+
+
+def india_coal_mine_safety_audit_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Mine headframe + safety audit gate."""
+    d.rectangle([200, 180, 240, 560], fill=INK)
+    d.rectangle([380, 180, 420, 560], fill=INK)
+    d.line([(220, 180), (400, 180)], fill=GOLD, width=8)
+    d.polygon([(310, 120), (260, 180), (360, 180)], fill=RED)
+    d.rectangle([700, 300, 1100, 520], fill=BLUE)
+    d.rectangle([740, 340, 1060, 400], fill=YELLOW)
+    d.polygon([(820, 400), (880, 460), (820, 520), (760, 460)], fill=GOLD)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -5160,3 +5211,8 @@ if __name__ == "__main__":
     save("rcb-aditya-birla-acquisition-december-2026", rcb_aditya_birla_acquisition_december_2026)
     save("hical-premji-aerospace-capex-december-2026", hical_premji_aerospace_capex_december_2026)
     save("eneg-mobility-gujarat-ev-plant-december-2026", eneg_mobility_gujarat_ev_plant_december_2026)
+    save("godrej-pet-food-ninja-december-2026", godrej_pet_food_ninja_december_2026)
+    save("national-fertilizers-nangal-urea-december-2026", national_fertilizers_nangal_urea_december_2026)
+    save("oravel-stays-listing-debut-december-2026", oravel_stays_listing_december_2026)
+    save("raymond-defence-subsidiary-december-2026", raymond_defence_subsidiary_december_2026)
+    save("india-coal-mine-safety-audit-december-2026", india_coal_mine_safety_audit_december_2026)

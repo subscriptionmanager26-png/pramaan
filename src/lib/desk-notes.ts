@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "godrej-pet-food-ninja-december-2026",
+    title: "Godrej has put ₹100 crore into packaged pet food in Tamil Nadu",
+    summary:
+      "Godrej Consumer Products said its Ninja dog-food brand reached nearly 10% share in Tamil Nadu within eleven months, backed by about ₹100 crore of spend including a 30,000-tonne Nashik plant, as it chases a 10% national pet-food share by 2031 in a category still dominated by home scraps.",
+    category: "industry",
+    companyOrSector: "FMCG / Pet care",
+    publishedAt: "2026-12-18T11:20:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("godrej-pet-food-ninja-december-2026"),
+    keyTakeaways: [
+      "BusinessLine quoted chief operating officer Nitin Jain on 18 December 2026 saying Godrej Pet Care has deployed roughly ₹100 crore, about half of a ₹200 crore rights infusion into the unit in July under a wider ₹500 crore five-year commitment.",
+      "Ninja secured close to 10% market share in its Tamil Nadu launch state in roughly eleven months; management targets Maharashtra and the National Capital Region next and nationwide presence in 2027.",
+      "Industry estimates put India's pet-food market near ₹5,000 crore inside a ₹6,000 crore pet-care pie growing above 20% annually, while packaged nutrition still feeds less than 10% of dogs' calorie needs.",
+    ],
+    body: [
+      "What's going on here?",
+      "Most Indian dogs still eat what households cook, yet urban pet ownership is climbing and brands want recurring grocery-style revenue. In reporting dated 18 December 2026 Godrej Consumer Products said it has invested about ₹100 crore in its young pet-food business through Godrej Pet Care Ltd. Operating chief Nitin Jain told BusinessLine the Ninja brand captured nearly 10% share in Tamil Nadu, its first state, within about eleven months of commercial sales. Spend covers a 30,000-tonne annual plant in Nashik employing roughly 100 people, a specialist sales force, advertising and distribution. Godrej infused ₹200 crore into the wholly owned unit via a July 2026 rights issue as part of a ₹500 crore five-year pledge. Jain said the group wants a top-two position in pet food and envisions a billion-dollar pet-care franchise over time.",
+      "What does this mean?",
+      "Category creation is the real fight, not just stealing share from Mars-owned Pedigree, Nestlé-backed Drools or Wipro's brands. Only one in ten households owns a pet and packaged balanced food meets well under 10% of calorie needs, so trial packs, vet outreach and quick-commerce shelves matter as much as factory tonnage. Godrej is leaning on television, sampling and its Agrovet feed research, including in-house dog panels, while planning in-house wet cat food within one to two years as imports still cover most cat nutrition. Tier-two cities are growing faster than metros, so distribution through about 12,000 specialist stores plus nearly 30% online share, half via quick commerce, will test whether a soaps-and-air-freshener marketer can hold margin on ₹20 sachets.",
+      "Why should I care?",
+      "If you run pet retail or veterinary clinics in Tamil Nadu, Maharashtra or Delhi NCR, expect sharper brand subsidies and shelf resets as Godrej scales. Pet parents should compare unit economics on dry versus wet food once local cat production starts. Investors in listed FMCG names should watch whether Ninja's Tamil Nadu share holds as rivals counter-spend, and whether the ₹500 crore commitment pulls capital from Godrej's core home and personal care margins. Track state rollouts in 2027, capacity doubling options at Nashik, and whether quick-commerce platforms give Ninja preferential freezer or ambient space versus incumbents.",
+    ],
+  },
+  {
+    slug: "national-fertilizers-nangal-urea-december-2026",
+    title: "National Fertilizers approved a ₹10,382 crore urea plant at Nangal",
+    summary:
+      "National Fertilizers' board granted administrative approval on 17 December 2026 for a gas-based brownfield urea unit at Nangal in Punjab costing about ₹10,382 crore, replacing a 5 lakh tonne legacy plant with 12.7 lakh tonnes capacity to narrow a 30 lakh tonne northern supply gap.",
+    category: "industry",
+    companyOrSector: "Fertilisers / PSU capex",
+    publishedAt: "2026-12-18T11:05:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("national-fertilizers-nangal-urea-december-2026"),
+    keyTakeaways: [
+      "Exchange disclosures on 17 December 2026 said the new unit would lift Nangal capacity by 154%, adding a net 7.7 lakh metric tonnes annually after retiring the ageing 5 lakh tonne line.",
+      "A pre-feasibility study assumes ₹7,267 crore debt and ₹3,115 crore equity at a 70:30 split, with a 36-month implementation window from the project's zero date once approvals advance.",
+      "Northern states produce roughly 14-15 lakh tonnes of urea against demand near 45 lakh tonnes, leaving a regional deficit National Fertilizers estimates at 30-31 lakh tonnes.",
+    ],
+    body: [
+      "What's going on here?",
+      "Farmers in Punjab, Haryana and neighbouring states still import or truck urea from distant plants when local output falls short. On Thursday 17 December 2026 National Fertilizers Ltd told stock exchanges its board approved administratively a gas-based brownfield urea manufacturing unit at the existing Nangal complex in Punjab. Estimated project cost is ₹10,382 crore, more than three times the company's roughly ₹3,300 crore market capitalisation at recent prices. The new line would install 12.7 lakh metric tonnes of annual capacity, replacing a 5 lakh tonne plant National Fertilizers described as ageing. Net capacity rises about 7.7 lakh tonnes once the old unit retires. A pre-feasibility report sketches ₹7,267 crore of debt and ₹3,115 crore of equity, implying a 70:30 financing mix, with roughly three years from zero date to completion subject to downstream clearances.",
+      "What does this mean?",
+      "Urea pricing in India stays politically sensitive, but physical availability still depends on gas allocation, pipeline connectivity and working capital at state-owned manufacturers. Closing part of the 30-31 lakh tonne northern deficit could trim rail movements and ease seasonal shortages that force extra imports. For National Fertilizers shareholders the project is balance-sheet transformational: execution risk, cost overruns on EPC contracts and gas price volatility will matter more than Friday's stock pop tied to headline capex. Peer names such as RCF and Madras Fertilizers rallied in sympathy, yet each still needs its own gas tie-ups and debottlenecking plans. India's overall urea demand is projected to grow near 3% annually, so domestic tonnes reduce forex outflows even when retail prices stay capped.",
+      "Why should I care?",
+      "If you farm in north India, watch gas allocation letters and whether the Nangal brownfield advances from administrative approval to financial closure without delay. Fertiliser retailers should model supply from Nangal once operational, though that is years away. Bond investors in PSU paper should ask how National Fertilizers plans to service roughly ₹7,200 crore of incremental debt if product pricing stays regulated. Track ministry clearances, zero-date announcements, EPC tender awards, and whether other northern PSUs announce matching expansions.",
+    ],
+  },
+  {
+    slug: "oravel-stays-listing-debut-december-2026",
+    title: "Oyo parent Oravel listed at a premium after its delayed market debut",
+    summary:
+      "SoftBank-backed Oravel Stays Ltd, parent of the Oyo hotel platform, opened on the NSE on 18 December 2026 at ₹13.50 versus a ₹13 issue price and traded up about 14% intraday, valuing the hospitality aggregator near ₹260 billion after years of postponed listing plans.",
+    category: "industry",
+    companyOrSector: "Consumer internet / Hospitality",
+    publishedAt: "2026-12-18T11:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("oravel-stays-listing-debut-december-2026"),
+    keyTakeaways: [
+      "Reuters reported the stock listed at ₹13.50 against the ₹13 offer price in a ₹3,350 crore initial public offering, with intraday gains reaching roughly 14% before settling near ₹14.81.",
+      "Geojit Investments cited global footprint across more than 35 countries and a rising mix of royalty and commission income as supportive factors after the listing.",
+      "Oyo had once targeted a far higher private valuation before pandemic-era travel disruption delayed its public offering; 2026's domestic IPO wave has raised about $20 billion year to date per LSEG data cited on the wire.",
+    ],
+    body: [
+      "What's going on here?",
+      "Budget hotel aggregators make money when room nights flow through franchise contracts, not when founders hype private valuations. On Friday 18 December 2026 Oravel Stays Ltd, the company behind the Oyo brand, began trading on India's National Stock Exchange after a long-delayed initial public offering. Reuters said shares listed at ₹13.50 against the ₹13 issue price set earlier in the month, then rose as much as about 14.9% intraday, valuing the company near ₹260.12 billion at the stronger prints. The offer size was about ₹3,350 crore in a year when Indian listings collectively crossed $20 billion, per exchange data quoted in market reports. Oyo runs hotels and homestays in more than 35 countries and earns a large share of revenue outside India, a mix analysts at Geojit Investments said could support growth if royalty income keeps rising.",
+      "What does this mean?",
+      "A modest listing premium suggests investors priced the story as a leveraged recovery play rather than a consumer internet lottery. Proceeds were earmarked largely to repay subsidiary borrowings, so the public listing doubles as a deleveraging event for Oravel Stays Singapore rather than a cash-out for promoters. Hotel partners will watch whether fresher equity speeds franchise payments and technology upgrades that affect room inventory quality. Listed peers in travel and consumer internet will compare Oyo's opening gain with their own debut curves when pitching anchor investors for 2027 pipelines. Employee stockholders finally receive a mark-to-market quote, though volatility on thin free float can dominate fundamentals for months after listing.",
+      "Why should I care?",
+      "If you franchise rooms to Oyo, monitor working-capital cycles and contract renewals now that public scrutiny rises. Travellers may see more standardized branding spend, but room rates still depend on local demand. Mutual fund investors should read the prospectus use-of-funds section before treating the stock as a pure India consumption proxy given overseas revenue weight. Watch lock-up expiries, quarterly net debt at subsidiaries, and whether international markets contribute margin expansion in the first two earnings seasons as a listed company.",
+    ],
+  },
+  {
+    slug: "raymond-defence-subsidiary-december-2026",
+    title: "Raymond's board approved a wholly owned defence manufacturing subsidiary",
+    summary:
+      "Raymond Ltd said on 17 December 2026 its board cleared a wholly owned unit, proposed as Raymond Defence Ltd, with ₹1 lakh initial equity to design, manufacture and supply defence products from Maharashtra after years of apparel-led branding.",
+    category: "industry",
+    companyOrSector: "Defence manufacturing / Textiles",
+    publishedAt: "2026-12-18T10:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("raymond-defence-subsidiary-december-2026"),
+    keyTakeaways: [
+      "A stock exchange filing dated 17 December 2026 said Raymond will subscribe ₹100,000 in cash for 10,000 equity shares at face value ₹10 each in the proposed subsidiary.",
+      "Authorised capital is ₹10 million divided into one million equity shares; Raymond and nominees will hold 100% and act as holding company pending Registrar of Companies approval of the name.",
+      "The unit will pursue defence-sector projects alongside Raymond's existing suiting and real-estate businesses; the filing said no separate regulatory nods were needed for incorporation.",
+    ],
+    body: [
+      "What's going on here?",
+      "Apparel houses are pitching defence manufacturing as a second growth lane while uniform and technical textile orders stay buoyant. On Wednesday 17 December 2026 Raymond Ltd informed the Bombay and National stock exchanges that its board approved incorporating a wholly owned subsidiary to operate in defence design, development, manufacturing, assembly and supply. The proposed name is Raymond Defence Ltd, subject to approval from India's Registrar of Companies and the corporate affairs ministry. Raymond will invest ₹100,000 initially, subscribing to 10,000 equity shares of ₹10 face value, against authorised capital of ₹1 crore split into one lakh shares. The company plans to register the unit in Maharashtra. Exchange filings classified the step as routine expansion and noted promoters have no interest in the counterparty because no third party is involved yet.",
+      "What does this mean?",
+      "A ₹1 lakh incorporation is symbolic capital; real economics arrive only if Raymond qualifies for defence procurement programmes, passes trials and commits plant floors currently tuned for fabrics. New Delhi's push for domestic sourcing under self-reliance policies helps newcomers on paper, yet order books go to firms with proven integration and security clearances. Raymond may leverage tailoring expertise for uniforms, protective gear or composite sub-assemblies, but investors should treat the filing as option value until contract wins surface. Defence pivots also demand governance attention so unrelated-party risks and working-capital drains do not distract from core suiting cash flows.",
+      "Why should I care?",
+      "If you supply technical textiles or Maharashtra industrial parks, Raymond's registrar filings may precede factory lease talks. Defence investors should compare this greenfield with listed peers that already ship audited hardware rather than assuming brand recognition converts to missile-grade margins. Raymond shareholders should watch whether capex guidance rises beyond the token subscription and whether the unit bids independently on Government e-Marketplace tenders. Track incorporation certificates, named managing directors for the subsidiary, and any subsequent capital calls or joint ventures that bring real manufacturing capacity.",
+    ],
+  },
+  {
+    slug: "india-coal-mine-safety-audit-december-2026",
+    title: "Delhi ordered a nationwide coal mine safety audit after the West Bengal blast",
+    summary:
+      "Union coal minister G Kishan Reddy said mines producing coal and other minerals will face a safety audit after an explosion at Eastern Coalfields' Chinakuri colliery near Asansol left 42 workers dead by 18 December 2026, with rescue teams still clearing gas-filled tunnels.",
+    category: "industry",
+    companyOrSector: "Coal mining / Industrial safety",
+    publishedAt: "2026-12-18T10:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-coal-mine-safety-audit-december-2026"),
+    keyTakeaways: [
+      "Government statements on 18 December 2026 put the confirmed death toll at 42 after six more bodies were recovered, among up to 60 workers underground when the 13 December blast wrecked ventilation at the West Bengal mine.",
+      "Rescue commanders cited methane and carbon monoxide build-up, roughly 720 metres of hazardous tunnel still to traverse, and international expert Arnold Dix assisting Indian Army engineers on restoring airflow.",
+      "Police arrested three people including two officials of the private operator running the mine under a revenue-sharing arrangement; Reddy said both public and private mines will be audited regardless of operator.",
+    ],
+    body: [
+      "What's going on here?",
+      "Underground coal mines depend on ventilation to keep explosive gases diluted; when that system fails, rescue becomes a scientific operation as much as a dig. An explosion around 7 pm on 13 December 2026 at Eastern Coalfields Ltd's Chinakuri No. 3 colliery near Asansol in West Bengal trapped dozens of workers. By Friday 18 December 2026 government releases quoted in market reporting confirmed 42 deaths after additional bodies were found overnight. Teams had advanced about 2,550 metres from the incline to Pillar No. 67 while roughly 720 metres of damaged tunnel remained, with gas tests repeated along the route. Prime Minister Narendra Modi convened a review at Delhi's Indira Gandhi International Airport on 18 December with home and coal ministers joining virtually alongside West Bengal's chief minister. Union coal minister G Kishan Reddy said about 70% of rescue work was complete and announced a nationwide safety audit covering public and private mineral mines.",
+      "What does this mean?",
+      "The disaster revived scrutiny of outsourcing mine operations to private contractors under revenue-share deals, a model critics say can blur safety accountability. Eastern Coalfields and state agencies pledged about ₹9.7 million support per deceased family while forensic teams work on DNA identification. Arrests of operator officials and lookout notices on directors signal enforcement, but production targets and ageing workings across Coal India subsidiaries still pose systemic risk. A formal audit can force spending on sensors, refuge chambers and ventilation upgrades, lifting costs per tonne even as India pushes higher coal output for power plants. Electricity consumers rarely see mine names on bills, yet tighter safety capex can feed into coal pricing and dispatch reliability over time.",
+      "Why should I care?",
+      "Communities near Coal India mines should expect louder inspection visits and possible temporary stoppages if audits find ventilation gaps. Investors in coal and mining contractors should model higher compliance spending and legal contingencies after criminal cases on outsourced operations. Policy watchers should track whether Parliament debates tighter liability rules for private operators and how fast the nationwide audit completes relative to peak winter power demand. Follow rescue completion statements, audit scope documents from the coal ministry, and Eastern Coalfields production guidance once the colliery is sealed for investigation.",
+    ],
+  },
+  {
     slug: "jindal-drdo-naval-steel-december-2026",
     title: "DRDO licensed Jindal Steel to make warship-grade DMR 249A plate in India",
     summary:
@@ -21960,6 +22080,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "godrej-pet-food-ninja-december-2026": "companies",
+  "national-fertilizers-nangal-urea-december-2026": "policy",
+  "oravel-stays-listing-debut-december-2026": "markets",
+  "raymond-defence-subsidiary-december-2026": "companies",
+  "india-coal-mine-safety-audit-december-2026": "policy",
   "jindal-drdo-naval-steel-december-2026": "policy",
   "mtnl-delhi-land-monetisation-december-2026": "policy",
   "rcb-aditya-birla-acquisition-december-2026": "companies",
