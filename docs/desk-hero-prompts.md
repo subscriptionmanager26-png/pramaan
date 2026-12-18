@@ -1970,6 +1970,30 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Fuel pump column |
 | Metaphor left | Stacked notice ledgers |
 
+### `india-farm-level-crop-insurance-pilot-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Plot-level yield triggers replace village averages |
+| Subject right | Geo-tagged field blocks |
+| Metaphor left | Diverging plot bars vs single cluster wedge |
+
+### `kotak-rbi-indusind-ujjivan-stakes-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Regulator caps strategic bank cross-holdings |
+| Subject right | Twin bank facades |
+| Metaphor left | 9.99% ownership dial |
+
+### `powergrid-manesar-sovereign-datacenter-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | State-owned sovereign compute campus |
+| Subject right | Rack hall silhouette |
+| Metaphor left | Grid tower feeding data blocks |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.

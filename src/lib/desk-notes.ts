@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-farm-level-crop-insurance-pilot-december-2026",
+    title: "A pilot will pay crop claims on each farm plot instead of village averages",
+    summary:
+      "LeadsConnect Services and Go Digit General Insurance quietly rolled out an India Farm-Level Crop Insurance trial in ten districts across four states for the 2026-27 rabi season, geo-tagging individual plots and using satellite yield models so a farmer can be paid when their own field fails even if neighbours harvest a normal crop.",
+    category: "industry",
+    companyOrSector: "Agriculture / Insurance policy",
+    publishedAt: "2026-12-18T22:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-farm-level-crop-insurance-pilot-december-2026"),
+    keyTakeaways: [
+      "BusinessLine reported on 18 December 2026 that the pilot covers about 12,000 farmers in Hardoi, Jhansi, Mathura, Vidisha, Dewas, Raisen, Jalgaon, Nashik, Jhunjhunu and Alwar on wheat, mustard, gram and selected horticulture crops.",
+      "Premiums for the first rabi season are fully subsidised by donors while LeadsConnect supplies yield analytics developed with UNDP's Insurance and Risk Financing Facility.",
+      "Claims are designed to settle from plot-level shortfalls with satellite assessments, replacing the area-average triggers that dominate today's Prime Minister's Fasal Bima Yojana settlements.",
+    ],
+    body: [
+      "What's going on here?",
+      "Most Indian crop insurance still pays only when average yields in a defined cluster fall below a threshold, which leaves individual farmers without relief when their own plot withers but the mandi average looks fine. On Friday 18 December 2026, BusinessLine described a quieter pilot that tries to fix that mismatch. Agritech firm LeadsConnect Services teamed with Go Digit General Insurance to launch India Farm-Level Crop Insurance across ten districts in Uttar Pradesh, Madhya Pradesh, Maharashtra and Rajasthan for the current rabi sowing window. Each insured plot is geo-tagged with a yield benchmark drawn from its own recent harvest history. If satellite and weather models show the season outcome below that benchmark, the farmer is compensated in proportion to the gap without waiting for a whole village to fail. Donors are funding the premium for roughly 12,000 enrolled smallholders in the first season while organisers test technology and distribution rails.",
+      "What does this mean?",
+      "The mechanism changes who bears basis risk. Insurers must model yields field by field, which is data-heavy but can shrink disputed claims and speed payouts when drought, pest or hail hits a pocket inside an otherwise normal tehsil. LeadsConnect said random crop-cutting experiments will validate models where needed and that catastrophic losses could see interim transfers within about 72 hours of assessment. Success would give policymakers a template to fold into PMFBY, where states and the Centre already split subsidies above low farmer premiums. Failure modes include noisy satellite readings on small plots, moral hazard if benchmarks are set too generously, and the cost of serving millions of marginal holders without the donor subsidy.",
+      "Why should I care?",
+      "If you farm in the pilot districts, check enrolment channels with local Digit partners and keep land records aligned with geo-tags. Rural lenders and microfinance institutions should watch whether faster claim cash lowers post-harvest default rates in covered blocks. Agri-input sellers and warehouse operators in these states may see steadier offtake if income shocks are smoothed plot by plot. Track whether the agriculture ministry cites the pilot in PMFBY revision notes, how claim ratios compare with neighbouring blocks still on area-average covers, and any central budget line that scales farm-level pricing beyond donor-funded premiums.",
+    ],
+  },
+  {
+    slug: "kotak-rbi-indusind-ujjivan-stakes-december-2026",
+    title: "The RBI cleared Kotak Mahindra Bank to buy large minority stakes in two other lenders",
+    summary:
+      "Exchange filings on 18 December 2026 said India's central bank approved Kotak Mahindra Bank to acquire up to 9.99% of IndusInd Bank and, separately, up to 9.99% of Ujjivan Small Finance Bank, each within a one-year window and under the 2025 rules on bank shareholding.",
+    category: "industry",
+    companyOrSector: "Banking / Regulation",
+    publishedAt: "2026-12-18T20:39:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("kotak-rbi-indusind-ujjivan-stakes-december-2026"),
+    keyTakeaways: [
+      "IndusInd Bank disclosed an RBI letter dated 18 December 2026 permitting Kotak to hold as much as 9.99% of its paid-up capital or voting rights, with the approval lapsing if the stake is not built within one year.",
+      "Ujjivan Small Finance Bank issued a similar notice the same day capping Kotak's holding at 9.99% under the same acquisition timeline.",
+      "Both approvals require Kotak to seek fresh RBI consent before crossing 5% again if its stake later falls below that floor, and to follow SEBI disclosure norms on market purchases.",
+    ],
+    body: [
+      "What's going on here?",
+      "Large private banks in India need explicit Reserve Bank of India permission before they accumulate meaningful stakes in other deposit-taking institutions. On Friday 18 December 2026 Kotak Mahindra Bank received two such green lights in the same news cycle. IndusInd Bank told the National Stock Exchange that the RBI approved Kotak to buy up to 9.99% of its paid-up share capital or voting rights, with one year to complete the purchases or see the consent lapse. Ujjivan Small Finance Bank filed a parallel disclosure for an identical 9.99% ceiling. Wire copy said the letters reference the Banking Regulation Act, foreign exchange rules, and the RBI's December 2025 directions on acquisition and holding of bank shares. Neither filing on Friday described the exact size or timing of market bids; they establish the regulatory envelope Kotak must stay inside.",
+      "What does this mean?",
+      "A near-10% stake is strategic without control: it can come with board dialogue, coordinated product partnerships, and balance-sheet support, but still leaves the target's management independent unless Kotak seeks a higher share later. For IndusInd, the approval lands after a return to profitability in the September 2026 quarter; for Ujjivan, it offers a potential anchor investor as small finance banks compete for deposits. Kotak must still execute trades in the open or block market, file creeping-acquisition notices, and respect the RBI's ladder that treats 5% as a re-entry checkpoint. Competitors and the finance ministry will read the twin approvals as a sign the regulator is willing to let well-capitalised private banks knit closer equity ties without forcing mergers.",
+      "Why should I care?",
+      "If you are an IndusInd or Ujjivan shareholder, watch exchange disclosures for bulk deals and quarterly shareholding pattern updates that show whether Kotak is actively buying. Depositors should treat the news as ownership plumbing, not a promise of better rates overnight. Investors comparing private banks should model whether equity cross-holdings precede liability franchises or technology sharing. Track Kotak's purchase filings over the next year, any competition regulator commentary, and whether other banks receive similar RBI letters for reciprocal stakes.",
+    ],
+  },
+  {
+    slug: "powergrid-manesar-sovereign-datacenter-december-2026",
+    title: "Power Grid opened a government-owned commercial data centre outside Delhi",
+    summary:
+      "Power Minister Manohar Lal inaugurated a 14-megawatt Tier III facility in Manesar on 18 December 2026 that state-run Power Grid Corporation built through subsidiary PowerTel for about ₹440 crore, marketed as India's largest single-site government-owned commercial data centre with sovereign cloud and GPU capacity.",
+    category: "industry",
+    companyOrSector: "Digital infrastructure / PSU",
+    publishedAt: "2026-12-18T19:56:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("powergrid-manesar-sovereign-datacenter-december-2026"),
+    keyTakeaways: [
+      "The Power Ministry said the Manesar site on roughly 1.1 acres starts with 250 racks scalable to 1,000, with power density from 8 kW to 22 kW per rack and seismic Zone IV design.",
+      "PowerTel, wholly owned by Power Grid, will operate the campus and is pursuing MeitY empanelment plus IGBC Gold and ISO certifications cited at launch.",
+      "A 100% CPSE-owned sovereign cloud stack offers compute, storage, backup and security services alongside GPU capacity positioned for domestic AI workloads.",
+    ],
+    body: [
+      "What's going on here?",
+      "Hyperscale cloud regions in India are mostly private, but ministries and public-sector undertakings still want racks they can audit inside the country. On Friday 18 December 2026 Power Minister Manohar Lal inaugurated a commercial data centre at Manesar in Haryana that Power Grid Corporation of India Ltd built for about ₹440 crore through telecom arm PowerTel. The ministry described it as the largest single-site government-owned commercial facility of its kind, starting at 14 MW with 250 racks and room to scale toward 1,000. The building is Tier III with redundant power and cooling, rated for dense workloads up to 22 kW per rack, and backed by a sovereign cloud offering compute, storage and security entirely under CPSE ownership. PowerTel highlighted seven security layers, around-the-clock network and security operations centres, and GPU capacity aimed at public-sector AI projects.",
+      "What does this mean?",
+      "Another supply option enters a market where state banks, utilities and departments face data-localisation and vendor-risk reviews. Empanelment with the Ministry of Electronics and Information Technology would let central buyers contract racks without ad hoc tenders, while private enterprises could still lease halls if pricing competes with Mumbai and Hyderabad hubs. PowerTel said a Chennai expansion is next, signalling a hub strategy rather than a one-off pilot. For Power Grid's investors the project is capex-heavy and unlikely to move consolidated earnings near term, but it extends the group's fibre and telecom franchise into higher-margin colocation. Competition with private operators will hinge on uptime credentials once ISO audits complete and on whether sovereign branding wins sensitive workloads.",
+      "Why should I care?",
+      "If you procure IT for a regulated entity, compare Manesar quotes against private colocation once empanelment lists update and ask how disaster recovery pairs with PowerTel's planned Chennai site. Startups selling security or AI software to government should track RFP language referencing sovereign cloud compliance. Investors in listed data-centre and fibre names should watch occupancy disclosures and whether PSU pricing undercuts commercial tariffs. Follow MeitY empanelment status, anchor tenant announcements, and PowerTel's capital expenditure guidance in Power Grid's next results call.",
+    ],
+  },
+  {
     slug: "india-solar-cell-mandate-january-2026",
     title: "India will require locally made solar cells in more clean-energy projects from January",
     summary:
@@ -22200,6 +22272,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-farm-level-crop-insurance-pilot-december-2026": "policy",
+  "kotak-rbi-indusind-ujjivan-stakes-december-2026": "policy",
+  "powergrid-manesar-sovereign-datacenter-december-2026": "policy",
   "india-solar-cell-mandate-january-2026": "policy",
   "belrise-aercal-spain-acquisition-december-2026": "companies",
   "india-airport-slot-reservation-december-2026": "policy",

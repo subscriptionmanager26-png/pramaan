@@ -5074,6 +5074,40 @@ def india_coal_mine_safety_audit_december_2026(d: ImageDraw.ImageDraw) -> None:
     d.polygon([(820, 400), (880, 460), (820, 520), (760, 460)], fill=GOLD)
 
 
+def india_farm_level_crop_insurance_pilot_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Geo-tagged plots vs village-average wedge."""
+    for i in range(4):
+        x = 100 + i * 100
+        d.rectangle([x, 380, x + 70, 500], fill=[RED, BLUE, YELLOW, RED][i])
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.ellipse([640, 320, 760, 440], fill=BLUE)
+    d.polygon([(700, 280), (740, 320), (700, 360)], fill=YELLOW)
+    for j in range(3):
+        d.rectangle([820 + j * 90, 420 - j * 40, 880 + j * 90, 520], fill=[YELLOW, RED, BLUE][j])
+
+
+def kotak_rbi_indusind_ujjivan_stakes_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Majority cap dial under bank facades."""
+    d.rectangle([100, 240, 360, 540], fill=BLUE)
+    d.rectangle([140, 280, 320, 320], fill=CREAM)
+    d.rectangle([420, 260, 560, 520], fill=RED)
+    d.rectangle([600, 280, 740, 520], fill=YELLOW)
+    d.ellipse([900, 300, 1100, 500], outline=GOLD, width=6)
+    d.arc([920, 320, 1080, 480], 200, 340, fill=RED, width=10)
+
+
+def powergrid_manesar_sovereign_datacenter_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Server racks + transmission tower."""
+    d.rectangle([120, 260, 480, 540], fill=BLUE)
+    for y in range(300, 520, 50):
+        d.rectangle([150, y, 450, y + 25], fill=[RED, YELLOW, CREAM][(y // 50) % 3])
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rectangle([640, 200, 680, 560], fill=INK)
+    d.line([(660, 200), (660, 120)], fill=GOLD, width=4)
+    d.line([(660, 160), (600, 200)], fill=RED, width=3)
+    d.line([(660, 160), (720, 200)], fill=RED, width=3)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -5271,3 +5305,6 @@ if __name__ == "__main__":
     save("oravel-stays-listing-debut-december-2026", oravel_stays_listing_december_2026)
     save("raymond-defence-subsidiary-december-2026", raymond_defence_subsidiary_december_2026)
     save("india-coal-mine-safety-audit-december-2026", india_coal_mine_safety_audit_december_2026)
+    save("india-farm-level-crop-insurance-pilot-december-2026", india_farm_level_crop_insurance_pilot_december_2026)
+    save("kotak-rbi-indusind-ujjivan-stakes-december-2026", kotak_rbi_indusind_ujjivan_stakes_december_2026)
+    save("powergrid-manesar-sovereign-datacenter-december-2026", powergrid_manesar_sovereign_datacenter_december_2026)
