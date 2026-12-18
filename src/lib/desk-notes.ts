@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "jindal-drdo-naval-steel-december-2026",
+    title: "DRDO licensed Jindal Steel to make warship-grade DMR 249A plate in India",
+    summary:
+      "Defence Metallurgical Research Laboratory transferred two indigenous DMR 249A naval steel technologies to Jindal Steel's Angul plant on 17 December 2026, covering 10–20 mm and 21–40 mm plate processes used on carriers such as INS Vikrant, aiming to cut imported hull steel for future warship builds.",
+    category: "industry",
+    companyOrSector: "Defence manufacturing / Steel",
+    publishedAt: "2026-12-18T01:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("jindal-drdo-naval-steel-december-2026"),
+    keyTakeaways: [
+      "DMRL Hyderabad handed licensing agreements for DMR 249A plate in thickness bands 10–20 mm and 21–40 mm to Jindal Steel at a ceremony on 17 December 2026.",
+      "Published DRDO specifications cite controlled rolling and normalising for thinner plate and water quenching plus tempering for thicker sections to meet naval dimensional and metallurgical limits.",
+      "The steel grade has been used on India's indigenous aircraft carrier INS Vikrant; domestic mills aim to replace imported specialty plate on upcoming naval programmes.",
+    ],
+    body: [
+      "What's going on here?",
+      "Warship hulls need steel that survives shock, corrosion and welds cleanly at scale, and India has historically imported much of that specialty plate. On Thursday 17 December 2026 the Defence Metallurgical Research Laboratory in Hyderabad, a Defence Research and Development Organisation lab, completed transfer-of-technology agreements with Jindal Steel Ltd at Angul, Odisha. Two indigenous manufacturing routes for DMR 249A grade plate moved across: one for 10–20 millimetre thickness using controlled rolling and normalising, and one for 21–40 millimetre plate using controlled rolling, water quenching and tempering. DMRL director Gopinath K handed licensing documents to JSL representatives at the lab, with naval systems leadership joining online. DRDO's public technology sheets position DMR 249A for aircraft carriers and destroyer-class construction, citing use on INS Vikrant.",
+      "What does this mean?",
+      "Technology transfer is not production tomorrow: mills must qualify batches, pass navy inspection and ramp furnaces while shipyards align drawings. Still, adding another domestic supplier beside public-sector routes spreads risk when global plate markets tighten or sanctions disrupt specialty imports. Jindal's private-sector capex at Angul can chase export shipbuilding too if quality certifications travel. Designers gain negotiating leverage on tonnage pricing once multiple approved mills compete. Failure modes remain familiar: delayed acceptance trials or uneven plate flatness can stall block erection schedules.",
+      "Why should I care?",
+      "If you supply equipment to Indian shipyards or Odisha metals clusters, qualification orders for testing and logistics may follow JSL's scale-up. Defence investors should read this alongside Cochin Shipyard and Mazagon Dock order books, treating steel localisation as a margin and timeline input rather than a headline by itself. Taxpayers funding naval expansion should watch how many future keels specify Indian DMR 249A versus imported equivalents. Track JSL exchange filings on plant trials, Indian Navy acceptance certificates, and whether upcoming frigate or submarine programmes name domestic plate in tender documents.",
+    ],
+  },
+  {
+    slug: "mtnl-delhi-land-monetisation-december-2026",
+    title: "MTNL raised ₹1,166 crore from selling three Delhi land parcels",
+    summary:
+      "The finance ministry said on 17 December 2026 the National Land Monetisation Corporation completed ₹1,166.51 crore of transactions for MTNL plots in Vasant Vihar, Hauz Khas and Chanakyapuri after Alternative Mechanism approval, with transfer formalities still pending.",
+    category: "industry",
+    companyOrSector: "CPSE asset monetisation / Telecom",
+    publishedAt: "2026-12-18T01:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("mtnl-delhi-land-monetisation-december-2026"),
+    keyTakeaways: [
+      "Thursday's ministry statement said NLMC realised the full ₹1,166.51 crore value for three MTNL land assets in south and central Delhi.",
+      "Breakdown cited ₹279.93 crore for Vasant Vihar, ₹267.18 crore for Hauz Khas and ₹619.40 crore for Chanakyapuri.",
+      "Proceeds sit with NLMC under the Centre's programme to monetise surplus land held by central public sector enterprises.",
+    ],
+    body: [
+      "What's going on here?",
+      "Loss-making telecom operators still own valuable real estate in cities where they once needed switching campuses and offices. On Thursday 17 December 2026 the finance ministry said the National Land Monetisation Corporation closed financial transactions on three Mahanagar Telephone Nigam Ltd plots in New Delhi, collecting ₹1,166.51 crore in full. The Cabinet-delegated Alternative Mechanism had already cleared the proposals. The Vasant Vihar parcel fetched ₹279.93 crore, Hauz Khas ₹267.18 crore and Chanakyapuri ₹619.40 crore. NLMC, housed under the department of public enterprises, runs valuation and deal execution for government-owned land and buildings. The ministry added that paperwork to transfer titles will follow applicable rules even though cash has changed hands.",
+      "What does this mean?",
+      "For MTNL, converting idle acres into cash eases working-capital pressure and signals management willingness to shrink the physical footprint as mobile networks replaced fixed-line dominance. Buyers, likely developers or institutions eyeing residential or commercial builds in prime south Delhi, take rezoning and clearance risk once deeds move. The wider monetisation drive treats land as a balance-sheet asset that can fund capex elsewhere in the public sector without fresh taxation. It does not by itself fix MTNL's subscriber losses or pension liabilities, but it reduces the temptation to keep underused campuses for prestige.",
+      "Why should I care?",
+      "Neighbors in these colonies should expect planning notices if new projects follow sale completion, affecting traffic and local property values. Investors in listed real estate names competing for similar government land auctions can benchmark pricing per acre against these three outcomes. MTNL bondholders and minority shareholders should read whether proceeds flow to debt reduction, network upgrades or stay with the parent company. Watch deed registration updates, any parliamentary questions on land use, and the next NLMC pipeline for other telecom or rail surplus plots.",
+    ],
+  },
+  {
+    slug: "rcb-aditya-birla-acquisition-december-2026",
+    title: "Aditya Birla and partners closed the ₹16,660 crore Royal Challengers Bengaluru purchase",
+    summary:
+      "Royal Challengers Bengaluru said on 17 December 2026 a consortium of Aditya Birla Group, Times Internet, Bolt Ventures and Blackstone completed buying the IPL and WPL franchise from United Spirits after BCCI clearances, with Aryaman Birla as chairman and Satyan Gajwani as vice-chairman.",
+    category: "industry",
+    companyOrSector: "Sports media / Consumer brands",
+    publishedAt: "2026-12-18T01:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("rcb-aditya-birla-acquisition-december-2026"),
+    keyTakeaways: [
+      "The franchise confirmed 100% of Royal Challengers Sports Pvt Ltd transferred from Diageo-controlled United Spirits in a deal valued at ₹16,660 crore.",
+      "Governance installs Aryaman Vikram Birla as chairman and Times Internet chairman Satyan Gajwani as vice-chairman overseeing men’s IPL and women’s WPL teams.",
+      "United Spirits said it is confident the new owners will build on the brand legacy after exiting the cricket asset.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian Premier League teams have become consumer brands with broadcast, sponsorship and merchandise revenue that can outgrow their original liquor or industrial sponsors. On Thursday 17 December 2026 Royal Challengers Bengaluru announced that a consortium comprising Aditya Birla Group, Times of India Group, Bolt Ventures and Blackstone finished acquiring the franchise from United Spirits Ltd, Diageo's India unit, after securing Board of Control for Cricket in India approvals. The transaction covers both the men's IPL side and the Women's Premier League club. Valuation reporting pegged the deal at ₹16,660 crore for all of Royal Challengers Sports Pvt Ltd. Aryaman Vikram Birla, an Aditya Birla Group director, becomes franchise chairman while Times Internet chairman Satyan Gajwani takes vice-chairman duties. United Spirits managing director Praveen Someshwar said the sale closes Diageo's ownership chapter and expressed confidence in the buyers.",
+      "What does this mean?",
+      "For Diageo, cash proceeds can retire leverage or fund spirits marketing while easing scrutiny over alcohol-branded sports properties. The buyers gain a ready-made fan base, digital reach through Times Internet, and luxury brand adjacency via Aditya Birla's retail networks. Ticket, streaming and sponsorship pricing remain regulated indirectly through BCCI central rights deals, but local hospitality and fashion collaborations are open for experimentation. Women's cricket economics are earlier stage, so cross-subsidy from the men's IPL brand is likely for several seasons.",
+      "Why should I care?",
+      "If you buy consumer staples or cement from Aditya Birla companies, cricket sponsorship is unlikely to change product prices near term, but corporate storytelling will lean harder on youth marketing. Sports marketers and venue vendors in Bengaluru should watch renewal terms for Chinnaswamy Stadium hospitality. Investors in United Spirits may model reinvestment of proceeds and any guidance on margin-neutral uses. Follow BCCI commentary on franchise fee renewals after 2027, WPL viewership metrics under new owners, and whether ticket tiers rise once integration costs are absorbed.",
+    ],
+  },
+  {
+    slug: "hical-premji-aerospace-capex-december-2026",
+    title: "HiCal is spending ₹250 crore to chase ₹500 crore revenue on aerospace parts",
+    summary:
+      "Aerospace component maker HiCal Technologies told Businessworld on 17 December 2026 it plans roughly ₹250 crore of capex over two years after Premji Invest growth equity, targeting more than ₹500 crore revenue next year on actuators and solenoids for global planemakers and India's Rafale supply chain.",
+    category: "industry",
+    companyOrSector: "Aerospace components / Defence supply chain",
+    publishedAt: "2026-12-18T00:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("hical-premji-aerospace-capex-december-2026"),
+    keyTakeaways: [
+      "Managing director Yashas Jaiveer Shashikiran said HiCal grew revenue about 44% to ₹375 crore in the latest year and aims above ₹500 crore next year with ₹250 crore capex on plants and engineering.",
+      "Premji Invest led a $30–40 million growth round in November 2026, the Bengaluru firm's first outside capital after four decades as a family business.",
+      "About 70% of sales come from commercial aircraft exports; management cites record global backlogs and qualification wins with Dassault, RTX, Safran and Honeywell.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's aerospace subcontracting layer expands when planemakers face multi-year order backlogs and need qualified vendors outside Europe and North America. HiCal Technologies, a Bengaluru electromechanical components maker founded in 1986, told Businessworld in reporting dated 17 December 2026 that it will invest about ₹250 crore over two years on capacity and engineering while targeting revenue above ₹500 crore in the coming financial year. Revenue reached roughly ₹375 crore after 44% growth from about ₹260 crore a year earlier, management said. In November 2026 Premji Invest, backed by Azim Premji's family office, injected $30–40 million in growth equity, the company's first institutional cheque. HiCal supplies actuators, motors and solenoids to majors such as Dassault Aviation, RTX, Safran and Honeywell, with commercial aircraft exports forming about 70% of turnover.",
+      "What does this mean?",
+      "Aerospace parts demand long qualification cycles, so revenue jumps follow years of inspection visits rather than a single purchase order. New plants at Devanahalli and Hosur add machining, plating and assembly steps HiCal previously outsourced, which can protect margins if global supply chains stay tight. Defence and space work, including Rafale-related discussions and ISRO solenoid valves, diversify away from Boeing and Airbus delivery schedules. Premji's stake signals confidence but also governance expectations on forecasting and export compliance. Promoters said they intend to limit dilution beyond this round while using term loans for part of the capex.",
+      "Why should I care?",
+      "If you run a precision engineering SME near Bengaluru or Hosur, tier-two machining and coating contracts may open as HiCal localises steps. Aerospace investors comparing HAL, Cyient DLM or Bharat Forge should treat HiCal as a private peer benchmark on export mix. Defence policymakers tracking Make in India offsets should watch whether Dassault and Safran joint ventures convert MoUs into volume purchase agreements. Track plant commissioning timelines, rupee revenue guidance in the next financial year, and any disclosure if India signs the reported 114-aircraft Rafale follow-on order that management cites as upside.",
+    ],
+  },
+  {
+    slug: "eneg-mobility-gujarat-ev-plant-december-2026",
+    title: "eNeg Mobility signed a ₹700 crore Gujarat pact for a 30,000-car EV factory",
+    summary:
+      "Ahmedabad startup eNeg Mobility signed a memorandum with Gujarat on 17 December 2026 to invest ₹700 crore in a Becharaji plant with 30,000-unit annual capacity, targeting a ₹6.5 lakh electric SUV for ride-hailing fleets with optional battery swapping.",
+    category: "industry",
+    companyOrSector: "Electric vehicles / State industrial policy",
+    publishedAt: "2026-12-18T00:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("eneg-mobility-gujarat-ev-plant-december-2026"),
+    keyTakeaways: [
+      "Founder Akshay Gupta's firm identified about 61 acres at Romanovia Industrial Park near Suzuki Motor Gujarat for the proposed passenger EV site.",
+      "The MoU targets roughly 300–500 direct jobs and more than 1,000 indirect roles over an implementation timeline of about 24 months.",
+      "Product planning cites a compact electric SUV around ₹6.5 lakh with a 32 kWh battery and about 300 km range aimed at taxi and fleet buyers.",
+    ],
+    body: [
+      "What's going on here?",
+      "State governments still use signed investment MoUs to signal electric-vehicle industrial clusters even when the brand is unknown outside fleet circles. On Thursday 17 December 2026 reporting said eNeg Mobility, an Ahmedabad electric-vehicle startup led by entrepreneur Akshay Gupta, signed a memorandum of understanding with the Gujarat government to invest ₹700 crore in a passenger car factory. The proposed site spans about 61 acres at Romanovia Industrial Park in Becharaji, close to Suzuki Motor Gujarat's facility. Planned installed capacity is 30,000 electric cars per year, with execution over roughly 24 months. The company positions its first model as an affordable compact SUV near ₹6.5 lakh, carrying a 32 kilowatt-hour battery and targeting about 300 kilometres of range, aimed primarily at taxi and ride-hailing operators. Swappable battery configurations are under study to cut downtime.",
+      "What does this mean?",
+      "Fleet-first positioning avoids competing for retail buyers against entrenched hatchbacks on day one, but it still needs finance partners and charging or swap networks at scale. Gujarat's auto belt offers supplier depth from Maruti and ancillary parks, though a newcomer must qualify components and crash tests before commercial registration. ₹700 crore spreads across tooling, paint shops and homologation; cost overruns are common for first-time OEMs. Success would add regional competition for Tata and MG fleet tenders, while failure would leave land allocated but idle, a familiar risk with MoU-led policy.",
+      "Why should I care?",
+      "If you drive for Ola, Uber or local fleet aggregators, watch whether operators trial eNeg vehicles in Gujarat before national rollout promises affect your lease terms. Ride-hailing investors should treat the MoU as early-stage capex risk, not revenue. Component vendors near Becharaji may bid for localization packages if the plant breaks ground. Track land allotment completion, Automotive Research Association of India homologation filings, and any state EV subsidy notifications tied to the Romanovia park.",
+    ],
+  },
+  {
     slug: "india-windfall-tax-diesel-atf-cut-december-2026",
     title: "India cut the windfall tax on diesel exports and scrapped the levy on jet fuel",
     summary:
@@ -21840,6 +21960,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "jindal-drdo-naval-steel-december-2026": "policy",
+  "mtnl-delhi-land-monetisation-december-2026": "policy",
+  "rcb-aditya-birla-acquisition-december-2026": "companies",
+  "hical-premji-aerospace-capex-december-2026": "companies",
+  "eneg-mobility-gujarat-ev-plant-december-2026": "policy",
   "india-windfall-tax-diesel-atf-cut-december-2026": "policy",
   "mumbai-airport-iata-slot-meeting-december-2026": "policy",
   "shalimar-infra-market-share-swap-december-2026": "companies",

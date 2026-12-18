@@ -4921,6 +4921,58 @@ def rbi_nbfc_indirect_ownership_draft_december_2026(d: ImageDraw.ImageDraw) -> N
     d.polygon([(790, 370), (830, 390), (790, 410)], fill=GOLD)
 
 
+def jindal_drdo_naval_steel_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Steel plate + hull silhouette."""
+    d.rectangle([80, 200, 520, 520], fill=BLUE)
+    d.rectangle([100, 220, 500, 500], fill=CREAM)
+    d.rectangle([140, 280, 460, 320], fill=RED)
+    d.rectangle([140, 360, 460, 400], fill=YELLOW)
+    d.polygon([(700, 520), (900, 380), (1100, 520)], fill=BLUE)
+    d.rectangle([750, 400, 1050, 440], fill=RED)
+    d.line([(720, 520), (1080, 520)], fill=GOLD, width=3)
+
+
+def mtnl_delhi_land_monetisation_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Plot grid + rupee stack."""
+    for i in range(3):
+        x = 120 + i * 130
+        d.rectangle([x, 320, x + 100, 520], fill=[RED, BLUE, YELLOW][i])
+    d.rectangle([700, 280, 1150, 540], fill=BLUE)
+    for j in range(4):
+        d.rectangle([740, 460 - j * 50, 1110, 490 - j * 50], fill=GOLD)
+
+
+def rcb_aditya_birla_acquisition_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Stadium arc + ownership handoff."""
+    d.arc([100, 380, 520, 620], 200, 340, fill=RED, width=12)
+    d.polygon([(280, 400), (340, 360), (400, 400)], fill=YELLOW)
+    d.ellipse([820, 300, 1100, 500], fill=BLUE)
+    d.polygon([(970, 250), (1030, 320), (910, 320)], fill=RED)
+    d.line([(520, 480), (820, 400)], fill=GOLD, width=4)
+    d.polygon([(670, 440), (710, 460), (670, 480)], fill=GOLD)
+
+
+def hical_premji_aerospace_capex_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Actuator gear + ascending capacity bars."""
+    d.ellipse([140, 280, 380, 520], outline=RED, width=10)
+    d.ellipse([200, 340, 320, 460], fill=BLUE)
+    for i, h in enumerate([140, 200, 280, 360]):
+        x = 700 + i * 85
+        d.rectangle([x, 560 - h, x + 55, 560], fill=[YELLOW, RED, BLUE, YELLOW][i])
+
+
+def eneg_mobility_gujarat_ev_plant_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Factory block + fleet car row."""
+    d.rectangle([90, 240, 480, 540], fill=YELLOW)
+    d.rectangle([130, 280, 440, 500], fill=CREAM)
+    d.rectangle([180, 320, 390, 380], fill=RED)
+    for k in range(3):
+        x = 620 + k * 140
+        d.polygon([(x, 520), (x + 60, 420), (x + 120, 420), (x + 120, 520)], fill=BLUE)
+        d.ellipse([x + 20, 500, x + 50, 530], fill=INK)
+        d.ellipse([x + 70, 500, x + 100, 530], fill=INK)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -5103,3 +5155,8 @@ if __name__ == "__main__":
     save("shalimar-infra-market-share-swap-december-2026", shalimar_infra_market_share_swap_december_2026)
     save("kec-international-orders-december-2026", kec_international_orders_december_2026)
     save("rbi-nbfc-indirect-ownership-draft-december-2026", rbi_nbfc_indirect_ownership_draft_december_2026)
+    save("jindal-drdo-naval-steel-december-2026", jindal_drdo_naval_steel_december_2026)
+    save("mtnl-delhi-land-monetisation-december-2026", mtnl_delhi_land_monetisation_december_2026)
+    save("rcb-aditya-birla-acquisition-december-2026", rcb_aditya_birla_acquisition_december_2026)
+    save("hical-premji-aerospace-capex-december-2026", hical_premji_aerospace_capex_december_2026)
+    save("eneg-mobility-gujarat-ev-plant-december-2026", eneg_mobility_gujarat_ev_plant_december_2026)
