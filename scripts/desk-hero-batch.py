@@ -5162,6 +5162,56 @@ def jupiter_wagons_coach_plant_december_2026(d: ImageDraw.ImageDraw) -> None:
         d.polygon([(640 + i * 100, 560), (680 + i * 100, 520), (720 + i * 100, 560)], fill=RED if i % 2 else GOLD)
 
 
+def aurobindo_us_vms_acquisition_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Vitamin capsule stack + DTC cart motif."""
+    for i in range(4):
+        d.ellipse([120 + i * 40, 360, 220 + i * 40, 460], fill=[RED, YELLOW, BLUE, RED][i])
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rounded_rectangle([640, 300, 820, 540], radius=20, fill=BLUE)
+    d.rectangle([680, 380, 780, 420], fill=YELLOW)
+    d.ellipse([1000, 380, 1120, 500], outline=RED, width=5)
+
+
+def patanjali_buyback_pause_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Paused repurchase arrow + grocery jar."""
+    d.rectangle([120, 280, 460, 540], fill=YELLOW)
+    d.rectangle([200, 200, 280, 280], fill=RED)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.polygon([(800, 400), (1000, 320), (1000, 480)], fill=BLUE)
+    d.rectangle([1020, 360, 1080, 440], fill=RED)
+    d.line([(700, 260), (700, 320)], fill=INK, width=8)
+
+
+def state_bank_amendment_foreign_cap_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Cap dial rising + parliament columns."""
+    for i in range(3):
+        d.rectangle([100 + i * 50, 300, 130 + i * 50, 540], fill=BLUE)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.ellipse([840, 280, 1080, 520], outline=GOLD, width=6)
+    d.arc([860, 300, 1060, 500], 45, 270, fill=RED, width=12)
+
+
+def bse_exchange_fees_2027_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Options bar up, cash bar down."""
+    d.rectangle([120, 380, 200, 540], fill=RED)
+    d.rectangle([240, 440, 320, 540], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rectangle([700, 420, 780, 540], fill=BLUE)
+    d.rectangle([820, 480, 900, 540], fill=BLUE)
+    d.polygon([(1040, 300), (1120, 340), (1040, 380)], fill=RED)
+    d.polygon([(1040, 480), (1120, 520), (1040, 560)], fill=GOLD)
+
+
+def chinakuri_mdo_enforcement_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Mine shaft + contractor padlock."""
+    d.rectangle([200, 200, 360, 540], fill=INK)
+    d.polygon([(280, 180), (320, 140), (360, 180)], fill=RED)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rounded_rectangle([700, 320, 900, 500], radius=24, fill=YELLOW)
+    d.arc([760, 360, 840, 440], 0, 360, fill=BLUE, width=10)
+    d.rectangle([780, 440, 820, 520], fill=RED)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -5367,3 +5417,8 @@ if __name__ == "__main__":
     save("phoenix-kothari-footwear-park-december-2026", phoenix_kothari_footwear_park_december_2026)
     save("brigade-gst-demand-relief-december-2026", brigade_gst_demand_relief_december_2026)
     save("jupiter-wagons-coach-plant-december-2026", jupiter_wagons_coach_plant_december_2026)
+    save("aurobindo-us-vms-acquisition-december-2026", aurobindo_us_vms_acquisition_december_2026)
+    save("patanjali-buyback-pause-december-2026", patanjali_buyback_pause_december_2026)
+    save("state-bank-amendment-foreign-cap-december-2026", state_bank_amendment_foreign_cap_december_2026)
+    save("bse-exchange-fees-2027-december-2026", bse_exchange_fees_2027_december_2026)
+    save("chinakuri-mdo-enforcement-december-2026", chinakuri_mdo_enforcement_december_2026)

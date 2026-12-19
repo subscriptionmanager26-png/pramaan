@@ -1994,6 +1994,46 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Rack hall silhouette |
 | Metaphor left | Grid tower feeding data blocks |
 
+### `aurobindo-us-vms-acquisition-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Prescription maker buys DTC supplement shelf |
+| Subject right | Capsule stack motif |
+| Metaphor left | Online cart wheel |
+
+### `patanjali-buyback-pause-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Repurchase plan halted as price falls |
+| Subject right | Grocery jar silhouette |
+| Metaphor left | Pause symbol over buyback arrow |
+
+### `state-bank-amendment-foreign-cap-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Foreign ownership headroom on public sector bank |
+| Subject right | Parliament column forms |
+| Metaphor left | Rising cap dial |
+
+### `bse-exchange-fees-2027-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Options tariff up, cash tariff down |
+| Subject right | Split fee bars |
+| Metaphor left | Up arrow on index option, down on cash |
+
+### `chinakuri-mdo-enforcement-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Mine owner punishes outsourced operator |
+| Subject right | Shaft silhouette |
+| Metaphor left | Padlock on contractor badge |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.

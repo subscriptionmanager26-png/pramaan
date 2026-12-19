@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "aurobindo-us-vms-acquisition-december-2026",
+    title: "Aurobindo paid $115 million for a US vitamins brand with strong online sales",
+    summary:
+      "Aurobindo Pharma said on 19 December 2026 that subsidiary Vespyr Brands closed a 70% stake in Florida-based Lightning Intermediate, a vitamins and supplements seller focused on direct-to-consumer and e-commerce, funding the roughly $115.5 million deal from internal cash.",
+    category: "industry",
+    companyOrSector: "Pharma / Consumer health",
+    publishedAt: "2026-12-19T11:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("aurobindo-us-vms-acquisition-december-2026"),
+    keyTakeaways: [
+      "Exchange filings dated 19 December 2026 said the transaction values the business at about $165 million enterprise value and could add roughly ₹2.8 per share to earnings in year one under disclosed assumptions.",
+      "Lightning's portfolio centres on mental health, immunity and mobility supplements sold online and through distributors, with about $83-85 million of annual revenue and EBITDA margins above 32%.",
+      "Gauge Capital retains 30% with a put option at a 6% fixed return; Aurobindo framed the deal as a platform for consumer health growth including possible India entry.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian generic drug majors have spent years buying US plants for prescription molecules. The next shelf fight is over branded consumer wellness bought on phones and marketplaces. On Saturday 19 December 2026 Aurobindo Pharma told stock exchanges that wholly owned US arm Vespyr Brands acquired a 70% stake in Lightning Intermediate I LLC, a Florida vitamins, minerals and supplements company. Cash consideration was $115.5 million plus up to $7 million in milestones at an enterprise value of $165 million, funded from internal accruals. Lightning sells mental health, immunity and mobility products through direct-to-consumer sites, e-commerce partners and distributors. Reporting on the filing cited combined revenues above $120 million after integration and EBITDA margins north of 32%. Aurobindo said the deal should add about ₹2.8 to earnings per share from the first year, subject to transaction assumptions. Existing investor Gauge Capital keeps 30% with a put at a 6% internal rate of return.",
+      "What does this mean?",
+      "Prescription generics compete on price and plant audits. Branded supplements compete on marketing, fulfilment speed and repeat subscription revenue. Aurobindo gains US e-commerce teams, customer lists and product registrations without building a DTC stack from scratch. Management also flagged expansion paths into Canada, the UK, Australia and eventually India, where pharmacy chains and quick-commerce aisles are adding wellness SKUs. Synergy claims centre on manufacturing, supply chain and regulatory support from the parent's scale, though consumer brands still need separate ad spend and reputation management if quality issues hit social media. Rivals such as Sun Pharma and Dr Reddy's have tested consumer lines before; this cheque size signals Aurobindo is willing to pay for an established platform rather than incubate one.",
+      "Why should I care?",
+      "If you buy vitamins online, more Indian-owned supply chains could eventually change who stands behind labels sold in global marketplaces. Investors in listed pharma should watch whether consumer revenue mix shifts margins and how integration costs flow through quarterly results. Retail pharmacists in India should note the stated India expansion option even though no launch date was given. Track Vespyr's synergy milestones, any India product registration filings, and whether Aurobindo discloses separate consumer-health segment numbers in upcoming results.",
+    ],
+  },
+  {
+    slug: "patanjali-buyback-pause-december-2026",
+    title: "Patanjali Foods paused its buyback after the stock kept falling",
+    summary:
+      "On 19 December 2026 Patanjali Foods said its board halted work on a ₹965 crore open-market repurchase approved 16 December because the share price slid further after the plan was announced, and directors will revisit terms at a later meeting.",
+    category: "industry",
+    companyOrSector: "FMCG / Capital markets",
+    publishedAt: "2026-12-19T10:50:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("patanjali-buyback-pause-december-2026"),
+    keyTakeaways: [
+      "The company had approved buying back shares at up to ₹400 each through the open market route, then told exchanges on Friday that the Buyback Committee saw sharp volatility and a six-session slide of about 21% including a fresh 52-week low.",
+      "SEBI buyback rules require meaningful utilisation within the programme window, so management said proceeding on the original terms might not serve shareholders and resolved to stop further steps tied to the 16 December resolutions.",
+      "Shares closed near ₹311 on 18 December reporting, down roughly 44% year to date despite the buyback headline earlier in the week.",
+    ],
+    body: [
+      "What's going on here?",
+      "When a consumer stock falls hard, boards sometimes announce repurchases to signal confidence. Patanjali Foods Ltd followed that script on 16 December 2026 by approving a ₹965 crore open-market buyback with a ceiling price of ₹400 per share. By 19 December the tone changed. An exchange filing said conditions shifted quickly: the stock kept falling after the announcement, touching a 52-week low during a stretch in which it lost about 21% across six sessions. The Buyback Committee concluded that pushing ahead under the original terms, while respecting SEBI's minimum utilisation rules for open-market programmes, might not help shareholders. Directors resolved to revisit pricing and structure at a future board meeting and to pause any further action linked to the 16 December resolutions until then.",
+      "What does this mean?",
+      "Open-market buybacks give companies flexibility on timing but still carry execution risk when prices gap lower after the news. If management believed ₹400 was fair value, continued declines either imply new information on edible-oil margins and demand, or show the market wanted a tender at a fixed premium rather than discretionary market bids. Pausing avoids spending cash into a falling tape without capturing enough shares to matter. It also leaves promoters, who still control a large majority stake, explaining why the repurchase window is empty while small holders face mark-to-market losses. Competitors in branded staples are unaffected operationally, but the episode is a reminder that buyback headlines are not the same as completed purchases.",
+      "Why should I care?",
+      "If you hold Patanjali Foods, watch for the next board date and whether a reset price or route change appears. Fixed-income investors in the company are unaffected, but equity holders should treat paused programmes as uncertain capital return. Grocery shoppers need not change behaviour; this is a balance-sheet story. Track the revised board notice, actual open-market purchases if the plan restarts, and quarterly cash balances after edible-oil working-capital needs.",
+    ],
+  },
+  {
+    slug: "state-bank-amendment-foreign-cap-december-2026",
+    title: "A draft law would let foreigners own up to 49% of State Bank of India",
+    summary:
+      "Wire summaries on 19 December 2026 said a proposed State Bank of India amendment bill would lift the foreign investment ceiling from 20% to 49% and require at least one woman independent director, subject to parliamentary approval.",
+    category: "industry",
+    companyOrSector: "Banking / Policy",
+    publishedAt: "2026-12-19T10:35:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("state-bank-amendment-foreign-cap-december-2026"),
+    keyTakeaways: [
+      "TradingView bullet copy tied to SBIN on 19 December cited a draft bill moving the aggregate foreign ownership limit to 49% from the current 20% cap written into SBI's special statute.",
+      "The same summary said the bill would mandate at least one woman independent director on the board, alongside routine governance updates that need Lok Sabha and Rajya Sabha consent.",
+      "Citi was cited reiterating a Buy rating with a ₹1,300 target in the same AI fact bundle; the legislative change itself would alter how global funds size SBIN positions if enacted.",
+    ],
+    body: [
+      "What's going on here?",
+      "State Bank of India trades like a private bank on the screen but is governed by its own act, including a tighter foreign ownership ceiling than many peers. Market data services carried a fresh bullet on 19 December 2026 summarising a draft amendment bill: raise the aggregate foreign investment cap from 20% to 49%, and require at least one woman independent director. The proposal still needs Parliament to pass it, and subsidiary rules on strategic investors and index weights would layer on top. SBI remains majority owned by the Government of India, so the headline cap change is about portfolio headroom for overseas funds and passive indices, not privatisation by itself.",
+      "What does this mean?",
+      "Global emerging-market managers often bump against statutory limits when a stock enters benchmarks or dividends reinvest. A higher ceiling can reduce forced selling when foreign inflows spike, though the Centre's stake still dominates voting outcomes. The woman director clause aligns with broader corporate governance pushes on listed boards. If the bill stalls, nothing changes for depositors; if it passes, expect recalibrated foreign portfolio investment data and possible primary market interest from strategic partners, though none were named in the summary wire. Competing public sector banks have their own acts and caps, so SBI-specific legislation does not automatically reset the whole sector.",
+      "Why should I care?",
+      "If you invest through global India funds, SBIN weightings and foreign room headlines can move index demand independently of quarterly earnings. Bank customers should not expect branch policy shifts from ownership plumbing alone. Policy watchers should compare the bill's progress with finance ministry statements on PSU bank reform. Track the bill's introduction and committee stages in Parliament, RBI comments if any, and monthly foreign portfolio shareholding in SBIN after passage.",
+    ],
+  },
+  {
+    slug: "bse-exchange-fees-2027-december-2026",
+    title: "BSE will charge more for Sensex options and less on cash trades from 2027",
+    summary:
+      "Market summaries on 19 December 2026 said BSE Ltd will from 1 January 2027 raise Sensex and Bankex options fees about 9.2% to ₹3,550 per crore of premium turnover while cutting its normal cash-segment charge 20% to ₹300 per crore.",
+    category: "industry",
+    companyOrSector: "Stock exchanges / Market structure",
+    publishedAt: "2026-12-19T10:20:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bse-exchange-fees-2027-december-2026"),
+    keyTakeaways: [
+      "AI summary bullets on BSE for 19 December cited the 1 January 2027 effective date for the dual fee move across index options and cash equities.",
+      "Several brokerages raised price targets in the same window, including Motilal Oswal to ₹5,100 and Nuvama to ₹4,570, while HSBC reiterated Buy, per the bundled fact list.",
+      "Options fee increases usually land on active derivatives members first; cash fee cuts aim to pull more equity turnover onto BSE versus the larger rival National Stock Exchange.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian exchanges earn when brokers and members pay transaction charges on every crore of turnover. BSE Ltd has been pushing harder into index derivatives since Sensex options gained traction, while cash equities still skew toward the larger rival. Fresh market summaries on 19 December 2026 said BSE will adjust tariffs from 1 January 2027: Sensex and Bankex options fees rise about 9.2% to ₹3,550 per crore of premium turnover, while the normal-rate cash segment fee falls 20% to ₹300 per crore. The split signals management wants more revenue from booming index options without scaring away cash traders entirely. The same bullet bundle noted several brokerage target hikes on BSE shares, though those are analyst opinions separate from the fee schedule itself.",
+      "What does this mean?",
+      "Brokers typically pass exchange charges through to clients via commission schedules, so heavy Sensex option scalpers may see slightly higher friction costs from New Year day. Long-only cash investors could see a small edge if their broker reflects the cash cut. For BSE's own revenue mix, options have been the growth engine; capturing more rupees per crore there matters while discounting cash fights for market share. National Stock Exchange still dominates total equity volume, so the cash cut is a competitive nudge, not a guaranteed flow shift. Regulators allow exchanges to revise tariffs within disclosed frameworks, so members have a short window to update billing systems before January.",
+      "Why should I care?",
+      "If you trade Sensex or Bankex options actively, ask your broker how the January tariff table affects all-in costs. Passive investors in BSE stock should read fee changes as pricing strategy, not immediate earnings guidance. Market-structure watchers should compare post-January volume data on BSE cash versus NSE. Track BSE circulars with the final tariff tables, January turnover prints, and whether brokers shift algos toward or away from BSE index contracts after the hike.",
+    ],
+  },
+  {
+    slug: "chinakuri-mdo-enforcement-december-2026",
+    title: "Coal India is moving to blacklist the contractor running the Chinakuri mine",
+    summary:
+      "BusinessLine's 19 December 2026 explainer on the Chinakuri blast said Eastern Coalfields suspended mining, arrested three private operator staff, suspended two company supervisors, and opened proceedings to blacklist Innovative Mining Projects after methane-linked deaths reached 42.",
+    category: "industry",
+    companyOrSector: "Coal mining / Outsourcing rules",
+    publishedAt: "2026-12-19T11:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("chinakuri-mdo-enforcement-december-2026"),
+    keyTakeaways: [
+      "The Chinakuri No. 3 underground mine near Asansol is owned by Eastern Coalfields, a Coal India subsidiary, but operated by Innovative Mining Projects under a June 2025 revenue-sharing Mine Developer and Operator contract.",
+      "Reporting summarised union warnings on 11 December about safety violations days before the 13 December explosion, plus a Union expert committee with a 15-day mandate to report findings.",
+      "ECL's chairman cited human error in preliminary comments and said Coal India's board will curtail administrative autonomy granted to private operators under revenue-sharing deals.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's coal output increasingly relies on private firms running government-owned mines under Mine Developer and Operator contracts that share revenue instead of paying fixed royalties only. When disaster strikes, the legal line between owner and operator becomes a policy story. BusinessLine published a detailed explainer on 19 December 2026 on the Chinakuri No. 3 blast near Asansol, West Bengal. Eastern Coalfields Ltd, a Coal India unit, owns the mine but Innovative Mining Projects Pvt Ltd has run it since June 2025 under a 25-year revenue-sharing deal keeping about 92% of pre-cost revenue. The piece recounted methane risks in underground workings, union letters warning of violations on 11 December, and the 13 December explosion that by 18 December left 42 workers dead with rescue teams still inside toxic drifts. Enforcement steps include three operator employees arrested, two ECL supervisory staff suspended, mining halted, and blacklist proceedings against the contractor. Union coal minister oversight includes a 15-day expert committee, while ECL's chairman pointed to human error and said Coal India's board will roll back some autonomy given to private operators in similar contracts.",
+      "What does this mean?",
+      "Outsourcing lets Coal India hit production targets faster, but the Chinakuri fallout shows safety liability still travels up to the public sector parent when workers die. Blacklisting a contractor and tightening central oversight can slow future MDO awards as bidders price stricter compliance and insurance. Families were promised large compensation packages, yet production from this mine is a sliver of national coal output; the wider impact is regulatory. Competing miners and state governments bidding for revenue-share deals should expect longer diligence on ventilation records and union complaints. The episode also revives parliamentary questions on inspection frequency at the Directorate General of Mines Safety.",
+      "Why should I care?",
+      "If you live near coalfields, expect louder enforcement visits and possible temporary stoppages on outsourced mines while paperwork is audited. Power consumers rarely see mine names on bills, but slower approvals can nudge coal costs over time. Investors in Coal India should watch board minutes on MDO policy, legal claims against Innovative Mining, and any nationwide safety audit timelines already announced after the disaster. Track the expert committee report, blacklist order status, and whether Parliament amends liability rules for revenue-sharing contractors.",
+    ],
+  },
+  {
     slug: "titagarh-drdo-navy-dsc-december-2026",
     title: "Titagarh signed a DRDO canister deal and launched another Navy diving craft",
     summary:
@@ -22392,6 +22512,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "aurobindo-us-vms-acquisition-december-2026": "companies",
+  "patanjali-buyback-pause-december-2026": "companies",
+  "state-bank-amendment-foreign-cap-december-2026": "policy",
+  "bse-exchange-fees-2027-december-2026": "markets",
+  "chinakuri-mdo-enforcement-december-2026": "policy",
   "titagarh-drdo-navy-dsc-december-2026": "policy",
   "india-insurance-bank-deposit-competition-december-2026": "markets",
   "phoenix-kothari-footwear-park-december-2026": "policy",
