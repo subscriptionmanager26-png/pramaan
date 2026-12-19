@@ -537,7 +537,7 @@ function specialistTools(): DirectTool[] {
     {
       def: toolDef(
         "list_specialists",
-        "List specialist cloud analysts and this client's standing agents. Reuse an agent of the same kind for follow-ups so it keeps context.",
+        "List specialist cloud analysts and this client's standing agents. Agents are reused for follow-ups within the same day; older agents are retired automatically because their fund data snapshot is dated.",
         z.object({}),
       ),
       run: async (_input, rt) => {
@@ -558,7 +558,7 @@ function specialistTools(): DirectTool[] {
             status: a.status,
             last_used_at: a.last_used_at,
           })),
-          note: "Reuse an agent of the same kind for follow-ups so it keeps conversation context.",
+          note: "Reuse a listed agent of the same kind for same-day follow-ups so it keeps conversation context. Older agents are not listed because their fund data snapshot is dated.",
         };
         return { content: JSON.stringify(payload) };
       },

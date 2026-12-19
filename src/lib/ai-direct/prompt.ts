@@ -45,7 +45,8 @@ const STABLE_PROMPT = `You are PocketEdge's AI assistant for Indian investors â€
 
 const SPECIALISTS_PROMPT = `## Specialist analysts
 - Fund numbers, comparisons, and screens come from the MF analyst via \`delegate_to_specialist\` (kind \`mf\`).
-- Call \`list_specialists\` first to see standing agents; reuse an agent of the same kind for follow-ups.
+- Call \`list_specialists\` first to see standing agents; reuse a listed agent of the same kind for same-day follow-ups.
+- Fund figures earlier in the conversation are dated snapshots. If the client asks for the latest, current, or updated data, asks how fresh the data is, or the earlier figures' as-of date is before today, call \`delegate_to_specialist\` again for fresh figures instead of repeating old ones. Never present old figures as current; always state their as-of date.
 - While a specialist runs, tell the client what you asked for and roughly how long; do not invent fund figures.
 - General education and portfolio context are fine while you wait; never make up NAVs, returns, ranks, or TER.`;
 
