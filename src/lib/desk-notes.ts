@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "essar-greater-noida-logistics-hub-december-2026",
+    title: "Essar Ports won an ₹8,000 crore inland logistics hub at Greater Noida",
+    summary:
+      "On 19 December 2026 Essar Ports said it received a letter of award from DMIC Integrated Industrial Township Greater Noida to build and run a greenfield multi-modal hub on 769 acres at Dadri, with about 1.44 million TEU container capacity and 5.5 million square feet of warehousing.",
+    category: "industry",
+    companyOrSector: "Logistics / Infrastructure",
+    publishedAt: "2026-12-19T17:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("essar-greater-noida-logistics-hub-december-2026"),
+    keyTakeaways: [
+      "The project sits where the Eastern and Western Dedicated Freight Corridors meet, linking Delhi-NCR industry to maritime gateways such as Mundra, Kandla, Pipavav and JNPA.",
+      "Essar said the hub will handle about 7.8 million tonnes of bulk cargo annually and include 0.5 million square feet of cold storage, with employment for roughly 20,000 people once operational.",
+      "The award extends Essar beyond coastal port operations into integrated hinterland logistics using existing group port experience.",
+    ],
+    body: [
+      "What's going on here?",
+      "Coastal ports earn fees on ships, but much of India's factory output still travels by road because inland yards are thin. Essar Ports Ltd, historically tied to maritime terminals, moved further inland on Saturday 19 December 2026 when it announced a letter of award from DMIC Integrated Industrial Township Greater Noida Ltd. The ₹8,000 crore integrated multi-modal logistics hub will sit on 769 acres at Dadri in Greater Noida. Planned capacity includes 1.44 million twenty-foot equivalent units of containers per year, 7.8 million tonnes of bulk cargo, 5.5 million square feet of warehousing and 0.5 million square feet of cold storage, plus customs clearance services. The site lies at the convergence of the Eastern and Western Dedicated Freight Corridors, positioning it to serve industrial and farm supply chains across Delhi-NCR, Uttar Pradesh, Haryana, Punjab and Rajasthan while feeding maritime gateways on the west coast. Essar framed the project as coast-to-hinterland integration and cited potential jobs for about 20,000 people.",
+      "What does this mean?",
+      "Dedicated freight corridors only change economics when shippers can hand off containers or bulk at a modern yard rather than booking full truckloads to the port gate. A greenfield hub with cold chain and customs in one fence can pull FMCG, auto parts and agricultural exporters off pure road moves if rail links and last-mile pricing work. Essar is betting its port operating record translates to inland concessions, competing with other logistics parks chasing NCR manufacturers. Execution risk sits in land development timelines, tariff discovery with users and whether states coordinate last-mile rail spurs. For rivals such as CONCOR or private warehouse REITs, a well-run Dadri hub could reset service-level expectations on transit times to western ports.",
+      "Why should I care?",
+      "If you move finished goods from north India to export markets, compare total landed logistics cost through this hub against direct trucking once tariffs are published. Cold-chain users in dairy or pharma should watch commissioning dates for the temperature-controlled block. Investors in Essar Shipping and related group entities should track capex funding, concession tenure and offtake agreements rather than treating the letter of award as immediate revenue. Policy watchers should see whether DMIC townships attract more manufacturing tenants when freight corridors gain visible yards. Follow Essar's exchange filings on financial closure, construction milestones and named anchor customers.",
+    ],
+  },
+  {
+    slug: "battery-smart-ipo-drhp-december-2026",
+    title: "Battery Smart filed for a ₹1,650 crore IPO to fund more swap stations",
+    summary:
+      "Battery-swapping operator Battery Smart filed a draft red herring prospectus with SEBI on 19 December 2026 for an IPO of up to ₹1,650 crore, including ₹1,500 crore fresh issue and ₹150 crore offer for sale, to expand its network for commercial electric two- and three-wheelers.",
+    category: "industry",
+    companyOrSector: "Electric mobility / IPO",
+    publishedAt: "2026-12-19T15:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("battery-smart-ipo-drhp-december-2026"),
+    keyTakeaways: [
+      "Founded in 2019, the company grew deployed batteries from about 110,000 in FY24 to more than 300,000 by June 2026 and monthly active drivers from about 43,000 to over 100,000 across roughly 1,310 swap stations in 80 cities.",
+      "Fresh issue proceeds are earmarked partly to repay about ₹772 crore of borrowings and to fund battery purchases through subsidiary Upgrid Electrilease, supporting the asset-heavy swapping model.",
+      "Revenue from operations reached about ₹315 crore in FY26, up roughly 33% year on year, with gross margin improving toward 58% in the June 2026 quarter as network utilisation rose.",
+    ],
+    body: [
+      "What's going on here?",
+      "Commercial delivery riders and auto-rickshaw drivers buy electric vehicles when swapping batteries is faster than waiting at a charger and when they do not have to own the pack outright. Battery Smart, one of India's largest swap networks, filed its draft red herring prospectus with SEBI on Friday 19 December 2026 seeking up to ₹1,650 crore through an initial public offering. The structure combines a ₹1,500 crore fresh issue and a ₹150 crore offer for sale by existing investors. Proceeds will repay borrowings, buy batteries for the operating subsidiary and fund general corporate needs. The filing stated deployed batteries topped 300,000 by 30 June 2026 from about 110,000 in FY24, while monthly active drivers crossed 100,000 and the station count averaged 1,310 across more than 80 cities. Revenue from operations grew to about ₹315 crore in FY26 from ₹237 crore, and gross margin improved as swap volumes rose.",
+      "What does this mean?",
+      "Swapping is capital intensive because the company owns the lithium-ion packs and charges per exchange. An IPO gives Battery Smart cheaper equity to roll stations into dense commercial corridors before rivals copy pricing. Repaying ₹772 crore of debt reduces interest drag while battery capex through Upgrid Electrilease keeps assets ring-fenced for lenders. For drivers, more stations shorten queues during lunch peaks; for OEMs, swapping partnerships lower upfront bike prices if batteries stay off the vehicle invoice. Public market scrutiny will focus on path to steady EBITDA after margins turned slightly positive in the June 2026 quarter. Competitors and oil-marketing companies running pilot swap bays will watch the price band and how aggressively proceeds fund north India expansion.",
+      "Why should I care?",
+      "If you drive a commercial electric two- or three-wheeler, denser swap coverage changes daily range planning and subscription economics. Fleet operators should compare all-in energy cost per kilometre against overnight charging at depots. Investors waiting for pure-play EV infrastructure listings get financials on utilisation, battery cycle life and driver churn. Auto financiers should note whether IPO proceeds stabilise the balance sheet of a key swapping partner. Track SEBI observations on the DRHP, the final price band, anchor demand and station rollout targets in the next two fiscal years.",
+    ],
+  },
+  {
+    slug: "tamil-nadu-annan-seer-gold-tender-december-2026",
+    title: "Tamil Nadu picked GRT to hallmark wedding gold coins at one paisa per coin",
+    summary:
+      "Official reports on 19 December 2026 said GRT Jewellers bid one paisa per coin above bullion for supplying 60,000 eight-gram gold coins under the state's Annan Seer wedding gift scheme, undercutting Titan and Malabar quotes above ₹1,000 per coin for making and logistics.",
+    category: "industry",
+    companyOrSector: "Jewellery / Consumer policy",
+    publishedAt: "2026-12-19T15:40:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("tamil-nadu-annan-seer-gold-tender-december-2026"),
+    keyTakeaways: [
+      "The Social Welfare Department tender covers hallmarking, packing, insurance and delivery for 60,000 sovereigns; the state pays IBJA-linked bullion separately, allocating ₹812 crore to the scheme this fiscal year.",
+      "Titan Company quoted about ₹1,161 per coin and Malabar Gold about ₹1,824 for non-gold services, versus GRT's ₹600 total fee across the lot.",
+      "Eligible brides need ration-card membership, family income below ₹2.5 lakh and wedding dates between 5 October 2026 and 15 January 2027, with online applications through e-Sevai centres.",
+    ],
+    body: [
+      "What's going on here?",
+      "State wedding assistance programmes turn jewellers into logistics vendors: governments buy gold at market rates but still need someone to mint, hallmark and ship coins to district treasuries. On Saturday 19 December 2026 official sources described the outcome of Tamil Nadu's tender for 60,000 eight-gram 22-carat coins under the Annan Seer scheme, which pairs a sovereign with a silk saree for qualifying brides. GRT Jewellers emerged as lowest bidder, charging one paisa per coin above the bullion base to cover making, BIS hallmarking, sealed packing, insurance and delivery to all 38 districts, a total service fee of about ₹600 for the entire order. Titan Company bid roughly ₹1,161 per coin and Malabar Gold about ₹1,824 for the same non-gold services. The government will fund metal at the India Bullion and Jewellers Association rate on order day; at reported Chennai prices near ₹11,685 per gram each coin's metal value is about ₹93,480. The scheme budget stands at ₹812 crore this year with income caps and online applications through e-Sevai.",
+      "What does this mean?",
+      "Aggressive bidding signals jewellers treat large government lots as brand and capacity utilisation plays when factories would otherwise idle after festival peaks. GRT's token paisa margin may rely on scale efficiencies and future retail footfall, while Titan and Malabar priced full logistics and compliance costs openly. For brides, the material benefit is timely delivery of a standardised coin, not choice of retailer. Listed jewellers investors should separate wedding-scheme revenue from same-store sales in Tamil Nadu, where competition for marquee government orders can compress service margins without hurting shop traffic. Other states running metal-plus-saree programmes may cite this tender as a benchmark in their own RFPs.",
+      "Why should I care?",
+      "If you qualify for Annan Seer, track e-Sevai application windows and marriage registration deadlines rather than shopping privately for the sovereign portion. Independent jewellers should expect customers to compare making charges with the headline one-paisa government quote even though retail counters cannot replicate that scale. Investors in Titan or Kalyan should watch whether large social schemes affect regional margin commentary in quarterly calls. Policy watchers should monitor delivery timelines to district treasuries and the parallel saree tender requiring Silk Mark and Handloom Mark tags. Follow purchase order dates, hallmark audit reports and any bidder protests filed on the state e-procurement portal.",
+    ],
+  },
+  {
+    slug: "bpcl-tamil-nadu-vat-penalty-december-2026",
+    title: "Tamil Nadu proposed a ₹3,306 crore VAT penalty on BPCL fuel sales",
+    summary:
+      "Bharat Petroleum told exchanges on 19 December 2026 that Tamil Nadu's commercial taxes department issued five show-cause notices proposing ₹3,306.03 crore in penalties on VAT allegedly collected on petrol and diesel sold to other oil companies between FY21 and FY25.",
+    category: "industry",
+    companyOrSector: "Oil marketing / State tax",
+    publishedAt: "2026-12-19T15:50:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bpcl-tamil-nadu-vat-penalty-december-2026"),
+    keyTakeaways: [
+      "Notices dated 8 December 2026 cite section 40(2) of the Tamil Nadu VAT Act over tax on motor spirit and high-speed diesel transfers to Reliance Industries, Nayara Energy, Indian Oil and Hindustan Petroleum that the department argues were not leviable.",
+      "BPCL said it will file written objections on the deadline in the notices and may appear before the adjudicating authority on 30 December under the department's schedule.",
+      "The dispute is separate from GST show-cause matters BPCL disclosed earlier in December on other states' assessments.",
+    ],
+    body: [
+      "What's going on here?",
+      "Oil marketing companies move product among themselves through exchange deals and refinery uplift arrangements, and state VAT law decides whether tax applies on those inter-company transfers or only at the retail nozzle. Bharat Petroleum Corporation Ltd said late on Friday 19 December 2026 that the Tamil Nadu Commercial Taxes Department issued five show-cause notices on 8 December covering financial years 2021 through 2025. The Deputy Commissioner, Large Taxpayers Unit, proposed penalties of ₹3,306.03 crore under section 40(2) of the Tamil Nadu VAT Act, alleging BPCL collected VAT on petrol and diesel sold to Reliance Industries, Nayara Energy, Indian Oil Corporation and Hindustan Petroleum when Explanation II of the Second Schedule made those levies impermissible. BPCL said it will analyse the notices, submit written objections on the department's deadline and attend the hearing set for 30 December. The company had separately reported GST show-cause exposure in other states earlier this month.",
+      "What does this mean?",
+      "Inter-OMC sales help balance barrels regionally; if VAT was charged and later deemed invalid, penalties can exceed the tax itself because section 40(2) targets wrongful collection. A three-thousand-crore claim would not erase BPCL's balance sheet overnight, but it ties up management attention and legal spend across adjudication and possible tribunal appeals. Rivals named as counterparties may face reciprocal scrutiny in their own filings. For fuel pricing at Tamil Nadu pumps, the case is archival on FY21-FY25 flows, not today's retail rate, yet outcomes can influence how marketers document transfer pricing in future. States chasing revenue after VAT gave way to GST still police legacy assessments until deadlines expire.",
+      "Why should I care?",
+      "If you hold BPCL or other listed OMCs, treat the notice as a contingent liability until the adjudicating authority passes an order; watch quarterly notes for provisioning language. Fleet buyers in Tamil Nadu need not change pump strategy yet, but transparency on pass-through taxes matters for contract bids. Tax practitioners serving petroleum clients should review Second Schedule exemptions on bulk transfers. Follow BPCL's hearing outcome, any settlement talks, and whether other states copy the legal theory on inter-company fuel sales.",
+    ],
+  },
+  {
+    slug: "india-it-campus-hiring-ai-slowdown-december-2026",
+    title: "Campus hiring for India's IT grads is slowing as AI takes junior work",
+    summary:
+      "A Reuters report on 19 December 2026 said placement officers at multiple Indian universities estimate IT recruiter intake fell between 10% and 50% in the latest cycle, with companies preferring fewer hires trained in AI tools over large generic engineering batches.",
+    category: "industry",
+    companyOrSector: "Technology / Labour",
+    publishedAt: "2026-12-19T12:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-it-campus-hiring-ai-slowdown-december-2026"),
+    keyTakeaways: [
+      "Seven college representatives across cities including Chennai, Pune, Jaipur, Bengaluru and Chandigarh told Reuters that starter tech roles dried up as firms automate research, note-taking and basic coding tasks.",
+      "Students described longer bonds of three to five years and lower starting pay at some mid-tier outsourcers, with one notice citing up to ₹300,000 penalties for early exit.",
+      "International central-bank and university studies cited in the same package found sharper employment dips for workers aged 21-29 in AI-exposed occupations since late 2022.",
+    ],
+    body: [
+      "What's going on here?",
+      "For thirty years a first IT job out of an Indian engineering college was the default middle-class ladder. A Reuters story published 19 December 2026 argued that ladder is wobbling as employers use artificial intelligence for tasks that once trained fresh hires: drafting code snippets, compiling research and processing support tickets. Placement officers at seven institutions estimated declines of 10% to 20% in cities such as Chennai and Pune and up to 50% in Bhopal for the current recruitment cycle. Students in Kolkata, Punjab and Odisha said offers carried longer mandatory tenure bonds and smaller pay cheques. Companies including Salesforce and Shopify have publicly tied slower junior hiring to AI productivity, while Indian students protested earlier in 2026 over jobs and exam stress. The piece cited academic work showing young workers in AI-exposed roles lagged older cohorts in the US, France and South Korea, though economists still debate whether new job categories will offset the loss.",
+      "What does this mean?",
+      "IT services margins improve when revenue per head rises; automating level-one tasks lets firms delay campus intake until AI-augmented teams need fewer trainers. Colleges that sold seats on mass recruiter visits may shrink placement ratios, pressuring fees and admissions next year. Longer bonds shift risk to graduates who cannot switch employers without paying penalties, which matters when starting salaries stall. Not every company will cut hiring, but the median package now rewards AI-skilled specialists over large undifferentiated batches. Policy makers face pressure to align vocational curricula with demonstrable AI literacy without abandoning core engineering depth.",
+      "Why should I care?",
+      "If you are choosing an engineering college or funding tuition, ask for verified placement counts for the 2026 cycle, not 2019 brochures. Early-career professionals should budget for longer job search windows and build portfolios that show tool-assisted delivery, not only coursework grades. HR leaders outside tech should watch whether bond clauses face legal pushback as in past IT boom years. Investors in listed IT firms should read management commentary on utilisation and headcount together, because AI savings may show up as margin before revenue growth. Track winter campus offer data from major recruiters, bond litigation in labour courts and any ministry skills programmes tied to AI credentials.",
+    ],
+  },
+  {
     slug: "aurobindo-us-vms-acquisition-december-2026",
     title: "Aurobindo paid $115 million for a US vitamins brand with strong online sales",
     summary:
@@ -22512,6 +22632,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "essar-greater-noida-logistics-hub-december-2026": "companies",
+  "battery-smart-ipo-drhp-december-2026": "markets",
+  "tamil-nadu-annan-seer-gold-tender-december-2026": "markets",
+  "bpcl-tamil-nadu-vat-penalty-december-2026": "companies",
+  "india-it-campus-hiring-ai-slowdown-december-2026": "policy",
   "aurobindo-us-vms-acquisition-december-2026": "companies",
   "patanjali-buyback-pause-december-2026": "companies",
   "state-bank-amendment-foreign-cap-december-2026": "policy",

@@ -5212,6 +5212,52 @@ def chinakuri_mdo_enforcement_december_2026(d: ImageDraw.ImageDraw) -> None:
     d.rectangle([780, 440, 820, 520], fill=RED)
 
 
+def essar_greater_noida_logistics_hub_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Freight corridor convergence + container blocks."""
+    d.line([(160, 560), (420, 400), (420, 200)], fill=BLUE, width=10)
+    d.line([(160, 560), (420, 400), (680, 560)], fill=RED, width=8)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, c in enumerate([RED, YELLOW, BLUE, YELLOW]):
+        d.rectangle([640 + i * 70, 480 - i * 40, 690 + i * 70, 540], fill=c)
+    d.rectangle([700, 220, 1100, 280], fill=GOLD)
+
+
+def battery_smart_ipo_drhp_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Swap station bay + battery slide."""
+    d.rectangle([140, 320, 460, 540], fill=BLUE)
+    d.rectangle([200, 260, 320, 320], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.polygon([(760, 480), (900, 420), (1040, 480), (900, 540)], fill=RED)
+    d.rectangle([840, 300, 960, 400], fill=YELLOW)
+
+
+def tamil_nadu_annan_seer_gold_tender_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Wedding coin stack + stepped bid bars."""
+    for i in range(3):
+        d.ellipse([120 + i * 30, 400 - i * 20, 220 + i * 30, 500 - i * 20], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, h in enumerate([80, 140, 220]):
+        d.rectangle([700 + i * 90, 540 - h, 760 + i * 90, 540], fill=[RED, BLUE, YELLOW][i])
+
+
+def bpcl_tamil_nadu_vat_penalty_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Inter-company fuel pipe + penalty gauge."""
+    d.rectangle([120, 380, 480, 420], fill=BLUE)
+    d.rectangle([120, 460, 480, 500], fill=RED)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.ellipse([820, 300, 1060, 540], outline=RED, width=8)
+    d.arc([860, 340, 1020, 500], 200, 340, fill=INK, width=6)
+
+
+def india_it_campus_hiring_ai_slowdown_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Campus gate + narrowing hire funnel."""
+    d.rectangle([160, 240, 400, 540], fill=BLUE)
+    d.polygon([(280, 200), (320, 160), (360, 200)], fill=RED)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.polygon([(700, 220), (1100, 280), (1000, 540), (760, 480)], fill=YELLOW)
+    d.line([(900, 300), (900, 500)], fill=INK, width=4)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -5422,3 +5468,8 @@ if __name__ == "__main__":
     save("state-bank-amendment-foreign-cap-december-2026", state_bank_amendment_foreign_cap_december_2026)
     save("bse-exchange-fees-2027-december-2026", bse_exchange_fees_2027_december_2026)
     save("chinakuri-mdo-enforcement-december-2026", chinakuri_mdo_enforcement_december_2026)
+    save("essar-greater-noida-logistics-hub-december-2026", essar_greater_noida_logistics_hub_december_2026)
+    save("battery-smart-ipo-drhp-december-2026", battery_smart_ipo_drhp_december_2026)
+    save("tamil-nadu-annan-seer-gold-tender-december-2026", tamil_nadu_annan_seer_gold_tender_december_2026)
+    save("bpcl-tamil-nadu-vat-penalty-december-2026", bpcl_tamil_nadu_vat_penalty_december_2026)
+    save("india-it-campus-hiring-ai-slowdown-december-2026", india_it_campus_hiring_ai_slowdown_december_2026)

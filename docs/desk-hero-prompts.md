@@ -2034,6 +2034,46 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Shaft silhouette |
 | Metaphor left | Padlock on contractor badge |
 
+### `essar-greater-noida-logistics-hub-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Hinterland freight yard at corridor crossroads |
+| Subject right | Rail convergence chevrons |
+| Metaphor left | Stacked container blocks |
+
+### `battery-smart-ipo-drhp-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Swap network funded through public markets |
+| Subject right | Battery bay silhouette |
+| Metaphor left | Stepped station count bars |
+
+### `tamil-nadu-annan-seer-gold-tender-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | State wedding coins bid at token margin |
+| Subject right | Coin stack |
+| Metaphor left | Divergent bid height bars |
+
+### `bpcl-tamil-nadu-vat-penalty-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Legacy state VAT on bulk fuel transfers |
+| Subject right | Dual pipeline motif |
+| Metaphor left | Penalty gauge needle |
+
+### `india-it-campus-hiring-ai-slowdown-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Fewer starter desks as AI absorbs grunt work |
+| Subject right | Campus gate columns |
+| Metaphor left | Narrowing funnel |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.
