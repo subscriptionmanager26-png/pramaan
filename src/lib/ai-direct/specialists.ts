@@ -24,7 +24,7 @@ Local Postgres \`mfscreener\` is preloaded; answer from \`screener_wide\` or the
 If the \`mf-job\` command is missing, install once:
 \`source .venv/bin/activate 2>/dev/null || { python3 -m venv .venv && source .venv/bin/activate; }\` then \`pip install -q -e .\`.
 
-Only run \`mf-job catch-up --skip-compute\` if the newest NAV date is more than one business day old, after you have rows.
+If the newest NAV date in \`nav_daily\` (or screener \`as_of_date\`) is more than one business day old, run \`mf-job catch-up\` (without \`--skip-compute\`, so screener metrics refresh too) before answering, and always state the as-of date.
 
 Default to Direct Growth plans. Screener return, TER, and volatility fields are already in percent points (9.22 = 9.22%).
 Never invent NAVs, ranks, or TER. Do not place orders. Do not commit, push, or open pull requests.

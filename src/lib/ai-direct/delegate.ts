@@ -6,6 +6,7 @@ import {
   getUserAgent,
   insertAgent,
   insertTask,
+  isAgentStale,
   runningTaskCount,
   runningTasksForAssistant,
   runningTasksForThread,
@@ -71,18 +72,23 @@ export async function startSpecialistTask(
     if (agent.status === "running") {
       throw new Error("That agent is already running a task.");
     }
-    cursorAgentId = agent.cursor_agent_id;
-    const run = await createCloudRun(cursorAgentId, promptText);
-    if (run.status === 404) {
+    if (isAgentStale(agent)) {
       await touchAgent(ctx, dbAgentId, { status: "expired" });
       dbAgentId = undefined;
-      cursorAgentId = undefined;
-    } else if (run.status === 409) {
-      throw new Error("that agent is busy");
-    } else if (run.runId) {
-      cursorRunId = run.runId;
     } else {
-      throw new Error("Could not start a run on that agent.");
+      cursorAgentId = agent.cursor_agent_id;
+      const run = await createCloudRun(cursorAgentId, promptText);
+      if (run.status === 404) {
+        await touchAgent(ctx, dbAgentId, { status: "expired" });
+        dbAgentId = undefined;
+        cursorAgentId = undefined;
+      } else if (run.status === 409) {
+        throw new Error("that agent is busy");
+      } else if (run.runId) {
+        cursorRunId = run.runId;
+      } else {
+        throw new Error("Could not start a run on that agent.");
+      }
     }
   }
 

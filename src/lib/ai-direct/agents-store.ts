@@ -8,8 +8,26 @@ export type UserAgentRow = {
   title: string;
   summary: string;
   status: string;
+  created_at: string;
   last_used_at: string;
 };
+
+export function specialistMaxAgeHours(): number {
+  const raw = process.env.AI_AGENT_MAX_AGE_HOURS;
+  if (raw === undefined || raw.trim() === "") return 20;
+  const n = Number(raw);
+  if (!Number.isFinite(n) || n <= 0) return 20;
+  return n;
+}
+
+export function isAgentStale(row: Pick<UserAgentRow, "created_at">, now = new Date()): boolean {
+  const created = row.created_at;
+  if (!created) return true;
+  const ts = new Date(created).getTime();
+  if (Number.isNaN(ts)) return true;
+  const maxMs = specialistMaxAgeHours() * 60 * 60 * 1000;
+  return now.getTime() - ts >= maxMs;
+}
 
 export type AgentTaskRow = {
   id: string;
@@ -33,22 +51,23 @@ function requireClient(ctx: ToolContext) {
 
 export async function listUserAgents(ctx: ToolContext, limit = 8): Promise<UserAgentRow[]> {
   const db = requireClient(ctx);
+  const fetchLimit = Math.min(50, Math.max(limit, limit + 12));
   const { data, error } = await db
     .from("ai_agents")
-    .select("id, kind, cursor_agent_id, title, summary, status, last_used_at")
+    .select("id, kind, cursor_agent_id, title, summary, status, created_at, last_used_at")
     .eq("user_id", ctx.userId)
     .neq("status", "expired")
     .order("last_used_at", { ascending: false })
-    .limit(limit);
+    .limit(fetchLimit);
   if (error) throw error;
-  return (data ?? []) as UserAgentRow[];
+  return ((data ?? []) as UserAgentRow[]).filter((row) => !isAgentStale(row)).slice(0, limit);
 }
 
 export async function getUserAgent(ctx: ToolContext, id: string): Promise<UserAgentRow | null> {
   const db = requireClient(ctx);
   const { data, error } = await db
     .from("ai_agents")
-    .select("id, kind, cursor_agent_id, title, summary, status, last_used_at")
+    .select("id, kind, cursor_agent_id, title, summary, status, created_at, last_used_at")
     .eq("user_id", ctx.userId)
     .eq("id", id)
     .maybeSingle();
