@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "titagarh-drdo-navy-dsc-december-2026",
+    title: "Titagarh signed a DRDO canister deal and launched another Navy diving craft",
+    summary:
+      "On 18 December 2026 Titagarh Rail Systems disclosed a licensing pact with DRDO's Advanced Systems Laboratory to build metal canister hardware in India, while subsidiary Titagarh Naval Systems commissioned a third indigenously built diving support craft for the Indian Navy at Visakhapatnam.",
+    category: "industry",
+    companyOrSector: "Defence manufacturing / Railways",
+    publishedAt: "2026-12-18T22:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("titagarh-drdo-navy-dsc-december-2026"),
+    keyTakeaways: [
+      "Exchange filings on Friday 18 December 2026 said Defence Minister Rajnath Singh handed Titagarh a transfer-of-technology agreement for DRDO's Metal Canister Type P design.",
+      "Titagarh Naval Systems commissioned DSC A22, the third of five diving support vessels on order; two more units are slated to sail out over the following three months.",
+      "The group is pursuing a greenfield Falta shipyard and board approval in principle to house shipbuilding in a wholly owned naval systems subsidiary with an order book above ₹493 crore.",
+    ],
+    body: [
+      "What's going on here?",
+      "Rolling-stock makers in India are bidding to become defence suppliers, not just wagon vendors. On Friday 18 December 2026 Titagarh Rail Systems told exchanges it signed a Licensing Agreement for Transfer of Technology with DRDO's Advanced Systems Laboratory in Hyderabad for the Metal Canister Type P. Defence Minister Rajnath Singh handed over the agreement at a public ceremony. The company said the pact lets it manufacture the canister domestically, leaning on its heavy fabrication track record and prior defence shelter work for the Army and Air Force. In parallel, wholly owned Titagarh Naval Systems commissioned DSC A22, the third indigenously designed diving support craft built for the Indian Navy. Senior Eastern Naval Command officers attended; the vessel will operate from Visakhapatnam. Titagarh is executing a five-craft programme for coastal diving, inspection and rescue work.",
+      "What does this mean?",
+      "Technology transfer shifts risk from one-off imports to recurring domestic bill-of-materials, which matters when ministries score vendors on local content. Canister production ties Titagarh into missile and strategic hardware supply chains without yet changing its listed revenue mix dominated by freight wagons. The diving craft series shows the naval subsidiary can deliver serial units, not prototypes, supporting management's plan to ring-fence shipbuilding ahead of the proposed Falta yard. Competitors such as Larsen & Toubro and public yards still hold larger naval books, but Titagarh's dual announcements on the same day signal intent to cross-sell fabrication skills across rail and defence budgets.",
+      "Why should I care?",
+      "If you supply steel plate, precision machining or marine electronics, watch Ministry of Defence and Indian Navy tender calendars for canister and auxiliary vessel line items that cite transferred DRDO designs. Investors in defence-themed industrials should treat these as long-cycle order signals: earnings impact arrives with production ramp, not the signing photo. Port and offshore contractors in the east coast cluster may see local repair demand as diving assets stay home-ported at Visakhapatnam. Track contract values once serial canister orders land, Falta yard environmental clearances, and delivery filings for DSC A23 and DSC A24.",
+    ],
+  },
+  {
+    slug: "india-insurance-bank-deposit-competition-december-2026",
+    title: "Insurance agents say savers are comparing policies with bank fixed deposits",
+    summary:
+      "A PL Capital sector note dated 18 December 2026 reported moderating insurance demand after a year of branch-led selling, with non-unit-linked savings plans making up roughly half of policies while customers increasingly weigh guaranteed policy returns against bank deposit rates.",
+    category: "industry",
+    companyOrSector: "Insurance / Household savings",
+    publishedAt: "2026-12-18T23:55:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-insurance-bank-deposit-competition-december-2026"),
+    keyTakeaways: [
+      "Channel checks cited by PL Capital across a large bancassurance network suggested many customers had already bought policies in the past year, softening fresh demand in November 2026.",
+      "Non-participating and participating savings products accounted for about 40-50% of branch sales, with buyers cross-shopping guaranteed internal rates of return against term deposit quotes.",
+      "Proposed commission rule changes added hesitation, with some shoppers delaying purchases even though branches expected to meet December 2026 targets after the festive slowdown.",
+    ],
+    body: [
+      "What's going on here?",
+      "Life insurers leaned on bank branches to rebuild momentum after the pandemic-era slump. By mid-December 2026 brokers began flagging fatigue. PL Capital's 18 December note summarised channel checks across SBI Life's bancassurance partners: relationship managers said a large share of walk-in customers had already purchased cover within the past twelve months, which cooled November collections despite branches still eyeing December quotas. Non-unit-linked savings plans, including non-par and par products, represented an estimated 40-50% of policies sold through those outlets, while unit-linked enquiries improved only marginally after equity markets recovered and had yet to convert into new premiums at scale.",
+      "What does this mean?",
+      "When deposit rates stay attractive, guaranteed-return insurance policies must justify their lock-in and tax treatment more clearly or lose shelf space in branches. PL Capital argued competitive internal rates of return will matter for non-par books, and firmer bond yields could give insurers room to sweeten guarantees without crushing new-business margins. Annuity appetite also moderated versus prior quarters amid intense competition involving LIC and large private rivals. Separately, uncertainty around proposed commission regulations led some customers to postpone purchases; staff were told rule changes may take time and might not map one-for-one into lower premiums. Persistency held up, suggesting deferral rather than mass lapses, but the selling motion is shifting toward digital self-serve when relationship managers are absent.",
+      "Why should I care?",
+      "If you are shopping for long-term savings, compare the net return after charges on a non-par policy with the same tenure fixed deposit from your bank, and ask how commission reforms could affect the quote you receive in January. Insurance employees on variable pay should plan for a slower November-to-January handoff even if December targets still close. Investors in listed insurers should watch value-of-new-business disclosures for margin pressure on guarantee-rich products, not only headline premium growth. Track RBI deposit rate moves, IRDAI guidance on commissions, and January renewal data for signs demand re-accelerates after policy clarity.",
+    ],
+  },
+  {
+    slug: "phoenix-kothari-footwear-park-december-2026",
+    title: "Tamil Nadu cleared a ₹4,000 crore non-leather footwear park in Perambalur",
+    summary:
+      "Phoenix Kothari Footwear, a venture between Kothari Industrial Corporation and Singapore's Phoenix group, won integrated environmental clearance on 18 December 2026 for a 200-acre plug-and-play industrial park aimed at global non-leather shoe and component makers.",
+    category: "industry",
+    companyOrSector: "Manufacturing / Consumer goods",
+    publishedAt: "2026-12-18T21:40:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("phoenix-kothari-footwear-park-december-2026"),
+    keyTakeaways: [
+      "The joint venture said the Perambalur site sits beside an existing Kothari footwear plant and targets roughly $140 million of investment from international suppliers across five countries.",
+      "Integrated clearance lets approved tenants begin manufacturing without separate environmental applications, subject to listed conditions.",
+      "Management cited 22 memoranda of understanding with footwear and component firms from China, Taiwan, Singapore, Seychelles and South Korea, and projected more than 37,000 direct and indirect jobs.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's footwear push is splitting between leather clusters and synthetic exports that appeal to fast-fashion buyers abroad. On Friday 18 December 2026 Phoenix Kothari Footwear said regulators granted integrated environmental clearance for what it described as the country's first private non-leather footwear industrial park at Perambalur in Tamil Nadu. The project spans about 200 acres with a stated ₹4,000 crore investment plan, adjacent to Kothari's existing JR ONE footwear factory. The park is designed as plug-and-play space for international manufacturers of shoes and allied components rather than a single tenant monolith. The release said 22 memoranda of understanding are already signed with partners from China, Taiwan, Singapore, Seychelles and South Korea.",
+      "What does this mean?",
+      "Integrated environmental approval reduces duplicate filings for each factory inside the fence, which matters when Asian component suppliers decide whether to colocate moulding, sole and assembly lines in India versus Vietnam or Bangladesh. If tenants execute, the park could pull upstream resin, textile and logistics demand into central Tamil Nadu. Competing states have offered textile and apparel parks; this project narrows the pitch to non-leather athletic and casual footwear where export incentives and brand near-shoring stories overlap. Execution risk sits in land development pace, power tariffs and whether MOUs convert to stamped leases with capex timelines.",
+      "Why should I care?",
+      "Footwear retailers and exporters should map whether new domestic sole and upper capacity shortens lead times or adds alternate sourcing during China transit shocks. Job seekers in Perambalur and surrounding districts may see hiring waves if anchor tenants break ground in 2027. Chemical and machinery vendors supplying polyurethane lines should monitor park infrastructure tenders. Track first tenant factory openings, export statistics for non-leather footwear from Tamil Nadu, and any central production-linked incentive alignment for synthetic shoe components.",
+    ],
+  },
+  {
+    slug: "brigade-gst-demand-relief-december-2026",
+    title: "Brigade Enterprises won a GST appeal that cut a ₹123 crore demand to ₹3 lakh",
+    summary:
+      "Bengaluru developer Brigade Enterprises told exchanges on 18 December 2026 that Karnataka GST authorities reduced a ₹123 crore tax demand for financial year 2022-23 to about ₹2.8 lakh after a deputy commissioner order favoured the company on disputed construction-tax positions.",
+    category: "industry",
+    companyOrSector: "Real estate / Tax",
+    publishedAt: "2026-12-18T23:20:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("brigade-gst-demand-relief-december-2026"),
+    keyTakeaways: [
+      "Brigade received an order from the Office of the Deputy Commissioner of Commercial Taxes-5, Large Taxpayer Unit, Bengaluru, according to its 18 December 2026 filing.",
+      "The company said the authority dropped the earlier ₹123 crore demand for FY 2022-23 and assessed only a nominal ₹2.8 lakh liability.",
+      "Large listed developers often carry contested GST positions on project-wise input credits and construction milestones; favourable appellate outcomes can free cash reserved for deposits.",
+    ],
+    body: [
+      "What's going on here?",
+      "Residential and commercial builders in India routinely fight state GST offices over how input tax credits flow across multi-year projects. On Friday 18 December 2026 Brigade Enterprises, a Bengaluru-based realty firm, informed the National Stock Exchange that Commercial Taxes authorities slashed a demand tied to financial year 2022-23. The filing cited a deputy commissioner order under the large-taxpayer unit that cut a previously assessed ₹123 crore liability to roughly ₹2.8 lakh. Brigade framed the outcome as favourable relief on disputed tax positions for that assessment year. The company did not in the headline filing restate project-level facts, but the magnitude implies the dispute covered construction-era credit claims rather than a routine short payment.",
+      "What does this mean?",
+      "When a nine-figure demand collapses to thousands, it usually signals the adjudicator accepted the developer's allocation method or documentary trail for credits on under-construction inventory. That can release bank guarantees or cash provisions other builders mirror when they disclose contingent liabilities in annual reports. Peers with similar Karnataka projects may cite the order in their own appeals, though each assessment turns on contract wording and completion certificates. The news does not change GST law nationwide, but it offers a datapoint that aggressive state reassessments from the 2022-23 cycle can be unwound on appeal without settlement discounts.",
+      "Why should I care?",
+      "If you bought Brigade apartments or commercial space in that period, the case is about tax plumbing, not delivery delays. Home buyers elsewhere should still verify builder GST pass-through clauses in sale agreements. Investors holding realty stocks with large disclosed GST disputes should read whether appellate calendars are shortening for FY 2022-23 matters. Track Brigade's contingent liability footnotes in the next results, any parallel orders for other Bengaluru developers, and whether Karnataka GST issues revised guidance on project-wise credit sequencing.",
+    ],
+  },
+  {
+    slug: "jupiter-wagons-coach-plant-december-2026",
+    title: "Jupiter Wagons is scouting land for an ₹800 crore passenger coach factory",
+    summary:
+      "Managing director Vivek Lohia said on 18 December 2026 that Jupiter Wagons plans a greenfield passenger coach plant costing roughly ₹700-800 crore on about 100 acres in West Bengal or Odisha, alongside a separate Kolkata propulsion facility aimed at Vande Bharat supply chains.",
+    category: "industry",
+    companyOrSector: "Railways / Manufacturing",
+    publishedAt: "2026-12-18T21:04:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("jupiter-wagons-coach-plant-december-2026"),
+    keyTakeaways: [
+      "Wire reports from 18 December quoted Lohia saying the company will choose between Bengal and Odisha soon and hopes to begin construction in 2027.",
+      "Jupiter is separately planning a ₹200-300 crore propulsion assembly and R&D setup in Kolkata, targeting a 20-30% share of India's passenger train propulsion market within two to three years.",
+      "Subsidiary Jupiter Electric Mobility expects battery-storage hardware to reach about ₹1,000 crore revenue next year after a 400 MW West Bengal government order.",
+    ],
+    body: [
+      "What's going on here?",
+      "Wagon makers that prospered on freight capex are now chasing passenger coach and metro tenders as Indian Railways expands semi-high-speed fleets. On Friday 18 December 2026 Jupiter Wagons managing director Vivek Lohia told reporters the company is evaluating a greenfield passenger coach factory requiring roughly 100 acres and ₹700-800 crore of investment, with West Bengal or Odisha as finalists. He said a site decision and consultations with technology partners would land quickly, with construction targeted from 2027. Jupiter also outlined a ₹200-300 crore propulsion manufacturing and assembly plant in Kolkata focused on Vande Bharat-grade systems, plus research centres in Kolkata and Noida. Lohia described propulsion as an ₹8,000-10,000 crore annual domestic opportunity as India adds faster train sets.",
+      "What does this mean?",
+      "Passenger coaches demand different certification, interior fit-outs and coupling standards than hopper wagons, so the capex is effectively a product-line bet rather than capacity duplication. A propulsion shop next door could let Jupiter bundle coaches and traction packages in future tenders, though established players like BHEL and Alstom still dominate critical components. State competition between Bengal and Odisha may hinge on land costs, port access for imports, and proximity to Eastern Railway workshops. Electric mobility sibling Jupiter Electric Mobility adds optionality: Lohia said it commissioned cell-to-battery capacity in Indore, booked a 400 MW storage order from West Bengal, and expects roughly ₹1,000 crore top line next year, potentially cross-subsidising rail investments if freight markets soften.",
+      "Why should I care?",
+      "Commuters care indirectly: more domestic coach and propulsion capacity can shorten delivery queues for new train sets if execution stays on schedule. Suppliers of aluminium extrusions, HVAC and seat systems should watch Jupiter's vendor qualification lists once the plant location is announced. Investors comparing rail-equipment names should model multi-year capex ahead of revenue, not treat the headline ₹800 crore as instant backlog. Track the state cabinet incentives package, Railway Board tender awards for coaches versus wagons, and Jupiter Electric Mobility margin commentary on the storage contract.",
+    ],
+  },
+  {
     slug: "india-farm-level-crop-insurance-pilot-december-2026",
     title: "A pilot will pay crop claims on each farm plot instead of village averages",
     summary:
@@ -22272,6 +22392,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "titagarh-drdo-navy-dsc-december-2026": "policy",
+  "india-insurance-bank-deposit-competition-december-2026": "markets",
+  "phoenix-kothari-footwear-park-december-2026": "policy",
+  "brigade-gst-demand-relief-december-2026": "companies",
+  "jupiter-wagons-coach-plant-december-2026": "policy",
   "india-farm-level-crop-insurance-pilot-december-2026": "policy",
   "kotak-rbi-indusind-ujjivan-stakes-december-2026": "policy",
   "powergrid-manesar-sovereign-datacenter-december-2026": "policy",

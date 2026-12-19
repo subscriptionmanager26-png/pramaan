@@ -5108,6 +5108,60 @@ def powergrid_manesar_sovereign_datacenter_december_2026(d: ImageDraw.ImageDraw)
     d.line([(660, 160), (720, 200)], fill=RED, width=3)
 
 
+def titagarh_drdo_navy_dsc_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Canister shell + coastal craft silhouette."""
+    d.rounded_rectangle([100, 280, 220, 520], radius=30, fill=RED)
+    d.rectangle([130, 320, 190, 480], fill=CREAM)
+    d.rectangle([280, 360, 500, 420], fill=BLUE)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.polygon([(700, 480), (900, 420), (1100, 500), (900, 560)], fill=YELLOW)
+    d.rectangle([820, 440, 980, 520], fill=BLUE)
+    d.line([(900, 440), (900, 380)], fill=GOLD, width=3)
+
+
+def india_insurance_bank_deposit_competition_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Policy document vs deposit vault bars."""
+    d.rounded_rectangle([100, 220, 420, 540], radius=20, fill=BLUE)
+    for y in range(260, 500, 36):
+        d.line([(140, y), (380, y)], fill=CREAM, width=2)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, h in enumerate([100, 160, 220, 280]):
+        x = 640 + i * 80
+        d.rectangle([x, 560 - h, x + 50, 560], fill=[RED, YELLOW, BLUE, RED][i])
+    d.rectangle([1020, 300, 1160, 520], fill=YELLOW)
+
+
+def phoenix_kothari_footwear_park_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Shoe sole stacks + factory blocks."""
+    d.ellipse([120, 360, 280, 520], fill=RED)
+    d.ellipse([180, 320, 340, 480], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i in range(3):
+        x = 620 + i * 130
+        d.rectangle([x, 320, x + 100, 540], fill=[BLUE, RED, YELLOW][i])
+        d.polygon([(x, 320), (x + 50, 280), (x + 100, 320)], fill=INK)
+
+
+def brigade_gst_demand_relief_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Tower silhouette + shrinking tax stack."""
+    d.rectangle([120, 280, 460, 540], fill=BLUE)
+    for y in range(320, 500, 40):
+        d.rectangle([160, y, 420, y + 20], fill=CREAM)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rectangle([900, 200, 1100, 560], fill=RED)
+    d.rectangle([940, 480, 1060, 520], fill=YELLOW)
+
+
+def jupiter_wagons_coach_plant_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Passenger coach + track chevrons."""
+    d.rounded_rectangle([100, 300, 480, 520], radius=16, fill=BLUE)
+    for x in range(140, 440, 60):
+        d.rectangle([x, 340, x + 30, 400], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i in range(4):
+        d.polygon([(640 + i * 100, 560), (680 + i * 100, 520), (720 + i * 100, 560)], fill=RED if i % 2 else GOLD)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -5308,3 +5362,8 @@ if __name__ == "__main__":
     save("india-farm-level-crop-insurance-pilot-december-2026", india_farm_level_crop_insurance_pilot_december_2026)
     save("kotak-rbi-indusind-ujjivan-stakes-december-2026", kotak_rbi_indusind_ujjivan_stakes_december_2026)
     save("powergrid-manesar-sovereign-datacenter-december-2026", powergrid_manesar_sovereign_datacenter_december_2026)
+    save("titagarh-drdo-navy-dsc-december-2026", titagarh_drdo_navy_dsc_december_2026)
+    save("india-insurance-bank-deposit-competition-december-2026", india_insurance_bank_deposit_competition_december_2026)
+    save("phoenix-kothari-footwear-park-december-2026", phoenix_kothari_footwear_park_december_2026)
+    save("brigade-gst-demand-relief-december-2026", brigade_gst_demand_relief_december_2026)
+    save("jupiter-wagons-coach-plant-december-2026", jupiter_wagons_coach_plant_december_2026)
