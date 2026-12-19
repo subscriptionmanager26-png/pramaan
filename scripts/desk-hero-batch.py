@@ -5258,6 +5258,37 @@ def india_it_campus_hiring_ai_slowdown_december_2026(d: ImageDraw.ImageDraw) -> 
     d.line([(900, 300), (900, 500)], fill=INK, width=4)
 
 
+def bom_cybersecurity_incident_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Bank facade + shield overlay."""
+    d.rectangle([140, 260, 440, 540], fill=BLUE)
+    d.polygon([(290, 220), (340, 180), (390, 220)], fill=RED)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.polygon([(780, 280), (1080, 280), (1120, 420), (980, 520), (740, 420)], fill=YELLOW)
+    d.line([(860, 340), (980, 420), (780, 420), (860, 340)], fill=BLUE, width=6)
+
+
+def india_ipo_listing_premium_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Listing pop bars vs faded follow-through."""
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, h in enumerate([320, 280, 200, 120]):
+        x = 120 + i * 80
+        d.rectangle([x, 560 - h, x + 50, 560], fill=[RED, BLUE, YELLOW, RED][i])
+    for i, h in enumerate([80, 60, 40, 30]):
+        x = 700 + i * 90
+        d.rectangle([x, 560 - h, x + 50, 560], fill=BLUE)
+
+
+def sbi_infrastructure_bonds_aaa_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Bridge span + AAA badge block."""
+    d.rectangle([100, 460, 480, 500], fill=BLUE)
+    d.polygon([(180, 460), (220, 320), (360, 320), (400, 460)], fill=RED)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rectangle([720, 300, 1120, 400], fill=YELLOW)
+    d.rectangle([760, 340, 820, 360], fill=BLUE)
+    d.rectangle([840, 340, 900, 360], fill=RED)
+    d.rectangle([920, 340, 980, 360], fill=BLUE)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)

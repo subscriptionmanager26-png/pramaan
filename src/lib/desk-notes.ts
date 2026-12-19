@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "bom-cybersecurity-incident-december-2026",
+    title: "Bank of Maharashtra disclosed a cyber incident and said branches kept running",
+    summary:
+      "The Pune-based public sector lender told exchanges on 19 December 2026 that it detected a cybersecurity incident, began a detailed assessment and remedial steps, and based on preliminary findings does not expect material disruption to domestic operations or business continuity.",
+    category: "industry",
+    companyOrSector: "Banking / Cyber risk",
+    publishedAt: "2026-12-19T20:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bom-cybersecurity-incident-december-2026"),
+    keyTakeaways: [
+      "Bank of Maharashtra filed a Saturday regulatory statement without describing the attack vector, timing or any customer data exposure, saying core banking functions continued normally.",
+      "The disclosure lands after Kotak Mahindra Bank suspended some cloud-linked services on 14 December, AU Small Finance Bank flagged a third-party vehicle-loan data leak in November and SBI reported dark-web customer data exposure in October.",
+      "Bank of India separately said an unauthorised access attempt on its Kenya mobile app hosted on a third-party cloud led it to pause that app and Kenya centre core banking as a precaution.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian lenders now treat cyber events as exchange disclosure fodder even when branches stay open. On Saturday 19 December 2026 Bank of Maharashtra told BSE and NSE it had experienced a cybersecurity incident. The filing said the bank took immediate steps, is conducting a detailed assessment and implementing remedial measures. Based on preliminary findings, management does not expect a material impact on operations or business continuity, and domestic core functions kept running. The notice did not spell out when the event occurred, which systems were touched or whether customer accounts were affected. The same day-wire round-up paired the Pune lender with Bank of India, which said someone tried to access its Kenya mobile banking app on a third-party cloud platform; BoI suspended that app and Kenya core banking temporarily while investigating, again stating no material impact on India operations.",
+      "What does this mean?",
+      "Regulators and investors are learning to read these statements as early triage, not full forensic reports. A bank can truthfully say continuity held while still facing weeks of log review, regulatory questionnaires and customer reassurance campaigns. Clustered disclosures across Kotak, AU SFB, SBI, Bank of Baroda and now Maharashtra raise questions about shared cloud vendors, API integrations and third-country subsidiaries rather than one rogue employee. For BoM depositors, the practical test is whether UPI, ATMs and net banking worked through the weekend; for boards, it is whether cyber spend as a share of IT budgets keeps pace with MeitY's push for double-digit security allocations across government departments.",
+      "Why should I care?",
+      "If you bank with BoM, watch for any later clarification on scope, password resets or fraud alerts rather than assuming silence means nothing happened. IT vendors selling to PSU banks should expect longer security addenda in RFPs. Investors comparing public-sector lenders should track repeated cyber mentions in quarterly risk disclosures, not treat each filing as a one-off. Follow BoM's next exchange update after the assessment closes, any RBI advisories on outsourced cloud hosting, and whether BoI restarts Kenya CBS with new access controls.",
+    ],
+  },
+  {
+    slug: "india-ipo-listing-premium-december-2026",
+    title: "Half of this year's mainboard IPOs now trade below their listing-day close",
+    summary:
+      "A portfolio analysis of 126 mainboard listings through 18 December 2026 found exactly half trading below their first-session closing price, with a near-zero median return for investors who bought at the close versus about 16% for allottees who paid the issue price.",
+    category: "industry",
+    companyOrSector: "Equity markets / IPOs",
+    publishedAt: "2026-12-19T21:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-ipo-listing-premium-december-2026"),
+    keyTakeaways: [
+      "Two listing-day debuts on 18 December took the year's mainboard count to 128 IPOs that together raised about ₹1.85 lakh crore, above 2025's ₹1.76 lakh crore record.",
+      "Fresh capital in the market reached about ₹81,765 crore through November 2026, with new money's share of proceeds rising toward half of total mobilisation unless Jio Platforms' ₹30,188 crore fresh issue is stripped out.",
+      "Issues booked more than fifty times delivered a median 35% gain from issue price for allottees but a negative median return from the listing-day close for buyers who chased the opening pop.",
+    ],
+    body: [
+      "What's going on here?",
+      "Retail enthusiasm for new listings often peaks on day one, when grey-market hints and subscription ratios prime buyers to pay up. Fresh market commentary on 19 December 2026 reviewed 126 mainboard IPOs that listed through 18 December 2026, excluding two that debuted that Thursday evening. The tally showed Indian companies and selling shareholders raised roughly ₹1.85 lakh crore in 2026, beating 2025's ₹1.76 lakh crore peak that was lifted by large issues such as Jio Platforms and the National Stock Exchange. Fresh capital raised through November stood near ₹81,765 crore, nearly 27% above all of 2025, though much of the mix shift toward primary money rests on a handful of mega fresh issues. Performance-wise, half the sample now trades below where it closed on listing day. The median return from issue price for allottees was about 15.9%, while the median return from the listing-day close for secondary buyers was effectively flat. Highly subscribed books above fifty times produced fatter listing pops, yet those same names often gave back gains within weeks.",
+      "What does this mean?",
+      "Allotment luck and timing discipline matter more than FOMO when first-day prices gap above fair-value anchors built from the prospectus. Investment bankers still earn fees on oversized books, but companies are finally raising meaningful growth capital instead of only offering exits to promoters. Chasing scarcity after a 70% debut can lock in losses even when the business story stays intact, because valuation absorbed the entire optimism in hour one. For founders, record primary issuance means more competition for the same marginal equity buyer next year. For mutual funds, anchor allocations helped price discovery but did not immunise post-listing supply from employees and private equity sellers.",
+      "Why should I care?",
+      "If you missed an allotment, compare the prospectus valuation to the listing close before buying in the open market; the data say patience often beats paying the hype tax. Employees sitting on pre-IPO shares should plan liquidity around lock-up calendars, not first-hour peaks. Issuers waiting in the 2027 pipeline should read 2026 as proof that strong books do not guarantee sustained premiums. Track January 2027 DRHP filings, employee selling windows three months after listing, and whether fresh-issue heavy deals outperform pure offer-for-sale listings on one-year holding tests.",
+    ],
+  },
+  {
+    slug: "sbi-infrastructure-bonds-aaa-december-2026",
+    title: "ICRA and CARE rated SBI's planned ₹10,000 crore infrastructure bonds at AAA",
+    summary:
+      "On 19 December 2026 ICRA and CARE assigned AAA stable outlook to State Bank of India's proposed ₹10,000 crore infrastructure bond programme, citing sovereign backing, deposit share and capital buffers while noting an estimated ₹19,500 crore expected credit loss transition charge from April 2027.",
+    category: "industry",
+    companyOrSector: "Banking / Infrastructure finance",
+    publishedAt: "2026-12-19T20:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sbi-infrastructure-bonds-aaa-december-2026"),
+    keyTakeaways: [
+      "SBI held about 22.4% of system advances and 23.2% of deposits as of 30 September 2026, making it the largest scheduled commercial bank by balance sheet.",
+      "Agencies highlighted a ₹25,000 crore qualified institutional placement in July 2025 that padded common equity tier 1 ahead of tighter provisioning rules.",
+      "Rating releases tied the bond programme to infrastructure lending while saying internal accruals should keep regulatory capital at least 100 basis points above minima despite the ECL hit.",
+    ],
+    body: [
+      "What's going on here?",
+      "Long-gestation roads, power lines and urban rail need lenders who can issue debt matching asset life. On Friday 19 December 2026 ICRA and CARE Ratings published AAA stable opinions on State Bank of India's proposed ₹10,000 crore infrastructure bond issuance. Both emphasised majority government ownership, domestic systemically important bank status and market shares above 22% in advances and deposits at September 2026. The bank's granular CASA-funded deposit base and July 2025 ₹25,000 crore qualified institutional placement featured in the rationale. Agencies also discussed India's shift to expected credit loss accounting from 1 April 2027, estimating a one-time provision impact near ₹19,500 crore, or about 50 basis points of CET1, which SBI can absorb via earnings, existing buffers and any regulatory glide path.",
+      "What does this mean?",
+      "AAA-labelled infrastructure bonds give insurers and provident funds a regulated-bank wrapper for projects that might otherwise rely on shorter bank loans or developer bonds with wider spreads. SBI's pricing on the final tranches will still trade off benchmark gilt yields and recent RBI hikes, but the rating reduces investor due diligence on credit risk. The ECL footnote matters because infrastructure books can look clean until delayed toll or tariff renegotiations surface. Competing banks and NaBFID will watch how much of the ₹10,000 crore actually funds new sanctions versus refinancing existing exposures.",
+      "Why should I care?",
+      "If you manage long-duration liabilities, compare SBI's infrastructure bond spread to SDLs and top-rated NBFC paper once terms are announced. Corporate treasurers bidding for project loans should ask whether cheaper bond on-lending flows into their sector. SBI shareholders should treat the programme as balance-sheet optimisation, not immediate fee income. Track the offer memorandum for maturity buckets, use-of-proceeds clauses, and September 2027 capital ratios after ECL migration.",
+    ],
+  },
+  {
     slug: "essar-greater-noida-logistics-hub-december-2026",
     title: "Essar Ports won an ₹8,000 crore inland logistics hub at Greater Noida",
     summary:
@@ -22632,6 +22704,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "bom-cybersecurity-incident-december-2026": "policy",
+  "india-ipo-listing-premium-december-2026": "markets",
+  "sbi-infrastructure-bonds-aaa-december-2026": "policy",
   "essar-greater-noida-logistics-hub-december-2026": "companies",
   "battery-smart-ipo-drhp-december-2026": "markets",
   "tamil-nadu-annan-seer-gold-tender-december-2026": "markets",
