@@ -16,6 +16,8 @@ export function applyStreamEvent(message: AgentMessage, event: AgentStreamEvent)
         ...message,
         status: "working",
         steps: mergeSteps(message.steps ?? [], event.label),
+        stepDetail: event.detail !== undefined ? event.detail : message.stepDetail,
+        expectedSeconds: event.expectedSeconds ?? message.expectedSeconds,
       };
     case "block":
       if (!event.block) return message;
@@ -50,13 +52,17 @@ export function applyStreamEvent(message: AgentMessage, event: AgentStreamEvent)
         status: "failed",
         error: event.message || "The agent could not finish this message.",
         completedAt: event.at ?? new Date().toISOString(),
+        stepDetail: undefined,
       };
     case "done":
-      return {
-        ...message,
-        status: "completed",
-        completedAt: event.at ?? new Date().toISOString(),
-      };
+      return event.final
+        ? { ...event.final, stepDetail: undefined }
+        : {
+            ...message,
+            status: "completed",
+            completedAt: event.at ?? new Date().toISOString(),
+            stepDetail: undefined,
+          };
     default:
       return message;
   }

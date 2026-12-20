@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server";
 
-import { aiAgentsAllowed, aiDirectAllowed, aiDirectChatEnabled } from "@/lib/ai-direct/flag";
+import { aiAgentsAllowed, aiDirectAllowed, aiDirectChatEnabled, aiFastAgentAllowed } from "@/lib/ai-direct/flag";
+import { isMfAdvisorThread } from "@/lib/ai-fast/thread";
+import { runFastMfChat } from "@/lib/ai-fast/run-fast";
 import { cursorConfigured } from "@/lib/ai-direct/cursor";
 import { settleThread } from "@/lib/ai-direct/delegate";
 import { listThreadMessages } from "@/lib/ai-direct/store";
@@ -79,8 +81,19 @@ export async function POST(request: Request) {
   }
 
   const now = new Date();
+  const ctx = { userId: user.id, accessToken, now };
+  if (aiFastAgentAllowed(user) && isMfAdvisorThread(advisorId, threadId)) {
+    return runFastMfChat({
+      ctx,
+      user,
+      threadId,
+      advisorId,
+      text,
+      signal: request.signal,
+    });
+  }
   return runDirectChat({
-    ctx: { userId: user.id, accessToken, now },
+    ctx,
     user,
     threadId,
     advisorId,

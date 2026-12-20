@@ -64,16 +64,37 @@ export function UserMessage({ text, attachments, sentAt }: { text: string; attac
   );
 }
 
-function Elapsed({ since }: { since: string }) {
-  const [, tick] = useState(0);
+function Elapsed({ since, expectedSeconds }: { since: string; expectedSeconds?: number }) {
+  const [elapsedSec, setElapsedSec] = useState(0);
   useEffect(() => {
-    const id = window.setInterval(() => tick((n) => n + 1), 1000);
+    const update = () =>
+      setElapsedSec(Math.max(0, Math.round((Date.now() - Date.parse(since)) / 1000)));
+    update();
+    const id = window.setInterval(update, 1000);
     return () => window.clearInterval(id);
-  }, []);
-  return <span className="text-xs tabular-nums text-ink-3">{duration(since)}</span>;
+  }, [since]);
+  const showTypical = expectedSeconds !== undefined && elapsedSec <= expectedSeconds;
+  return (
+    <>
+      <span className="text-xs tabular-nums text-ink-3">{duration(since)}</span>
+      {showTypical ? (
+        <span className="text-xs text-ink-3">· usually ~{expectedSeconds} s</span>
+      ) : null}
+    </>
+  );
 }
 
-function WorkingSteps({ steps, startedAt }: { steps: string[]; startedAt: string }) {
+function WorkingSteps({
+  steps,
+  startedAt,
+  stepDetail,
+  expectedSeconds,
+}: {
+  steps: string[];
+  startedAt: string;
+  stepDetail?: string;
+  expectedSeconds?: number;
+}) {
   const done = steps.length > 1 ? steps.slice(0, -1) : [];
   const current = steps[steps.length - 1] ?? "Thinking…";
   return (
@@ -84,11 +105,16 @@ function WorkingSteps({ steps, startedAt }: { steps: string[]; startedAt: string
           {s}
         </p>
       ))}
-      <p className="flex items-center gap-2 text-ink">
+      <p className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-ink">
         <span className="inline-block size-3.5 animate-spin rounded-full border-2 border-line border-t-accent" />
         <span className="agent-shimmer font-medium">{current.replace(/…$/, "")}</span>
-        <Elapsed since={startedAt} />
+        <Elapsed since={startedAt} expectedSeconds={expectedSeconds} />
       </p>
+      {stepDetail ? (
+        <p className="max-w-full truncate pl-5 text-xs italic text-ink-3 opacity-90 transition-opacity duration-300">
+          {stepDetail}
+        </p>
+      ) : null}
     </div>
   );
 }
@@ -175,7 +201,12 @@ export function AssistantMessage({
       </div>
       {showSteps &&
         (working ? (
-          <WorkingSteps steps={steps.length ? steps : ["Thinking…"]} startedAt={message.createdAt} />
+          <WorkingSteps
+            steps={steps.length ? steps : ["Thinking…"]}
+            startedAt={message.createdAt}
+            stepDetail={message.stepDetail}
+            expectedSeconds={message.expectedSeconds}
+          />
         ) : (
           <StepsSummary steps={steps} from={message.createdAt} to={message.completedAt} />
         ))}
@@ -186,6 +217,11 @@ export function AssistantMessage({
           theme="pramaan"
           orders={orders}
           onDecide={onDecide}
+          streamMarkdown={
+            working &&
+            message.blocks.length > 0 &&
+            message.blocks[message.blocks.length - 1]?.kind === "markdown"
+          }
         />
       )}
       {message.status === "failed" && (

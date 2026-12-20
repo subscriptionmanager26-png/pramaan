@@ -207,9 +207,12 @@ export function AgentBlocks({
   portfolioApplyingId,
   portfolioAppliedIds,
   portfolioDismissedIds,
+  streamMarkdown,
 }: {
   blocks: UiBlock[];
   actions: AgentAction[];
+  /** Blinking caret on the last markdown block while the reply streams. */
+  streamMarkdown?: boolean;
   theme?: "pramaan" | "pocketedge";
   orders?: Record<string, OrderState>;
   onDecide?: (orderId: string, decision: "confirm" | "reject") => void;
@@ -228,7 +231,18 @@ export function AgentBlocks({
     <div className="space-y-4">
       {blocks.map((block, i) => {
         if (block.kind === "markdown") {
-          return <AgentMarkdown key={i} text={block.text} />;
+          const streaming = Boolean(streamMarkdown && i === blocks.length - 1 && block.text);
+          return (
+            <div key={i}>
+              <AgentMarkdown text={block.text} />
+              {streaming ? (
+                <span
+                  className="ml-0.5 inline-block h-[0.9em] w-[2px] translate-y-px animate-pulse bg-accent motion-reduce:animate-none motion-reduce:opacity-80"
+                  aria-hidden
+                />
+              ) : null}
+            </div>
+          );
         }
         if (block.kind === "card") {
           return (
