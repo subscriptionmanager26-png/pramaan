@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "air-india-aircraft-parts-theft-december-2026",
+    title: "Air India accused its own staff of stealing safety-critical aircraft parts",
+    summary:
+      "Reuters reported on 20 December 2026 that Air India filed a Delhi police complaint on 18 December alleging current and former employees ran a year-long conspiracy to remove components from engineering stores, falsify inventory records, and sell parts to dealers in India and overseas, with estimated losses near ₹2.5 crore.",
+    category: "industry",
+    companyOrSector: "Aviation / Safety",
+    publishedAt: "2026-12-20T12:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("air-india-aircraft-parts-theft-december-2026"),
+    keyTakeaways: [
+      "The complaint names nine airline employees, a warehouse contractor staffer, and five dealer-linked individuals; Air India said implicated staff would be terminated.",
+      "Investigators allege WhatsApp orders, borrowed logins, fabricated emergencies, swapped part tags, and false work-order entries showing components fitted when they were not.",
+      "An internal probe began after a September 2025 valve theft at Delhi; a later check found 66 of 75 items on one fraudulent sheet missing from stock.",
+    ],
+    body: [
+      "What's going on here?",
+      "Spare parts for airliners are tracked like pharmacy inventory: every valve and actuator must match an aircraft tail number before it flies. Reuters said on 20 December 2026 that Air India Ltd lodged a police complaint in New Delhi on 18 December accusing employees of stealing safety-critical components from engineering stores at Delhi airport for roughly a year. The filing, citing an internal investigation, described a continuing criminal conspiracy that gravely endangered aviation safety. It named nine current or former airline staff, an employee of a warehouse contractor, and five people tied to outside dealers. Estimated losses were put near ₹2.5 crore and could rise. According to the document, dealers requested parts over WhatsApp; insiders then used colleagues' system logins and fabricated emergencies to release stock, swapped identification tags, and booked false entries showing parts installed on aircraft. Some packages allegedly bypassed gate checks. Payments reportedly split across multiple bank accounts. The inquiry started after a valve left through a cargo gate on 17 September 2025 on a phone instruction; the airline recovered it that night but later found another missing valve despite records showing stock on hand. A fraudulent inventory sheet listed 75 components; 66 were absent physically.",
+      "What does this mean?",
+      "When inventory systems trust human overrides for urgent line maintenance, a small ring can drain high-value rotables while dashboards still show green. Tata Group and Singapore Airlines, which jointly own the carrier, already face regulator scrutiny after a fatal 2025 crash and record financial losses. CEO Tewolde Gebremariam took charge in 2026 with a mandate to fix compliance culture. A July-dated internal report preceded the December police registration by five months, which invites questions on escalation timing and vendor oversight at outsourced stores. Parts allegedly offered in the Middle East and Asia Pacific raise traceability risk for the global used-components market, not only Air India's fleet.",
+      "Why should I care?",
+      "If you fly Air India or hold its bonds, watch Directorate General of Civil Aviation statements on store audits and any fleet grounding for missing life-limited parts. Maintenance organisations should revisit dual-control rules for emergency issues and gate screening of tool and part boxes. Competitors and lessors will read this as another governance test under Tata ownership. Follow Delhi Police chargesheets, exchange disclosures on provisioning, and whether regulators order independent inventory counts across major bases.",
+    ],
+  },
+  {
+    slug: "maharashtra-industrial-water-shortage-december-2026",
+    title: "Maharashtra factories are rationing water before summer cuts bite",
+    summary:
+      "Reporting on 20 December 2026 said drought in 316 talukas and reservoir storage near 59% have pushed automakers and appliance makers including Mahindra, Bajaj Auto, Skoda Volkswagen, and Blue Star to tighten recycling and conservation at Pune and Navi Mumbai plants while intermittent supply cuts already hit Thane-Belapur industry.",
+    category: "industry",
+    companyOrSector: "Manufacturing / Utilities",
+    publishedAt: "2026-12-20T12:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("maharashtra-industrial-water-shortage-december-2026"),
+    keyTakeaways: [
+      "Blue Star chairman Vir S Advani said water scarcity around the Wada plant is visible and redirected CSR spending toward local supply projects.",
+      "Industry sources said Mahindra, Bajaj Auto, and Skoda Volkswagen are cutting wastage and boosting wastewater reuse ahead of summer even before formal industrial rationing in Chakan-Talegaon.",
+      "Chief Minister Devendra Fadnavis has said data centres must use treated wastewater so bulk user growth does not compete with factory allocations.",
+    ],
+    body: [
+      "What's going on here?",
+      "Maharashtra already announced a large farmer relief package for drought-hit talukas in mid-December 2026, but the stress is now showing up on factory shop floors. Business reporting on 20 December described reservoir levels falling and civic cuts spreading through Pune's Pimpri-Chinchwad belt while Thane-Belapur and Navi Mumbai plants see periodic supply interruptions. Blue Star Ltd's chairman Vir S Advani, speaking at a Confederation of Indian Industry manufacturing summit, said drought around the company's Wada facility in Palghar is visible and that CSR budgets this year tilt toward local water projects. Automakers including Mahindra & Mahindra Ltd, Bajaj Auto Ltd, and Skoda Volkswagen India Pvt Ltd are tightening internal norms, reducing wastage, and expanding recycling, according to industry sources cited in the same coverage. Paint shops and surface treatment lines need reliable water; prolonged scarcity raises costs before it forces output cuts. Usable reservoir storage was reported near 58.6% in early December with drought declared across 316 of 358 talukas.",
+      "What does this mean?",
+      "Water is becoming a production input like power: plants that cannot recycle lose shifts even when order books are full. Automakers may postpone capacity additions or night shifts if summer rationing matches 2019 or 2023 patterns. Appliance makers such as Blue Star face a double squeeze because they are simultaneously planning January price hikes on air conditioners while sourcing water for assembly lines. The state's data-centre push adds political tension: Fadnavis has promised tech campuses treated wastewater so they do not displace industrial allotments, while executives argue air-cooled designs limit direct use. Confederation of Indian Industry members are tapping its Green Business Centre and Water Institute for audits, signalling that compliance spreadsheets alone no longer satisfy boards.",
+      "Why should I care?",
+      "If you source components from western Maharashtra, ask suppliers about summer continuity plans and backup tanker costs that could flow into invoices. Factory HR teams should brief staff on sanitation and drinking-water arrangements if cuts deepen. Investors in auto and white-goods names should pair monsoon forecasts with municipal notification calendars, not only volume guidance. Watch state orders on industrial curtailment, progress on desalination studies, and whether peer states copy Maharashtra's CSR-led local sourcing model.",
+    ],
+  },
+  {
+    slug: "india-ac-january-price-hikes-december-2026",
+    title: "Room air-conditioner prices rise again from 1 January",
+    summary:
+      "Executives told reporters on 20 December 2026 that leading room AC brands will lift prices about 3–5% from 1 January after prior 2026 hikes, with Blue Star targeting 4–5% and Voltas saying it absorbed much of the commodity inflation before this revision; LED TVs, washing machines, and refrigerators may see smaller increases too.",
+    category: "industry",
+    companyOrSector: "Consumer appliances",
+    publishedAt: "2026-12-20T12:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-ac-january-price-hikes-december-2026"),
+    keyTakeaways: [
+      "Blue Star managing director B Thiagarajan said residential AC prices rise 4–5% from 1 January 2027 after sustained component and freight inflation.",
+      "Voltas said earlier 2026 increases of 5–8% in October still left part of the cost squeeze unpassed, making the January move necessary to protect margins.",
+      "Industry commentary links the timing to pre-summer buying; other appliance categories may see modest January mark-ups on the same input pressure.",
+    ],
+    body: [
+      "What's going on here?",
+      "Air-conditioner makers already raised sticker prices several times in financial year 2027 as copper, aluminium, and logistics stayed expensive. Reporting on 20 December 2026 quoted Blue Star Ltd managing director B Thiagarajan saying the company will increase residential AC prices by 4–5% from 1 January. Voltas Ltd's room-air head Jayant Balan said the brand absorbed a large share of inflation across prior quarters and needs a calibrated revision to keep quality and service levels. October 2026 had brought industry-wide hikes of roughly 5–8% ahead of the festive season; January's move stacks on those levels. Executives added that LED televisions, washing machines, and refrigerators may see smaller increases on similar input charts.",
+      "What does this mean?",
+      "Households budget for cooling purchases in winter when discounts are common; a January list-price step changes the maths for upgrades before summer peak. Manufacturers are betting that urban buyers who deferred 2025 purchases will still pay if power tariffs and heat waves make ACs feel essential. Margins for listed names such as Voltas, Blue Star, and Havells depend on how much commodity relief arrives from China capacity additions versus currency moves. Retailers may front-load promotions in late December to clear inventory priced under the old grid before January billing systems update.",
+      "Why should I care?",
+      "If you plan a split or window unit, compare dealer quotes in the last week of December against early-January invoices and ask whether installation bundles are shielded from the hike. Renters and landlords should revisit maintenance contracts that assumed 2026 price lists. Investors should track December sell-out data from consumer electronics chains and March-quarter margin commentary for pass-through versus volume elasticity. Watch any parallel price letters from Samsung, LG, or Daikin to see if the January move is industry-wide.",
+    ],
+  },
+  {
+    slug: "india-gold-jewellery-spend-versus-tonnage-december-2026",
+    title: "Indians spent more on gold jewellery while buying fewer grams",
+    summary:
+      "World Gold Council data cited on 20 December 2026 showed India's jewellery demand fell 18% by weight to 241 tonnes in January–September 2026 while consumer rupee spending on jewellery rose 29% to about ₹3.62 lakh crore, as shoppers kept festive budgets fixed and traded down on metal weight when prices surged.",
+    category: "industry",
+    companyOrSector: "Gold / Retail",
+    publishedAt: "2026-12-20T12:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-gold-jewellery-spend-versus-tonnage-december-2026"),
+    keyTakeaways: [
+      "WGC figures for January–September 2026 put jewellery tonnage at 241 tonnes, down 18% year on year, against ₹3.62 lakh crore of consumer spending, up 29%.",
+      "Commentary described shoppers entering stores with fixed budgets and adjusting gram weight as bullion prices moved, shifting value toward design and studded lines.",
+      "Recent price corrections have nudged some buyers back toward heavier 22-carat sets, but revenue leaders still track rupee sales as closely as volume.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian families often decide festival and wedding jewellery with a rupee envelope first and grams second. Market analysis published 20 December 2026 pulled World Gold Council data showing jewellery demand at 241 tonnes in the first nine months of calendar 2026, down 18% year on year, while consumer spending on jewellery rose 29% to about ₹3.62 lakh crore. Higher bullion prices through much of the year meant the same budget bought lighter chains or more studded pieces where making charges carry margin. When domestic gold corrected sharply from January peaks, some retailers reported buyers returning to heavier 22-carat bridal sets, echoing channel checks jewellers gave earlier in December, but the YTD split still shows value rising while tonnage fell.",
+      "What does this mean?",
+      "Listed jewellers such as Titan Company Ltd, Kalyan Jewellers India Ltd, and Senco Gold Ltd can grow revenues even when national gold volume softens if mix shifts toward higher making charges, diamonds, and lightweight daily wear. Miners and bullion importers, however, feel the tonnage line in customs data. Policymakers watching current-account pressure look at grams, while mall operators and credit-card networks see rupee throughput. The pattern fits a broader 2026 FMCG story: consumers keep spending but resize packs when staples inflate.",
+      "Why should I care?",
+      "If you are planning wedding purchases, separate the metal invoice from design fees and compare per-gram rates after making charges. Investors in jewellery stocks should read quarterly volume disclosures alongside revenue, not assume rupee growth equals footfall. Gold ETF holders face a different curve than bridal demand. Watch October–December WGC updates, import numbers, and festival sell-through from listed jewellers for signs tonnage rebounded after the autumn price dip.",
+    ],
+  },
+  {
+    slug: "jk-tyre-capacity-capex-december-2026",
+    title: "JK Tyre will spend about ₹6,000 crore to add a quarter more capacity",
+    summary:
+      "Chairman Raghupati Singhania told PTI in interviews summarized on 20 December 2026 that JK Tyre & Industries Ltd, running near full utilisation, plans roughly ₹6,000 crore of investment over three years to lift its 36 million tyre capacity by about 24–25%, targeting premium, electric-vehicle, and export demand.",
+    category: "industry",
+    companyOrSector: "Tyres / Autos",
+    publishedAt: "2026-12-20T12:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("jk-tyre-capacity-capex-december-2026"),
+    keyTakeaways: [
+      "Singhania said plants have operated at full capacity for nearly a year, prompting phased expansions with some lines already starting up.",
+      "The plan adds roughly nine million units to the current 36 million annual capacity base over roughly three years.",
+      "Management tied the spend to road infrastructure investment, automobile demand, and higher-margin radial and EV-oriented tyres.",
+    ],
+    body: [
+      "What's going on here?",
+      "Tyre plants are expensive to idle: once curing presses run flat out, the only way to gain share is new lines or acquisitions. JK Tyre & Industries Ltd chairman Raghupati Singhania told PTI that the company will invest close to ₹6,000 crore over the next three years to expand manufacturing capacity by about 24–25%, according to reports on 20 December 2026. The group currently produces about 36 million tyres annually and has been operating near full capacity for roughly a year. Singhania said portions of the expansion are already coming on stream, with the rest staged over six months to two years. The strategy emphasises premium radials, electric-vehicle fitments, and exports, riding on government road spending and steady passenger vehicle demand.",
+      "What does this mean?",
+      "Adding nine million tyres shifts JK Tyre from a tight supply position toward competing for OEM contracts that demand just-in-time delivery. Compatriots MRF Ltd, Apollo Tyres Ltd, and CEAT Ltd face the same utilisation puzzle; capital races could soften pricing in replacement markets if demand slows. Natural rubber and crude-linked input costs still swing margins, so capacity alone does not guarantee returns. Export mix hedges domestic cyclicality but exposes the company to antidumping rules in key markets.",
+      "Why should I care?",
+      "Fleet buyers and ride-hail operators should solicit multi-year supply quotes before new capacity floods the replacement channel. Auto investors can compare JK Tyre capex guidance with OEM production forecasts for FY28. Bondholders should watch leverage metrics as projects ramp. Follow quarterly utilisation disclosures, commissioning dates at Madhya Pradesh and Karnataka plants, and any OEM wins on EV platforms.",
+    ],
+  },
+  {
     slug: "tata-steel-neelachal-capacity-december-2026",
     title: "Tata Steel plans 4.8 million tonnes of new crude steel at Neelachal by FY30",
     summary:
@@ -22752,6 +22872,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "air-india-aircraft-parts-theft-december-2026": "policy",
+  "maharashtra-industrial-water-shortage-december-2026": "policy",
+  "india-ac-january-price-hikes-december-2026": "companies",
+  "india-gold-jewellery-spend-versus-tonnage-december-2026": "markets",
+  "jk-tyre-capacity-capex-december-2026": "companies",
   "tata-steel-neelachal-capacity-december-2026": "companies",
   "india-psu-disinvestment-receipts-december-2026": "policy",
   "bom-cybersecurity-incident-december-2026": "policy",

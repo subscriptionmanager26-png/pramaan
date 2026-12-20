@@ -5312,6 +5312,58 @@ def india_psu_disinvestment_receipts_december_2026(d: ImageDraw.ImageDraw) -> No
     d.rectangle([1080, 320, 1180, 560], outline=RED, width=4)
 
 
+def air_india_aircraft_parts_theft_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Aircraft silhouette + broken inventory seal."""
+    d.polygon([(200, 380), (420, 300), (440, 340), (220, 420)], fill=BLUE)
+    d.ellipse([300, 330, 360, 370], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rectangle([700, 280, 1100, 520], outline=RED, width=6)
+    d.line([(740, 320), (1060, 480)], fill=RED, width=8)
+    d.rectangle([760, 340, 900, 420], fill=YELLOW)
+    d.polygon([(1020, 260), (1140, 300), (1020, 340)], fill=GOLD)
+
+
+def maharashtra_industrial_water_shortage_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Factory block + falling water level."""
+    d.rectangle([120, 260, 460, 560], fill=RED)
+    d.rectangle([180, 220, 400, 280], fill=BLUE)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rectangle([640, 360, 1160, 560], fill=BLUE)
+    d.rectangle([640, 460, 1160, 560], fill=YELLOW)
+    d.line([(680, 400), (1120, 400)], fill=GOLD, width=3)
+    d.polygon([(900, 240), (980, 280), (820, 280)], fill=RED)
+
+
+def india_ac_january_price_hikes_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """AC unit silhouette + stepped price bars."""
+    d.rounded_rectangle([140, 280, 420, 520], radius=20, fill=BLUE)
+    d.rectangle([200, 340, 360, 380], fill=YELLOW)
+    for i, h in enumerate([140, 200, 260, 320]):
+        x = 680 + i * 110
+        d.rectangle([x, 560 - h, x + 70, 560], fill=[RED, BLUE, YELLOW, RED][i])
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+
+
+def india_gold_jewellery_spend_versus_tonnage_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Jewellery box vs shrinking weight arc."""
+    d.rectangle([120, 300, 440, 540], fill=YELLOW)
+    d.ellipse([200, 360, 360, 480], outline=GOLD, width=6)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.arc([700, 280, 1120, 560], 200, 340, fill=RED, width=12)
+    d.rectangle([760, 400, 1080, 460], fill=BLUE)
+    d.polygon([(900, 220), (1000, 260), (900, 300)], fill=RED)
+
+
+def jk_tyre_capacity_capex_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Tyre ring + expanding capacity blocks."""
+    d.ellipse([160, 320, 400, 520], outline=BLUE, width=14)
+    d.ellipse([220, 380, 340, 460], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, w in enumerate([80, 100, 120, 140]):
+        x = 660 + i * 120
+        d.rectangle([x, 560 - w * 2, x + 90, 560], fill=[RED, BLUE, YELLOW, GOLD][i])
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -5529,3 +5581,8 @@ if __name__ == "__main__":
     save("india-it-campus-hiring-ai-slowdown-december-2026", india_it_campus_hiring_ai_slowdown_december_2026)
     save("tata-steel-neelachal-capacity-december-2026", tata_steel_neelachal_capacity_december_2026)
     save("india-psu-disinvestment-receipts-december-2026", india_psu_disinvestment_receipts_december_2026)
+    save("air-india-aircraft-parts-theft-december-2026", air_india_aircraft_parts_theft_december_2026)
+    save("maharashtra-industrial-water-shortage-december-2026", maharashtra_industrial_water_shortage_december_2026)
+    save("india-ac-january-price-hikes-december-2026", india_ac_january_price_hikes_december_2026)
+    save("india-gold-jewellery-spend-versus-tonnage-december-2026", india_gold_jewellery_spend_versus_tonnage_december_2026)
+    save("jk-tyre-capacity-capex-december-2026", jk_tyre_capacity_capex_december_2026)
