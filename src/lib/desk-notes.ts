@@ -26,6 +26,54 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "tata-steel-neelachal-capacity-december-2026",
+    title: "Tata Steel plans 4.8 million tonnes of new crude steel at Neelachal by FY30",
+    summary:
+      "Company disclosures on 20 December 2026 said Tata Steel’s India segment grew revenue 21% and EBITDA 26% in the first half of FY27 while it targets roughly ₹34,000 crore to add 4.8 million tonnes per annum of crude capacity at Neelachal by FY30, alongside a possible 5 mtpa Maharashtra greenfield and a 2.5 mtpa thin-slab project at Meramandali subject to land and regulatory clearances.",
+    category: "industry",
+    companyOrSector: "Steel / Capacity",
+    publishedAt: "2026-12-20T11:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("tata-steel-neelachal-capacity-december-2026"),
+    keyTakeaways: [
+      "India revenue rose 21% year on year and EBITDA 26% in H1 FY27; the UK business still reported a ₹1,060 crore EBITDA loss with breakeven guided around Q4 FY27.",
+      "Neelachal expansion would add 4.8 mtpa of crude steel by FY30 at an estimated cost near ₹34,000 crore.",
+      "Management also flagged a 5 mtpa greenfield in Maharashtra pending land and due diligence, plus a 2.5 mtpa thin-slab caster and rolling line at Meramandali awaiting design and regulatory approvals.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian steel demand still rewards producers that can add blast-furnace or integrated capacity close to mines and ports. Tata Steel Ltd’s latest investor briefing materials, summarised in market data feeds on 20 December 2026, showed the domestic segment lifting revenue about 21% and EBITDA about 26% in the first half of FY27 while European operations remained under pressure. UK sales volume fell roughly 26% and the region booked about a ₹1,060 crore EBITDA loss, with management pointing to breakeven around the fourth quarter of FY27 as its Netherlands direct sheet plant normalised output after a four-month shutdown. On growth capex, the company reaffirmed plans to add 4.8 million tonnes per annum of crude steel at its Neelachal site in Odisha by FY30, budgeting near ₹34,000 crore for the project. It also described a possible five million tonne greenfield in Maharashtra, still subject to land acquisition and diligence, and a 2.5 mtpa thin-slab caster and rolling mill at Meramandali that needs design and regulatory sign-offs.",
+      "What does this mean?",
+      "When India profits fund overseas repairs and domestic greenfield, capital allocation becomes a portfolio choice among regions with different energy, carbon, and demand curves. Neelachal expansion anchors Tata Steel’s eastern India strategy and raises execution risk on project timelines and iron-ore linkage even if H1 margins look healthy. A Maharashtra greenfield, if it proceeds, would diversify geography but depends on state support for land and clearances that can slip across election cycles. Thin-slab investment at Meramandali targets higher-value flat products rather than only volume tonnes. Cost optimisation remains a parallel lever: management cited another ₹7,000 crore of savings targeted in FY27 after delivering about ₹10,000 crore in FY26.",
+      "Why should I care?",
+      "If you hold Tata Steel or trade steel indices, map announced capex to funding plans in the next results call, including any joint ventures or government incentives on Odisha projects. Downstream buyers of flat products should watch Meramandali approvals for supply security. Competitors such as JSW Steel and SAIL will benchmark Neelachal timelines against their own expansion pipelines. Follow quarterly UK loss narrowing, Maharashtra land progress, and environmental clearance filings for Meramandali.",
+    ],
+  },
+  {
+    slug: "india-psu-disinvestment-receipts-december-2026",
+    title: "Government PSU stake sales have raised ₹60,262 crore so far in FY27",
+    summary:
+      "Reporting on 20 December 2026 said disinvestment proceeds reached ₹60,262 crore in the fiscal year to date, the strongest eight-year pace, while asset monetisation added ₹6,367 crore to take combined miscellaneous capital receipts to about 83% of the ₹80,000 crore budget estimate before the pending IDBI Bank strategic sale to Fairfax closes.",
+    category: "industry",
+    companyOrSector: "Fiscal policy / Disinvestment",
+    publishedAt: "2026-12-20T11:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-psu-disinvestment-receipts-december-2026"),
+    keyTakeaways: [
+      "Completed stake sales in listed PSUs brought in ₹60,262 crore through early December 2026, led by a 6.5% Life Insurance Corporation offer that alone raised about ₹31,515 crore.",
+      "Other large blocks included Coal India, NHPC, SAIL, Hindustan Copper, GIC Re, Central Bank of India, IRFC, Cochin Shipyard, and NLC India.",
+      "The Fairfax-led IDBI Bank privatisation, approved in October for about ₹52,878 crore, is still awaiting RBI and other clearances and is not yet counted in realised receipts.",
+    ],
+    body: [
+      "What's going on here?",
+      "New Delhi increasingly books non-tax revenue by selling minority stakes in listed public sector enterprises and, in select cases, transferring control. Fresh business reporting on 20 December 2026 tallied disinvestment realisations in FY27 at about ₹60,262 crore through early December, described as the highest in eight years. The pace matters because miscellaneous capital receipts, which include both disinvestment and asset monetisation, carry a Budget estimate of ₹80,000 crore for the year. Asset monetisation added another ₹6,367 crore, lifting combined collections to about ₹66,629 crore, or roughly 83% of the annual target with a quarter of the fiscal year still ahead. The largest completed trade was a 6.5% government stake sale in Life Insurance Corporation that raised about ₹31,515 crore, more than half of the disinvestment total. Smaller but still chunky offers for sale hit Coal India, NHPC, SAIL, Hindustan Copper, GIC Re, Central Bank of India, Indian Railway Finance Corporation, Cochin Shipyard, and NLC India. Separately, the Cabinet-approved sale of a combined 60.72% stake in IDBI Bank to a Fairfax Financial subsidiary for about ₹52,878 crore remains outstanding pending regulatory approvals and is not yet in the cash tally.",
+      "What does this mean?",
+      "Minority stake sales add floating stock and budget cash without changing management control, while strategic privatisations such as IDBI shift governance and capital discipline entirely. Hitting 83% of target before March suggests either aggressive sequencing of offers for sale or lower-than-feared slippage compared with years when markets froze strategic deals. Receipts arrive as subsidy and import bills pressure the wider fiscal balance, so planners treat them as financing that avoids fresh borrowing rather than recurring tax revenue. LIC, Coal India, and SAIL investors have already seen supply from government blocks; future flows depend on DIPAM calendars and market depth. Completing IDBI would mark one of the largest banking privatisations since Air India and could push total miscellaneous receipts above the budget line if Fairfax clears fit-and-proper tests.",
+      "Why should I care?",
+      "If you buy PSU shares, watch offer-for-sale calendars and retail reservations that can floor prices for a single session. Bond investors tracking sovereign supply should note that strong disinvestment can modestly ease gross borrowing needs if tax collections disappoint. Bank union and employee protests around IDBI signal political friction that can delay strategic timelines even when minority sales proceed smoothly. Follow DIPAM announcements for the next OFS names, RBI statements on the IDBI transaction, and February budget revised estimates that reconcile receipts with expenditure.",
+    ],
+  },
+  {
     slug: "bom-cybersecurity-incident-december-2026",
     title: "Pune police say ₹92 crore was stolen from Bank of Maharashtra treasury accounts",
     summary:
@@ -22704,6 +22752,8 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "tata-steel-neelachal-capacity-december-2026": "companies",
+  "india-psu-disinvestment-receipts-december-2026": "policy",
   "bom-cybersecurity-incident-december-2026": "policy",
   "india-ipo-listing-premium-december-2026": "markets",
   "sbi-infrastructure-bonds-aaa-december-2026": "policy",

@@ -5289,6 +5289,29 @@ def sbi_infrastructure_bonds_aaa_december_2026(d: ImageDraw.ImageDraw) -> None:
     d.rectangle([920, 340, 980, 360], fill=BLUE)
 
 
+def tata_steel_neelachal_capacity_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Furnace stack + ascending capacity blocks."""
+    d.rectangle([120, 240, 420, 560], fill=RED)
+    d.rectangle([180, 180, 220, 240], fill=BLUE)
+    d.rectangle([260, 140, 300, 240], fill=BLUE)
+    d.ellipse([200, 400, 340, 520], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, h in enumerate([100, 180, 260, 340]):
+        x = 640 + i * 110
+        d.rectangle([x, 560 - h, x + 80, 560], fill=[BLUE, YELLOW, RED, GOLD][i])
+
+
+def india_psu_disinvestment_receipts_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Treasury column + rising receipt bars."""
+    d.rectangle([140, 200, 460, 560], fill=BLUE)
+    d.polygon([(300, 160), (360, 120), (420, 160)], fill=GOLD)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, h in enumerate([120, 200, 280, 360, 420]):
+        x = 600 + i * 100
+        d.rectangle([x, 560 - h, x + 70, 560], fill=[RED, YELLOW, BLUE, RED, GOLD][i])
+    d.rectangle([1080, 320, 1180, 560], outline=RED, width=4)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
@@ -5504,3 +5527,5 @@ if __name__ == "__main__":
     save("tamil-nadu-annan-seer-gold-tender-december-2026", tamil_nadu_annan_seer_gold_tender_december_2026)
     save("bpcl-tamil-nadu-vat-penalty-december-2026", bpcl_tamil_nadu_vat_penalty_december_2026)
     save("india-it-campus-hiring-ai-slowdown-december-2026", india_it_campus_hiring_ai_slowdown_december_2026)
+    save("tata-steel-neelachal-capacity-december-2026", tata_steel_neelachal_capacity_december_2026)
+    save("india-psu-disinvestment-receipts-december-2026", india_psu_disinvestment_receipts_december_2026)
