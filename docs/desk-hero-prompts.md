@@ -2074,6 +2074,46 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Campus gate columns |
 | Metaphor left | Narrowing funnel |
 
+### `indigo-leap-engine-board-approval-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Engine supply and MRO locked for narrow-body decade |
+| Subject right | Turbofan silhouette |
+| Metaphor left | Stacked contract layers |
+
+### `godrej-agrovet-input-pass-through-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Input inflation partly on consumer prices |
+| Subject right | Feed and farm motif |
+| Metaphor left | Partially filled price steps |
+
+### `tata-motors-avinya-sanand-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | New Sanand capacity for premium EVs |
+| Subject right | Factory and charge bolt |
+| Metaphor left | Rising output curve |
+
+### `india-htt-40-trainer-induction-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Indigenous basic trainer pipeline |
+| Subject right | Trainer aircraft |
+| Metaphor left | Ascending flight path |
+
+### `gujarat-vibrant-summit-mous-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Diversified MoUs ahead of state summit |
+| Subject right | Rocket and plant blocks |
+| Metaphor left | Investment arrows on regional map |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.

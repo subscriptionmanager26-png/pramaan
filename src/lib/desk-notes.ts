@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "indigo-leap-engine-board-approval-december-2026",
+    title: "IndiGo's board signed off on more than 1,000 LEAP engines for its next decade of growth",
+    summary:
+      "InterGlobe Aviation Ltd told exchanges on 20 December 2026 that its board approved buying over 1,000 CFM International LEAP-1A engines for 510 Airbus A320neo-family jets on order, plus long-term maintenance, spare-parts cover and work toward a dedicated engine MRO alongside its Bengaluru airframe shop.",
+    category: "industry",
+    companyOrSector: "Aviation / Aerospace",
+    publishedAt: "2026-12-20T18:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("indigo-leap-engine-board-approval-december-2026"),
+    keyTakeaways: [
+      "The engines power 510 narrow-body aircraft IndiGo ordered in 2023, with deliveries slated for 2030 through 2035; CFM and IndiGo had announced the memorandum in July 2026.",
+      "Board papers cover purchase agreements, maintenance services and MRO establishment, including a long-term materials deal aimed at predictable spares costs.",
+      "India is CFM's third-largest LEAP market with more than 400 engines already flying across five domestic carriers.",
+    ],
+    body: [
+      "What's going on here?",
+      "An airline's growth plan is only as credible as its engine pipeline. On Saturday 20 December 2026 InterGlobe Aviation Ltd, which runs IndiGo, said its board approved definitive deals for more than 1,000 LEAP-1A turbofans from CFM International, the GE Aerospace and Safran joint venture. The power plants are for 510 Airbus A320neo-family aircraft IndiGo ordered in 2023, with jet deliveries expected between 2030 and 2035. The approval converts a July 2026 memorandum that CFM described as the largest LEAP order on record. Filings list engine purchases, fleet maintenance support, spare-parts arrangements and steps to set up a dedicated engine maintenance, repair and overhaul facility. IndiGo is already building a Bengaluru MRO for heavy airframe checks and component work.",
+      "What does this mean?",
+      "Narrow-body airlines lock in total cost of ownership years before metal arrives. A bundled maintenance and materials package spreads shop visits and rotable shortages across a known price path, which matters when utilisation runs above 14 hours a day on trunk routes. CFM dominates India's single-aisle segment; more than 400 LEAP engines already fly on five Indian carriers, making this order another anchor for US and French aerospace exports. Local MRO capacity, if executed, can pull high-value engine work onshore instead of shipping modules to the Gulf or Europe. The timing sits close to headlines on an interim India–United States trade understanding, and US officials have publicly tied large aerospace purchases to aviation-sector diplomacy, though the commercial drivers remain fleet renewal and fuel burn.",
+      "Why should I care?",
+      "If you fly IndiGo frequently, the story is about schedule reliability a decade out, not next week's fares. Suppliers of precision castings, sensors and tooling in India should watch CFM and airline tenders for local content on shop visits. Investors in aviation services names can compare this commitment with Air India's own engine and MRO plans when sizing the aftermarket opportunity. Track exchange filings on payment milestones, ground-breaking at the proposed engine MRO, and delivery slots on the 2023 Airbus order as competitors add capacity.",
+    ],
+  },
+  {
+    slug: "godrej-agrovet-input-pass-through-december-2026",
+    title: "Godrej Agrovet has passed on about seven in ten of its input cost hikes",
+    summary:
+      "Managing director Sunil Kataria told PTI in interviews circulated 20 December 2026 that Godrej Agrovet Ltd has transferred roughly 70% of higher feed, crop and logistics costs to consumers, absorbing the rest in margins while keeping capital expenditure plans intact and trimming non-essential spending.",
+    category: "industry",
+    companyOrSector: "Agriculture / FMCG inputs",
+    publishedAt: "2026-12-20T18:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("godrej-agrovet-input-pass-through-december-2026"),
+    keyTakeaways: [
+      "Kataria blamed geopolitical commodity pressure and a super El Niño spell for an outlier year across animal feed, crop protection and edible oil inputs.",
+      "Milk and several packaged lines already carry higher shelf prices; other categories still face partial pass-through, leaving an estimated 30% margin drag.",
+      "Management said capex will not roll back, with efficiency cuts aimed at areas that do not slow future capacity.",
+    ],
+    body: [
+      "What's going on here?",
+      "Rural and urban shoppers feel food inflation through branded feed, dairy and pantry staples long before farm-gate surveys make headlines. Speaking to PTI in remarks published 20 December 2026, Godrej Agrovet Ltd managing director Sunil Kataria said the company has passed on about 70% of aggregate input-cost increases to customers across its verticals. He called the year unusual, citing geopolitical commodity tension together with super El Niño weather that stressed crops and feed markets. Milk prices have already seen sharp revisions, while some other portfolios still carry part of the burden. Kataria acknowledged the remaining 30% \"is a lot\" for margins, but said capital expenditure will continue and discretionary cost lines will be cut instead of slowing projects that matter for growth.",
+      "What does this mean?",
+      "Agri-input firms sit between volatile global commodity markets and price-sensitive Indian households. Partial pass-through keeps volumes from collapsing when rural wallets tighten, yet it squeezes earnings until either commodity cycles turn or remaining categories get price lists. Kataria, who also chairs the Indian Society of Advertisers, described an \"unstable calm\" in brand spending, with marketers trimming frills while protecting essentials. He expects rural demand stress to linger a few months but hopes normal monsoon follow-through after El Niño eases shelf prices. For Godrej Agrovet, the mix spans animal feed, crop protection and processed foods, so a blended 70% figure hides sharper moves in individual lines.",
+      "Why should I care?",
+      "If you manage a dairy or poultry unit, compare Godrej's feed quote trends with local soymeal and maize indices before locking quarterly contracts. Equity investors should read margin commentary in the next results alongside volume growth in branded consumer packs. Households budgeting grocery bills should expect staggered price steps rather than one sweeping hike. Watch Union food ministry actions on edible oils, monsoon outlook updates for 2027, and peer earnings calls from other agri-FMCG names for whether 70% pass-through is industry typical or company specific.",
+    ],
+  },
+  {
+    slug: "tata-motors-avinya-sanand-december-2026",
+    title: "Tata Motors will spend ₹4,000 crore on a Sanand plant for its Avinya electric line",
+    summary:
+      "In a BusinessLine interview published 20 December 2026, Tata Motors Passenger Vehicles managing director Shailesh Chandra said ₹4,000 crore is earmarked for a new Sanand factory supporting upcoming models including the Avinya premium EV brand, which is slated for a Bharat Mobility Show preview in February 2027 and commercial launch in the second half of 2027.",
+    category: "industry",
+    companyOrSector: "Automobiles / EVs",
+    publishedAt: "2026-12-20T18:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("tata-motors-avinya-sanand-december-2026"),
+    keyTakeaways: [
+      "Tata Motors Passenger Vehicles targets nearly 20% of India's passenger vehicle market by FY31, lifting annual volume guidance toward 12 lakh units versus roughly 7.8 lakh expected in calendar 2026.",
+      "The first Avinya will use the Chery–JLR Freelander platform from the Panapakkam joint facility; the brand is aimed between mass-market and traditional luxury EVs.",
+      "Management expects EV sales to cross 1.5 lakh units in 2026 and plans to double its Mega public charging network to 2,000 points.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's largest carmaker by volume is betting that premium electric nameplates need dedicated metal-bending capacity, not only facelifts on existing lines. BusinessLine on 20 December 2026 published an interview with Shailesh Chandra, managing director of Tata Motors Passenger Vehicles and Tata Passenger Electric Mobility, outlining a ₹4,000 crore investment in a new manufacturing site at Sanand, Gujarat. The spend supports upcoming products, including the Avinya premium electric series. Chandra said Tata Motors will show a production-ready Avinya at the Bharat Mobility Show in February 2027, with sales starting in the second half of 2027. The group aims for close to 20% national passenger vehicle share by FY31, from manufacturing capacity rising toward 13 lakh units. Electric volumes are expected to exceed 1.5 lakh cars in calendar 2026, with bookings recently running 33–35% of the mix despite supply constraints.",
+      "What does this mean?",
+      "Premium EVs need different stampings, paint and software integration than the Tiago or Punch lines that built Tata's electric share in tier-two cities. Avinya will lean on the Freelander platform developed with Chery and Jaguar Land Rover at Panapakkam, signalling that Tata's upscale route piggybacks on global architecture rather than a clean-sheet in-house skateboard alone. Sanand already hosts Tata and vendor plants; adding another block reduces logjams when ICE and EV lines share switchable capacity but component suppliers lag. Chandra repeated openness to Stellantis-style alliances and said industry growth may slow to 5–10% in the March 2027 quarter after GST-led affordability pulled demand forward, yet Tata intends to outgrow the market via launches and charging density.",
+      "Why should I care?",
+      "If you plan a family car upgrade, note that 2027 introduces a new premium electric badge alongside mid-cycle refreshes on existing Tata EVs, which may shift resale values on older models. Auto component investors should map Sanand supplier parks for new tooling orders. Policy watchers should pair this capex with Gujarat's broader industrial MoUs and national PLI conversations on advanced chemistry cells. Track Bharat Mobility Show reveals, Freelander production ramp at Panapakkam, and quarterly market-share prints against Maruti Suzuki and Hyundai.",
+    ],
+  },
+  {
+    slug: "india-htt-40-trainer-induction-december-2026",
+    title: "The air force will induct the HTT-40 trainer named Ankur on 22 December",
+    summary:
+      "The Ministry of Defence said on 20 December 2026 that the Indian Air Force will induct Hindustan Aeronautics Ltd's HTT-40 basic trainer, christened Ankur, at Air Force Station Tambaram on 22 December in a ceremony led by Chief of the Air Staff Air Chief Marshal Ashutosh Dixit.",
+    category: "industry",
+    companyOrSector: "Defence / Aerospace",
+    publishedAt: "2026-12-20T18:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-htt-40-trainer-induction-december-2026"),
+    keyTakeaways: [
+      "Ankur is meant to bridge ab-initio rotary and fixed-wing training toward advanced jet trainers, with a glass cockpit and modern avionics.",
+      "Air Chief Marshal Dixit and the training command chief are scheduled to fly the aircraft during the induction display.",
+      "Tambaram hosts the training command footprint where the new fleet will enter service.",
+    ],
+    body: [
+      "What's going on here?",
+      "Pilot pipelines crack when basic trainers age out or depend on imports. On 20 December 2026 the Ministry of Defence announced that the Indian Air Force will induct the Hindustan Aeronautics Ltd designed HTT-40 basic trainer, named Ankur, on 22 December 2026 at Air Force Station Tambaram near Chennai. Chief of the Air Staff Air Chief Marshal Ashutosh Dixit and Air Marshal S Shrinivas, air officer commanding-in-chief of Training Command, will attend. The release described the event as a step in modernising ab-initio training, with both leaders slated to fly Ankur during aerial displays alongside other trainers and helicopters. Dixit will hand over the traditional aircraft key and documents to the station commander as part of the ceremony.",
+      "What does this mean?",
+      "A domestically built basic trainer gives the IAF tighter control over syllabus changes and spare availability than leasing foreign airframes. The glass cockpit is meant to ease the jump to advanced jet trainers already being procured under separate programmes. For HAL, serial induction moves revenue from prototype flights to fleet support contracts covering simulators, ground gear and depot maintenance. Tambaram's training cluster becomes the reference base for operational concepts before squadrons elsewhere convert. The induction aligns with broader messaging on self-reliance in defence aerospace, though sustaining dispatch reliability will be the metric cadets notice.",
+      "Why should I care?",
+      "Defence suppliers of avionics, composites and ejection seats should watch HAL tenders tied to follow-on lots and overseas export pitches. Investors in HAL track order book conversion from development to serial production milestones. Young applicants to the flying branch should expect modernised curricula but unchanged competition for slots. Follow post-ceremony fleet sizing statements, maintenance contracts with HAL, and integration schedules with advanced jet trainer units.",
+    ],
+  },
+  {
+    slug: "gujarat-vibrant-summit-mous-december-2026",
+    title: "Gujarat lined up KitKat lines, hospitals and space ground stations ahead of its 2027 summit",
+    summary:
+      "Business reporting on 20 December 2026 catalogued fresh memoranda with Nestlé India for another KitKat manufacturing line at Sanand, Adani Group healthcare and hospitality blocks, and multiple space-technology investments including launch components, optical ground stations and ISRO research tie-ups ahead of the Vibrant Gujarat Global Summit 2027.",
+    category: "industry",
+    companyOrSector: "Gujarat / Industrial policy",
+    publishedAt: "2026-12-20T18:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("gujarat-vibrant-summit-mous-december-2026"),
+    keyTakeaways: [
+      "Nestlé India signed with the state to expand KitKat capacity at Sanand after adding roughly 15,000 tonnes per year there in FY25 with about ₹1,100 crore spent.",
+      "Adani Medicity and Estate Management MoUs cover a multi-storey hospital complex at Shantigram and a branded hotel, alongside earlier ₹6,000 crore-plus health city announcements.",
+      "Space proposals span INOX CVA launch-pad parts, Kepler Aerospace ground stations, Cosmic Satellite optical facilities in Kutch and Dhruva Space's first Gujarat ground station.",
+    ],
+    body: [
+      "What's going on here?",
+      "State investment summits still work as filing cabinets for industrial intent long before concrete pours. Coverage on 20 December 2026 listed memoranda of understanding tied to the Vibrant Gujarat Global Summit 2027 across food, healthcare and space. Nestlé India Ltd agreed with the state government to add another KitKat production line in Sanand, building on a FY25 expansion of about 15,000 tonnes annual capacity funded near ₹1,100 crore. The Adani Group signed for a 70-metre hospital, medical college and hostel stack at Adani Medicity and Research Centre, plus a branded hotel at Shantigram through Adani Estate Management, echoing earlier multi-thousand-crore health city plans in Ahmedabad and Mumbai. On space, INOX CVA proposed launch-pad components, Kepler Aerospace ground stations for satellite communications, Cosmic Satellite Systems a commercial optical ground station in Kutch, and Dhruva Space a Gujarat ground station and operations centre. ISRO's Space Applications Centre also agreed research collaboration with the state's GPRD cell on power-sector applications.",
+      "What does this mean?",
+      "Gujarat is trying to keep momentum beyond automobiles and petrochemicals by bundling consumer factories, tertiary healthcare and downstream space infrastructure in the same prospectus. Food investments ride stable urban snack demand and export potential, while hospital towers signal real-estate and medical-education scale rather than quick revenue. Space MoUs diversify the narrative toward launch supply chains and ground-segment services that complement Ahmedabad startups already pursuing reusable launch vehicles. MoUs are not spend until land, licences and financing close; they nonetheless steer bureaucratic attention and utility connections. Investors should treat headline job counts as upper bounds until projects reach financial closure.",
+      "Why should I care?",
+      "If you supply construction, cold chain or industrial power in Gujarat, summit-season MoUs often convert into bid documents within two quarters. Mall and hospitality operators near Shantigram should model traffic from hospital and hotel stacks. Space-sector founders can benchmark state incentives against Karnataka and Andhra offerings. Watch Vibrant Gujarat 2027 signing ceremonies for rupee totals moving from indicative to binding, Nestlé exchange disclosures on Sanand capex, and Adani healthcare land approvals.",
+    ],
+  },
+  {
     slug: "air-india-aircraft-parts-theft-december-2026",
     title: "Air India accused its own staff of stealing safety-critical aircraft parts",
     summary:
@@ -22872,6 +22992,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "indigo-leap-engine-board-approval-december-2026": "companies",
+  "godrej-agrovet-input-pass-through-december-2026": "companies",
+  "tata-motors-avinya-sanand-december-2026": "companies",
+  "india-htt-40-trainer-induction-december-2026": "policy",
+  "gujarat-vibrant-summit-mous-december-2026": "policy",
   "air-india-aircraft-parts-theft-december-2026": "policy",
   "maharashtra-industrial-water-shortage-december-2026": "policy",
   "india-ac-january-price-hikes-december-2026": "companies",
