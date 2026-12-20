@@ -55,6 +55,19 @@ export async function upsertThread(
   if (error) throw error;
 }
 
+export async function getThreadTitle(ctx: ToolContext, threadId: string): Promise<string> {
+  const db = requireClient(ctx);
+  const { data, error } = await db
+    .from("ai_chat_threads")
+    .select("title")
+    .eq("user_id", ctx.userId)
+    .eq("id", threadId)
+    .maybeSingle();
+  if (error) throw error;
+  const title = typeof data?.title === "string" ? data.title : "";
+  return title.slice(0, 80) || "Chat";
+}
+
 export async function insertUserMessage(ctx: ToolContext, threadId: string, text: string) {
   const db = requireClient(ctx);
   const { data, error } = await db

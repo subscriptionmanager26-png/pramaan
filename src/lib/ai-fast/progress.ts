@@ -3,6 +3,13 @@ export function toolLabel(command: string | undefined): string {
   const cmd = command ?? "";
   if (!cmd.trim()) return "Querying fund data";
 
+  if (/curl\b[\s\S]*mf\.sqlite\.gz/i.test(cmd)) {
+    return "Loading today's fund data";
+  }
+  if (/curl\b[\s\S]*\/nav\//i.test(cmd)) {
+    return "Loading NAV history";
+  }
+
   const schemeParts: string[] = [];
   for (const m of cmd.matchAll(/scheme_name=ilike\.\*([^&"']+)/gi)) {
     const raw = m[1] ?? "";
@@ -26,6 +33,45 @@ export function toolLabel(command: string | undefined): string {
 
   if (/as_of_date/i.test(cmd) && (/\border=/i.test(cmd) || /\bgroup=/i.test(cmd))) {
     return "Checking how fresh the data is";
+  }
+
+  if (/python3\b/i.test(cmd) || /\bsqlite3\b/i.test(cmd)) {
+    const pySchemeParts: string[] = [];
+    for (const m of cmd.matchAll(/scheme_name\s+LIKE\s+["']([^"']+)["']/gi)) {
+      const raw = m[1] ?? "";
+      pySchemeParts.push(
+        ...raw
+          .split(/%/)
+          .map((t) => t.trim())
+          .filter(Boolean),
+      );
+    }
+    for (const m of cmd.matchAll(/scheme_name\s*=\s*'([^']+)'/gi)) {
+      pySchemeParts.push(m[1] ?? "");
+    }
+    if (pySchemeParts.length > 0) {
+      const label = pySchemeParts.map(titleToken).join(" ");
+      return `Looking up ${label}`;
+    }
+
+    const pyCat = cmd.match(/sebi_category\s*(?:=|LIKE)\s*'%?([^%'\n]+)%?'/i);
+    if (pyCat?.[1]) {
+      return `Screening ${pyCat[1].replace(/%/g, " ").trim()} funds`;
+    }
+
+    if (/DISTINCT\s+sebi_category/i.test(cmd)) {
+      return "Listing fund categories";
+    }
+
+    if (/\bFROM\s+meta\b/i.test(cmd)) {
+      return "Checking how fresh the data is";
+    }
+
+    if (/\bFROM\s+nav\b/i.test(cmd)) {
+      return "Crunching NAV history";
+    }
+
+    return "Querying fund data";
   }
 
   return "Querying fund data";
