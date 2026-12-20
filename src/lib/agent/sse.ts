@@ -2,6 +2,10 @@ export type AgentStreamEvent = {
   seq?: number;
   type: "status" | "block" | "action_required" | "done" | "error";
   label?: string;
+  /** Muted sub-line under the current working step (e.g. thinking preview). */
+  detail?: string;
+  /** Hint for typical wait time (fast MF analyst). */
+  expectedSeconds?: number;
   block?: import("@/lib/agent/types").UiBlock;
   action?: import("@/lib/agent/types").AgentAction;
   message?: string;

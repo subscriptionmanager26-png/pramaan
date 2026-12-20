@@ -1,5 +1,6 @@
 import { userClient } from "@/lib/agent-v2/supabase";
 import type { ToolContext } from "@/lib/agent-v2/types";
+import { mfFastAgentTitle } from "@/lib/ai-fast/thread";
 
 export type UserAgentRow = {
   id: string;
@@ -61,6 +62,26 @@ export async function listUserAgents(ctx: ToolContext, limit = 8): Promise<UserA
     .limit(fetchLimit);
   if (error) throw error;
   return ((data ?? []) as UserAgentRow[]).filter((row) => !isAgentStale(row)).slice(0, limit);
+}
+
+export async function findMfFastAgentForThread(
+  ctx: ToolContext,
+  threadId: string,
+): Promise<UserAgentRow | null> {
+  const db = requireClient(ctx);
+  const title = mfFastAgentTitle(threadId);
+  const { data, error } = await db
+    .from("ai_agents")
+    .select("id, kind, cursor_agent_id, title, summary, status, created_at, last_used_at")
+    .eq("user_id", ctx.userId)
+    .eq("kind", "mf_fast")
+    .eq("title", title)
+    .neq("status", "expired")
+    .order("last_used_at", { ascending: false })
+    .limit(1)
+    .maybeSingle();
+  if (error) throw error;
+  return (data as UserAgentRow | null) ?? null;
 }
 
 export async function getUserAgent(ctx: ToolContext, id: string): Promise<UserAgentRow | null> {

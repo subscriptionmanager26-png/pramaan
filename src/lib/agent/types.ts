@@ -71,6 +71,10 @@ export type AgentMessage = {
   error?: string;
   /** Client-side progress labels while streaming. */
   steps?: string[];
+  /** Live sub-line under the current step (thinking preview). */
+  stepDetail?: string;
+  /** Typical seconds for this reply (shown next to elapsed timer). */
+  expectedSeconds?: number;
   /** Idempotency key for this send — used to recover after browser abort. */
   clientSendId?: string;
 };

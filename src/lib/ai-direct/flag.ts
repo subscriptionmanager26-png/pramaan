@@ -1,3 +1,4 @@
+import { cursorConfigured } from "@/lib/ai-direct/cursor";
 import type { PocketedgeUser } from "@/lib/pocketedge/session";
 
 export function aiDirectChatEnabled(): boolean {
@@ -26,4 +27,19 @@ export function aiDirectAllowed(user: PocketedgeUser): boolean {
 export function aiAgentsAllowed(user: PocketedgeUser): boolean {
   const email = user.email?.trim().toLowerCase();
   return Boolean(email && emailList("AI_AGENTS_ALLOWED_EMAILS").includes(email));
+}
+
+function userIdList(name: string): string[] {
+  return (process.env[name] ?? "")
+    .split(",")
+    .map((id) => id.trim())
+    .filter(Boolean);
+}
+
+/** Fast no-repo MF analyst (Cursor cloud agent). Fails closed when unset. */
+export function aiFastAgentAllowed(user: PocketedgeUser): boolean {
+  if (!cursorConfigured()) return false;
+  const allowed = userIdList("AI_FAST_AGENT_USER_IDS");
+  if (allowed.length === 0) return false;
+  return allowed.includes(user.id);
 }
