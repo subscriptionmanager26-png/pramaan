@@ -4099,6 +4099,19 @@ def carlsberg_india_ipo_valuation_december_2026(d: ImageDraw.ImageDraw) -> None:
         d.rectangle([x, 560 - h, x + 60, 560], fill=[RED, GOLD, BLUE, YELLOW][i])
 
 
+def pernod_ricard_india_ipo_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Spirits shelf with confidential filing veil and listing steps."""
+    d.rectangle([100, 200, 460, 560], fill=BLUE)
+    for y in range(240, 520, 65):
+        d.ellipse([160, y, 220, y + 50], fill=[RED, YELLOW, CREAM][(y // 65) % 3])
+        d.rectangle([240, y + 10, 400, y + 45], fill=GOLD if y % 130 else CREAM)
+    d.polygon([(540, 180), (620, 220), (620, 540), (540, 580), (460, 540), (460, 220)], fill=RED)
+    d.rectangle([500, 260, 580, 500], fill=INK)
+    for i, h in enumerate([100, 180, 260, 340]):
+        x = 700 + i * 85
+        d.rectangle([x, 560 - h, x + 55, 560], fill=[YELLOW, BLUE, RED, GOLD][i])
+
+
 def powergrid_7gw_renewable_transmission_december_2026(d: ImageDraw.ImageDraw) -> None:
     """Transmission tower with renewable flow chevrons."""
     d.rectangle([280, 160, 320, 560], fill=RED)

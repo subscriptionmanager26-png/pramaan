@@ -1682,6 +1682,14 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Chilled retail shelf silhouette |
 | Metaphor left | Stepped IPO price band blocks |
 
+### `pernod-ricard-india-ipo-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Global spirits parent seeks a listed Indian arm via confidential DRHP |
+| Subject right | Generic spirits shelf silhouette (no brand marks) |
+| Metaphor left | Sealed filing panel + stepped listing blocks |
+
 ### `powergrid-7gw-renewable-transmission-december-2026`
 
 | Field | Value |

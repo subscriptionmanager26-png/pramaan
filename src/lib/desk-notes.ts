@@ -26,6 +26,30 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "pernod-ricard-india-ipo-december-2026",
+    title: "Pernod Ricard's Indian business filed confidential IPO papers with SEBI",
+    summary:
+      "A newspaper advertisement on 21 December 2026 showed that the Indian subsidiary of French spirits group Pernod Ricard has submitted draft listing documents through the Securities and Exchange Board of India's confidential filing route, keeping financial detail private while regulators review the offer.",
+    category: "industry",
+    companyOrSector: "Alcoholic beverages / equity listings",
+    publishedAt: "2026-12-21T05:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("pernod-ricard-india-ipo-december-2026"),
+    keyTakeaways: [
+      "Pernod Ricard has operated in India for more than three decades with roughly 1,300 staff, 32 brands and a network of about 20 production sites, per its public disclosures cited in reporting.",
+      "Bloomberg reported on 15 December 2026 that the unit was preparing a confidential draft and could target as much as $1 billion; the 21 December ad confirmed a filing without fresh size or timing details.",
+      "The move lands while the parent still contests a large back-tax demand on Scotch imports, an antitrust probe and a Delhi excise dispute, all of which it has publicly denied or challenged.",
+    ],
+    body: [
+      "What's going on here?",
+      "Global liquor majors have monetised Indian whisky and vodka volumes for years without offering local minority shareholders a listed vehicle. Wire reports on 21 December 2026 said Pernod Ricard SA's Indian subsidiary placed a newspaper advertisement confirming it has confidentially filed draft papers with SEBI for an initial public offering. Under that process, companies submit a draft red herring prospectus to regulators before a public version appears, which lets them shield detailed financials while negotiating observations. People familiar with the matter told Bloomberg on 15 December that the filing could arrive that month and that the offer might raise up to $1 billion. Monday's notice did not restate proceeds or a timeline. Pernod's India portfolio spans mass-market whisky labels such as Royal Stag, Blenders Pride and Imperial Blue alongside imported names including Chivas Regal, Jameson and Absolut, supported by about twenty plants and bottling sites.",
+      "What does this mean?",
+      "A listed Indian arm would let investors price regulated spirits exposure separately from the Paris-listed parent's global balance sheet. Confidential filing fits a year when Indian primary and secondary issuance has already crossed roughly $18.8 billion across nearly 270 deals, per LSEG data cited in reporting, so sponsors are optimising timing and disclosure friction. Offer structure, fresh issue versus parent sell-down, and use of proceeds will matter for whether the listing funds bottling capacity, brand spend or simply crystallises value for the French group. Pernod enters the process with open regulatory friction: authorities have sought about $314 million in alleged undervaluation of bulk Scotch imports, there is an antitrust review, and Delhi temporarily barred some brands over liquor-policy compliance, issues the company disputes. Those files do not automatically block a DRHP, but they shape risk factors investors will read closely.",
+      "Why should I care?",
+      "If you hold consumer or FMCG funds, Pernod's band and anchor book will sit beside Carlsberg India's ongoing brewer listing conversation and the heavy trading multiples on United Spirits and Radico Khaitan. Bartenders, distributors and regional bottlers should watch whether a public balance sheet speeds outlet expansion or tightens working-capital terms on IMFL concentrate. Policy readers should pair the filing with state excise calendars and the bulk-Scotch customs fight already on the desk. Track SEBI's confidential observation letter, any public DRHP, management roadshows, and how the parent describes tax and antitrust cases in the risk section.",
+    ],
+  },
+  {
     slug: "indigo-leap-engine-board-approval-december-2026",
     title: "IndiGo's board signed off on more than 1,000 LEAP engines for its next decade of growth",
     summary:
@@ -22992,6 +23016,7 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "pernod-ricard-india-ipo-december-2026": "markets",
   "indigo-leap-engine-board-approval-december-2026": "companies",
   "godrej-agrovet-input-pass-through-december-2026": "companies",
   "tata-motors-avinya-sanand-december-2026": "companies",
