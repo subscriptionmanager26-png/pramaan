@@ -2162,6 +2162,38 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject left | Tail fin silhouette |
 | Metaphor right | Checklist ticks and placard |
 
+### `india-exchange-delisting-five-years-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Shrinking listed universe through delistings and suspensions |
+| Subject right | Exchange column facade |
+| Metaphor left | Falling ticker tiles |
+
+### `india-us-aerospace-section-232-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Security tariffs peeled off aircraft parts |
+| Subject right | Machined aero bracket |
+| Metaphor left | Unlocked chain on tariff bars |
+
+### `india-us-textile-tariff-certainty-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Exporters price US orders without duty hedges |
+| Subject right | Loom and fabric roll |
+| Metaphor right | Steady quote line versus jagged hedge |
+
+### `gqg-adani-enterprises-block-sale-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Institutional profit-taking in a flagship stock |
+| Subject left | Large share blocks |
+| Metaphor right | Flow arrows exiting a building tile |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.

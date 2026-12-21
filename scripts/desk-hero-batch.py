@@ -5431,6 +5431,51 @@ def spicejet_dgca_audit_wage_protest_december_2026(d: ImageDraw.ImageDraw) -> No
     d.rectangle([860, 460, 1060, 500], fill=CREAM)
 
 
+def india_exchange_delisting_five_years_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Exchange columns with falling ticker tiles."""
+    d.rectangle([520, 160, 620, 560], fill=BLUE)
+    d.rectangle([700, 200, 800, 560], fill=BLUE)
+    d.polygon([(560, 140), (620, 160), (680, 140)], fill=GOLD)
+    for i in range(6):
+        x = 100 + (i % 3) * 120
+        y = 220 + (i // 3) * 140
+        d.rectangle([x, y, x + 90, y + 70], fill=[RED, YELLOW, BLUE][i % 3])
+        d.line([(x + 10, y + 50), (x + 80, y + 20)], fill=INK, width=3)
+
+
+def india_us_aerospace_section_232_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Machined bracket with unlocked tariff bars."""
+    d.polygon([(160, 400), (320, 280), (480, 400), (320, 520)], fill=YELLOW)
+    d.rectangle([280, 340, 360, 460], fill=RED)
+    for i, h in enumerate([120, 180, 240]):
+        x = 640 + i * 100
+        d.rectangle([x, 560 - h, x + 70, 560], fill=[BLUE, RED, YELLOW][i])
+    d.arc([900, 300, 1100, 500], 200, 340, fill=GOLD, width=8)
+
+
+def india_us_textile_tariff_certainty_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Loom rolls with steady versus jagged quote lines."""
+    d.rectangle([120, 280, 460, 520], fill=BLUE)
+    for y in range(320, 500, 45):
+        d.line([(140, y), (440, y)], fill=CREAM, width=6)
+    d.ellipse([300, 360, 420, 440], fill=YELLOW)
+    d.line([(640, 420), (1180, 420)], fill=GOLD, width=3)
+    d.line([(640, 420), (900, 400), (1180, 410)], fill=RED, width=4)
+    d.line([(640, 480), (900, 520), (1180, 470)], fill=BLUE, width=4)
+
+
+def gqg_adani_enterprises_block_sale_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Share blocks with outbound flow arrows."""
+    for i in range(4):
+        x = 100 + i * 90
+        d.rectangle([x, 320, x + 70, 520], fill=[RED, BLUE, YELLOW, GOLD][i])
+    d.rectangle([540, 240, 720, 560], fill=BLUE)
+    for i in range(3):
+        y = 300 + i * 80
+        d.polygon([(820, y), (1080, y + 20), (820, y + 40)], fill=RED)
+        d.line([(760, y + 20), (820, y + 20)], fill=GOLD, width=4)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)

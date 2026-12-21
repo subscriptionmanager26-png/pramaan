@@ -26,6 +26,102 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-exchange-delisting-five-years-december-2026",
+    title: "Indian exchanges have removed 674 listed companies in five years",
+    summary:
+      "In a Lok Sabha reply on Monday 21 December 2026, minister of state for finance Pankaj Chaudhary said stock exchanges delisted 674 firms and suspended 776 others between financial years 2021-22 and 2025-26, with the Bombay Stock Exchange accounting for most actions according to Securities and Exchange Board of India data.",
+    category: "industry",
+    companyOrSector: "Capital markets / Regulation",
+    publishedAt: "2026-12-21T23:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-exchange-delisting-five-years-december-2026"),
+    keyTakeaways: [
+      "Exchange-led delistings touched 674 companies across FY22-FY26 while 776 issuers faced trading suspensions, based on Sebi information tabled in Parliament on 21 December 2026.",
+      "The BSE handled the bulk of both delistings and suspensions; the minister said exit prices in some delisting cases exceeded certain shareholders' acquisition costs, though investors bought at different times and prices.",
+      "A cleaner float list can improve index quality, but aggressive suspensions also strand retail holders in illiquid names until promoters buy them out or courts intervene.",
+    ],
+    body: [
+      "What's going on here?",
+      "When companies stop filing results, shrink public float, or fail compliance tests, exchanges suspend quotes and eventually force exits under Sebi delisting rules. On Monday 21 December 2026 minister of state for finance Pankaj Chaudhary told the Lok Sabha that Indian exchanges delisted 674 companies between financial years 2021-22 and 2025-26 and suspended trading in 776 additional firms. He cited Securities and Exchange Board of India submissions showing the Bombay Stock Exchange carried out most of both actions. Chaudhary also noted that in some delisting cases the exit price offered to shareholders was higher than their respective acquisition prices, while cautioning that investors often bought at different dates and levels, so a delisting does not automatically mean a loss for every holder.",
+      "What does this mean?",
+      "The five-year tally reflects tighter surveillance after Covid-era listing spikes, more frequent use of suspension for non-compliance, and promoter buyouts under the reverse book-building route. For index compilers and mutual funds, fewer zombie listings reduces noise in small-cap benchmarks, but the same process can leave minorities stuck in suspended stocks that never reach a formal exit. Retail participation in micro-caps has risen with app-based broking; mass suspensions increase grievance load at Sebi and the exchanges. The Parliamentary disclosure does not break out voluntary versus compulsory delistings, yet the scale signals regulators prefer shrinking the traded universe over letting dormant tickers linger.",
+      "Why should I care?",
+      "If you own small-cap names with irregular filings or thin free float, check whether the company is on exchange watch lists before averaging down. Founders weighing an initial public offering should budget for ongoing compliance costs rather than assuming a listing is permanent. Investors in passive funds should read whether index providers recently raised liquidity and disclosure thresholds that push borderline issuers out. Watch Sebi's next delisting and suspension statistics, BSE and National Stock Exchange circulars on non-filing defaults, and whether recovery in suspended counters accelerates after the India-US trade news lifts sentiment.",
+    ],
+  },
+  {
+    slug: "india-us-aerospace-section-232-december-2026",
+    title: "Washington agreed to drop extra Section 232 tariffs on some Indian aircraft parts",
+    summary:
+      "Industry reporting on 21 December 2026 said the interim India-US trade pact will remove additional US Section 232 duties on specified aircraft and parts, easing a classification risk that had sometimes pulled metal components into national-security tariffs during customs clearance.",
+    category: "industry",
+    companyOrSector: "Aerospace / Trade policy",
+    publishedAt: "2026-12-21T23:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-us-aerospace-section-232-december-2026"),
+    keyTakeaways: [
+      "The deal targets additional Section 232 levies on certain Indian aircraft and parts, not all regular US import duties; product lists and effective dates still depend on final text and domestic ratification on both sides.",
+      "Executives at suppliers such as JJG Machining and Aequs quoted in wire copy said US customs occasionally classified some aerospace consignments as general metal parts, exposing them to security-linked surcharges even when harmonised codes should have been duty-free.",
+      "Washington also agreed to work with India on quality standards and conformity assessment recognition, which could cut duplicate testing costs for exporters seeking US Federal Aviation Administration-linked supply chains.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian machine shops export brackets, landing-gear components and machined assemblies to Boeing, Airbus and tier-one vendors, but US national-security tariff rules on steel and aluminium derivatives can snag parts if customs officers reclassify a shipment. Reporting published 21 December 2026 on the interim India-US trade agreement said Washington will remove additional Section 232 duties on certain Indian aircraft and aircraft parts. Section 232 allows the US to impose import taxes on security grounds, including extra charges on metals and their downstream products. The same package offers Indian automotive component makers a preferential tariff-rate quota on other Section 232 lines, with quota size still unspecified. Industry voices quoted in the coverage, including JJG Machining's Anuj Jhunjhunwala and Aequs chairman Aravind Melligeri, said the relief addresses cases where consignments under code 8807 faced reclassification risk. Negotiators also agreed to cooperate on accreditation and testing so exporters do not repeat laboratory work in both countries.",
+      "What does this mean?",
+      "Aerospace margins are won on audit trails and predictable landed cost, not single-digit tariff swings alone. Removing the Section 232 overlay makes it easier for Indian suppliers to quote long-term contracts without embedding a customs contingency. It does not erase standard US duties or paperwork, and the agreement remains subject to signature and legislative steps before ports change treatment. For engineering exporters more broadly, a parallel story in the same window highlighted record engineering shipments to the US this fiscal year, so aerospace relief lands while other metal-heavy categories still await product-level clarity. Competitors in Mexico and Eastern Europe still fight on lead times and certification depth; tariff certainty is one input in that race.",
+      "Why should I care?",
+      "If you run a precision machining or forging shop selling into US aviation, ask customers whether purchase orders will cite the new tariff language once notifications publish. Airlines and lessors care indirectly through maintenance bills on US-built fleets sourced globally. Equity investors in listed aerospace suppliers should separate order-book commentary from customs risk disclosures in annual reports. Follow US Trade Representative product annexes, commerce ministry sector briefings, and customer audits that prove country-of-origin and harmonised codes before the deal enters force.",
+    ],
+  },
+  {
+    slug: "india-us-textile-tariff-certainty-december-2026",
+    title: "Apparel exporters say the US trade deal matters most for tariff certainty",
+    summary:
+      "Trade body leaders quoted on 21 December 2026 said India's interim pact with the United States gives garment and jewellery exporters clarity to quote American orders without embedding sudden duty hedges, even though headline tariff cuts are only about a percentage point apart from rival hubs.",
+    category: "industry",
+    companyOrSector: "Textiles / Trade policy",
+    publishedAt: "2026-12-21T22:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-us-textile-tariff-certainty-december-2026"),
+    keyTakeaways: [
+      "Clothing Manufacturers Association of India mentor Rahul Mehta said the biggest gain is certainty, clarity and continuity so exporters can book prices without safety margins for unpredictable US policy shifts.",
+      "Commerce ministry trade data cited in sector reporting show India's US apparel exports fell to about $8.56 billion in FY26 from $9.52 billion in FY25, while gem and jewellery shipments to America nearly halved over the same span.",
+      "A proposed Textile Mechanism could allow duty-free US entry for some Indian apparel made with American cotton or fibre, linking farm exports to stitching capacity if rules-of-origin tests are met.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian garment and jewellery units lost US shelf space after tariff scares and inventory corrections; regaining it needs stable landed-cost math, not just a signing ceremony. Sector reporting on 21 December 2026 carried reactions to the interim India-US agreement from textile and jewellery leaders. Rahul Mehta of the Clothing Manufacturers Association of India said the practical win is the three Cs: certainty, clarity and continuity. A one percentage point tariff gap versus rivals is less important than knowing the duty will not jump mid-season when a brand places festival orders. Commerce ministry statistics quoted in the same coverage show combined exports of garments, made-ups and carpets to the US slid to roughly $8.56 billion in FY26 from $9.52 billion in FY25, while pearls, stones and jewellery exports fell from about $9.97 billion to $5.12 billion. The pact also sketches a Textile Mechanism that could grant duty-free access for specified products made with US-origin raw materials, pairing American cotton supply with Indian cutting and sewing if compliance rules work. Gem and Jewellery Export Promotion Council leaders said they want US business back toward $10 billion in the near term.",
+      "What does this mean?",
+      "Brands allocate capacity months ahead; unpredictable tariffs force exporters to pad quotes or refuse stretch orders. Stable rules let Tirupur, Noida and Bengaluru units commit looms and labour even when Bangladesh or Vietnam compete on price. Jewellery makers face a tougher recovery because US share of India's gem exports dropped sharply, so regaining trust requires both tariff relief and proof of responsible sourcing. The mechanism tying US fibre to Indian garments could deepen two-way trade if spinners document inputs, but misuse risks customs disputes. None of this replaces factory audits, chemical compliance or on-time delivery; it only removes one variable from the costing sheet until implementation details land.",
+      "Why should I care?",
+      "If you own or work in an export-oriented apparel unit, renegotiate forward contracts once official tariff tables publish rather than relying on headline percentages from television. Jewellery retailers buying Indian finished goods for US stores should watch rules-of-origin for gold bullion and dore. Investors in listed textile chains should read management commentary on US order books this quarter, not only deal photos. Track final signed text, customs notifications on the Textile Mechanism, and monthly export stats for apparel versus jewellery lines to see whether certainty converts into volume.",
+    ],
+  },
+  {
+    slug: "gqg-adani-enterprises-block-sale-december-2026",
+    title: "GQG Partners sold another ₹6,700 crore of Adani Enterprises shares",
+    summary:
+      "US-based GQG Partners and an affiliate fund together offloaded a 2.27 per cent stake in Adani Enterprises for about ₹6,702 crore through open market sales on Monday 21 December 2026, continuing a month of large Indian portfolio trims that also included Adani Power, ITC and GMR Airports.",
+    category: "industry",
+    companyOrSector: "Institutional investors",
+    publishedAt: "2026-12-21T22:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("gqg-adani-enterprises-block-sale-december-2026"),
+    keyTakeaways: [
+      "GQG Partners sold 85.39 lakh Adani Enterprises shares and the Goldman Sachs GQG International Opportunities Fund sold 2.21 crore shares on 21 December 2026 at an average price near ₹2,184, exchange bulk data show.",
+      "The Adani Enterprises stock closed about 5 per cent lower on the day; buyer identities were not disclosed in the exchange feed.",
+      "The same month GQG monetised stakes in Adani Power for roughly ₹10,153 crore, ITC for about ₹9,395 crore, JSW Energy and GMR Airports in smaller blocks, pointing to a broad recycling of Indian equity gains rather than a single-stock story.",
+    ],
+    body: [
+      "What's going on here?",
+      "Global fund managers periodically lock in profits on concentrated India bets, especially when single-group holdings grow large after a sharp rerating. On Monday 21 December 2026 GQG Partners and the Goldman Sachs GQG Partners International Opportunities Fund together sold more than 3.06 crore Adani Enterprises shares, equal to a 2.27 per cent stake, through market transactions captured in National Stock Exchange bulk deal data. The average price was about ₹2,183.57, implying proceeds near ₹6,702 crore. Exchange records did not name the buyers. Adani Enterprises shares ended the session roughly 5 per cent lower. The sale fits a wider December pattern: GQG had already trimmed Adani Power, ITC, JSW Energy and GMR Airports in disclosed blocks worth thousands of crores, suggesting portfolio rebalancing after years of building positions in Indian conglomerates and consumer names.",
+      "What does this mean?",
+      "Large open-market sales from a known long-term holder test liquidity in flagship Adani Group lines without necessarily signalling a forensic problem; they can simply reflect liquidity needs, risk limits or redeployment into new mandates. Because block data omits buyer names, the stock may drift until investors see whether domestic institutions or another sovereign fund absorbed the supply. Continued GQG selling across multiple Adani entities can weigh on group sentiment even when operating businesses file routine updates. For Adani Enterprises specifically, the stake change is small relative to promoter holdings, yet it adds to the supply overhang story traders watch alongside debt and project headlines.",
+      "Why should I care?",
+      "If you track Adani Group stocks, treat repeated GQG blocks as a flow indicator separate from quarterly earnings. Index investors should note that heavy selling in liquid large caps can briefly disturb sector weights. Anyone mirror-trading disclosed institutional trades should remember that open-market exits do not offer the same entry price. Watch the next exchange bulk and block disclosures for follow-on GQG sales, Adani Enterprises volumes versus the 20-day average, and whether other foreign funds step in as buyers when prices soften.",
+    ],
+  },
+  {
     slug: "india-supplementary-spending-fy27-december-2026",
     title: "Parliament will vote on another ₹1.1 lakh crore of central spending this year",
     summary:
@@ -23136,6 +23232,10 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-exchange-delisting-five-years-december-2026": "policy",
+  "india-us-aerospace-section-232-december-2026": "policy",
+  "india-us-textile-tariff-certainty-december-2026": "policy",
+  "gqg-adani-enterprises-block-sale-december-2026": "markets",
   "india-supplementary-spending-fy27-december-2026": "policy",
   "broker-apps-retail-corporate-bonds-december-2026": "markets",
   "iifl-finance-gst-gold-loan-penalty-december-2026": "companies",
