@@ -5377,6 +5377,60 @@ def jk_tyre_capacity_capex_december_2026(d: ImageDraw.ImageDraw) -> None:
         d.rectangle([x, 560 - w * 2, x + 90, 560], fill=[RED, BLUE, YELLOW, GOLD][i])
 
 
+def india_supplementary_spending_fy27_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Budget ledger stack with fertiliser bag and shield blocks."""
+    for i, h in enumerate([80, 120, 160, 200, 240]):
+        d.rectangle([100, 560 - h, 460, 560], fill=[CREAM, BLUE, CREAM, BLUE, CREAM][i])
+    d.rectangle([180, 300, 380, 420], fill=RED)
+    d.polygon([(240, 280), (320, 320), (240, 360)], fill=GOLD)
+    for i, w in enumerate([100, 140, 180, 220]):
+        x = 640 + i * 100
+        d.rectangle([x, 560 - w, x + 70, 560], fill=[YELLOW, RED, BLUE, GOLD][i])
+
+
+def broker_apps_retail_corporate_bonds_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Phone tile with bond coupon ladder."""
+    d.rounded_rectangle([120, 200, 440, 560], radius=24, fill=BLUE)
+    d.rectangle([160, 260, 400, 520], fill=CREAM)
+    for y in range(300, 480, 55):
+        d.rectangle([200, y, 360, y + 30], fill=[RED, YELLOW, BLUE][(y // 55) % 3])
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, h in enumerate([90, 150, 210, 280]):
+        x = 660 + i * 85
+        d.rectangle([x, 560 - h, x + 55, 560], fill=[GOLD, RED, BLUE, YELLOW][i])
+
+
+def iifl_finance_gst_gold_loan_penalty_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Gold bar with tax notice slab."""
+    d.rectangle([140, 280, 420, 520], fill=YELLOW)
+    d.rectangle([200, 320, 360, 480], fill=GOLD)
+    d.rectangle([520, 220, 1120, 300], fill=RED)
+    d.rectangle([520, 360, 1040, 440], fill=BLUE)
+    d.polygon([(1080, 380), (1160, 400), (1080, 420)], fill=INK)
+
+
+def lupin_greenhaler_inhaler_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Inhaler silhouette with leaf and clean-air chevrons."""
+    d.rounded_rectangle([160, 240, 280, 520], radius=20, fill=BLUE)
+    d.ellipse([300, 360, 420, 480], fill=RED)
+    d.polygon([(500, 500), (620, 420), (740, 460), (860, 380), (980, 420)], fill=YELLOW)
+    for i in range(4):
+        d.polygon([(540 + i * 100, 200), (580 + i * 100, 160), (620 + i * 100, 200)], fill=GOLD)
+
+
+def spicejet_dgca_audit_wage_protest_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Aircraft tail with checklist tick marks and raised placard blocks."""
+    d.polygon([(120, 560), (280, 200), (420, 560)], fill=BLUE)
+    d.rectangle([300, 240, 360, 360], fill=RED)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i in range(5):
+        y = 240 + i * 60
+        d.rectangle([640, y, 680, y + 40], fill=YELLOW)
+        d.line([(700, y + 20), (740, y + 10), (780, y + 35)], fill=RED, width=4)
+    d.rectangle([820, 420, 1100, 520], fill=RED)
+    d.rectangle([860, 460, 1060, 500], fill=CREAM)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)

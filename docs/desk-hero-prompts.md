@@ -2122,6 +2122,46 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Rocket and plant blocks |
 | Metaphor left | Investment arrows on regional map |
 
+### `india-supplementary-spending-fy27-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Mid-year budget top-up for subsidies and defence |
+| Subject right | Stacked ledger blocks |
+| Metaphor left | Fertiliser sack and rising spend bars |
+
+### `broker-apps-retail-corporate-bonds-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Broker apps open listed bonds to small tickets |
+| Subject right | Phone tile with coupon stripes |
+| Metaphor left | Yield ladder bars |
+
+### `iifl-finance-gst-gold-loan-penalty-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Large tax notice on gold-loan cash flows |
+| Subject left | Gold ingot motif |
+| Metaphor right | Notice slabs and arrow |
+
+### `lupin-greenhaler-inhaler-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Lower-emission inhaler propellant |
+| Subject right | Inhaler + mouthpiece silhouette |
+| Metaphor left | Clean-air chevrons |
+
+### `spicejet-dgca-audit-wage-protest-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Pay dispute meets regulator audit findings |
+| Subject left | Tail fin silhouette |
+| Metaphor right | Checklist ticks and placard |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.

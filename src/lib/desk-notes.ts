@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-supplementary-spending-fy27-december-2026",
+    title: "Parliament will vote on another ₹1.1 lakh crore of central spending this year",
+    summary:
+      "On 21 December 2026 the government submitted a supplementary demand for grants seeking net additional outlay of about ₹1.1 trillion in fiscal year 2027, with large blocks for fertiliser subsidies after Middle East-linked supply shocks, rooftop and renewables programmes, food and cooking-gas schemes, and an extra ₹136 billion for the armed forces.",
+    category: "industry",
+    companyOrSector: "Fiscal policy / Union Budget",
+    publishedAt: "2026-12-21T16:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-supplementary-spending-fy27-december-2026"),
+    keyTakeaways: [
+      "About ₹217 billion of the extra request covers urea and nutrient-based fertiliser subsidies, lifting the full-year fertiliser subsidy envelope to roughly ₹2.3 trillion versus the original ₹1.7 trillion budget line.",
+      "Roughly ₹278 billion is earmarked for renewables work including the rooftop solar programme; ₹127 billion goes to food and public distribution and ₹18 billion to fresh cooking-gas connections for poorer households.",
+      "An additional ₹136 billion is sought for defence, while bond traders on Monday pushed the benchmark 10-year yield up about five basis points on fears the extra bills may mean heavier government borrowing alongside elevated oil prices.",
+    ],
+    body: [
+      "What's going on here?",
+      "When global fertiliser and energy prices jump, Indian farmers still expect subsidised urea and nutrient blends at controlled prices, and the Centre typically tops up the budget mid-year rather than letting retail rates spike before elections or sowing seasons. On Monday 21 December 2026 the government placed a supplementary demand for grants before Parliament, asking approval to spend a net additional ₹1.1 trillion ($11.92 billion) in fiscal year 2027. Reporting attributed much of the fertiliser top-up to disrupted global supply chains after conflict in the Middle East pushed nutrient prices higher than the ₹1.7 trillion originally budgeted for urea and nutrient-based subsidies. The request would take the fertiliser subsidy bill to about ₹2.3 trillion. Other large lines include about ₹278 billion for renewables projects including rooftop solar, ₹127 billion for food and public distribution, ₹18 billion for new cooking-gas connections under the Ujjwala scheme, and ₹136 billion in extra defence spending. Lawmakers must approve the demand before cash moves, though markets often price the borrowing signal as soon as the papers are tabled.",
+      "What does this mean?",
+      "Supplementary grants are the formal tool when reality outruns the February budget: subsidy bills, war-risk premia on imports, or disaster relief. They are not automatically paid for by cutting elsewhere; the extra ₹1.1 trillion can widen the fiscal deficit unless tax collections or disinvestment receipts overperform. That is why the government bond market reacted on Monday, with the 10-year yield rising to its highest level in about two weeks as traders weighed more supply at a time when Brent crude is holding near $90 after Middle East attacks and the Reserve Bank of India has just tightened rates to anchor inflation expectations. Farmers and cooperatives should still see subsidised fertiliser at the till, but the bill lands on taxpayers and gilt investors. Rooftop solar and defence orders, if released quickly, can support contractors and gear makers even as borrowing costs stay sticky.",
+      "Why should I care?",
+      "If you farm rabi crops, watch whether subsidy reimbursement speeds up after the grant is passed; the demand does not by itself move trucks. Home loan and gilt-fund savers should read higher yields as a signal that the state may borrow more unless other revenue lines surprise on the upside. Investors in fertiliser producers should separate volume demand from how fast the government pays nutrient-based subsidies in the second half of the year. Policy watchers should track the winter-session vote, any revision to the gross borrowing calendar, and the next monthly fiscal bulletin that reconciles this demand with actual cash outgo.",
+    ],
+  },
+  {
+    slug: "broker-apps-retail-corporate-bonds-december-2026",
+    title: "Angel One and Upstox are selling exchange-listed bonds to investors from ₹1,000",
+    summary:
+      "Retail trading platforms Angel One Ltd and Upstox said on 21 December 2026 that customers can now buy corporate, government and treasury securities through their apps with minimum tickets around ₹1,000, widening fixed-income access beyond wealth desks as Upstox operates under a new Online Bond Platform Provider licence.",
+    category: "industry",
+    companyOrSector: "Broking / Fixed income",
+    publishedAt: "2026-12-21T17:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("broker-apps-retail-corporate-bonds-december-2026"),
+    keyTakeaways: [
+      "Angel One is offering exchange-listed corporate bonds rated BBB+ and higher with indicative coupons in a 9–12% range, optional monthly or quarterly interest, and a sell-before-maturity facility subject to market depth and platform rules.",
+      "Upstox launched direct access to corporate bonds, government securities and treasury bills after receiving an OBPP licence, with filters on yield, rating and tenure plus risk flags on collateral and repayment priority.",
+      "Both apps stress that higher advertised yields can mean higher credit risk, that ratings are opinions not guarantees, and that early exit prices depend on secondary liquidity.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian households historically met fixed-income needs through bank deposits, post-office schemes, or mutual funds; buying a named corporate bond usually meant a relationship manager and a larger ticket. On 21 December 2026 business media reported that Angel One Ltd and Upstox have opened retail pathways into listed debt. Angel One said users can browse exchange-listed corporate bonds rated BBB+ and above from ₹1,000 upward, see indicative yields, compare credit ratings, and in some cases attempt early sales before maturity through a platform facility that still depends on buyers being available. Upstox said it launched a direct bond window covering corporates, government securities and treasury bills after securing an Online Bond Platform Provider licence from regulators, adding curated lists, yield-to-maturity calculators, and disclosures on whether paper is secured or unsecured. The push sits beside a year of rule changes aimed at deepening the corporate bond market, including colour-coded credit risk labels on offer documents and RBI moves that eased some foreign and non-resident investment routes.",
+      "What does this mean?",
+      "Broker apps make discovery easier but do not remove credit risk. A 10% coupon on a BBB+ issuer is not the same product as a government bond or a large bank deposit; defaults and delayed interest still happen, and thin secondary markets can trap sellers if they need cash before maturity. Platforms earn from distribution, listings, and sometimes spreads on secondary trades, so incentives favour volume. For issuers, more retail pipes can diversify funding away from mutual funds and insurers, especially when bank credit to risky names is tight. For regulators, the test is whether ₹1,000 tickets arrive with readable risk meters and without mis-selling through push notifications that highlight yield alone.",
+      "Why should I care?",
+      "If you already trade equities on Angel One or Upstox, read the bond section as a separate risk bucket, not as a high-yield savings account. Check rating, maturity, whether the bond is secured, and how the platform handles early exit before you size a ticket. If you rely on bank FDs, compare post-tax outcomes honestly, including the possibility that bond prices fall when interest rates rise even if the issuer never defaults. Watch whether peers such as Groww or Zerodha launch similar shelves, and whether SEBI supervision on OBPPs tightens after the first wave of retail complaints.",
+    ],
+  },
+  {
+    slug: "iifl-finance-gst-gold-loan-penalty-december-2026",
+    title: "Tax officials sent IIFL Finance a ₹9,292 crore show-cause notice on gold loans",
+    summary:
+      "IIFL Finance Ltd said on 21 December 2026 that the Goods and Services Tax authority issued a show-cause notice alleging violations linked to cash repayments on gold loans, citing a potential demand of ₹9,292 crore including tax, interest and penalty, and its shares fell about 10% as investors weighed the size of the claim against the lender's balance sheet.",
+    category: "industry",
+    companyOrSector: "NBFCs / Gold lending",
+    publishedAt: "2026-12-21T15:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("iifl-finance-gst-gold-loan-penalty-december-2026"),
+    keyTakeaways: [
+      "The notice relates to alleged GST treatment of gold-loan repayments involving cash, according to exchange disclosures cited in market reporting on 21 December 2026.",
+      "A show-cause step starts a formal dispute process; amounts in the headline include tax, interest and penalty and are not necessarily cash payable immediately.",
+      "IIFL Finance has been raising capital and recycling promoter stakes alongside Fairfax's broader shuffle of Indian financial holdings, so large contingent liabilities can affect funding conversations.",
+    ],
+    body: [
+      "What's going on here?",
+      "Gold-loan NBFCs collect billions of small repayments at branches, often in cash or mixed channels, which makes GST classification and invoice trails a recurring audit battlefield. On Monday 21 December 2026 IIFL Finance Ltd told exchanges that GST authorities had issued a show-cause notice over alleged violations connected to cash repayments on gold loans. Reporting on the filing said the authority cited a potential demand of ₹9,292 crore covering tax, interest and penalty. The stock fell around 10% during the session as investors compared that headline number with the company's net worth and ongoing capital-raise plans. A show-cause notice is the start of adjudication: the company can reply, argue facts and law, and appeal through tribunals and courts if orders follow. It is not the same as an immediate debit to cash, but markets often haircut equity until they see the contested base tax and the strength of management's defence.",
+      "What does this mean?",
+      "GST enforcement on financial services has tightened as authorities map fees, penalties, and ancillary charges on loan products. Gold lenders sit at the extreme end of transaction volume because borrowers roll bullet loans frequently and branches handle physical gold. If investigators treat certain cash repayment flows as taxable supplies that were under-reported, the aggregate can swell quickly once interest and penalty multipliers apply, even if management believes the core practice was compliant. For IIFL Finance, the notice lands amid a strategic reshuffle in Indian finance: Fairfax has been selling and consolidating stakes across the IIFL group while Blackstone injected fresh capital into IIFL Finance itself. A multi-thousand-crore contingent line can influence bondholder and equity conversations independent of daily collection efficiency on the ground.",
+      "Why should I care?",
+      "If you pledge gold with IIFL Finance, day-to-day operations and branch hours should not change on the notice alone, but read any customer circulars on repayment modes. Investors in gold-loan NBFCs should expect peers to scan their own GST positions and possibly provision conservatively. Lawyers and tax teams at other lenders will study which repayment channels triggered the allegation. Watch IIFL's detailed response filing, any interim relief applications, quarterly commentary on legal provisions, and whether ratings agencies revise outlooks before a final order.",
+    ],
+  },
+  {
+    slug: "lupin-greenhaler-inhaler-december-2026",
+    title: "Lupin launched India's first inhaler that cuts propellant emissions by more than 90%",
+    summary:
+      "Lupin Ltd announced on 21 December 2026 the launch of Esiflo 250 GreenHaler, a pressurised metered-dose inhaler using HFA 152a propellant for its salmeterol and fluticasone combination, after Central Drugs Standard Control Organisation approval, claiming more than 90% lower greenhouse gas emissions during use than conventional HFA formulations.",
+    category: "industry",
+    companyOrSector: "Pharmaceuticals / Respiratory",
+    publishedAt: "2026-12-21T16:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("lupin-greenhaler-inhaler-december-2026"),
+    keyTakeaways: [
+      "The fixed-dose combination is approved for long-term asthma and chronic obstructive pulmonary disease management; Lupin positions GreenHaler as the first Indian pMDI using HFA 152a.",
+      "Emission comparisons use IPCC fourth-assessment global warming potential values cited in the company's release; the claim covers propellant-related emissions during patient use versus older propellants.",
+      "The same day saw separate FDA approval for Lupin's generic vortioxetine tablets in the United States, underscoring a busy regulatory week for the Mumbai-based drugmaker.",
+    ],
+    body: [
+      "What's going on here?",
+      "Asthma and COPD patients depend on inhalers that must deliver a precise dose with each puff, which historically meant hydrofluorocarbon propellants with high global warming potential. On 21 December 2026 Lupin Ltd said it launched Esiflo 250 GreenHaler in India after CDSCO cleared the salmeterol and fluticasone propionate combination. The device uses HFA 152a, a newer propellant class that the company says can cut propellant-related greenhouse gas emissions during use by more than 90% compared with conventional formulations, using IPCC fourth-assessment warming-potential tables referenced in its materials. Lupin described the product as India's first pressurised metered-dose inhaler built on that propellant platform. Managing director Nilesh Gupta framed the launch as pairing respiratory expertise with environmental responsibility. Separately, exchange filings the same day highlighted US FDA approval for generic vortioxetine tablets, a different therapy area, showing parallel pipeline wins.",
+      "What does this mean?",
+      "Regulators and hospital buyers are beginning to ask pharma companies to reduce the carbon footprint of devices patients use daily, not only of factory energy use. Switching propellants requires reformulation, device engineering, and stability data, which creates a barrier smaller copycats cannot clear overnight. For Lupin, respiratory is already a core Indian and US franchise; a domestic green label can help talks with public procurement and insurers even before export plans materialise. Patients should not expect immediate price cuts merely because the propellant changed; value sits in continued disease control with a lower environmental load per puff. Competitors with older HFA lines may accelerate their own 152a or dry-powder road maps if tenders start scoring carbon.",
+      "Why should I care?",
+      "If you use a steroid-plus-bronchodilator inhaler, ask your doctor whether a lower-emission device with the same active ingredients is appropriate; do not swap brands without medical advice. Hospital pharmacy committees should compare clinical equivalence, device training needs, and any state procurement rules on sustainability scoring. Investors in Indian pharma should track whether GreenHaler volumes show up materially in domestic respiratory sales over the next few quarters versus one-off launch noise. Watch analogues from peers, National Pharmaceutical Pricing Authority listings if applicable, and real-world adherence studies once the device is widely stocked.",
+    ],
+  },
+  {
+    slug: "spicejet-dgca-audit-wage-protest-december-2026",
+    title: "SpiceJet staff protested unpaid wages on the same day regulators cited 46 audit findings",
+    summary:
+      "On 21 December 2026 employees demonstrated outside SpiceJet Ltd's Gurugram headquarters over salaries allegedly delayed by up to six months and pending provident-fund contributions, while the government told lawmakers that a Directorate General of Civil Aviation audit from 7 to 10 December recorded 46 findings communicated to the airline.",
+    category: "industry",
+    companyOrSector: "Aviation / SpiceJet",
+    publishedAt: "2026-12-21T16:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("spicejet-dgca-audit-wage-protest-december-2026"),
+    keyTakeaways: [
+      "Media reports on 21 December described hundreds of staff, including former employees awaiting settlements, protesting over wage and PF delays; the airline has been working through suspended exchange trading, overdue filings, and capital raises.",
+      "Parliamentary replies the same week said DGCA audited SpiceJet from 7 to 10 December, logged 46 findings, and conducted spot checks and night surveillance on safety compliance.",
+      "SpiceJet told exchanges earlier in December it filed audited results for the year ended March 2026 and appointed new statutory auditors after prior auditors resigned citing insufficient evidence.",
+    ],
+    body: [
+      "What's going on here?",
+      "An airline cannot keep a schedule safe if pilots, engineers and ground staff do not trust they will be paid. On Monday 21 December 2026 reporting said SpiceJet Ltd employees gathered outside the carrier's Gurugram headquarters to protest alleged salary delays of up to six months, unpaid provident-fund contributions, and anxiety over job security; former staff also sought full-and-final settlements. The protest landed the same day the government informed lawmakers that the Directorate General of Civil Aviation had audited SpiceJet from 7 to 10 December, observed 46 findings, and communicated them to the airline, with additional spot checks and night surveillance on safety compliance. SpiceJet enters the week already under strain: Bombay Stock Exchange trading in its shares remains suspended over listing-compliance gaps, prior statutory auditors resigned after saying they could not verify accounts, and the carrier has been restructuring after a multi-day operational pause in early December.",
+      "What does this mean?",
+      "Wage protests are a commercial symptom; DGCA findings are a regulatory signal. They can reinforce each other when technicians rush procedures or skip training because personal finances are stressed, even though the government did not publicly detail the 46 items. Unpaid statutory contributions also create personal tax and retirement problems for staff that linger after flights resume. For passengers, the combination raises the value of refundable fares and backup carriers on the same route. For investors, equity remains hard to trade on the main exchange and forensic governance questions persist despite the March-year results filing and auditor replacement SpiceJet announced in mid-December.",
+      "Why should I care?",
+      "If you hold SpiceJet tickets, treat refund timelines and schedule changes as live risks until wage arrears and regulator observations are visibly closed. Aviation employees elsewhere should note how quickly unpaid-wage disputes can spill into public protests and political attention. Creditors should read DGCA correspondence alongside exchange suspension notices when sizing exposure. Watch SpiceJet statements on pay and PF, any DGCA enforcement orders, BSE updates on trading revocation, and whether winter schedules operate reliably for a full fortnight.",
+    ],
+  },
+  {
     slug: "pernod-ricard-india-ipo-december-2026",
     title: "Pernod Ricard's Indian business filed confidential IPO papers with SEBI",
     summary:
@@ -23016,6 +23136,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-supplementary-spending-fy27-december-2026": "policy",
+  "broker-apps-retail-corporate-bonds-december-2026": "markets",
+  "iifl-finance-gst-gold-loan-penalty-december-2026": "companies",
+  "lupin-greenhaler-inhaler-december-2026": "companies",
+  "spicejet-dgca-audit-wage-protest-december-2026": "companies",
   "pernod-ricard-india-ipo-december-2026": "markets",
   "indigo-leap-engine-board-approval-december-2026": "companies",
   "godrej-agrovet-input-pass-through-december-2026": "companies",
