@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "rbi-gsec-secondary-rules-december-2026",
+    title: "The RBI just set fresh rules for buying and selling government bonds",
+    summary:
+      "On 21 December 2026 the Reserve Bank of India issued consolidated directions for secondary trading in government securities, including a ₹10,000 minimum trade size, T+1 settlement, retail access routes, and limits on short selling and when-issued deals.",
+    category: "industry",
+    companyOrSector: "Debt markets / RBI policy",
+    publishedAt: "2026-12-22T11:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("rbi-gsec-secondary-rules-december-2026"),
+    keyTakeaways: [
+      "The Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026 took effect immediately on 21 December, replacing scattered circulars for outright trades, short sales and when-issued business.",
+      "Retail participants can trade through RBI Retail Direct, eligible bank and demat routes, and Stock Broker Connect, with minimum ticket size set at ₹10,000 face value in multiples of ₹10,000.",
+      "Scheduled commercial banks and primary dealers face short-sale caps linked to outstanding stock, must cover positions within three months, and may run when-issued trades only where auction notices allow.",
+    ],
+    body: [
+      "What's going on here?",
+      "Government bond turnover matters for everything from home loan benchmarks to where insurers park statutory deposits, but the operating manual sat across several RBI notices until now. On Sunday 21 December 2026 the Reserve Bank published the Secondary Market Transactions in Government Securities Directions, 2026, effective the same day, covering over-the-counter and exchange trades in outright purchases, short selling and when-issued transactions before actual issuance. Draft text circulated in June 2026 drew comments from banks and investors; the final document folds those suggestions into one rule book. Residents and eligible non-residents may participate subject to existing foreign portfolio rules. Retail investors can use RBI Retail Direct, eligible bank and demat arrangements, and the Stock Broker Connect facility. Trades in the OTC market run between 9 am and 5 pm on Mumbai working days unless the RBI specifies otherwise. Settlement is generally T+1 with delivery versus payment, and off-platform deals must be reported to NDS-OM within fifteen minutes.",
+      "What does this mean?",
+      "A single framework lowers compliance guesswork for brokers rolling out retail gilt screens alongside recent app-based corporate bond windows. The ₹10,000 minimum keeps small tickets feasible without fragmenting settlement. Short-selling limits for banks and standalone primary dealers cap how aggressively dealers can lean on liquid benchmark securities, which can reduce abrupt squeeze risk but also trim liquidity in stressed weeks. When-issued trading, which lets investors trade new issues between announcement and auction, stays confined to auctions that explicitly allow it and to NDS-OM, with position caps tied to notified amounts. Retail can take only long when-issued positions. Separately, the RBI updated repo master directions to align market timings and to let securities sold outright re-enter repo books where conditions are met, tightening how collateral chains interact with outright holdings.",
+      "Why should I care?",
+      "If you buy gilts for laddered income or tax planning, check whether your bank or broker already reports through NDS-OM and what cut-off times apply before long weekends. Treasury teams at NBFCs and mutual funds should remap short-sale and when-issued limits against the new percentages. Home borrowers watching the 10-year benchmark should remember rule clarity does not by itself lower yields; supply from expanded fiscal spending and RBI rate moves still dominate pricing. Track January 2027 auction calendars for when-issued eligibility flags, primary dealer commentary on short-sale headroom, and any follow-up FAQs on Retail Direct lot sizes.",
+    ],
+  },
+  {
+    slug: "welspun-group-cyber-incident-december-2026",
+    title: "Welspun Living disclosed a cyber breach at a group shared-services server",
+    summary:
+      "Welspun Living Ltd told exchanges on 21 December 2026 that a cybersecurity incident hit a segregated file server at group entity Welspun Transformation Services Ltd, with employee data possibly accessed across several Welspun companies while operations continued.",
+    category: "industry",
+    companyOrSector: "Conglomerates / Cyber risk",
+    publishedAt: "2026-12-22T11:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("welspun-group-cyber-incident-december-2026"),
+    keyTakeaways: [
+      "Welspun Transformation Services first learned of the event from a public post before activating containment; the filing said main servers for WTSL and group affiliates were not hit.",
+      "Impacted clusters named Welspun Living and subsidiaries, Welspun Enterprises and water-project units, and Welspun Corp's pipe and plastics arms, among others.",
+      "WTSL appointed external advisers, notified Indian Computer Emergency Response Team, and said it is evaluating legal steps; Welspun Living shares fell about 5 percent in Tuesday trade after the disclosure.",
+    ],
+    body: [
+      "What's going on here?",
+      "Conglomerates route payroll, shared finance files and group contracts through central capability centres, so a breach at one IT vendor or shared server can touch many listed entities at once. Welspun Living Ltd said in a post-market filing on Monday 21 December 2026 that Welspun Transformation Services Ltd, which provides global capability centre services across the group, experienced a cybersecurity incident limited to a segregated file server. The company learned of the issue through a public post, then started incident response. Based on information to date, accessed material mainly relates to employees of WTSL and other group entities plus some associated data, not customer-facing production systems at Welspun Living itself. The filing listed three clusters: Welspun Living and subsidiaries including Welspun Global Brands and Welspun USA; Welspun Enterprises and infrastructure subsidiaries; and Welspun Corp Ltd with Sintex, pipe and specialty units. WTSL reported no disruption to operations or services. It engaged independent advisers, notified CERT-In, and is weighing further legal and precautionary measures. Business media on Tuesday 22 December 2026 linked the disclosure to a roughly 5 percent slide in Welspun Living shares.",
+      "What does this mean?",
+      "When attackers exfiltrate HR and shared finance files, the immediate risk is identity fraud and insider knowledge of pending contracts, not a halt to textile looms or pipe mills. Markets still mark down the listed parent because investors cannot yet size remediation cost, regulatory questions, or whether insurers cover the event. The episode sits beside a string of 2026 disclosures across banks and exchanges, reinforcing that third-party and shared-service architectures are a common weak link. For Welspun brands selling home textiles abroad, buyer audits may ask for forensic summaries even if plant output stayed online.",
+      "Why should I care?",
+      "If you are a Welspun group employee, watch for official notices on credential resets and credit monitoring rather than social media rumours. Institutional holders should press for timelines on forensic completion and whether material contracts were exposed. Other mid-cap groups with shared services hubs should rehearse segregation tests between file shares and manufacturing networks. Track Welspun Living's next exchange updates for customer or counterparty impact, any GDPR-style queries from export markets, and whether cyber insurance recoveries appear in quarterly notes.",
+    ],
+  },
+  {
+    slug: "jubilant-ingrevia-contract-amendment-december-2026",
+    title: "Jubilant Ingrevia amended a customer deal for up to $58.5 million",
+    summary:
+      "Jubilant Ingrevia Ltd said on 22 December 2026 that subsidiary Jubilant Specialty Chemicals Ltd amended a commercial agreement with an unnamed customer, allowing facility use for other products while entitling JSCL to receive up to USD 58.5 million through 30 May 2030.",
+    category: "industry",
+    companyOrSector: "Specialty chemicals",
+    publishedAt: "2026-12-22T11:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("jubilant-ingrevia-contract-amendment-december-2026"),
+    keyTakeaways: [
+      "The exchange filing said payments under the amendment can run until 30 May 2030, improving visibility on cash flows tied to dedicated manufacturing capacity.",
+      "JSCL may now use the same facility for existing or new molecules, loosening single-product lock-in that often caps utilization when a customer's demand slows.",
+      "Jubilant Ingrevia operates contract manufacturing and specialty intermediates for pharma, agro and industrial clients; amendments that monetize flexibility are closely read by CDMO investors.",
+    ],
+    body: [
+      "What's going on here?",
+      "Contract manufacturers frequently sign take-or-pay style deals that guarantee returns on bespoke plants even when a customer's volume wobbles. Jubilant Ingrevia Ltd told stock exchanges on Tuesday 22 December 2026 that Jubilant Specialty Chemicals Ltd, its specialty chemicals arm, amended a commercial agreement with a customer. JSCL can receive up to USD 58.5 million under the revised terms, with payments scheduled through 30 May 2030. The amendment also permits JSCL to run the facility for existing or new products, not only the original customer's molecule. Regulatory filings did not name the counterparty. The structure is typical in Indian specialty chemical CDMO relationships where capital-intensive units need long-dated compensation if exclusivity ends early or if the client wants the site freed for other chemistry.",
+      "What does this mean?",
+      "Upfront or staged cash from contract changes smooths earnings when utilization shifts, and the right to backfill capacity raises asset turnover if Jubilant lands additional molecules without fresh capex. Investors will model how much of the USD 58.5 million is front-loaded versus spread across years, and whether new products carry similar margins to the legacy line. For customers, paying for flexibility can be cheaper than building duplicate plants elsewhere. Competitors such as Divi's Laboratories and Syngene watch these amendments as signals of how tight global pharma supply chains remain for certain intermediates.",
+      "Why should I care?",
+      "If you hold Jubilant Ingrevia, treat the amendment as a cash-flow schedule item rather than instant profit; recognize revenue only as performance obligations are met. Procurement teams sourcing from JSCL should confirm whether product slots open for new RFPs. Bondholders and banks financing the site should read covenants on change-of-use. Watch quarterly investor presentations for utilization rates at the affected unit, any linked capex to accommodate new molecules, and customer concentration disclosures in the annual report.",
+    ],
+  },
+  {
+    slug: "sbi-infrastructure-bond-return-december-2026",
+    title: "State Bank of India plans a ₹10,000 crore infrastructure bond sale",
+    summary:
+      "Reuters reported on 22 December 2026 that State Bank of India may raise up to ₹100 billion through a 10-year infrastructure bond issue by month-end, returning to that market after more than two years as lenders such as Union Bank and Indian Bank also seek long-dated funding.",
+    category: "industry",
+    companyOrSector: "Banking / Infrastructure finance",
+    publishedAt: "2026-12-22T10:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sbi-infrastructure-bond-return-december-2026"),
+    keyTakeaways: [
+      "Bankers told Reuters the planned SBI issue could close before December-end 2026, giving a benchmark for other lenders considering infrastructure bond taps this quarter.",
+      "Union Bank of India raised ₹70 billion in 10-year infrastructure bonds earlier in December 2026 at a 7.94 percent coupon; Indian Bank invited bids for up to ₹50 billion of similar paper.",
+      "SBI last sold infrastructure bonds in November 2024 at 7.23 percent on 15-year notes; industry infrastructure bond issuance slowed sharply in the subsequent financial year before this revival.",
+    ],
+    body: [
+      "What's going on here?",
+      "Roads, power transmission and urban rail need liabilities that match twenty-year asset lives, and Indian banks have a dedicated infrastructure bond window to raise that money without draining short-term deposits. Reuters copy on Tuesday 22 December 2026, citing two bankers who were not authorised to speak publicly, said State Bank of India is preparing a 10-year infrastructure bond sale of up to ₹100 billion and may finish it before the end of December. SBI did not comment to the wire service. The move would end a gap of more than two years since its last infrastructure bond in November 2024, when it raised ₹100 billion via 15-year notes at a 7.23 percent coupon. Earlier in December 2026 Union Bank of India issued ₹70 billion of 10-year infrastructure bonds at 7.94 percent, and Indian Bank sought bids for up to ₹50 billion of similar tenor paper. Rating agencies had already assigned AAA stable outlooks to SBI's proposed programme in the past week, citing sovereign ownership and capital buffers.",
+      "What does this mean?",
+      "When the largest lender returns to a subdued market, it sets the coupon other large insurers and provident funds will demand for their own allocations. Higher RBI policy rates and heavy government bond supply have made 2026 a cautious year for bank long-bond issuance; a successful SBI book gives treasurers confidence to reopen pipelines into financial year 2027 project sanctions. Proceeds typically on-lend to infrastructure projects with regulatory tagging, so developers watching refinancing costs should track whether spreads tighten after the deal. The issue is funding structure, not an equity story, but it frees balance-sheet room for other corporate credit.",
+      "Why should I care?",
+      "If you manage insurance or pension portfolios, compare the upcoming SBI tranche with Union Bank's December 7.94 percent print and SDL alternatives on a risk-adjusted basis. Infrastructure developers negotiating with PSU banks should ask whether fresh bond proceeds translate into faster sanction timelines. SBI equity investors should note expected credit loss migration from April 2027, which rating reports flagged alongside the bond programme. Watch the offer memorandum for maturity, call options, and use-of-proceeds clauses, and follow whether other lenders stack issues in the same fortnight.",
+    ],
+  },
+  {
+    slug: "ac-dealer-pushback-january-hikes-december-2026",
+    title: "Dealers may block the January air-conditioner price hikes brands planned",
+    summary:
+      "HDFC Securities analyst Keshav Lahoti said on 22 December 2026 that a planned 6 percent room-AC price increase in January may fail because copper and aluminium costs cooled 15–20 percent, inviting distributor pushback after Voltas and LG shares sold off on margin fears.",
+    category: "industry",
+    companyOrSector: "Consumer appliances",
+    publishedAt: "2026-12-22T10:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("ac-dealer-pushback-january-hikes-december-2026"),
+    keyTakeaways: [
+      "Manufacturers signalled January 2027 list-price steps near 6 percent after earlier 2026 hikes, but Lahoti said dealers are likely to resist because commodity inputs have eased from recent peaks.",
+      "HDFC Securities maintains reduce ratings on LG Electronics India and Voltas, citing elevated channel inventory and weak margins in financial year 2026.",
+      "If metals stay at current levels, the analyst said the January–March 2027 quarter could be weak and further April 2027 hikes may prove unnecessary.",
+    ],
+    body: [
+      "What's going on here?",
+      "Air-conditioner brands raised prices several times in 2026 as copper, aluminium and freight inflated, and reporting on 20 December quoted executives preparing another 3–6 percent increase from 1 January 2027. By 22 December, commentary from HDFC Securities research analyst Keshav Lahoti suggested the January move may not stick. He told business television that peak copper and aluminium prices have cooled about 15–20 percent, giving distributors grounds to push back on fresh mark-ups. Lahoti said dealers will ask why prices should rise when commodity inflation is easing, and warned that if input costs hold, the January–March 2027 quarter could stay soft without needing another hike from April. The call followed a sharp sell-off in consumer durable shares on 21 December, with LG Electronics India sliding intraday before closing lower; HDFC Securities keeps reduce ratings on LG Electronics India and Voltas on high inventory and margin pressure.",
+      "What does this mean?",
+      "Pass-through battles happen at the distributor, not in investor presentations: if dealers refuse January shipments at new prices, manufacturers either absorb margin hits or delay hikes and run promotions to clear stock built before summer. That dynamic caps near-term EBITDA recovery even when metal charts improve. Brands that already lifted prices in October 2026 face a credibility test with trade partners who remember prior increases. Consumers planning winter purchases may see stable stickers longer, which supports affordability but delays margin repair for listed names.",
+      "Why should I care?",
+      "If you are stocking inventory for summer, negotiate whether January billing reflects old or new price lists and whether bundled installation is shielded. Investors in Voltas, Blue Star, or Havells should read December channel-check commentary alongside Lahoti's view, not only management hike letters. Renters and landlords scheduling replacements can compare late-December promotions against early-January invoices. Watch January dealer conference calls, management remarks on trade resistance, and copper aluminium spot trends through March for signs hikes were deferred or downsized.",
+    ],
+  },
+  {
     slug: "meta-whatsapp-ai-meity-summons-december-2026",
     title: "India may summon Meta over blocking rival AI assistants on WhatsApp",
     summary:
@@ -23352,6 +23472,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "rbi-gsec-secondary-rules-december-2026": "policy",
+  "welspun-group-cyber-incident-december-2026": "policy",
+  "jubilant-ingrevia-contract-amendment-december-2026": "companies",
+  "sbi-infrastructure-bond-return-december-2026": "policy",
+  "ac-dealer-pushback-january-hikes-december-2026": "companies",
   "meta-whatsapp-ai-meity-summons-december-2026": "policy",
   "mercedes-eu-fta-import-price-cuts-december-2026": "policy",
   "zydus-fyb206-health-canada-december-2026": "companies",

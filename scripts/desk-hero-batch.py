@@ -5539,6 +5539,61 @@ def indigo_adani_venture_denial_december_2026(d: ImageDraw.ImageDraw) -> None:
     d.line([(920, 320), (1100, 320)], fill=CREAM, width=8)
 
 
+def rbi_gsec_secondary_rules_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Gilt strip and rupee stack with T+1 settlement clock."""
+    d.rectangle([100, 260, 480, 520], fill=BLUE)
+    for i in range(4):
+        d.rectangle([140 + i * 90, 300, 200 + i * 90, 480], fill=[YELLOW, RED, CREAM, YELLOW][i])
+    d.ellipse([720, 300, 900, 480], outline=GOLD, width=6)
+    d.line([(810, 380), (810, 340)], fill=INK, width=5)
+    d.line([(810, 380), (850, 400)], fill=RED, width=5)
+    d.rectangle([980, 220, 1140, 560], fill=RED)
+    for y in range(260, 520, 44):
+        d.rectangle([1000, y, 1120, y + 24], fill=CREAM)
+
+
+def welspun_group_cyber_incident_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Server block with fragmented data shards."""
+    d.rectangle([120, 200, 460, 560], fill=BLUE)
+    for y in range(240, 520, 56):
+        d.rectangle([160, y, 420, y + 28], fill=[CREAM, YELLOW][(y // 56) % 2])
+    d.polygon([(640, 280), (720, 320), (680, 420), (600, 380)], fill=RED)
+    d.polygon([(760, 360), (860, 300), (920, 400), (820, 460)], fill=YELLOW)
+    d.rectangle([980, 240, 1120, 520], outline=GOLD, width=5)
+    d.ellipse([1020, 320, 1080, 380], fill=BLUE)
+
+
+def jubilant_ingrevia_contract_amendment_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Plant pipes and ascending payment bars to 2030."""
+    d.rectangle([100, 180, 200, 560], fill=RED)
+    d.rectangle([220, 240, 320, 560], fill=BLUE)
+    d.rectangle([340, 300, 440, 560], fill=YELLOW)
+    for i, h in enumerate([140, 200, 260, 320, 380]):
+        x = 640 + i * 85
+        d.rectangle([x, 560 - h, x + 55, 560], fill=[RED, BLUE, YELLOW, RED, BLUE][i])
+    d.line([(620, 560), (1180, 560)], fill=GOLD, width=3)
+
+
+def sbi_infrastructure_bond_return_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Bridge span and ten-year bond ribbon."""
+    d.polygon([(120, 480), (300, 360), (480, 480)], fill=BLUE)
+    d.rectangle([200, 400, 400, 420], fill=GOLD)
+    d.rectangle([700, 280, 1160, 340], fill=RED)
+    d.rectangle([700, 380, 1080, 440], fill=YELLOW)
+    d.rectangle([700, 480, 1000, 540], fill=BLUE)
+    d.polygon([(1160, 310), (1200, 340), (1160, 370)], fill=GOLD)
+
+
+def ac_dealer_pushback_january_hikes_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """AC unit versus flat price arrow blocked."""
+    d.rounded_rectangle([120, 260, 420, 520], radius=24, fill=BLUE)
+    d.ellipse([200, 320, 340, 440], fill=CREAM)
+    d.rectangle([240, 460, 320, 500], fill=YELLOW)
+    d.line([(700, 400), (1000, 280)], fill=RED, width=8)
+    d.rectangle([820, 360, 880, 460], fill=GOLD)
+    d.polygon([(720, 520), (760, 460), (800, 520)], fill=BLUE)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
