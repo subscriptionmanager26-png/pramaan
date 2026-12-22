@@ -5476,6 +5476,69 @@ def gqg_adani_enterprises_block_sale_december_2026(d: ImageDraw.ImageDraw) -> No
         d.line([(760, y + 20), (820, y + 20)], fill=GOLD, width=4)
 
 
+def meta_whatsapp_ai_meity_summons_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Chat bubble gate vs independent AI node."""
+    d.rounded_rectangle([100, 220, 420, 520], radius=40, fill=BLUE)
+    d.ellipse([180, 300, 340, 380], fill=CREAM)
+    d.rectangle([200, 400, 320, 460], fill=YELLOW)
+    d.rectangle([520, 280, 560, 480], fill=GOLD)
+    d.line([(560, 360), (640, 360)], fill=INK, width=6)
+    d.ellipse([640, 300, 800, 460], fill=RED)
+    d.polygon([(820, 340), (900, 300), (900, 380)], fill=YELLOW)
+    d.rectangle([980, 240, 1140, 520], fill=BLUE)
+    for y in range(280, 480, 50):
+        d.line([(1000, y), (1120, y)], fill=CREAM, width=4)
+
+
+def mercedes_eu_fta_import_price_cuts_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Luxury coupe silhouette with descending tariff steps."""
+    d.polygon([(200, 480), (360, 360), (520, 480)], fill=RED)
+    d.rectangle([260, 400, 460, 460], fill=YELLOW)
+    d.ellipse([280, 460, 340, 500], fill=INK)
+    d.ellipse([440, 460, 500, 500], fill=INK)
+    for i, w in enumerate([1180, 1060, 940]):
+        h = 160 + i * 60
+        x = 640 + i * 100
+        d.rectangle([x, 560 - h, x + 70, 560], fill=[BLUE, YELLOW, RED][i])
+    d.polygon([(x + 70, 560 - h), (x + 110, 560 - h + 30), (x + 70, 560 - h + 60)], fill=GOLD)
+
+
+def zydus_fyb206_health_canada_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Molecule nodes with hospital cost bars falling."""
+    d.ellipse([140, 280, 260, 400], fill=BLUE)
+    d.ellipse([300, 320, 400, 420], fill=RED)
+    d.line([(200, 340), (350, 370)], fill=GOLD, width=5)
+    d.ellipse([380, 260, 480, 360], fill=YELLOW)
+    for i, h in enumerate([280, 220, 160, 120]):
+        x = 620 + i * 80
+        d.rectangle([x, 560 - h, x + 55, 560], fill=[RED, BLUE, YELLOW, GOLD][i])
+    d.line([(600, 560), (1180, 560)], fill=INK, width=2)
+    d.polygon([(900, 200), (960, 240), (900, 280)], fill=BLUE)
+
+
+def hal_tejas_mk1a_concession_induction_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Fighter silhouette with checklist chevrons."""
+    d.polygon([(180, 420), (420, 280), (520, 420), (420, 480)], fill=BLUE)
+    d.rectangle([300, 360, 380, 400], fill=YELLOW)
+    d.ellipse([200, 400, 240, 440], fill=RED)
+    for i in range(5):
+        y = 200 + i * 70
+        d.polygon([(700, y), (740, y + 20), (700, y + 40)], fill=GOLD)
+        d.rectangle([760, y + 8, 1100, y + 32], fill=[CREAM, YELLOW][i % 2])
+
+
+def indigo_adani_venture_denial_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Separate flight paths diverging from a shared hub."""
+    d.ellipse([360, 320, 520, 480], fill=RED)
+    d.line([(440, 320), (440, 180)], fill=GOLD, width=4)
+    d.polygon([(120, 200), (320, 240), (300, 360), (100, 320)], fill=BLUE)
+    d.polygon([(560, 240), (760, 200), (780, 320), (580, 360)], fill=YELLOW)
+    d.line([(440, 400), (200, 300)], fill=INK, width=3)
+    d.line([(440, 400), (680, 300)], fill=INK, width=3)
+    d.rectangle([900, 260, 1120, 520], fill=BLUE)
+    d.line([(920, 320), (1100, 320)], fill=CREAM, width=8)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)

@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "meta-whatsapp-ai-meity-summons-december-2026",
+    title: "India may summon Meta over blocking rival AI assistants on WhatsApp",
+    summary:
+      "Reporting on 21 December 2026 said the Ministry of Electronics and Information Technology plans to call Meta to explain October 2025 terms that bar general-purpose AI providers from using WhatsApp's business platform, weeks after India launched Muse on the same app.",
+    category: "industry",
+    companyOrSector: "Digital platforms / Competition policy",
+    publishedAt: "2026-12-22T05:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("meta-whatsapp-ai-meity-summons-december-2026"),
+    keyTakeaways: [
+      "MeitY intends to question Meta after revised WhatsApp Business Solution terms blocked third-party assistants whose primary product is AI, with existing providers required to exit by 15 January 2026 except in parts of Europe.",
+      "OpenAI said in October 2025 it would end ChatGPT on WhatsApp globally outside the European Economic Area and Switzerland; more than 50 million people had used the integration.",
+      "The UK's Competition and Markets Authority imposed interim measures on 14 December requiring Meta to keep rival AI agents on WhatsApp while it investigates, and the European Commission and Brazil have opened similar probes.",
+    ],
+    body: [
+      "What's going on here?",
+      "Messaging apps are distribution rails for artificial intelligence startups that cannot match Meta's install base. In October 2025 Meta changed WhatsApp Business Solution terms so general-purpose AI assistants cannot use the platform when AI is their main offering, while businesses may still embed AI inside customer support. Existing AI providers must leave by 15 January 2026 under the published timeline, though ChatGPT continues on WhatsApp in the European Economic Area and Switzerland. OpenAI cited the policy when it announced the global shutdown outside those regions. Reporting on Sunday 21 December 2026 said a senior Ministry of Electronics and Information Technology official plans to summon Meta to explain the restriction in India. The move lands in the same week Meta rolled out Muse, its personal AI agent for Indian users with brand partners such as Zomato and MakeMyTrip inside WhatsApp.",
+      "What does this mean?",
+      "Platform rules that favour an in-house assistant while excluding independent models raise the same gatekeeper questions regulators are already pursuing abroad. India's intervention would be administrative questioning first, not a final order, but it signals that access to WhatsApp is treated as infrastructure for consumer tech, not a private club. Independent AI firms lose a cheap user-acquisition channel; businesses that white-label support bots on WhatsApp face a narrower path if their vendor is classified as a general-purpose assistant. For Meta, India is a core market where Muse partnerships are central to monetising messaging. Alignment with UK interim relief or EU investigation outcomes could influence whether MeitY pushes for continued third-party access or accepts Meta's distinction between business messaging and AI distribution.",
+      "Why should I care?",
+      "If you build or invest in consumer AI products in India, map whether your go-to-market depends on WhatsApp APIs before January deadlines hit. Brands planning Muse integrations should still read data and routing terms separately from whatever government talks produce. Corporate users should ask vendors how October term changes affect automated support flows. Watch MeitY meeting outcomes, any commerce ministry competition input, and whether Indian regulators coordinate with UK or EU timelines on interim access for rival assistants.",
+    ],
+  },
+  {
+    slug: "mercedes-eu-fta-import-price-cuts-december-2026",
+    title: "Mercedes-Benz cut prices on nine imported models by up to sixty-five lakh rupees",
+    summary:
+      "Mercedes-Benz India reduced ex-showroom prices on select European-built cars from 18 December 2026, citing expected duty relief under the India-European Union trade pact, while warning that locally assembled models will rise up to 2.5 per cent from January 2027.",
+    category: "industry",
+    companyOrSector: "Automobiles / Trade policy",
+    publishedAt: "2026-12-22T04:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("mercedes-eu-fta-import-price-cuts-december-2026"),
+    keyTakeaways: [
+      "The Mercedes-Maybach SL 680 Monogram Series fell to ₹3.75 crore ex-showroom from ₹4.40 crore, the largest cut cited; the AMG A45 received a ₹7.5 lakh reduction on the entry imported line.",
+      "Nine completely built-up models across Mercedes-Benz, AMG and Maybach badges are affected, while imported vehicles remain roughly 5 per cent of India sales and several list above ₹3 crore.",
+      "Under the pact import duties on eligible European cars could fall from about 110 per cent toward 30 per cent within quota in year one, but plug-in hybrids and battery electric vehicles sit outside current concessions and CKD local cars face a January 2027 price increase.",
+    ],
+    body: [
+      "What's going on here?",
+      "Luxury carmakers import fully built vehicles at punitive tariffs, so any trade deal that lowers duties can show up quickly in showroom stickers if a brand chooses to pass savings through. Mercedes-Benz India said on 18 December 2026 it cut ex-showroom prices on nine eligible imported models, effective immediately, framing the move as sharing anticipated benefits from the India-European Union Free Trade Agreement before formal implementation. The steepest reduction sits on the Mercedes-Maybach SL 680 Monogram Series, down ₹65 lakh to ₹3.75 crore. The AMG A45, the brand's lowest-priced import, is cheaper by ₹7.5 lakh. Other revised lines include AMG and Maybach variants such as the G63 and S680. The company noted imports are only about 5 per cent of its India volume and supply waiting periods may cap how much extra demand it can serve. Electric and plug-in hybrid imports are outside today's FTA scope. Separately, Mercedes will raise prices on locally assembled models by up to 2.5 per cent from 1 January 2027, blaming input and logistics costs on the bulk of its range.",
+      "What does this mean?",
+      "Passing through expected duty savings on CBU cars is a marketing and pricing signal to wealthy buyers even when volumes are tiny relative to mainstream SUVs built in India. It also highlights the split between imported halo cars and locally assembled volume, where costs are rising. Competing German rivals may match sticker adjustments on overlapping European imports once duty schedules are published. For shoppers, the practical effect is limited to niche high-ticket badges unless quotas and homologation lists are generous. Policy watchers should remember headline duty cuts apply within negotiated caps; outside-quota cars keep old tariffs. The January hike on Indian-assembled Mercedes underlines that trade relief on one channel does not freeze prices on another.",
+      "Why should I care?",
+      "If you are buying an imported European performance or Maybach variant, compare revised ex-showroom sheets against booking dates and ask whether your VIN qualifies under FTA quota rules when customs notifications land. Fleet and luxury rental operators should revisit depreciation assumptions on affected SKUs. Investors in listed auto retailers should not extrapolate from ultra-luxury cuts to mass-market pricing. Track official gazette entries on India-EU automotive annexes, rival German brand price lists, and Mercedes India disclosures on mix between imported and local assembly.",
+    ],
+  },
+  {
+    slug: "zydus-fyb206-health-canada-december-2026",
+    title: "Health Canada accepted Zydus review of a Keytruda biosimilar candidate",
+    summary:
+      "Zydus Lifesciences and Formycon said on 17 December 2026 that Health Canada accepted a new drug submission for FYB206, a proposed pembrolizumab biosimilar, opening a review path that could yield a decision in the fourth quarter of 2027.",
+    category: "industry",
+    companyOrSector: "Pharma / Oncology access",
+    publishedAt: "2026-12-22T04:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("zydus-fyb206-health-canada-december-2026"),
+    keyTakeaways: [
+      "The partners called the filing the first publicly announced Health Canada acceptance for a pembrolizumab biosimilar; Zydus holds commercial rights in Canada and the United States while Formycon leads development.",
+      "Canadian hospital purchases of reference pembrolizumab reached about CAD 797 million in 2023, the highest drug spend in that channel per Formycon citing IQVIA data, up from CAD 362 million in 2020.",
+      "Canada mandates switching to biosimilars in provincial programmes for molecules such as trastuzumab and bevacizumab, with biosimilar units exceeding 90 per cent share for those drugs at end-2023.",
+    ],
+    body: [
+      "What's going on here?",
+      "Cancer immunotherapy blocks are among the most expensive hospital budget lines in developed markets, so regulators that accept biosimilar dossiers without full repeat efficacy trials can unlock savings quickly. Zydus Lifesciences Ltd and Germany's Formycon AG said on 17 December 2026 that Health Canada accepted their new drug submission for FYB206, a proposed biosimilar to Merck's Keytruda pembrolizumab. They described it as the first such acceptance publicly announced in Canada for that molecule. A regulatory decision could arrive in the fourth quarter of 2027 under Health Canada's standard review clock. The same candidate is under United States Food and Drug Administration review with a decision expected in the third quarter of 2027. Zydus will commercialise in Canada and the US if approved, subject to patent and exclusivity timelines on the reference drug.",
+      "What does this mean?",
+      "Canada's aggressive biosimilar switching policies for other oncology biologics set a template: once a pembrolizumab copy is approved and interchangeable, provincial payers can push uptake fast, compressing originator revenue. Formycon cites hospital spending near CAD 797 million on pembrolizumab in 2023, making it the top hospital drug by purchase value. Development relied on analytical comparability and a pivotal pharmacokinetic study rather than a comparative phase three efficacy trial, consistent with US and Canadian guidance for biosimilars. For Zydus, Canada is an export market that validates its oncology platform beyond India. The win is regulatory progress, not sales; launch revenue still depends on court and patent calendars and payer negotiations.",
+      "Why should I care?",
+      "If you follow Indian pharma exporters, treat FYB206 as a test case for high-value biosimilar economics in North America alongside Zydus' existing Canadian oncology footprint. Hospital administrators and insurers abroad already model pembrolizumab savings scenarios; Indian readers investing in healthcare should note how reference pricing abroad eventually influences licensing deals at home. Watch Health Canada review milestones, FDA action dates, provincial switching guidance for pembrolizumab, and Zydus exchange filings on commercialisation spend.",
+    ],
+  },
+  {
+    slug: "hal-tejas-mk1a-concession-induction-december-2026",
+    title: "The Indian Air Force agreed to take Tejas Mk1A fighters with concessions",
+    summary:
+      "Reporting on 21 December 2026 said the Indian Air Force cleared Hindustan Aeronautics to deliver Light Combat Aircraft Mk1A jets while some certification items remain open, with about twenty-five airframes ready against an order book of 180 aircraft.",
+    category: "industry",
+    companyOrSector: "Defence manufacturing",
+    publishedAt: "2026-12-22T04:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("hal-tejas-mk1a-concession-induction-december-2026"),
+    keyTakeaways: [
+      "The IAF had aimed to begin Mk1A induction within financial year 2026-27; acceptance with concessions lets deliveries start while the Centre for Military Airworthiness and Certification closes remaining technical points.",
+      "Hindustan Aeronautics reportedly has roughly twenty-five Mk1A airframes prepared against a contract for 180 fighters over seven to eight years.",
+      "The same reporting window noted HAL completing a second high-altitude trial series for its Light Utility Helicopter from Leh, including landings up to 19,600 feet and autorotation tests.",
+    ],
+    body: [
+      "What's going on here?",
+      "Domestic fighter programmes often stall on paperwork even when factory bays hold flyable aircraft, because the air force will not induct platforms until airworthiness authorities sign each requirement. Wire reporting on Sunday 21 December 2026 said the Indian Air Force signalled readiness to accept Hindustan Aeronautics Light Combat Aircraft Mk1A Tejas fighters with concessions, meaning some certification or technical conditions stay open while induction proceeds. HAL faces an order for 180 Mk1A jets over roughly seven to eight years and reportedly has about twenty-five airframes ready. The service previously targeted starting induction within the current financial year. Acceptance with concessions is a common bridge in defence aerospace when operational need and industrial capacity outpace the last tranche of test reports.",
+      "What does this mean?",
+      "Clearing the first Mk1A squadron lets the IAF replace ageing MiG-21 era gaps on a defined timeline even if HAL must continue closing residual non-conformances on later tails. For HAL, revenue recognition and learning-curve costs improve once formal deliveries begin, though concession lists can carry retrofit liabilities. Suppliers of avionics, engines and composites benefit when serial production rhythm replaces prototype pace. The separate Light Utility Helicopter high-altitude trials from Leh show HAL pushing rotary-wing credentials in parallel. Investors should separate ceremony from recurring margin: defence orders pay over years, and penalty clauses exist if concessions linger.",
+      "Why should I care?",
+      "If you supply components into Indian military aerospace, expect purchase-order releases to accelerate on Mk1A-linked SKUs once acceptance letters circulate. Policy watchers tracking self-reliance goals should monitor how many squadrons induct before concessions close completely. HAL shareholders should read quarterly updates on delivery counts and concession status rather than headline readiness alone. Follow Ministry of Defence statements, CEMILAC bulletins, IAF squadron deployment news, and HAL order-book disclosures in upcoming results.",
+    ],
+  },
+  {
+    slug: "indigo-adani-venture-denial-december-2026",
+    title: "IndiGo's parent said it is not part of reported Adani airline talks",
+    summary:
+      "InterGlobe Aviation told the National Stock Exchange on 18 December 2026 that reported discussions between the Adani Group and co-founder Rakesh Gangwal are personal to Gangwal as a shareholder and that the listed company is not involved.",
+    category: "industry",
+    companyOrSector: "Aviation / Corporate governance",
+    publishedAt: "2026-12-22T04:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("indigo-adani-venture-denial-december-2026"),
+    keyTakeaways: [
+      "The filing responded to media reports that the Adani Group was exploring an airline venture with Gangwal, who co-founded IndiGo and remains a large shareholder.",
+      "InterGlobe said it had no knowledge of negotiations and saw no Regulation 30 undisclosed information explaining recent share movement; the stock closed about 2.3 per cent lower on 18 December.",
+      "Separate reporting the same week described a civil aviation ministry draft reserving up to 5 per cent of airport slots for new carriers, a backdrop to any entrant seeking peak-hour access.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's airline industry concentrates traffic between two large networks, so any rumour of a new promoter-backed carrier moves related stocks even when talks are exploratory. InterGlobe Aviation Ltd, which runs IndiGo, filed with the National Stock Exchange on Thursday 18 December 2026 after reports linked the Adani Group to a possible airline partnership with co-founder Rakesh Gangwal. The company said the article concerned Gangwal in his personal capacity as an independent shareholder and that InterGlobe is neither involved in nor a party to those discussions. It stated it had no knowledge of negotiations between Adani and Gangwal and no undisclosed Regulation 30 information to explain trading in its shares, which fell about 2.3 per cent that session. Reporting has separately said the Adani Group sought government permission to invest in airlines and that ministry officials circulated draft slot-reservation ideas for new entrants.",
+      "What does this mean?",
+      "A formal denial walls off the listed airline from governance and conflict questions if a sibling venture ever appears under a founder's personal holding. It does not stop Gangwal, as a private shareholder, from backing a new certificate holder, but IndiGo will want investors to treat any future carrier as arms-length. For Adani, airports are already a core business; an airline would verticalize slot access debates. Market reaction on 18 December shows how sensitive IndiGo stock is to entry headlines even without confirmed deals. Competition outcomes still depend on aircraft orders, pilot pipelines and airport slots, not filing language alone.",
+      "Why should I care?",
+      "If you hold InterGlobe shares, read related-party disclosures in coming quarters for any service deals with airport operators or promoters' other businesses. Corporate travellers should ignore rumour-driven fare wars until a new operator publishes schedules. Investors watching Adani ports and airports should model scenario risk if an airline affiliate seeks peak slots. Follow further exchange filings from InterGlobe, Gangwal stake-sale disclosures, civil aviation ministry comments on airline investment rules, and final slot policy after airline consultations.",
+    ],
+  },
+  {
     slug: "india-exchange-delisting-five-years-december-2026",
     title: "Indian exchanges have removed 674 listed companies in five years",
     summary:
@@ -23232,6 +23352,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "meta-whatsapp-ai-meity-summons-december-2026": "policy",
+  "mercedes-eu-fta-import-price-cuts-december-2026": "policy",
+  "zydus-fyb206-health-canada-december-2026": "companies",
+  "hal-tejas-mk1a-concession-induction-december-2026": "policy",
+  "indigo-adani-venture-denial-december-2026": "companies",
   "india-exchange-delisting-five-years-december-2026": "policy",
   "india-us-aerospace-section-232-december-2026": "policy",
   "india-us-textile-tariff-certainty-december-2026": "policy",
