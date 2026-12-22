@@ -5594,6 +5594,54 @@ def ac_dealer_pushback_january_hikes_december_2026(d: ImageDraw.ImageDraw) -> No
     d.polygon([(720, 520), (760, 460), (800, 520)], fill=BLUE)
 
 
+def aditya_birla_sprng_energy_close_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Wind turbine and solar arc merging into single platform."""
+    d.polygon([(140, 520), (200, 220), (260, 520)], fill=BLUE)
+    d.rectangle([188, 180, 212, 240], fill=RED)
+    for x in range(200, 480, 80):
+        d.rectangle([x, 360, x + 50, 520], fill=YELLOW if x % 160 else RED)
+    d.arc([640, 200, 1100, 560], 200, 340, fill=GOLD, width=6)
+    d.ellipse([900, 300, 980, 380], fill=BLUE)
+
+
+def lt_mhi_power_jvs_full_ownership_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Boiler drum and turbine blades under single ownership block."""
+    d.ellipse([100, 280, 440, 560], outline=RED, width=8)
+    d.rectangle([180, 360, 360, 440], fill=BLUE)
+    d.polygon([(720, 520), (780, 280), (840, 520)], fill=YELLOW)
+    d.polygon([(880, 520), (940, 300), (1000, 520)], fill=RED)
+    d.rectangle([1040, 240, 1180, 560], fill=BLUE)
+
+
+def bel_shakti_navy_ew_systems_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Ship mast with radar sweep wedges."""
+    d.polygon([(300, 560), (340, 200), (380, 560)], fill=BLUE)
+    d.ellipse([200, 180, 480, 360], outline=GOLD, width=5)
+    d.polygon([(520, 400), (720, 320), (920, 400), (720, 480)], fill=RED)
+    d.arc([600, 260, 900, 560], 250, 330, fill=YELLOW, width=8)
+
+
+def crystal_crop_fmc_india_close_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Field rows and merged molecule hex."""
+    field_green = (60, 140, 80)
+    for i in range(5):
+        d.rectangle([80 + i * 70, 400, 120 + i * 70, 560], fill=field_green if i % 2 else BLUE)
+    d.polygon([(640, 300), (720, 240), (800, 300), (800, 420), (720, 480), (640, 420)], fill=field_green)
+    d.rectangle([900, 280, 1140, 520], fill=YELLOW)
+
+
+def india_banking_liquidity_record_deficit_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Vault draining into negative depth gauge."""
+    d.rectangle([120, 220, 460, 560], outline=GOLD, width=5)
+    d.rectangle([160, 500, 420, 540], fill=BLUE)
+    for y in range(260, 480, 50):
+        d.line([(160, y), (420, y)], fill=GOLD, width=2)
+    d.rectangle([700, 180, 760, 560], fill=RED)
+    d.polygon([(760, 560), (820, 420), (880, 560)], fill=YELLOW)
+    d.line([(980, 200), (980, 520)], fill=INK, width=4)
+    d.line([(980, 520), (1100, 560)], fill=INK, width=4)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)

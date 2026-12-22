@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "aditya-birla-sprng-energy-close-december-2026",
+    title: "Aditya Birla Group just closed its ₹17,200 crore Sprng Energy buy from Shell",
+    summary:
+      "Grasim Industries unit Aditya Birla Renewables completed the acquisition of Sprng Energy from Shell on 22 December 2026 for ₹17,200 crore enterprise value, lifting the combined renewable platform to about 9.3 gigawatts peak and targeting more than 20 GWp over time.",
+    category: "industry",
+    companyOrSector: "Renewable power",
+    publishedAt: "2026-12-22T18:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("aditya-birla-sprng-energy-close-december-2026"),
+    keyTakeaways: [
+      "Aditya Birla Renewables acquired 100% of Solenergi Power, which owns Sprng Energy, from Shell Overseas Investment for ₹17,200 crore enterprise value under a deal first announced on 13 July 2026.",
+      "Sprng contributes about 5 GWp of contracted capacity, including 3.4 GWp operating and 1.6 GWp under construction, on top of Aditya Birla Renewables' commercial and industrial solar business.",
+      "Funding combined Grasim equity with debt financing and capital from Global Infrastructure Partners, which is part of BlackRock.",
+    ],
+    body: [
+      "What's going on here?",
+      "Large renewable portfolios change hands slowly until regulators clear change of control and lenders swap bridge loans for project debt. On Tuesday 22 December 2026 Aditya Birla Renewables Limited said it completed the purchase of Solenergi Power Private Limited, owner of the Sprng Energy group, from a Shell subsidiary. The transaction valued Sprng at ₹17,200 crore enterprise value, or roughly $1.8 billion, matching terms flagged when Grasim Industries announced the deal in July 2026. Chairman Kumar Mangalam Birla said the closing strengthens the group's role in India's energy transition. Combined capacity now stands near 9.3 GWp, with Sprng's contracted book split between operating plants and sites under construction plus development connectivity. Management reiterated a target to build a platform above 20 GWp. Grassim shares finished 22 December about 1.6 percent lower on the day despite a strong year-to-date gain.",
+      "What does this mean?",
+      "Utility-scale wind and solar need patient capital: turbines and modules are paid upfront while tariffs are fixed for years. For corporate buyers, a bigger domestic owner can simplify contract negotiations and grid connectivity than dealing with a global oil major reallocating capital elsewhere. Commercial and industrial clients that buy open-access power may see more bundled offers as Aditya Birla Renewables merges Sprng's bulk generation with its C&I franchise. Rivals such as ReNew, Tata Power renewables and NTPC Green still compete for the same auction pipeline, so scale alone does not guarantee tariff wins. Near-term work is integration, refinancing project loans arranged before closing, and commissioning the 1.6 GWp under construction without slippage.",
+      "Why should I care?",
+      "If you sign long-term power purchase agreements, ask whether counterparties have balance-sheet room to finish plants on the promised dates. Bond and equity investors in Grasim should track how much capital stays inside the unlisted renewables unit versus the cement and chemicals divisions. Households feel the effect indirectly through faster renewable additions if execution stays on schedule. Watch quarterly disclosures on Sprng plant commissioning, rupee loan refinances replacing bridge facilities, and auction wins that move the 20 GWp target from ambition to backlog.",
+    ],
+  },
+  {
+    slug: "lt-mhi-power-jvs-full-ownership-december-2026",
+    title: "Larsen and Toubro is buying out Mitsubishi from two power equipment ventures",
+    summary:
+      "Larsen and Toubro Ltd told exchanges on 22 December 2026 it will acquire Mitsubishi Heavy Industries' 49 percent stakes in L&T-MHI Power Boilers and L&T-MHI Power Turbine Generators for ₹5.62 billion and ₹999.5 million respectively, making both units wholly owned.",
+    category: "industry",
+    companyOrSector: "Heavy engineering",
+    publishedAt: "2026-12-22T17:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("lt-mhi-power-jvs-full-ownership-december-2026"),
+    keyTakeaways: [
+      "L&T will pay about ₹6.62 billion in total to buy the remaining 49 percent in each of the boiler and turbine-generator joint ventures with Mitsubishi Heavy Industries.",
+      "After closing, L&T-MHI Power Boilers and L&T-MHI Power Turbine Generators will become wholly owned subsidiaries.",
+      "The ventures supply coal and gas plant equipment in a market where new thermal orders are selective but refurbishment and exports still matter.",
+    ],
+    body: [
+      "What's going on here?",
+      "Foreign partners often exit mature equipment joint ventures once technology transfer and aftermarket scale are embedded in the Indian parent. Larsen and Toubro Ltd filed with stock exchanges on Tuesday 22 December 2026 that it agreed to acquire Mitsubishi Heavy Industries' 49 percent holding in L&T-MHI Power Boilers Private Limited for ₹5.62 billion and the parallel 49 percent stake in L&T-MHI Power Turbine Generators Private Limited for ₹999.5 million. Completion is subject to conditions typical of cross-border share purchases. Once both tranches close, the boiler and turbine arms become wholly owned units under L&T's heavy engineering portfolio. The ventures have historically bid for supercritical boiler and turbine packages tied to utility tenders and industrial captive plants.",
+      "What does this mean?",
+      "Full ownership lets L&T capture the entire margin on engineering, fabrication and service without splitting board decisions with a partner focused on global gas turbine cycles. That matters as India's new coal plant pipeline is smaller than a decade ago, but refurbishment, spares and export markets still need local capacity. Mitsubishi retains broader group ties elsewhere in India; this move is about two specific JVs nearing the end of their shared economics. Competitors such as BHEL and Thermax watch consolidation signals when pricing turnkey power jobs. For customers, continuity of service agreements is usually the first concern; ownership change does not by itself alter installed base warranties.",
+      "Why should I care?",
+      "If you procure boilers or turbines for a utility or large industrial site, confirm how the buyout affects local support teams and lead times on spare parts. Investors in L&T should model modest cash outlay against eliminated minority dividends and simpler governance. Policy readers tracking domestic manufacturing should note another step toward Indian-controlled capital goods capacity. Follow exchange filings on closing dates, any Competition Commission review, and order-book commentary in the next investor presentation for power-heavy engineering.",
+    ],
+  },
+  {
+    slug: "bel-shakti-navy-ew-systems-december-2026",
+    title: "The Navy signed a ₹440 crore contract for two Shakti electronic warfare systems",
+    summary:
+      "The Ministry of Defence signed a ₹440 crore contract with Bharat Electronics on 22 December 2026 for two indigenously developed Shakti electronic warfare systems for Indian Navy ships, with work spread across 75 MSME vendors.",
+    category: "industry",
+    companyOrSector: "Defence electronics",
+    publishedAt: "2026-12-22T17:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bel-shakti-navy-ew-systems-december-2026"),
+    keyTakeaways: [
+      "Defence Secretary Rajesh Kumar Singh witnessed the signing in New Delhi for systems designed and built by BEL Hyderabad for fleet electronic warfare capability.",
+      "The ministry said the project will involve 75 MSMEs and about 3,200 man-hours of employment across the supply chain.",
+      "Bharat Electronics shares ended 22 December broadly flat after the announcement.",
+    ],
+    body: [
+      "What's going on here?",
+      "Warships rely on electronic warfare suites to detect, confuse and jam rival radar and missile seekers; imports dominated this niche for years. On Tuesday 22 December 2026 the Ministry of Defence executed a contract with Bharat Electronics Limited's Hyderabad unit to supply two Shakti electronic warfare systems to the Indian Navy for roughly ₹440 crore. Officials described the equipment as indigenously designed, developed and manufactured. Defence Secretary Rajesh Kumar Singh attended the signing ceremony in New Delhi. The ministry framed the deal as part of the Aatmanirbhar Bharat push to localise advanced military electronics and reduce repeat foreign upgrades on in-service hulls.",
+      "What does this mean?",
+      "Splitting a programme across dozens of MSMEs spreads machining and software work beyond BEL's own fabs, which is how the government measures industrial depth, not only prime contractor revenue. Electronic warfare kits integrate with ship radars and combat management systems, so fleet schedulers must plan installation periods and crew training. For BEL, naval electronics adds a counterbalance to army and air force radar orders that already fill its order book. Exporters selling similar suites into the Indo-Pacific will face price and offset competition on future tenders. The contract size is modest next to fighter or submarine lines, but it repeats a pattern of navy self-reliance in combat support gear.",
+      "Why should I care?",
+      "If you are a supplier in defence electronics clusters around Hyderabad or Bengaluru, watch BEL vendor registration portals for Shakti sub-contract opportunities. Investors in BEL should treat the order as incremental navy revenue rather than a margin game-changer until delivery milestones pass. Taxpayers benefit indirectly through lower foreign exchange on upgrades if indigenous spares sustain ships for decades. Track launch timelines on which hulls receive the first units, MSME participation disclosures, and follow-on navy EW tenders that cite the Shakti architecture.",
+    ],
+  },
+  {
+    slug: "crystal-crop-fmc-india-close-december-2026",
+    title: "Crystal Crop Sciences finished buying FMC India's crop protection business",
+    summary:
+      "Crystal Crop Sciences Ltd completed its acquisition of FMC Corporation's India crop protection business on 21 December 2026 for about ₹2,268 crore, adding brands, manufacturing, R&D and a ten-year pipeline of FMC global innovations for the Indian market.",
+    category: "industry",
+    companyOrSector: "Agrochemicals",
+    publishedAt: "2026-12-22T17:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("crystal-crop-fmc-india-close-december-2026"),
+    keyTakeaways: [
+      "The transaction closed on 21 December 2026 after regulatory approvals, transferring FMC India's branded portfolio and distribution network to Crystal Crop.",
+      "Crystal Crop gains access to FMC's global product launches in India for ten years under the deal terms described in exchange summaries.",
+      "FMC Corporation plans to use sale proceeds to reduce debt while exiting direct Indian retail operations.",
+    ],
+    body: [
+      "What's going on here?",
+      "Global agrochemical majors periodically carve out country portfolios when local scale, regulation and distribution needs outgrow a single multinational P&L. Crystal Crop Sciences Ltd said it completed the 100 percent purchase of FMC India's business on Sunday 21 December 2026 for about ₹2,268 crore. Regulatory clearances concluded before closing. The package includes established brands, field teams, manufacturing and research assets, and contractual access to FMC's global innovation pipeline for Indian registration over ten years. FMC, based in the United States, signaled it will apply proceeds toward debt reduction. Indian farmers encounter the change through dealer shelves and agronomist visits rather than a headline price shift on day one.",
+      "What does this mean?",
+      "Consolidation gives Crystal Crop a national footprint overnight instead of decades of organic molecule launches. Rivals such as UPL, Bayer CropScience and Syngenta India face a larger domestic marketer with patented chemistry in the queue. Farmers may see broader SKU choice if Crystal Crop keeps FMC brand names during integration, but channel conflicts can arise when two former competitors' sales forces merge territories. For FMC globally, India becomes a royalty and supply relationship, lowering capital trapped in emerging market working capital. Crystal Crop must fund working capital for inventory and registration costs even as FY28 will be the first full year under the expanded portfolio per company commentary.",
+      "Why should I care?",
+      "If you buy crop inputs for a farm or cooperative, ask dealers whether warranties and loyalty schemes transfer unchanged after the rebrand window. Investors in listed agrochemical stocks should compare leverage and integration costs Crystal Crop discloses against revenue synergies. Export-oriented formulation units should watch whether FMC retains tolling ties. Follow Crystal Crop exchange updates on brand transition timelines, field staff retention, and whether new molecules from the FMC pipeline reach Indian labels on schedule.",
+    ],
+  },
+  {
+    slug: "india-banking-liquidity-record-deficit-december-2026",
+    title: "India's banks are short a record amount of overnight cash",
+    summary:
+      "Banking system liquidity deficit widened to about ₹3.76 trillion on 21 December 2026, the largest under the Reserve Bank's current liquidity framework, pushing gilt yields higher as markets also weigh extra fiscal spending and tight crude.",
+    category: "industry",
+    companyOrSector: "Banking / Debt markets",
+    publishedAt: "2026-12-22T17:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-banking-liquidity-record-deficit-december-2026"),
+    keyTakeaways: [
+      "Reuters data showed the system liquidity deficit at ₹3.76 trillion on 21 December 2026, up from near-neutral levels within days and above prior recent peaks.",
+      "The benchmark 10-year government bond yield moved to about 7.28 percent on 22 December as traders cited supply worries alongside the cash squeeze.",
+      "Parliament is considering roughly ₹1.1 trillion of additional net spending this fiscal year, which investors read as potential extra borrowing.",
+    ],
+    body: [
+      "What's going on here?",
+      "When banks collectively owe the Reserve Bank more overnight liquidity than they hold, short-term rates and bond markets tighten quickly. Data compiled by Reuters on Tuesday 22 December 2026 showed the banking system's liquidity deficit reached about ₹3.76 trillion on Sunday 21 December, described as the largest in absolute terms since the central bank adopted its current liquidity adjustment framework in June 2000. The shortfall expanded sharply from levels close to balance only a week earlier. The benchmark 6.94 percent 2036 gilt yielded about 7.28 percent, extending a two-day sell-off. Traders also cited parliament's request for around ₹1.1 trillion of supplementary net spending in the year through March 2027, which raised questions about fourth-quarter government borrowing. Brent crude stayed above $90 a barrel, adding import costs for India. Retail inflation at 6.17 percent in November remained above the RBI tolerance band after rate hikes in October and December 2026.",
+      "What does this mean?",
+      "A deep liquidity deficit makes certificates of deposit and short commercial paper more expensive, which is why several large banks lined up infrastructure bond issues this week to lock longer funding. Corporate treasurers who relied on easy overnight money may rotate toward committed bank lines or delay non-essential capex until rates stabilise. Home loan borrowers feel changes with a lag: banks often adjust benchmarks weeks after policy moves, but bond market stress can widen spreads sooner for new borrowers. The RBI has engaged lenders on refinancing tactics according to market chatter in the same reports. This is a funding conditions story more than an equity earnings story on any single day.",
+      "Why should I care?",
+      "If you plan to refinance working capital in January, compare CD-linked pricing across two banks before signing. Fixed income investors should watch whether the RBI injects durable liquidity through open market operations or FX swaps. Fiscal policy watchers should track supplementary grant votes for hints on extra gilt supply. Follow daily system liquidity prints, the next RBI policy statement, and whether bank infrastructure bond books clear at wider spreads than early December issues.",
+    ],
+  },
+  {
     slug: "rbi-gsec-secondary-rules-december-2026",
     title: "The RBI just set fresh rules for buying and selling government bonds",
     summary:
@@ -23472,6 +23592,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "aditya-birla-sprng-energy-close-december-2026": "policy",
+  "lt-mhi-power-jvs-full-ownership-december-2026": "companies",
+  "bel-shakti-navy-ew-systems-december-2026": "policy",
+  "crystal-crop-fmc-india-close-december-2026": "companies",
+  "india-banking-liquidity-record-deficit-december-2026": "markets",
   "rbi-gsec-secondary-rules-december-2026": "policy",
   "welspun-group-cyber-incident-december-2026": "policy",
   "jubilant-ingrevia-contract-amendment-december-2026": "companies",
