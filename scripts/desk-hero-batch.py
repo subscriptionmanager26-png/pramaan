@@ -5642,6 +5642,54 @@ def india_banking_liquidity_record_deficit_december_2026(d: ImageDraw.ImageDraw)
     d.line([(980, 520), (1100, 560)], fill=INK, width=4)
 
 
+def dr_reddys_abatacept_paal_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Biologics vial and regulatory checkpoint."""
+    d.rounded_rectangle([120, 200, 280, 560], radius=36, fill=BLUE)
+    d.rectangle([160, 240, 240, 520], fill=CREAM)
+    d.ellipse([170, 260, 230, 320], fill=YELLOW)
+    d.rectangle([400, 280, 520, 520], outline=GOLD, width=4)
+    d.polygon([(460, 320), (500, 360), (460, 400)], fill=RED)
+    d.rectangle([640, 220, 1120, 280], fill=RED)
+    d.rectangle([640, 340, 1050, 400], fill=BLUE)
+    d.rectangle([640, 460, 980, 520], fill=YELLOW)
+
+
+def sebi_fpi_disclosure_withdrawal_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Stack of disclosure forms shrinking to company gate."""
+    for i, w in enumerate([1100, 980, 860]):
+        d.rectangle([700 - i * 40, 200 + i * 30, w, 500 - i * 20], outline=GOLD, width=2)
+    d.rectangle([120, 260, 480, 520], fill=BLUE)
+    d.rectangle([200, 340, 400, 420], fill=YELLOW)
+
+
+def jsw_singur_ev_hub_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Factory silhouette on reclaimed industrial plot."""
+    d.rectangle([140, 380, 520, 560], fill=BLUE)
+    d.polygon([(200, 380), (260, 240), (320, 380)], fill=RED)
+    d.polygon([(360, 380), (420, 200), (480, 380)], fill=YELLOW)
+    d.ellipse([780, 360, 1100, 560], outline=GOLD, width=5)
+    d.polygon([(900, 520), (980, 400), (1060, 520)], fill=RED)
+
+
+def adani_green_pumped_storage_clearances_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Uphill reservoir and permit stamp backlog."""
+    d.polygon([(100, 520), (300, 280), (500, 520)], fill=BLUE)
+    d.ellipse([260, 240, 340, 320], fill=YELLOW)
+    d.rectangle([640, 200, 720, 560], fill=RED)
+    d.rectangle([760, 260, 840, 320], fill=GOLD)
+    d.rectangle([760, 360, 840, 420], fill=GOLD)
+    d.rectangle([760, 460, 840, 520], fill=GOLD)
+
+
+def fm_gold_loan_auction_restraint_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Jewellery scale paused before auction hammer."""
+    d.ellipse([120, 280, 420, 520], outline=GOLD, width=6)
+    d.rectangle([200, 360, 340, 440], fill=YELLOW)
+    d.rectangle([700, 300, 780, 520], fill=RED)
+    d.line([(820, 520), (1100, 380)], fill=INK, width=6)
+    d.polygon([(1080, 360), (1120, 380), (1080, 400)], fill=BLUE)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)

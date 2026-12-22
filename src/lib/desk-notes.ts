@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "dr-reddys-abatacept-paal-december-2026",
+    title: "US regulators sent Dr Reddy's another letter on its Hyderabad biologics plant",
+    summary:
+      "Dr Reddy's Laboratories Ltd said on 22 December 2026 it received a Post-Application Action Letter from the US Food and Drug Administration tied to a pre-license inspection at its Bachupally biologics site and to its proposed Abatacept biosimilar, which already drew a Complete Response Letter on 19 December.",
+    category: "industry",
+    companyOrSector: "Pharmaceuticals / regulation",
+    publishedAt: "2026-12-22T23:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("dr-reddys-abatacept-paal-december-2026"),
+    keyTakeaways: [
+      "The PAAL follows FDA pre-license inspection work at the Bachupally, Hyderabad biologics facility and the December 19 Complete Response Letter on intravenous Abatacept biosimilar DRL_AB.",
+      "Dr Reddy's said approved and other pipeline products are unaffected and that it will work with the FDA within stipulated timelines.",
+      "The company flagged the pre-license inspection to exchanges on 25 June 2026 before the CRL and PAAL steps landed in the same week.",
+    ],
+    body: [
+      "What's going on here?",
+      "Large-molecule drugs need clean-room proof before the United States will license a biosimilar rival to a branded biologic. Dr Reddy's Laboratories Ltd told Indian exchanges on Tuesday 22 December 2026 that it received a Post-Application Action Letter from the US Food and Drug Administration. The letter connects to the agency's pre-license inspection at the Bachupally biologics manufacturing campus in Hyderabad and to the company's proposed Abatacept biosimilar for intravenous infusion, marketed internally as DRL_AB. That molecule had already received a Complete Response Letter on 19 December 2026, meaning the FDA wants more work before approval. A PAAL typically spells out remaining facility or filing items after the sponsor responds to inspection observations. Dr Reddy's said the step does not affect commercial supply of approved products or other pipeline assets still in development. Management pledged continued FDA engagement inside the timelines regulators set.",
+      "What does this mean?",
+      "Biosimilar launches in the US hinge on plant quality as much as clinical data. A CRL plus PAAL in one week tells investors the Bachupally line still has open regulatory boxes before Abatacept revenue can start. Competitors chasing autoimmune biologics will watch whether Dr Reddy's clears the plant on a second review cycle or must shift production timing. For Indian contract biologics peers, the sequence is a reminder that US inspections can pause high-value filings even when small-molecule portfolios hum along. Cash flows from Abatacept will stay future tense until a approval letter arrives; meantime Dr Reddy's must fund remediation, consultant work, and resubmission batches without counting on US sales.",
+      "Why should I care?",
+      "If you hold Dr Reddy's or other Hyderabad biologics names, read quarterly updates for capital spending on quality systems and any disclosure about inspection re-dates. Patients waiting on lower-cost autoimmune options should expect delays measured in quarters, not weeks, when CRLs stack with facility letters. Hospital buyers mapping biosimilar formularies should keep alternate suppliers qualified. Watch the next FDA correspondence, any plant-capacity guidance on investor calls, and whether Dr Reddy's files a fresh acceptance package for DRL_AB after closing PAAL items.",
+    ],
+  },
+  {
+    slug: "sebi-fpi-disclosure-withdrawal-december-2026",
+    title: "SEBI dropped the extra ownership forms it imposed on large foreign funds",
+    summary:
+      "The Securities and Exchange Board of India board on 22 December 2026 approved withdrawing the Additional Disclosure Framework for foreign portfolio investors introduced in August 2023, saying company-level policing of public shareholding rules is a better fit than deep look-through filings on select offshore funds.",
+    category: "industry",
+    companyOrSector: "Capital markets / regulation",
+    publishedAt: "2026-12-22T22:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sebi-fpi-disclosure-withdrawal-december-2026"),
+    keyTakeaways: [
+      "The withdrawn framework had required granular underlying-investor disclosure when funds concentrated in one Indian corporate group or held more than ₹50,000 crore of local equities with their investor group.",
+      "SEBI framed the shift toward listed companies on minimum public shareholding and takeover compliance, noting a 10 percent single-FPI stake cap already exists.",
+      "The move follows a November 2026 consultation that argued India's extra layer deterred mandates after roughly ₹5.61 lakh crore of FPI equity sales between October 2024 and October 2026.",
+    ],
+    body: [
+      "What's going on here?",
+      "Foreign funds buy Indian stocks through custodian registrations, but pooled vehicles struggled when regulators demanded India-only look-through charts on top of standard anti-money laundering ownership tests. After the August 2023 Additional Disclosure Framework, qualifying foreign portfolio investors had to file extra beneficial-owner detail when they parked more than half of Indian assets in one group or crossed large rupee thresholds. The board of the Securities and Exchange Board of India met on Tuesday 22 December 2026 and approved scrapping that overlay, according to market reporting on the decision. SEBI said it will lean on listed companies to police minimum public float and takeover rules instead of chasing every offshore end investor through the FPI layer. The regulator noted a 10 percent cap on any single FPI stake in a listed firm already constrains concentration. The step implements the direction of a November consultation that blamed duplication for slowing foreign allocations.",
+      "What does this mean?",
+      "Compliance teams at global asset managers can shelve bespoke India disclosure projects if the circular formalises the withdrawal, which should shorten onboarding for mandates that trimmed weights in 2025. Domestic brokers still run know-your-customer checks; the change trims duplicate paperwork rather than hiding ultimate owners from law enforcement. Flows may not rebound overnight because dollar rates, crude, and earnings still drive allocation, but friction was one cited reason managers paused fresh India tickets. Listed firms must tighten promoter and group-structure monitoring so public-float breaches are caught at the issuer, not inferred from custodian files. Custodians and legal advisers should update playbooks before the next subscription cycle.",
+      "Why should I care?",
+      "If you own India exposure through global mutual funds or ETFs, ask whether ADF filings were part of your manager's 2025 de-risking story. Local asset managers competing for mandates may see faster foreign due diligence. Retail investors should not confuse paperwork easing with weaker surveillance at exchanges on takeover triggers. Watch the formal SEBI circular, comment-period clarifications, monthly FPI flow data, and whether any high-profile group still attracts promoter-level probes.",
+    ],
+  },
+  {
+    slug: "jsw-singur-ev-hub-december-2026",
+    title: "JSW Group wants a ₹45,000 crore electric vehicle hub at Singur",
+    summary:
+      "Sajjan Jindal-led JSW Group proposed an integrated electric vehicle manufacturing cluster and related facilities at Singur in West Bengal with about ₹45,000 crore of planned investment, reviving industrial hopes on land where Tata Motors abandoned its Nano project in 2008 after protests.",
+    category: "industry",
+    companyOrSector: "Automotive / industrial policy",
+    publishedAt: "2026-12-22T22:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("jsw-singur-ev-hub-december-2026"),
+    keyTakeaways: [
+      "JSW's proposal covers an integrated EV manufacturing hub plus ancillary facilities at Singur in Hooghly district, according to reporting on a 22 December state government briefing.",
+      "The planned ₹45,000 crore envelope would dwarf the abandoned Nano small-car project that Tata Motors quit nearly 18 years ago after farmland protests.",
+      "State leaders framed acceptance of the proposal as part of efforts to restore large manufacturing on the contested site.",
+    ],
+    body: [
+      "What's going on here?",
+      "Singur became a symbol of stalled industry when Tata Motors pulled its Nano plant in 2008 after protests over farmland acquisition under an earlier state government. The sheds came down, courts later ordered return of plots to unwilling farmers, and the site stayed politically sensitive while Bengal chased fresh investors. On Tuesday 22 December 2026 reporting from Kolkata said JSW Group, led by Sajjan Jindal, proposed an integrated electric vehicle manufacturing hub plus related facilities at Singur with total investment of about ₹45,000 crore. State government leaders at a media briefing described accepting the proposal as part of reviving industry on the same tract. Details on land parcels, timelines, employment targets, and formal agreements were still thin in first-day coverage, typical of memorandum-stage announcements.",
+      "What does this mean?",
+      "Electric vehicle supply chains need land, power, and ports more than nostalgic small-car footprints, so a JSW-scale hub would look unlike the Nano layout even if coordinates overlap. For West Bengal, landing a diversified metals-to-mobility group signals electoral messaging on jobs after years of Nano baggage. Rivals such as Tata Motors, Mahindra, and Ola Electric will watch incentive packages and whether JSW channels Singur output into its existing steel, battery, and energy bets. Investors should treat rupee headlines as intent until boards sign definitive deals, environmental clearances progress, and vendor parks commit. Local communities may reopen debate on compensation and land records before earthmovers arrive.",
+      "Why should I care?",
+      "If you work in automotive suppliers or industrial real estate in eastern India, monitor state industrial development corporation releases for plot allotments and tender dates. Equity holders in JSW Steel or listed JSW affiliates should wait for capital-allocation detail rather than modelling ₹45,000 crore on day one. Car buyers will not see Singur-built vehicles soon; the story is policy and capex pipeline. Follow signed agreements, centre-state incentive notifications, and any parallel Ashok Leyland truck plans nearby that could share logistics.",
+    ],
+  },
+  {
+    slug: "adani-green-pumped-storage-clearances-december-2026",
+    title: "Adani Green says forest and environment permits are slowing pumped storage builds",
+    summary:
+      "Adani Green Energy executives told reporters on 22 December 2026 the company is chasing about 30 gigawatts of pumped storage and hydropower projects, with three gigawatts under construction and the first 500 megawatt unit due by December or January, while statutory clearances remain the main bottleneck.",
+    category: "industry",
+    companyOrSector: "Renewable power / regulation",
+    publishedAt: "2026-12-22T21:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("adani-green-pumped-storage-clearances-december-2026"),
+    keyTakeaways: [
+      "Vice president Sumit Verma said roughly 3 GW of pumped storage is under construction and site work is underway on another 6 GW toward a 30 GW pipeline.",
+      "Management expects the first 500 MW pumped storage plant to commission in December 2026 or January 2027.",
+      "Verma called delays in forest, environmental, and compensatory afforestation approvals the sector's biggest hurdle and asked for single-window facilitation.",
+    ],
+    body: [
+      "What's going on here?",
+      "Solar and wind need firming power as their share of India's grid rises, and pumped storage pushes water uphill when electricity is cheap then releases it at peak hours. Adani Green Energy Ltd hosted media briefings on Tuesday 22 December 2026 where Sumit Verma, head of pumped storage and hydro business development, described a portfolio of about 30 gigawatts across PSP and hydropower. Roughly three gigawatts are under construction, another six gigawatts are in site investigation, and the first 500 megawatt project should commission in December 2026 or January 2027. Verma said Bhutan memoranda cover about five gigawatts, with the 570 megawatt Wangchhu project executing and a 770 to 800 megawatt scheme preparing to start. He argued statutory clearances, including forest, environmental, and compensatory afforestation steps, take longer than equipment supply and are the main drag on timelines, urging single-window processes and easier rules.",
+      "What does this mean?",
+      "Developers can sign ambitious gigawatt targets, but reservoirs and transmission corridors still trigger multi-year approval chains even when turbines sit on private land, as Maharashtra fee disputes on other Adani Green sites have shown. Faster PSP delivery would ease evening peak stress for discoms buying renewable bundles, yet state and central agencies must align on afforestation payments and wildlife studies before concrete pours accelerate. Competitors such as Tata Power, NTPC Green, and JSW Energy pitch similar storage pipelines, so permit speed becomes competitive advantage. Equipment localization has improved, per Verma, meaning bureaucracy—not turbines—is now the gating item investors should model.",
+      "Why should I care?",
+      "If you buy green power or invest in renewable platforms, ask developers how many megawatts are truly commissioned versus announced, and whether clearance dashboards show slippage. Grid planners and industrial buyers signing round-the-clock solar deals need storage online to match contracts. Policy readers should track state single-window orders and any central guidance on compensatory afforestation calculations. Watch Adani Green's first 500 MW startup metrics, quarterly clearance disclosures, and rival PSP commissioning dates in the same window.",
+    ],
+  },
+  {
+    slug: "fm-gold-loan-auction-restraint-december-2026",
+    title: "The finance minister told gold lenders to pause before auctioning pledged jewellery",
+    summary:
+      "Finance Minister Nirmala Sitharaman told the Lok Sabha on 21 December 2026 that lenders should give gold-loan borrowers time to top up collateral or repay before selling pledged ornaments, as falling bullion prices pressure loan-to-value ratios at non-bank financiers.",
+    category: "industry",
+    companyOrSector: "Gold loans / consumer credit",
+    publishedAt: "2026-12-22T21:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("fm-gold-loan-auction-restraint-december-2026"),
+    keyTakeaways: [
+      "Sitharaman said the Reserve Bank of India is monitoring gold-loan portfolios at non-bank finance companies and engaging lenders directly.",
+      "She urged a calibrated approach that treats jewellery auctions as a last resort after borrowers receive adequate time to restore loan-to-value buffers.",
+      "Listed gold financiers such as Muthoot Finance, Manappuram Finance, and IIFL Finance fell up to about 4.5 percent in the session after her remarks.",
+    ],
+    body: [
+      "What's going on here?",
+      "Gold loans let households borrow against family jewellery with quick branch paperwork, but contracts require extra gold or cash when bullion prices fall and the pledged weight no longer covers the outstanding balance. Domestic prices softened through late 2026, tightening loan-to-value cushions at finance companies that grew aggressively during the rally. Speaking in the Lok Sabha on Sunday 21 December 2026, Finance Minister Nirmala Sitharaman said the Reserve Bank of India is closely tracking gold-loan books at non-bank finance companies, including through direct conversations with lenders. She asked institutions to adopt a calibrated approach: give borrowers adequate time to provide additional security or repay, and treat auctions of pledged gold as a last resort rather than a first response. Exchange reporting linked her comments to intraday share slides of up to roughly 4.5 percent at Muthoot Finance, Manappuram Finance, and IIFL Finance as investors weighed slower recoveries against social and political sensitivity around family ornaments.",
+      "What does this mean?",
+      "Regulators can signal forbearance without banning auctions outright, which stretches the window between a margin call and a newspaper notice selling someone's wedding chain. NBFCs that automated auction calendars during the gold boom may need manual reviews and longer call cycles, tying up capital while they wait for top-ups. Banks with smaller but growing gold books face the same reputational risk if they move faster than peers. Borrowers still must honor contracts; forbearance is not forgiveness, and interest keeps accruing. Investors should separate systemic stress from headline stock moves until December-quarter asset-quality data shows whether delayed auctions translate into higher non-performing assets or simply slower collections.",
+      "Why should I care?",
+      "If you have a gold loan, read your agreement on how many days you receive after a loan-to-value breach before auction steps begin, and keep lender contact numbers handy if prices stay volatile. Families weighing fresh pledges should compare bullet versus equated monthly repayment structures against their income pattern. Investors in listed financiers should watch provisioning commentary alongside auction calendar filings. Follow any RBI circular echoing the minister's language, bullion price moves into the year-end margin season, and whether smaller NBFCs publish revised recovery policies.",
+    ],
+  },
+  {
     slug: "aditya-birla-sprng-energy-close-december-2026",
     title: "Aditya Birla Group just closed its ₹17,200 crore Sprng Energy buy from Shell",
     summary:
@@ -23592,6 +23712,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "dr-reddys-abatacept-paal-december-2026": "policy",
+  "sebi-fpi-disclosure-withdrawal-december-2026": "policy",
+  "jsw-singur-ev-hub-december-2026": "policy",
+  "adani-green-pumped-storage-clearances-december-2026": "policy",
+  "fm-gold-loan-auction-restraint-december-2026": "policy",
   "aditya-birla-sprng-energy-close-december-2026": "policy",
   "lt-mhi-power-jvs-full-ownership-december-2026": "companies",
   "bel-shakti-navy-ew-systems-december-2026": "policy",
