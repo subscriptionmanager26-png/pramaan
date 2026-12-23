@@ -2194,6 +2194,30 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject left | Large share blocks |
 | Metaphor right | Flow arrows exiting a building tile |
 
+### `odisha-investment-approvals-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | State clears diversified industrial and compute capex |
+| Subject right | Factory / plant silhouette stack |
+| Metaphor left | Rising investment bar blocks across districts |
+
+### `lloyds-metals-panguna-copper-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Indian miner re-enters global copper via Pacific restart |
+| Subject left | Open-pit mine contour |
+| Metaphor right | Copper ingot stack + supply arc |
+
+### `idfc-chandigarh-embezzlement-chargesheet-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Government deposits laundered through jewellery credits |
+| Subject right | Generic bank facade |
+| Metaphor left | Split arrow from vault to gold counter |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.

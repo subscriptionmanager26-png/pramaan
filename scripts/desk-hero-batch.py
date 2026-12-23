@@ -5690,6 +5690,39 @@ def fm_gold_loan_auction_restraint_december_2026(d: ImageDraw.ImageDraw) -> None
     d.polygon([(1080, 360), (1120, 380), (1080, 400)], fill=BLUE)
 
 
+def odisha_investment_approvals_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Industrial skyline plus rising project blocks."""
+    for i, h in enumerate([180, 260, 320, 400]):
+        x = 100 + i * 110
+        d.rectangle([x, 560 - h, x + 80, 560], fill=[RED, BLUE, YELLOW, RED][i])
+        d.polygon([(x, 560 - h), (x + 40, 560 - h - 30), (x + 80, 560 - h)], fill=INK)
+    d.rectangle([640, 200, 1160, 560], fill=BLUE)
+    for y in range(240, 520, 56):
+        d.rectangle([680, y, 1120, y + 28], fill=[YELLOW, CREAM, RED][(y // 56) % 3])
+    d.line([(660, 180), (1140, 180)], fill=GOLD, width=4)
+
+
+def lloyds_metals_panguna_copper_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Open pit motif and copper ingot stack."""
+    d.polygon([(140, 520), (300, 280), (460, 520)], outline=GOLD, width=4)
+    d.rectangle([200, 380, 400, 520], fill=BLUE)
+    d.rectangle([720, 300, 800, 560], fill=YELLOW)
+    d.rectangle([820, 340, 900, 560], fill=YELLOW)
+    d.rectangle([920, 380, 1000, 560], fill=YELLOW)
+    d.arc([680, 200, 1100, 400], 200, 340, fill=RED, width=6)
+
+
+def idfc_chandigarh_embezzlement_chargesheet_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Bank facade with split cash arrow into jewellery counter."""
+    d.rectangle([80, 200, 480, 560], fill=BLUE)
+    d.rectangle([140, 280, 420, 520], fill=CREAM)
+    d.rectangle([200, 360, 360, 420], fill=RED)
+    d.line([(520, 400), (700, 400)], fill=GOLD, width=4)
+    d.polygon([(700, 400), (760, 360), (760, 440)], fill=GOLD)
+    d.rectangle([780, 260, 1120, 560], fill=YELLOW)
+    d.ellipse([900, 320, 1000, 420], outline=RED, width=4)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)

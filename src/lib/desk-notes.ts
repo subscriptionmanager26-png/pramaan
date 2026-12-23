@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "odisha-investment-approvals-december-2026",
+    title: "Odisha cleared 37 projects worth ₹84,614 crore in one sitting",
+    summary:
+      "The Odisha government on Tuesday 22 December 2026 approved 37 investment proposals totalling about ₹84,614 crore that could employ roughly 39,095 people across 15 districts, spanning aluminium smelter expansion, a 1,000 megawatt pumped-storage plant, Talcher thermal capacity, and a 100 megawatt AI-focused hyperscale data centre.",
+    category: "industry",
+    companyOrSector: "Industrial policy / Odisha",
+    publishedAt: "2026-12-23T05:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("odisha-investment-approvals-december-2026"),
+    keyTakeaways: [
+      "Thirty-seven proposals cleared on 22 December carry a combined price tag near ₹84,614 crore and roughly 39,095 jobs.",
+      "Large tickets include Vedanta Aluminium's Jharsuguda smelter expansion at about ₹7,899 crore, NHPC's 1,000 MW pumped storage in Deogarh at about ₹7,732 crore, and NTPC's Talcher thermal expansion at about ₹11,861 crore.",
+      "Santech Park's 100 MW AI hyperscale data centre in Khurda is budgeted near ₹9,000 crore, part of a state tally of 81 projects worth about ₹5.04 lakh crore cleared in 2026.",
+    ],
+    body: [
+      "What's going on here?",
+      "Eastern Indian states compete for metals, power and digital projects with packaged land and clearance timelines. On Tuesday 22 December 2026 the Odisha government said it approved thirty-seven investment proposals worth about ₹84,614 crore that could create roughly 39,095 jobs spread across fifteen districts. Vedanta Aluminium Metal Ltd's Jharsuguda smelter expansion accounted for about ₹7,899 crore. NHPC Ltd won approval for a 1,000 megawatt pumped storage hydropower plant in Deogarh at about ₹7,732 crore. NTPC Ltd plans to expand the Talcher Thermal Power Station in Angul at about ₹11,861 crore. Santech Park Pvt Ltd's 100 megawatt AI-focused hyperscale data centre in Khurda district carried an estimated ₹9,000 crore tag. Chief Minister Mohan Charan Majhi told reporters the state has now cleared eighty-one projects involving proposed investments of about ₹5.04 lakh crore in 2026, with employment potential near 1.54 lakh across twenty-two districts.",
+      "What does this mean?",
+      "Clearance batches signal political willingness to host heavy industry and compute load together rather than betting on a single sector. Aluminium and thermal additions tighten linkage between minehead states and grid demand, while pumped storage pairs with Odisha's rising renewable share by shifting water uphill for evening peaks. A hyperscale data centre in Khurda would test power reliability and fibre backhaul beyond Bhubaneswar's metro ring. Investors should treat rupee totals as intent until companies sign definitive agreements, environmental hearings finish, and financing closes. Peer states such as Andhra Pradesh and Gujarat will benchmark job-per-crore claims when pitching their own summits.",
+      "Why should I care?",
+      "If you supply equipment to smelters, turbines or rack halls, early state approvals are when EPC inquiries begin, even before public capex guidance moves. Local contractors should track district employment pledges against skill availability in Angul, Jharsuguda and Khurda. Equity holders in Vedanta Aluminium, NHPC and NTPC should wait for board-backed project announcements rather than modelling full amounts on day one. Watch binding MoUs, forest and environmental impact assessment filings, discom power-supply agreements for the data centre, and quarterly updates on whether cleared projects move to construction within stated windows.",
+    ],
+  },
+  {
+    slug: "lloyds-metals-panguna-copper-december-2026",
+    title: "Lloyds Metals signed a term sheet to reopen Bougainville's Panguna copper mine",
+    summary:
+      "Lloyds Metals and Energy Ltd said on 22 December 2026 it signed a landmark term sheet with the Autonomous Bougainville Government and Bougainville Minerals Ltd to advance redevelopment of the historic Panguna copper-gold mine in Papua New Guinea, framing the move as a step into global critical-minerals supply chains.",
+    category: "industry",
+    companyOrSector: "Metals & mining",
+    publishedAt: "2026-12-23T04:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("lloyds-metals-panguna-copper-december-2026"),
+    keyTakeaways: [
+      "The term sheet covers Panguna, a large dormant copper-gold pit that drove decades of conflict before output stopped in 1989.",
+      "Lloyds Metals is simultaneously building an integrated steel project in Maharashtra and already mines iron ore domestically.",
+      "Management cited rising copper demand from electrification, renewables, electric mobility and infrastructure as strategic context.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian metals companies that grew on domestic iron ore are now scouting overseas copper when wiring and grid gear need more concentrate. Lloyds Metals and Energy Ltd told exchanges on Monday 22 December 2026 that it signed a term sheet with the Autonomous Bougainville Government and Bougainville Minerals Ltd to advance redevelopment of the Panguna copper-gold mine in Bougainville, Papua New Guinea. Panguna was among the world's largest open-pit copper mines before civil conflict linked to the project closed operations in 1989. The company described the agreement as a landmark step to strengthen participation in global copper supply chains while it builds an integrated steel complex in Maharashtra. Financial commitments, timelines and ownership splits were not detailed in the first filing beyond the framework arrangement.",
+      "What does this mean?",
+      "Copper mines demand years of community negotiation, environmental repair and offtake contracts before ore ships. A term sheet in Bougainville is therefore an option ticket, not immediate production. For Lloyds, overseas copper could hedge input costs if domestic steel margins compress, but geopolitical and legal risk sits far above a typical Indian mining lease. Global traders will watch whether any concentrate flows back to Indian smelters or stays with Pacific partners. Competitors such as Hindustan Copper and Vedanta have stayed India-focused; Lloyds is testing whether mid-sized Indian miners can operate assets with complex histories if host governments invite them.",
+      "Why should I care?",
+      "If you buy cable, transformers or electric vehicles, long-run copper supply from restarts like Panguna matters more than daily LME moves. Investors in Lloyds should treat the term sheet as early-stage optionality until definitive agreements, funding plans and resettlement frameworks are published. Communities near the company's Maharashtra steel site should separate domestic execution risk from PNG headlines. Follow Bougainville parliamentary votes on mining codes, any independent feasibility study releases, and Lloyds exchange updates on equity contributions or partner stakes.",
+    ],
+  },
+  {
+    slug: "idfc-chandigarh-embezzlement-chargesheet-december-2026",
+    title: "Enforcement Directorate tied a Chandigarh jeweller to ₹332 crore of missing government deposits",
+    summary:
+      "The Enforcement Directorate filed a prosecution complaint on 18 December 2026 against Sawan Jewellers and partner Rajan Singh Katodiah, alleging ₹332.37 crore of embezzled Haryana and Chandigarh government funds parked at an IDFC First Bank branch in Chandigarh reached the jewellery firm without real gold sales.",
+    category: "industry",
+    companyOrSector: "Banking / enforcement",
+    publishedAt: "2026-12-23T04:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("idfc-chandigarh-embezzlement-chargesheet-december-2026"),
+    keyTakeaways: [
+      "Police and agencies allege about ₹645 crore left government accounts at IDFC First Bank's Sector 32 Chandigarh branch between November 2024 and February 2026.",
+      "The ED's December 18 complaint names flows of ₹332.37 crore into Sawan Jewellers, with about ₹155 crore allegedly returned as cash to the accused former branch manager.",
+      "Katodiah was arrested in October; the ED's first chargesheet in July named fourteen accused including former manager Ribhav Rishi.",
+    ],
+    body: [
+      "What's going on here?",
+      "When public treasuries park cash at private banks, weak maker-checker controls can let insiders route money through shell entities before it vanishes as bogus trade. The Enforcement Directorate said on Tuesday reporting that it filed a prosecution complaint on 18 December 2026 before a special Prevention of Money Laundering Act court in Panchkula against Chandigarh-based Sawan Jewellers and partner Rajan Singh Katodiah. Investigators tied the firm to ₹332.37 crore of allegedly embezzled government funds from accounts linked to the Haryana government and Chandigarh Municipal Corporation held at IDFC First Bank Ltd's Sector 32 branch. Agencies estimate about ₹645 crore was diverted overall between November 2024 and February 2026 through accounts controlled by former branch manager Ribhav Rishi, whom probes label the mastermind. The ED said entities moved money on Rishi's instructions without actual gold purchases, converted about ₹155 crore into cash returned to him, and attached equivalent jeweller property. Katodiah was arrested in October after an earlier July chargesheet naming fourteen accused.",
+      "What does this mean?",
+      "Jewellery counters are a classic layer when launderers need to justify large bank credits as bullion trade. The case piles pressure on IDFC First Bank's governance reviews, whistle-blower channels and reconciliation of government nodal accounts, even though the lender is not the accused in this complaint. State finance departments may slow single-branch concentrations or demand extra surety on high-balance government floats. Public servants allegedly reached through middlemen widen the probe beyond banking hours into procurement and treasury desks. Deposit holders unrelated to government accounts face no direct loss, but reputational spillover can raise funding costs until courts quantify bank liability.",
+      "Why should I care?",
+      "If your NGO or municipal body banks with private lenders for speed, insist on segregated mandates, daily balance alerts and independent audit of beneficiary additions. Investors in IDFC First Bank should watch court rulings on employee complicity, insurance recoveries and any RBI directions on government-account monitoring. Gold buyers have no consumer price impact, but the case shows why large jewellery credits during a fraud window deserve scrutiny. Follow attachment orders, bail hearings for accused managers, Haryana Police and Central Bureau of Investigation filings, and whether additional jewellers or shell firms appear in supplementary chargesheets.",
+    ],
+  },
+  {
     slug: "dr-reddys-abatacept-paal-december-2026",
     title: "US regulators sent Dr Reddy's another letter on its Hyderabad biologics plant",
     summary:
@@ -23712,6 +23784,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "odisha-investment-approvals-december-2026": "policy",
+  "lloyds-metals-panguna-copper-december-2026": "companies",
+  "idfc-chandigarh-embezzlement-chargesheet-december-2026": "policy",
   "dr-reddys-abatacept-paal-december-2026": "policy",
   "sebi-fpi-disclosure-withdrawal-december-2026": "policy",
   "jsw-singur-ev-hub-december-2026": "policy",
