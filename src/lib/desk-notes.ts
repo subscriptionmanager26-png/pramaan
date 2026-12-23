@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "maharashtra-delivery-bike-taxi-rules-december-2026",
+    title: "Maharashtra may force food delivery bikes onto yellow commercial plates",
+    summary:
+      "Media reporting on 23 December 2026 said the state transport department is weighing amendments to its 2025 bike-taxi rules that would bring Zomato, Swiggy and Blinkit delivery motorcycles under transport registration, yellow number plates and authorisation fees deducted from rider earnings.",
+    category: "industry",
+    companyOrSector: "Gig economy / Maharashtra",
+    publishedAt: "2026-12-23T23:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("maharashtra-delivery-bike-taxi-rules-december-2026"),
+    keyTakeaways: [
+      "Draft Maharashtra Bike Taxi (First Amendment) Rules, 2026, gazetted in September, could require privately registered delivery two-wheelers to switch to commercial transport plates and comply with bike-taxi norms, according to reporting on 23 December 2026.",
+      "Aggregators may have to deduct daily, weekly or fortnightly authorisation charges from rider payouts and remit them to the state, while a rider welfare fund could add up to 2% of the base fare later.",
+      "Officials told reporters about 80 objections were received and a final notification might appear within a couple of months, but the plate and fee rules are not yet legally in force.",
+    ],
+    body: [
+      "What's going on here?",
+      "Most Indian food and grocery deliveries still run on personal motorcycles with white plates. Maharashtra's transport department is now considering whether those bikes should be regulated like commercial bike-taxi fleets. Reporting on Tuesday 23 December 2026 said proposed amendments to the Maharashtra Bike Taxi Rules, 2025 could extend the framework to delivery partners working for platforms such as Zomato, Swiggy and Blinkit, which trade as Eternal Ltd and other listed parents. The draft Maharashtra Bike Taxi (First Amendment) Rules, 2026 appeared in the state gazette on 23 September. Under the reported text, riders using private two-wheelers for paid deliveries may need transport-category registration and yellow plates instead of white private plates. Aggregators could be required to collect authorisation fees from earnings on daily, weekly or fortnightly cycles and pass them to the government. A separate rider welfare fund might levy up to 2% of the base fare once operational. Transport officials have received dozens of objections and the Law and Judiciary Department is still examining the file; leaders quoted in the reports cautioned that nothing is notified yet.",
+      "What does this mean?",
+      "For gig workers, compliance costs usually show up as paperwork time and lower take-home pay per trip before platforms adjust incentives. Yellow-plate registration can mean higher insurance, periodic fitness tests and stricter scrutiny on vehicles older than twelve years under the shared-mobility provisions in the same draft. Platforms would need billing systems that split authorisation fees cleanly, similar to tax withheld at source, and display licence numbers on apps. Consumers might see higher delivery fees if platforms pass through the charges, or fewer riders in peripheral suburbs if part-timers exit. For quick-commerce, where ten-minute promises depend on dense rider supply, even a modest drop in active bikes during a transition window can lengthen average delivery times.",
+      "Why should I care?",
+      "If you earn through delivery apps in Maharashtra, watch the final gazette notification for plate deadlines and fee tables before buying a new scooter. Shoppers ordering meals or groceries should expect possible surcharge lines once authorisation costs bite. Investors in Eternal, Swiggy or quick-commerce peers should model rider supply elasticity, not just order growth. Policy watchers should compare Maharashtra's move with Karnataka and Delhi conversations on gig-worker social security. Follow transport department orders, aggregator filings on rider incentives, and whether courts receive challenges from rider unions.",
+    ],
+  },
+  {
+    slug: "sebi-clearing-corporation-investments-december-2026",
+    title: "SEBI will let clearing corporations park more surplus in gilt funds and state bonds",
+    summary:
+      "The Securities and Exchange Board of India issued a circular on 23 December 2026 that widens where clearing corporations may invest their own funds and core settlement guarantee corpus, adding open-ended gilt mutual funds, state government securities and AAA-rated PSU bonds while keeping client settlement money on tighter liquid instruments.",
+    category: "industry",
+    companyOrSector: "Market infrastructure / SEBI",
+    publishedAt: "2026-12-23T23:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sebi-clearing-corporation-investments-december-2026"),
+    keyTakeaways: [
+      "Clearing corporations may place up to 10% of own funds and core settlement guarantee money in gilt mutual funds, up to 5% of own funds in state bonds and AAA PSU paper, with lower 2% caps for the guarantee fund on the latter two categories, per SEBI's 23 December 2026 circular.",
+      "Funds held for clearing and settlement obligations remain limited to fixed deposits, Treasury bills, central government securities and liquid or overnight mutual funds; they cannot move into the newly opened buckets.",
+      "The rules take effect within 90 days of 23 December 2026, and clearing corporations must update bye-laws and inform stakeholders.",
+    ],
+    body: [
+      "What's going on here?",
+      "Every share trade you punch in a broker app passes through a clearing corporation that holds collateral and guarantees settlement. Those institutions sit on large cash pools, some fiduciary money that must be returned on demand and some capital they own. On Wednesday 23 December 2026 the Securities and Exchange Board of India published a circular revising how National Securities Clearing Corporation Ltd and commodity clearing arms may deploy those balances. For their own funds and the core settlement guarantee fund, SEBI added open-ended gilt mutual funds (active or passive), state government securities and AAA-rated public sector undertaking bonds, each with percentage caps and diligence requirements. Ten-year constant maturity gilt funds are excluded. Money tied to live clearing and settlement stays on the old tight menu: fixed deposits, T-bills, central government bonds and liquid or overnight funds only, still capped at 10% in liquid schemes. The regulator said clearing houses can run stricter internal limits and must assess duration, liquidity and issuer concentration.",
+      "What does this mean?",
+      "The change nudges market infrastructure toward slightly higher yield on non-client capital without touching the ultra-safe sleeve that backs your unsettled trades. Gilt funds and state paper bring duration risk: if rates jump, mark-to-market losses can hit surplus capital even when credit quality is high. AAA PSU bonds add issuer-specific monitoring, especially if ratings slip. For brokers and clearing members, the practical customer impact is indirect unless a clearing corporation mis-manages liquidity buffers. Competitive pressure among clearing corporations may rise to show prudent yield pickup in audited accounts. Mutual fund houses can pitch gilt and short-duration PSU products to institutional treasury teams at NSCCL and Indian Clearing Corporation Ltd.",
+      "Why should I care?",
+      "Retail investors should still treat trading balances and collateral as segregated from these investment choices, but it is reasonable to ask your broker how upstream clearing partners communicate liquidity stress. Debt fund investors may see modest flow from clearing surplus into gilt categories. Regulators will watch whether any clearing corporation stretches toward internal limits before quarter-end. Watch NSCCL and commodity clearing disclosures after bye-law amendments, first investment breakdowns under the new caps, and any SEBI inspection commentary on duration risk.",
+    ],
+  },
+  {
+    slug: "bsnl-tarun-chhabra-cmd-december-2026",
+    title: "The government named ex-Nokia India head Tarun Chhabra to run BSNL",
+    summary:
+      "A Department of Telecommunications order dated 22 December 2026 appointed Tarun Chhabra, formerly country head at Nokia Solutions and Networks India, as chairman and managing director of Bharat Sanchar Nigam Ltd for three years, replacing Robert J Ravi who had held additional charge since July 2024.",
+    category: "industry",
+    companyOrSector: "Telecom / Public sector",
+    publishedAt: "2026-12-23T22:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bsnl-tarun-chhabra-cmd-december-2026"),
+    keyTakeaways: [
+      "Chhabra's telecom career spans Bharti Airtel, Vodafone Idea, Reliance and Tata groups plus two long stints at Nokia India, where reporting credited him with returning the local unit to profit growth while global parent sales softened.",
+      "The appointment is the first time BSNL, India's state-owned telecom operator, has been led by an industry veteran from the private sector rather than only civil service or internal PSU tracks, according to trade reporting on 23 December 2026.",
+      "BSNL is still rolling out 4G and testing 5G while competing with Reliance Jio and Bharti Airtel on rural connectivity and government broadband targets.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's state-owned phone company has burned through turnaround plans for years while private rivals captured smartphone data revenue. On 22 December 2026 the Department of Telecommunications issued an order appointing Tarun Chhabra as chairman and managing director of Bharat Sanchar Nigam Ltd for three years from his joining date. Chhabra was most recently head of the India market at Nokia Solutions and Networks India Pvt Ltd. Reporting on 23 December 2026 noted he replaces Robert J Ravi, who led BSNL on additional charge since July 2024. Chhabra's résumé includes leadership roles at Bharti Airtel, Vodafone Idea, Reliance Communications, Tata Teleservices and Maxis, with two Nokia India stints that trade press linked to margin improvement and mobile network tender wins after Chinese gear vendors faced restrictions. The pay scale is listed at ₹80,000-1,25,000 (industrial dearness allowance, pre-revised).",
+      "What does this mean?",
+      "Picking a vendor-side executive signals Delhi wants procurement discipline, faster network rollout and commercial operating rhythm rather than only administrative continuity. Chhabra knows how BSNL's 4G stack contracts were structured with Tata Consultancy Services and local gear partners; he also sold into BSNL during Nokia's comeback bids. Rural fibre and village connectivity targets under the BharatNet and digital inclusion programmes still need execution speed. Employees will watch whether organisational restructuring follows or whether political oversight on tariffs and staffing remains tight. Competitors may lobby on spectrum parity and 5G launch timing if BSNL accelerates pilots.",
+      "Why should I care?",
+      "If you live in towns where only BSNL offers fixed broadband, leadership quality affects repair times and upgrade schedules more than brand advertising. Enterprises bidding alongside BSNL on government networks should expect sharper technical evaluation. Investors in tower and fiber companies can treat BSNL capex commentary as a demand signal for passive infrastructure. Watch Chhabra's first employee address, any revised 5G launch calendar, quarterly subscriber and average revenue data, and Union budget support lines for PSU telecom.",
+    ],
+  },
+  {
+    slug: "cbi-laxmipathi-balaji-sugar-fraud-december-2026",
+    title: "The CBI booked an Odisha sugar mill for an alleged ₹267 crore Union Bank fraud",
+    summary:
+      "The Central Bureau of Investigation registered a case on 21 December 2026 against Laxmipathi Balaji Sugar and Distilleries Pvt Ltd and three directors, alleging they caused wrongful loss of ₹267.15 crore to Union Bank of India's Nariman Point branch by diverting sanctioned credit away from sugar manufacturing.",
+    category: "industry",
+    companyOrSector: "Banking / Enforcement",
+    publishedAt: "2026-12-23T22:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("cbi-laxmipathi-balaji-sugar-fraud-december-2026"),
+    keyTakeaways: [
+      "Union Bank's complaint alleged the Odisha-based company obtained about ₹265.84 crore of cash credit and term loans, then used funds for unrelated trades, fake receivables and diversion, according to CBI documents reported on 23 December 2026.",
+      "The FIR names directors Gaurav Kumar, Nidhi Agarwal and Saurab Kumar alongside the company, which manufactures sugar, molasses and allied products.",
+      "The lender had reportedly attached assets and a debt recovery tribunal case was already pending in Cuttack before the CBI step.",
+    ],
+    body: [
+      "What's going on here?",
+      "State-owned banks still file large fraud cases when industrial borrowers allegedly route sanctioned working capital into shell trades. On 21 December 2026 the Central Bureau of Investigation registered a case against M/s Laxmipathi Balaji Sugar and Distilleries Pvt Ltd of Odisha and directors Gaurav Kumar, Nidhi Agarwal and Saurab Kumar. Union Bank of India, in a complaint tied to its Nariman Point multi-market office branch in Mumbai, accused the company of criminal conspiracy leading to wrongful loss of ₹267.15 crore. Investigators said the firm drew about ₹265.84 crore through cash credit and term loans meant for sugar and molasses operations, then allegedly diverted proceeds via unrelated transactions, inflated trade receivables and fraudulent purchases. Reporting on 23 December 2026 added that the bank had already moved to attach assets and that recovery proceedings were active before the Debt Recovery Tribunal in Cuttack.",
+      "What does this mean?",
+      "Sugar mills are cyclical borrowers: working capital lines swell during crushing season and banks monitor stock pledges and drawdown purpose closely. A CBI case escalates the matter from civil recovery to potential criminal liability for promoters and signatories, which can freeze personal assets and complicate restructuring talks. For Union Bank, the headline joins other stressed industrial accounts being cleaned after amalgamations. Peer lenders will tighten end-use certificates on commodity borrowers in eastern India. The case does not by itself signal systemic stress in sugar credit, but it reinforces why PSU banks stress digital tracking of fund flows.",
+      "Why should I care?",
+      "If you hold Union Bank equity or bonds, track provisioning disclosures on this account in coming quarters rather than reacting only to the FIR headline. Commodity traders dealing with the mill should verify counterparty risk immediately. Farmers supplying cane should watch whether crushing operations continue under court-appointed oversight. Follow attachment sales, DRT rulings, and any lookout notices on directors named in the FIR.",
+    ],
+  },
+  {
+    slug: "swara-baby-q2-hygiene-revenue-december-2026",
+    title: "Swara Baby crossed ₹400 crore quarterly revenue despite thinner margins",
+    summary:
+      "Swara Baby Products Ltd reported on 23 December 2026 that consolidated revenue reached ₹407.2 crore in the September quarter, up 46% year on year, with net profit at ₹21.8 crore even as gross and EBITDA margins narrowed on higher polypropylene costs in its first results since listing on 9 December.",
+    category: "industry",
+    companyOrSector: "Consumer / Hygiene",
+    publishedAt: "2026-12-23T21:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("swara-baby-q2-hygiene-revenue-december-2026"),
+    keyTakeaways: [
+      "Adult diaper revenue rose 56% to ₹130 crore in the first half while baby diaper sales grew 13% to ₹492 crore; feminine hygiene added ₹60 crore after the December 2025 acquisition of K.A. Enterprises.",
+      "EBITDA margin slipped to 12.2% from 14% and gross margin to 27.5% from 33.5% because of resin prices, though management said contracts allow pass-through within three to six months.",
+      "IPO proceeds of ₹127.5 crore are earmarked for debt repayment, targeting leverage of about 0.39 times debt to equity from 0.90 at end-September, with CRISIL upgrading long-term credit to A stable.",
+    ],
+    body: [
+      "What's going on here?",
+      "Contract manufacturers behind private-label diapers and adult incontinence products are riding ageing demographics and organised retail shelf space. Swara Baby Products Ltd, which listed on 9 December 2026, announced maiden quarterly numbers on Wednesday 23 December showing consolidated revenue of ₹407.2 crore for the quarter ended September, up 46% year on year and the first time the company cleared ₹400 crore in a single quarter. Net profit rose 35% to ₹21.8 crore. Half-year revenue reached ₹740.1 crore with net profit at ₹38.4 crore. Adult diaper sales jumped 56% to ₹130 crore in the half, baby diapers grew 13% to ₹492 crore, and feminine hygiene contributed ₹60 crore after the K.A. Enterprises purchase closed in December 2025. Higher polypropylene prices squeezed gross margin to 27.5% from 33.5% and EBITDA margin to 12.2% from 14%, though management argued customer contracts typically reset prices within three to six months.",
+      "What does this mean?",
+      "Volume growth in adult incontinence often tracks hospital, ecommerce and modern trade channels more than glossy brand ads, so the 56% line signals underlying demand even as margins waver on raw materials. Contract manufacturers pass resin shocks through with a lag, which can make listed quarters look weak right before price increases stick. Debt paydown from IPO cash improves credit headroom for the ₹555 crore Pithampur expansion starting trial production in December and commercial output from March 2027. For category leaders such as Godrej Hygiene or multinational rivals, Swara's scale proves private-label and third-party production remain competitive routes to shelves.",
+      "Why should I care?",
+      "If you buy adult or baby hygiene brands, compare unit prices over the next two quarters to see whether resin pass-through landed. Investors in consumer IPOs should weigh margin recovery timing against capacity ramps. Parents watching FirstCry's ecosystem should note the linked supplier now carries public-market disclosure discipline. Follow December trial runs at Pithampur, management guidance on March 2027 commissioning, and whether gross margins rebound in the third quarter as management forecasts.",
+    ],
+  },
+  {
     slug: "india-gilts-oil-retreat-december-2026",
     title: "Cheaper oil pulled Indian government bond yields back below 7.25%",
     summary:
@@ -24024,6 +24144,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "maharashtra-delivery-bike-taxi-rules-december-2026": "policy",
+  "sebi-clearing-corporation-investments-december-2026": "policy",
+  "bsnl-tarun-chhabra-cmd-december-2026": "policy",
+  "cbi-laxmipathi-balaji-sugar-fraud-december-2026": "policy",
+  "swara-baby-q2-hygiene-revenue-december-2026": "markets",
   "india-gilts-oil-retreat-december-2026": "policy",
   "ongc-northeast-hydrocarbon-discoveries-december-2026": "markets",
   "bls-international-warrant-fundraise-december-2026": "companies",

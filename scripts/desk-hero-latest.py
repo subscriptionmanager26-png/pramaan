@@ -11,11 +11,26 @@ dhb = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(dhb)
 
 PAIRS = [
-    ("india-gilts-oil-retreat-december-2026", dhb.india_gilts_oil_retreat_december_2026),
-    ("ongc-northeast-hydrocarbon-discoveries-december-2026", dhb.ongc_northeast_hydrocarbon_discoveries_december_2026),
-    ("bls-international-warrant-fundraise-december-2026", dhb.bls_international_warrant_fundraise_december_2026),
-    ("ge-shipping-tanker-expansion-december-2026", dhb.ge_shipping_tanker_expansion_december_2026),
-    ("india-electric-bus-fy27-share-december-2026", dhb.india_electric_bus_fy27_share_december_2026),
+    (
+        "maharashtra-delivery-bike-taxi-rules-december-2026",
+        dhb.maharashtra_delivery_bike_taxi_rules_december_2026,
+    ),
+    (
+        "sebi-clearing-corporation-investments-december-2026",
+        dhb.sebi_clearing_corporation_investments_december_2026,
+    ),
+    (
+        "bsnl-tarun-chhabra-cmd-december-2026",
+        dhb.bsnl_tarun_chhabra_cmd_december_2026,
+    ),
+    (
+        "cbi-laxmipathi-balaji-sugar-fraud-december-2026",
+        dhb.cbi_laxmipathi_balaji_sugar_fraud_december_2026,
+    ),
+    (
+        "swara-baby-q2-hygiene-revenue-december-2026",
+        dhb.swara_baby_q2_hygiene_revenue_december_2026,
+    ),
 ]
 
 for slug, fn in PAIRS:

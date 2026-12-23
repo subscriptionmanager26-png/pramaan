@@ -5808,6 +5808,50 @@ def india_electric_bus_fy27_share_december_2026(d: ImageDraw.ImageDraw) -> None:
     d.pieslice([780, 320, 920, 460], 36, 360, fill=CREAM)
 
 
+def maharashtra_delivery_bike_taxi_rules_december_2026(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([120, 400, 440, 560], fill=BLUE)
+    d.rectangle([160, 440, 400, 520], fill=YELLOW)
+    d.rectangle([700, 380, 820, 560], fill=RED)
+    d.rectangle([880, 380, 1000, 560], fill=RED)
+    d.line([(520, 460), (680, 460)], fill=GOLD, width=4)
+    d.polygon([(640, 420), (700, 460), (640, 500)], fill=GOLD)
+    d.rectangle([1020, 300, 1140, 360], fill=BLUE)
+
+
+def sebi_clearing_corporation_investments_december_2026(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([80, 220, 460, 560], fill=BLUE)
+    d.rectangle([140, 300, 400, 360], fill=CREAM)
+    d.rectangle([700, 280, 1180, 360], fill=RED)
+    d.rectangle([700, 400, 1050, 480], fill=YELLOW)
+    d.rectangle([700, 500, 980, 560], fill=BLUE)
+    d.line([(460, 400), (680, 400)], fill=GOLD, width=4)
+
+
+def bsnl_tarun_chhabra_cmd_december_2026(d: ImageDraw.ImageDraw) -> None:
+    d.polygon([(200, 560), (300, 240), (400, 560)], fill=BLUE)
+    d.rectangle([260, 360, 340, 560], fill=RED)
+    d.ellipse([900, 320, 1080, 500], fill=YELLOW)
+    d.arc([720, 260, 1160, 540], 30, 150, fill=GOLD, width=5)
+    d.rectangle([760, 520, 1120, 560], fill=BLUE)
+
+
+def cbi_laxmipathi_balaji_sugar_fraud_december_2026(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([100, 280, 460, 560], fill=BLUE)
+    d.ellipse([220, 360, 340, 480], fill=YELLOW)
+    d.line([(500, 420), (720, 420)], fill=GOLD, width=4)
+    d.rectangle([740, 240, 1120, 560], fill=RED)
+    d.line([(800, 320), (1060, 480)], fill=CREAM, width=6)
+
+
+def swara_baby_q2_hygiene_revenue_december_2026(d: ImageDraw.ImageDraw) -> None:
+    for i, h in enumerate([140, 200, 260, 320]):
+        x = 120 + i * 90
+        d.rectangle([x, 560 - h, x + 60, 560], fill=[RED, BLUE, YELLOW, RED][i])
+    d.rectangle([640, 300, 1140, 560], fill=BLUE)
+    d.rounded_rectangle([720, 380, 1060, 520], radius=24, fill=CREAM)
+    d.rectangle([760, 420, 1020, 480], fill=YELLOW)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
