@@ -5723,6 +5723,47 @@ def idfc_chandigarh_embezzlement_chargesheet_december_2026(d: ImageDraw.ImageDra
     d.ellipse([900, 320, 1000, 420], outline=RED, width=4)
 
 
+def punjab_sind_bank_cyber_attempt_december_2026(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([80, 200, 480, 560], fill=BLUE)
+    d.rectangle([200, 360, 360, 420], fill=CREAM)
+    d.line([(520, 400), (1180, 400)], fill=GOLD, width=3)
+    d.polygon([(700, 280), (760, 400), (640, 400)], fill=RED)
+    d.ellipse([900, 260, 1060, 420], outline=YELLOW, width=6)
+
+
+def oravel_ipo_loan_prepayment_december_2026(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([100, 240, 460, 540], fill=BLUE)
+    for i, w in enumerate([920, 1040, 1120]):
+        d.rectangle([700, 400 + i * 50, w, 440 + i * 50], fill=[RED, YELLOW, BLUE][i])
+    d.line([(500, 380), (680, 380)], fill=GOLD, width=4)
+    d.polygon([(1080, 360), (1140, 400), (1080, 440)], fill=GOLD)
+
+
+def tata_capital_dollar_bond_2027_december_2026(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([80, 220, 420, 560], fill=BLUE)
+    d.ellipse([760, 300, 900, 440], fill=YELLOW)
+    d.line([(420, 380), (760, 360)], fill=GOLD, width=4)
+    d.arc([1000, 280, 1160, 520], 200, 340, fill=RED, width=8)
+    d.rectangle([1020, 200, 1080, 260], fill=RED)
+
+
+def svatantra_microfin_debut_december_2026(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([120, 280, 440, 560], fill=BLUE)
+    for i, h in enumerate([80, 120, 160, 200]):
+        x = 720 + i * 90
+        d.rectangle([x, 560 - h, x + 60, 560], fill=[YELLOW, RED, BLUE, YELLOW][i])
+    d.polygon([(300, 220), (360, 180), (420, 220)], fill=GOLD)
+
+
+def craftsman_sunbeam_asset_sale_december_2026(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([100, 300, 480, 560], fill=BLUE)
+    d.rectangle([140, 360, 440, 520], fill=CREAM)
+    d.line([(500, 420), (1150, 420)], fill=GOLD, width=4)
+    d.rectangle([700, 260, 1100, 340], fill=RED)
+    d.rectangle([700, 380, 1000, 460], fill=YELLOW)
+    d.polygon([(1100, 400), (1160, 420), (1100, 440)], fill=GOLD)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)

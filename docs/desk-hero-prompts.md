@@ -2194,6 +2194,46 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject left | Large share blocks |
 | Metaphor right | Flow arrows exiting a building tile |
 
+### `punjab-sind-bank-cyber-attempt-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Attempted breach blocked before customer loss |
+| Subject right | Public-sector bank facade |
+| Metaphor left | Broken approval chain with shield overlay |
+
+### `oravel-ipo-loan-prepayment-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Listing cash retires term debt |
+| Subject right | Hotel / hospitality block motif |
+| Metaphor left | Proceeds pipe into shrinking loan stacks |
+
+### `tata-capital-dollar-bond-2027-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Offshore NBFC funding when hedging eases |
+| Subject right | Bank / finance architecture |
+| Metaphor left | Dollar arc over MTN shelf blocks |
+
+### `svatantra-microfin-debut-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Micro lender lists at slim premium |
+| Subject right | Rural credit branch facade |
+| Metaphor left | Small ascending listing tick bars |
+
+### `craftsman-sunbeam-asset-sale-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Auto supplier rationalises plant kit |
+| Subject right | Factory silhouette in NCR corridor |
+| Metaphor left | Asset blocks crossing transaction line |
+
 ### `odisha-investment-approvals-december-2026`
 
 | Field | Value |

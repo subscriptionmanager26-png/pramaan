@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "punjab-sind-bank-cyber-attempt-december-2026",
+    title: "Punjab and Sind Bank flagged an attempted cyber attack with no loss so far",
+    summary:
+      "Punjab & Sind Bank told exchanges on 23 December 2026 it detected an attempted cybersecurity incident, said preliminary work shows no financial loss to the bank or customers, and that operations should continue while a fuller review and fixes proceed.",
+    category: "industry",
+    companyOrSector: "Banking / cybersecurity",
+    publishedAt: "2026-12-23T11:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("punjab-sind-bank-cyber-attempt-december-2026"),
+    keyTakeaways: [
+      "The public-sector lender filed on Wednesday 23 December 2026 that it had detected an attempted cyber security incident and begun a detailed assessment.",
+      "Based on preliminary review, the bank said no financial loss to itself or customers had been identified and it did not expect a material hit to business continuity.",
+      "The disclosure landed as investigators continue to trace a separate ₹92 crore fraud at Bank of Maharashtra, underscoring scrutiny on PSU payment controls.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian state-owned banks route salary, subsidy and vendor payments through core systems that criminals probe for weak approval chains. Punjab & Sind Bank Ltd said in a stock exchange filing on Wednesday 23 December 2026 that it detected an attempted cyber security incident. Management added that, on a preliminary assessment, neither the bank nor its customers had suffered identified financial loss as of the filing date. The lender did not expect a material impact on operations or business continuity but cautioned that a detailed review was underway and remedial steps were being implemented. The announcement carried no detail on whether the attempt targeted internet banking, internal treasury workflows or third-party integrations. It arrived in a week when Pune police told reporters they were questioning a dozen people over an alleged ₹92 crore cyber fraud at Bank of Maharashtra, with investigators citing layered transfers through multiple accounts.",
+      "What does this mean?",
+      "An attempted breach that stops before cash leaves usually means monitoring tools, reconciliation or staff escalation worked, but banks still incur forensic cost and regulator follow-up. PSU lenders compete for government business; repeated fraud headlines push treasury departments to demand extra dual controls and faster incident reporting even when no loss books. For Punjab & Sind Bank, proving no customer debit is only the first step. Regulators will want root-cause analysis, patch timelines and tests that similar entry points are closed. Depositors should treat the filing as a reminder to use official apps and registered numbers rather than assuming every large lender has identical controls.",
+      "Why should I care?",
+      "If you bank with Punjab & Sind or any PSU lender, watch for official SMS or email on credential resets and avoid acting on unsolicited payment approvals. Corporate treasuries paying through these banks should confirm callback procedures with relationship managers after major cyber news. Investors should separate this attempt, with no disclosed loss, from enforcement cases where money already moved. Follow supplemental exchange filings on investigation outcomes, any RBI directions on cyber hygiene, and whether the bank books one-time consulting or insurance recovery costs.",
+    ],
+  },
+  {
+    slug: "oravel-ipo-loan-prepayment-december-2026",
+    title: "Oyo's parent signalled it will prepay at least ₹2,500 crore of loans from its IPO cash",
+    summary:
+      "Oravel Stays Ltd, parent of the Oyo hotel platform, told exchanges on 23 December 2026 it issued notice to prepay term loans from initial public offering proceeds, covering at least ₹25 billion even as shares continue trading after the December listing.",
+    category: "industry",
+    companyOrSector: "Hospitality / corporate debt",
+    publishedAt: "2026-12-23T11:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("oravel-ipo-loan-prepayment-december-2026"),
+    keyTakeaways: [
+      "Oravel Stays filed on 23 December 2026 that it gave notice for prepayment of term loans funded from IPO proceeds, with a stated floor of ₹25 billion.",
+      "The company's prospectus had earmarked most of the fresh issue to repay or prepay borrowings at subsidiary Oravel Stays Singapore rather than a promoter sell-down.",
+      "Listed hospitality aggregators still carry leverage from the expansion era; using public proceeds to shrink term debt changes interest expense more than room-night growth in the near term.",
+    ],
+    body: [
+      "What's going on here?",
+      "Hotel aggregators raised private debt quickly when travel reopened; public listings are often as much about refinancing as about glamour valuations. Oravel Stays Ltd, the company behind the Oyo brand that recently began trading after a delayed initial public offering, told stock exchanges on Wednesday 23 December 2026 that it issued notice for prepayment of term loans from IPO proceeds. The filing specified prepayment of at least ₹25 billion from those proceeds. Earlier prospectus material had directed roughly ₹4,987.5 crore toward subsidiary Oravel Stays Singapore to repay or prepay specified loans, with the balance for general corporate purposes. The prepayment notice is the operational step that turns listing cash into lower gross debt on the consolidated books, assuming lenders accept the notice terms without breakage disputes.",
+      "What does this mean?",
+      "When proceeds flow straight to lenders, equity holders trade slower balance-sheet de-risking for limited near-term capex on technology or franchise incentives. Interest savings can support reported earnings per share even if room-night growth stays uneven across India and overseas markets. Hotel partners care less about bond prepayment than about timely franchise payments and inventory quality on the app. Rating analysts will recalculate net debt ratios and covenant headroom once prepayment settles. Competitors such as IHCL's digital plays and Treebo watch whether cheaper debt lets Oyo price subscriptions more aggressively.",
+      "Why should I care?",
+      "If you bought shares on listing hoping for a consumer internet growth story, track whether management channels free cash to debt reduction versus re-expansion. Franchise hotel owners should still read payment terms in contracts; prepayment at the parent does not automatically shorten their own working-capital cycles. Bond and loan investors in Oravel's offshore subsidiaries should watch acceptance notices and any prepayment penalties disclosed in footnotes. Follow quarterly results for net debt, finance cost lines, and commentary on remaining Singapore borrowings after the ₹25 billion tranche.",
+    ],
+  },
+  {
+    slug: "tata-capital-dollar-bond-2027-december-2026",
+    title: "Tata Capital is sounding out a dollar bond sale early in 2027",
+    summary:
+      "Reuters reported on 23 December 2026 that Tata Capital Ltd could open 2027 with a benchmark $500 million offshore bond if hedging costs ease, after lifting its medium-term note programme limit to $3 billion from $2 billion earlier in December.",
+    category: "industry",
+    companyOrSector: "Non-bank finance / offshore funding",
+    publishedAt: "2026-12-23T10:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("tata-capital-dollar-bond-2027-december-2026"),
+    keyTakeaways: [
+      "Two merchant bankers told Reuters on 23 December 2026 that Tata Capital is in early talks for a shorter-duration dollar issue, potentially about $500 million if pricing works.",
+      "The Tata Group flagship non-bank finance company raised its MTN shelf to $3 billion from $2 billion earlier in December 2026.",
+      "Its July 2026 dollar bond priced at 107 basis points over Treasuries with a 5.332 percent coupon, wider than its January 2025 debut spread of 92 basis points.",
+    ],
+    body: [
+      "What's going on here?",
+      "Large Indian non-bank lenders tap dollar markets when rupee funding is tight and global investors want exposure to domestic consumption credit. Reuters reported on Wednesday 23 December 2026, citing two merchant bankers who declined to be named, that Tata Capital Ltd could be among the first issuers in the new calendar year if hedging costs fall enough to make offshore borrowing attractive. The bankers floated a benchmark $500 million transaction with shorter maturity if spreads cooperate. Tata Capital did not comment to the wire service. Earlier in December 2026 the company increased the borrowing limit under its medium-term note programme to $3 billion from $2 billion, a shelf that lets it issue multiple tranches without relaunching paperwork each time. In July 2026 it raised $400 million for roughly three-and-a-half years at a spread of 107 basis points over US Treasury yields, coupon 5.3320 percent, compared with its January 2025 debut $400 million issue at 92 basis points over Treasuries and a 5.3890 percent coupon.",
+      "What does this mean?",
+      "Offshore borrowing only helps shareholders when fully hedged rupee costs beat domestic bond or bank term rates. Elevated cross-currency hedging premiums have made many Indian names pause in late 2026; a Tata Capital return would signal global appetite for investment-grade Indian NBFC paper is still open when dollars cheapen. Proceeds typically refinance dollar liabilities or fund offshore-linked assets, not retail auto loans directly, but cheaper group funding can flow through internal transfer pricing. Competing NBFCs watch Tata Capital's spread as a benchmark for their own MTN updates.",
+      "Why should I care?",
+      "If you hold Tata Capital equity through Tata Motors or other group exposures, offshore issuance is a liability management tool, not a revenue headline. Fixed-income investors abroad should compare the potential 2027 spread with July's 107 basis point print and Indian sovereign yields on a hedged basis. Borrowers in Tata's ecosystem rarely feel issuance day one, but tighter group funding can keep consumer finance rates competitive. Watch RBI forex guidance, dollar-rupee hedging quotes, Tata Capital's offer circular for maturity and use of proceeds, and whether other Indian NBFCs file MTN increases in the same window.",
+    ],
+  },
+  {
+    slug: "svatantra-microfin-debut-december-2026",
+    title: "Svatantra Microfin listed at a slim premium after its $228 million IPO",
+    summary:
+      "Advent-backed Svatantra Microfin Ltd opened on the NSE on 23 December 2026 at ₹112 against a ₹110 issue price, valuing the women-focused micro lender near ₹104.65 billion amid a cautious year for new listings.",
+    category: "industry",
+    companyOrSector: "Microfinance / listings",
+    publishedAt: "2026-12-23T10:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("svatantra-microfin-debut-december-2026"),
+    keyTakeaways: [
+      "Reuters said the stock listed at ₹112 on 23 December 2026 versus the ₹110 offer price and traded up to about 3.6 percent intraday, implying a market value near ₹104.65 billion.",
+      "The initial public offering raised about $228.2 million, including anchors such as International Finance Corporation and Norway's Government Pension Fund Global.",
+      "Assets under management stood at about ₹259.33 billion as of 30 September 2026, per offer documents cited on the wire.",
+    ],
+    body: [
+      "What's going on here?",
+      "Micro lenders need equity when loan books outgrow deposit channels and regulators demand thicker capital against unsecured rural portfolios. Svatantra Microfin Ltd, backed by private equity firm Advent, began trading on India's National Stock Exchange on Wednesday 23 December 2026 after completing a $228.2 million initial public offering. Reuters reported the shares listed at ₹112 compared with the ₹110 issue price set earlier in the month, rising as much as about 3.6 percent in early deals and valuing the company near ₹104.65 billion at those prints. Anchor investors had already committed about ₹6.31 billion ahead of the retail book, including International Finance Corporation and Norway's Government Pension Fund Global. Offer documents cited on the wire put assets under management at about ₹259.33 billion as of 30 September 2026. The deal combined a fresh issue with an offer for sale by existing shareholders.",
+      "What does this mean?",
+      "A modest listing premium in late 2026 suggests investors priced microfinance risk cautiously after years of regulatory tightening on joint-liability groups and sharper competition among non-bank finance companies. Proceeds give Svatantra room to grow in geographies where it pitches loans to women entrepreneurs, but public-market discipline will show up in credit-cost ratios and collection efficiency each quarter. Peer lenders MUFIN, CreditAccess Grameen and Equitas watch the debut as a comp for their own valuations. Banks chasing priority-sector quotas may partner or compete harder depending on how Svatantra's cost of funds shifts post-listing.",
+      "Why should I care?",
+      "If you borrow from microfinance institutions, listing does not by itself change your EMI, but it can affect how aggressively a lender pursues new districts. Investors should read the prospectus risks on borrower over-indebtedness, regulatory caps and collection practices before chasing small post-listing pops. Policymakers tracking financial inclusion will watch whether Svatantra's growth stays rural-focused or tilts toward larger ticket urban loans. Follow quarterly asset-quality disclosures, provisioning trends, and any RBI circular changes on microfinance pricing that hit listed names together.",
+    ],
+  },
+  {
+    slug: "craftsman-sunbeam-asset-sale-december-2026",
+    title: "Craftsman Automation's subsidiary will sell three plant asset bundles for ₹55 crore",
+    summary:
+      "Craftsman Automation Ltd said on 22 December 2026 that subsidiary Sunbeam Lightweighting Solutions will sell identified machinery at Bawal, Tapukara and Salarpur plants to Global Autotech Ltd for ₹55 crore, targeting completion by 7 January 2027 as part of a manufacturing rationalisation.",
+    category: "industry",
+    companyOrSector: "Auto components",
+    publishedAt: "2026-12-23T09:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("craftsman-sunbeam-asset-sale-december-2026"),
+    keyTakeaways: [
+      "Sunbeam Lightweighting Solutions' board approved on 22 December 2026 an agreement to sell itemised plant and machinery in three Delhi-NCR corridor locations for ₹55 crore.",
+      "Buyer Global Autotech Ltd is not a related party; the deal covers identified assets rather than an entire business division.",
+      "Craftsman framed the move as optimising resource use and improving operational efficiency across Sunbeam's footprint.",
+    ],
+    body: [
+      "What's going on here?",
+      "Auto-component makers along the Delhi-NCR corridor built capacity for passenger and commercial vehicle clients during the last demand upcycle; not every line earns its keep when OEM mix shifts. Craftsman Automation Ltd told exchanges on the evening of Monday 22 December 2026 that its wholly owned subsidiary Sunbeam Lightweighting Solutions Ltd agreed to sell identified plant and machinery, equipment and related assets at manufacturing facilities in Bawal, Tapukara and Salarpur to Global Autotech Ltd for ₹55 crore. Sunbeam's board approved the transaction the same day. The filing said completion is expected by 7 January 2027. The assets are sold on an itemised basis and do not amount to disposal of a full business unit. Global Autotech is outside Craftsman's promoter group and is not a related party. Management described the sale as part of an ongoing strategic review to rationalise manufacturing, improve efficiencies and cut costs.",
+      "What does this mean?",
+      "Asset sales release cash and floor space without necessarily shrinking revenue if retained operations pick up slack on other lines. Buyers like Global Autotech gain installed equipment faster than greenfield builds, useful when OEMs award aluminium or lightweighting programmes with short lead times. For Craftsman shareholders, ₹55 crore is modest against the group's market capitalisation but signals willingness to exit underused pockets rather than carry depreciation indefinitely. Competitors in lightweighting and precision machining will watch whether Craftsman redirects savings into newer programmes or returns cash via balance-sheet management.",
+      "Why should I care?",
+      "If you supply or purchase parts from Sunbeam sites in Haryana and Rajasthan, confirm which production lines remain and whether tooling transfers affect your purchase orders after January 2027. Investors should treat the deal as portfolio housekeeping until management quantifies margin impact in results. OEM customers may re-bid volumes if capacity shifts between plants. Watch completion filings in early January 2027, any follow-on Sunbeam restructuring announcements, and Craftsman's capex guidance on the next earnings call.",
+    ],
+  },
+  {
     slug: "odisha-investment-approvals-december-2026",
     title: "Odisha cleared 37 projects worth ₹84,614 crore in one sitting",
     summary:
@@ -23784,6 +23904,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "punjab-sind-bank-cyber-attempt-december-2026": "policy",
+  "oravel-ipo-loan-prepayment-december-2026": "companies",
+  "tata-capital-dollar-bond-2027-december-2026": "markets",
+  "svatantra-microfin-debut-december-2026": "markets",
+  "craftsman-sunbeam-asset-sale-december-2026": "companies",
   "odisha-investment-approvals-december-2026": "policy",
   "lloyds-metals-panguna-copper-december-2026": "companies",
   "idfc-chandigarh-embezzlement-chargesheet-december-2026": "policy",
