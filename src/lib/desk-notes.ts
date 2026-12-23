@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-gilts-oil-retreat-december-2026",
+    title: "Cheaper oil pulled Indian government bond yields back below 7.25%",
+    summary:
+      "Reuters reported on 23 December 2026 that the 6.94% 2036 benchmark gilt settled at 7.2417% after Brent crude fell 3.4% to about $90.7 a barrel, while the RBI rejected bids on a longer treasury-bill auction and banking liquidity stayed above ₹3.5 trillion in deficit.",
+    category: "industry",
+    companyOrSector: "Sovereign debt / oil",
+    publishedAt: "2026-12-23T17:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-gilts-oil-retreat-december-2026"),
+    keyTakeaways: [
+      "The benchmark 6.94% 2036 gilt yield closed at 7.2417% on Wednesday, down about four basis points after failing to break its 100-day moving average near 7.2960%, Reuters said.",
+      "Brent crude futures fell 3.4% in Asian trade to $90.7 a barrel after the US president said there were no immediate plans for military action against Iran.",
+      "The RBI rejected bids for longer-duration treasury bills as borrowing costs stayed elevated, while the banking-system liquidity shortfall remained above ₹3.5 trillion, near record levels.",
+    ],
+    body: [
+      "What's going on here?",
+      "India imports most of its crude. When global oil prices jump, traders usually demand a higher yield on long government bonds to cover inflation and currency risk. On Wednesday 23 December 2026, Reuters reported that Indian sovereign bonds rallied as Brent crude slid. The 6.94% 2036 benchmark ended at a yield of 7.2417%, down about four basis points, after buyers returned once the yield could not clear a 100-day average near 7.2960%. The move followed a 3.4% drop in Brent futures to roughly $90.7 a barrel after the US president said no immediate military action against Iran was planned. Separately, the Reserve Bank of India rejected bids at a longer treasury-bill auction, a signal that New Delhi is reluctant to lock in high short-term borrowing costs. Even with the bond bounce, overnight money markets still showed a banking liquidity deficit above ₹3.5 trillion, close to recent peaks.",
+      "What does this mean?",
+      "For households, the link is indirect but real. Cheaper oil eases pressure on petrol and diesel pump bills and on freight surcharges, which feeds into food and goods inflation over a few months. That can give the RBI slightly more room before the next rate step, though fixed-income managers quoted in the Reuters piece still expect another 25 to 50 basis points of tightening after 75 basis points already delivered in 2026. Bond funds benefited from the one-day yield drop, but persistent liquidity strain keeps short-end rates sticky. Borrowers on floating home loans tied to repo benchmarks may not feel relief until policy rates actually pause.",
+      "Why should I care?",
+      "If you own gilt mutual funds or long-duration bonds, watch whether oil stays softer after the Middle East headlines fade. Home buyers comparing loan offers should still shop around; banks often lag RBI moves by weeks. Policy readers should track RBI open-market operations and forex swaps meant to inject durable liquidity, plus the next inflation print that could reset the rate path. A renewed oil spike could unwind Wednesday's yield dip quickly.",
+    ],
+  },
+  {
+    slug: "ongc-northeast-hydrocarbon-discoveries-december-2026",
+    title: "ONGC reported fresh oil in Assam and gas in Tripura from two test wells",
+    summary:
+      "Oil and Natural Gas Corporation Ltd told exchanges on 23 December 2026 it notified the Directorate General of Hydrocarbons of commercial oil at Rudrasagar-213 in Assam and commercial gas at Baramura-42 in Tripura after initial production tests in the Assam-Arakan Basin.",
+    category: "industry",
+    companyOrSector: "Oil and gas / Northeast",
+    publishedAt: "2026-12-23T17:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("ongc-northeast-hydrocarbon-discoveries-december-2026"),
+    keyTakeaways: [
+      "Exploratory well Rudrasagar-213 in Assam flowed commercial oil from the Tura Formation, which ONGC said was the first commercial oil from that formation in the Rudrasagar structure.",
+      "Well Baramura-42 in Tripura's West Tripura area flowed commercial gas from the Upper Bhuban Formation, opening the relatively underexplored North Baramura structure.",
+      "Both finds were reported to the Directorate General of Hydrocarbons and positioned as candidates for further development and faster gas monetisation in the Northeast.",
+    ],
+    body: [
+      "What's going on here?",
+      "India still imports most of its oil and gas, so onshore discoveries in the Northeast matter for energy security and for state economies that host pipelines and small industries. ONGC Ltd filed with stock exchanges on Wednesday 23 December 2026 that it made two notified hydrocarbon discoveries in the Assam-Arakan Basin. In Assam, exploratory well Rudrasagar-213 at the Rudrasagar field produced commercial quantities of oil during initial testing from the Tura Formation. The company said this was the first time that formation had delivered commercial oil in that structure. In Tripura, exploratory well Baramura-42 in the West Tripura petroleum mining lease area yielded commercial natural gas from the Upper Bhuban Formation. ONGC argued integrated geological, petrophysical and production-testing work supports gas potential in the North Baramura structure, which it described as relatively underexplored.",
+      "What does this mean?",
+      "A discovery filing is not production tomorrow. It starts appraisal wells, reserve certification and discussions on pipelines or local users. For gas in Tripura, quicker monetisation could feed city gas networks or power plants in a region that has struggled with evacuation bottlenecks. For Assam oil, success in a new formation can justify more drilling rigs and service contracts in mature fields. The finds do little alone to close India's import gap, but they help ONGC defend capex budgets and partnership talks with state governments. Competitors such as Oil India Ltd watch whether ONGC accelerates northeast spending at their expense.",
+      "Why should I care?",
+      "If you live in the Northeast, more local gas can mean steadier industrial fuel supply when connectivity improves. Investors in ONGC should treat the news as option value on future reserves, not an immediate earnings bump. Policy watchers should follow DGH reserve estimates, environmental clearances and any budget support for northeast pipeline links. Track follow-up appraisal results and capex guidance in ONGC's next investor presentation.",
+    ],
+  },
+  {
+    slug: "bls-international-warrant-fundraise-december-2026",
+    title: "BLS International approved a ₹975 crore raise despite holding more than ₹1,550 crore in cash",
+    summary:
+      "BLS International Services Ltd said on 23 December 2026 its board cleared up to ₹975 crore via convertible warrants and debentures at ₹242 apiece, with promoter Diwakar Aggarwal subscribing to ₹160 crore of warrants, as it pursues overseas visa outsourcing deals and domestic digital mandates.",
+    category: "industry",
+    companyOrSector: "Outsourcing / capital markets",
+    publishedAt: "2026-12-23T16:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bls-international-warrant-fundraise-december-2026"),
+    keyTakeaways: [
+      "The board approved 2.66 crore fully convertible warrants worth up to ₹645 crore and 1.36 crore optionally convertible debentures for ₹330 crore, both priced at ₹242, alongside a shareholder vote set for 15 January 2027.",
+      "Reporting ahead of the filing cited about ₹1,556 crore net cash on the books and a ₹2,500 crore investment plan over four to five years for government contracts and digital services.",
+      "Visa applications processed rose to 44.1 lakh in FY26 from 37.5 lakh in FY25, while net revenue per application increased to ₹3,302 from ₹2,903, the company said.",
+    ],
+    body: [
+      "What's going on here?",
+      "Visa outsourcing firms earn fees for every passport and appointment handled for foreign governments. BLS International Services Ltd, which runs consular counters across dozens of countries, told exchanges on Tuesday 23 December 2026 that its board approved a fundraise of up to ₹975 crore even though market reporting already placed net cash near ₹1,556 crore. The package includes 2.66 crore fully convertible warrants worth up to ₹645 crore and 1.36 crore optionally convertible debentures for ₹330 crore, each priced at ₹242. Debentures carry a 5 percent annual coupon over 18 months. Promoter Diwakar Aggarwal committed to ₹160 crore of the warrants, with institutional names such as TIMF Holdings and Capri Global Ventures in the investor list disclosed to exchanges. Management has talked about a ₹2,500 crore investment roadmap over four to five years spanning overseas visa acquisitions and Indian digital citizen services, including the earlier Atyati Technologies deal and a large UIDAI mandate.",
+      "What does this mean?",
+      "Raising equity-style capital while sitting on cash usually signals upcoming acquisition cheques or a desire to lock in strategic investors before bidding for large government tenders. BLS earns high margins on visa processing but its faster-growing digital segment still posted mid-single-digit EBITDA margins in recent quarters, so fresh money may fund scale before profitability catches up. Warrants dilute only on conversion, yet they telegraph confidence from both promoters and institutions. For travelers, the operational impact is indirect: more capital could mean more service centres if BLS wins renewals in Europe and North America, but fees and wait times still follow embassy rules.",
+      "Why should I care?",
+      "Shareholders should read the January 2027 vote notice for dilution math and use-of-proceeds detail, especially whether cash pays for acquisitions or shores up low-margin digital bets. Competitors in visa and authentication services will watch BLS's bid pipeline on the estimated $1-2 billion contract renewal window management highlighted. If you hold small-cap outsourcing names, compare margin structure versus BLS's visa core before chasing the same theme. Follow shareholder approval outcomes, any acquisition announcements, and quarterly digital margin trends.",
+    ],
+  },
+  {
+    slug: "ge-shipping-tanker-expansion-december-2026",
+    title: "Great Eastern Shipping is adding tankers while selling a 19-year-old product carrier",
+    summary:
+      "The Great Eastern Shipping Company Ltd filed on 23 December 2026 that it ordered two new medium-range tankers and one Suezmax newbuild, bought a 2013-built second-hand MR tanker, and agreed to sell its 2007-built MR vessel Jag Pushpa for delivery in the fourth quarter of FY27.",
+    category: "industry",
+    companyOrSector: "Shipping / tankers",
+    publishedAt: "2026-12-23T16:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("ge-shipping-tanker-expansion-december-2026"),
+    keyTakeaways: [
+      "Contracts include two 50,000-deadweight-tonne MR newbuildings plus a Suezmax newbuild slated for the second half of FY29 and a 2013-built second-hand MR acquisition expected to close in Q4 FY27.",
+      "The company will sell the 2007-built MR tanker Jag Pushpa, about 47,400 dwt, to an unaffiliated buyer with delivery also targeted for Q4 FY27.",
+      "An exchange filing on 21 December 2026 listed an owned fleet of 43 vessels, about 3.46 million dwt, with capacity utilisation near 100 percent.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian refiners import crude and export products; product tankers earn when those flows stay strong and day rates hold up. Great Eastern Shipping Company Ltd, India's largest private ocean carrier, filed on Wednesday 23 December 2026 a bundle of fleet moves. It contracted two new-building medium-range tankers of 50,000 deadweight tonnes each, a Suezmax newbuild for delivery in the second half of FY29, and a 2013-built second-hand MR tanker expected to close in Q4 FY27. At the same time it agreed to sell the 2007-built MR vessel Jag Pushpa, capacity about 47,400 dwt, to a third party for delivery in the same quarter. Management has said consolidated cash topped ₹8,000 crore in November and that it would deploy reserves when second-hand prices cooled from 2025 peaks. A 21 December fleet update counted 43 owned vessels totalling about 3.46 million dwt with utilisation close to full.",
+      "What does this mean?",
+      "Mixing newbuild orders with a younger second-hand buy while scrapping an ageing MR hull is a classic renewal strategy: lock in yard slots for 2029 delivery while swapping near-term capacity. Successful execution depends on freight rates during delivery years and on yard execution risk. For India's energy supply chain, more product tankers improve flexibility when refinery maintenance or monsoon demand spikes hit coastal movements. Investors gain leveraged exposure to global clean petroleum product shipping cycles without importing crude directly.",
+      "Why should I care?",
+      "If you hold GE Shipping shares, model how much cash the Jag Pushpa sale brings and whether newbuild pre-delivery instalments strain the ₹8,000 crore buffer executives cited. Shippers and refiners should note more Indian-owned MR capacity entering FY27. Macro readers can treat the orders as a signal that management sees multiyear product tanker demand above last year's fear of peak asset prices. Watch freight rate commentary in quarterly calls, delivery schedules, and any disclosed purchase consideration for the second-hand MR.",
+    ],
+  },
+  {
+    slug: "india-electric-bus-fy27-share-december-2026",
+    title: "Electric buses were one in ten new bus registrations in the first eight months of FY27",
+    summary:
+      "Market reporting on 23 December 2026 cited Ministry of Heavy Industries official Hanif Qureshi saying battery-electric buses made up 10.01% of new bus sales in FY27 so far, with 5,291 e-buses registered in eight months, lifting shares of manufacturers such as JBM Auto and Olectra Greentech in the session.",
+    category: "industry",
+    companyOrSector: "Electric mobility / buses",
+    publishedAt: "2026-12-23T16:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-electric-bus-fy27-share-december-2026"),
+    keyTakeaways: [
+      "Additional Secretary Hanif Qureshi, who heads the National Automotive Board, said electric buses accounted for 10.01% of new bus sales in FY27 through eight months, with 5,291 units registered.",
+      "The statistic circulated as state transport undertakings continue procuring under central incentive schemes and tenders tied to city fleet modernisation.",
+      "Exchange-traded bus makers including JBM Auto Ltd and Olectra Greentech Ltd rose sharply on 23 December as the comment brought the segment back into focus.",
+    ],
+    body: [
+      "What's going on here?",
+      "City commuters feel bus policy through fares, reliability and air quality long before they read a stock ticker. On Wednesday 23 December 2026, market wraps quoted Hanif Qureshi, additional secretary at the Ministry of Heavy Industries and CEO of the National Automotive Board, giving a snapshot of electric bus adoption. He said battery-electric buses represented 10.01 percent of all new bus sales in financial year 2027 so far, with 5,291 electric buses registered in the first eight months. The remark landed as several state transport units run consolidated tenders and as Delhi and other metros expand zero-emission fleet targets. Listed manufacturers such as JBM Auto Ltd and Olectra Greentech Ltd rallied the same session as traders tied the policy update to order books.",
+      "What does this mean?",
+      "One in ten new buses is still small in absolute terms, but the share shows incentives and total-cost-of-ownership math are working for some routes. Electric buses cost more upfront; operators need grants, concessional finance or high-utilisation corridors to make the sums work. Component suppliers for batteries, motors and thermal systems benefit when procurement batches grow. Diesel bus makers must compete on operating cost disclosures in every tender. Passengers may see quieter rides on upgraded city lines, yet nationwide penetration depends on charging depots and grid connections at depots, not factory output alone.",
+      "Why should I care?",
+      "If your city is renewing its fleet, ask whether tenders specify range, charging infrastructure and local maintenance. Investors should separate policy-driven order spikes from sustainable margins after subsidies taper. Commuters in polluted corridors should watch which routes actually switch to electric kits versus pilot lines. Follow state transport tender awards, FAME or replacement scheme budget outlays, and quarterly order intake at major OEMs.",
+    ],
+  },
+  {
     slug: "punjab-sind-bank-cyber-attempt-december-2026",
     title: "Punjab and Sind Bank flagged an attempted cyber attack with no loss so far",
     summary:
@@ -23904,6 +24024,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-gilts-oil-retreat-december-2026": "policy",
+  "ongc-northeast-hydrocarbon-discoveries-december-2026": "markets",
+  "bls-international-warrant-fundraise-december-2026": "companies",
+  "ge-shipping-tanker-expansion-december-2026": "companies",
+  "india-electric-bus-fy27-share-december-2026": "policy",
   "punjab-sind-bank-cyber-attempt-december-2026": "policy",
   "oravel-ipo-loan-prepayment-december-2026": "companies",
   "tata-capital-dollar-bond-2027-december-2026": "markets",

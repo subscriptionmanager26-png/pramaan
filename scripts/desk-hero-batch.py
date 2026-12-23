@@ -5764,6 +5764,50 @@ def craftsman_sunbeam_asset_sale_december_2026(d: ImageDraw.ImageDraw) -> None:
     d.polygon([(1100, 400), (1160, 420), (1100, 440)], fill=GOLD)
 
 
+def india_gilts_oil_retreat_december_2026(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([80, 240, 420, 560], fill=BLUE)
+    d.polygon([(160, 520), (260, 380), (360, 520)], fill=RED)
+    d.ellipse([720, 320, 900, 500], fill=YELLOW)
+    d.line([(420, 420), (720, 460)], fill=GOLD, width=4)
+    d.rectangle([980, 280, 1140, 520], fill=RED)
+    for y in range(300, 500, 40):
+        d.line([(1000, y), (1120, y)], fill=CREAM, width=2)
+
+
+def ongc_northeast_hydrocarbon_discoveries_december_2026(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([100, 380, 460, 560], fill=BLUE)
+    d.ellipse([200, 300, 360, 420], fill=YELLOW)
+    d.line([(520, 440), (1100, 440)], fill=GOLD, width=3)
+    d.polygon([(800, 360), (900, 300), (1000, 360), (1000, 520), (800, 520)], fill=RED)
+    d.ellipse([840, 400, 880, 440], fill=CREAM)
+
+
+def bls_international_warrant_fundraise_december_2026(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([80, 220, 440, 560], fill=BLUE)
+    d.rectangle([160, 300, 360, 380], fill=YELLOW)
+    d.rectangle([700, 280, 1180, 360], fill=RED)
+    d.rectangle([700, 400, 1050, 480], fill=BLUE)
+    d.rectangle([700, 500, 980, 560], fill=YELLOW)
+    d.ellipse([1000, 420, 1140, 540], fill=CREAM)
+
+
+def ge_shipping_tanker_expansion_december_2026(d: ImageDraw.ImageDraw) -> None:
+    d.polygon([(120, 480), (300, 320), (480, 480)], fill=BLUE)
+    d.rectangle([300, 320, 340, 480], fill=INK)
+    d.polygon([(700, 520), (900, 400), (1100, 520)], fill=RED)
+    d.line([(520, 420), (700, 460)], fill=GOLD, width=4)
+    d.rectangle([980, 260, 1160, 340], fill=YELLOW)
+
+
+def india_electric_bus_fy27_share_december_2026(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([120, 360, 520, 560], fill=BLUE)
+    d.rectangle([160, 400, 480, 520], fill=CREAM)
+    d.rectangle([200, 440, 440, 500], fill=YELLOW)
+    d.ellipse([760, 300, 940, 480], fill=RED)
+    d.pieslice([780, 320, 920, 460], 0, 36, fill=YELLOW)
+    d.pieslice([780, 320, 920, 460], 36, 360, fill=CREAM)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)

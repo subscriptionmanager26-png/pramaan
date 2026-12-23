@@ -2258,6 +2258,46 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Generic bank facade |
 | Metaphor left | Split arrow from vault to gold counter |
 
+### `india-gilts-oil-retreat-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Cheaper oil eases pressure on long bond yields |
+| Subject right | Generic bond coupon strip / yield curve |
+| Metaphor left | Barrel silhouette fading behind a strengthening rupee motif |
+
+### `ongc-northeast-hydrocarbon-discoveries-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Fresh onshore oil and gas options in the Northeast |
+| Subject right | Stylised drilling rig / basin map |
+| Metaphor left | Twin flow pipes for oil and gas |
+
+### `bls-international-warrant-fundraise-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Visa outsourcer raises equity despite cash on hand |
+| Subject right | Passport / consular counter motif |
+| Metaphor left | Warrant certificates feeding acquisition blocks |
+
+### `ge-shipping-tanker-expansion-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Tanker fleet renewal via newbuilds and second-hand buys |
+| Subject right | Product tanker silhouette |
+| Metaphor left | Older hull exiting as new hull enters |
+
+### `india-electric-bus-fy27-share-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Electric buses reach double-digit share of new registrations |
+| Subject right | Stylised city bus silhouette |
+| Metaphor left | Pie wedge at one-tenth share |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.
