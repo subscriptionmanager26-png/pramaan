@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "upi-mdr-deferral-december-2026",
+    title: "Delhi has still not fixed a start date for UPI fees on large merchant payments",
+    summary:
+      "Minister of State for Finance Pankaj Chaudhary told the Rajya Sabha on 24 December 2026 that implementation of merchant discount rates on eligible UPI transactions remains deferred with no revised timeline, halting a fee stream payment firms had modelled into FY28 earnings.",
+    category: "industry",
+    companyOrSector: "Payments / Policy",
+    publishedAt: "2026-12-24T17:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("upi-mdr-deferral-december-2026"),
+    keyTakeaways: [
+      "NPCI had proposed charging 0.4 percent on person-to-merchant UPI payments above ₹2,000, capped at ₹300, while keeping small tickets and person-to-person transfers free.",
+      "Paytm, Pine Labs and MobiKwik shares fell sharply on 24 December after Chaudhary confirmed the rollout is postponed without announcing when charges would begin.",
+      "Brokerages had estimated a ₹5,000 crore to ₹10,000 crore annual fee pool for the ecosystem once MDR took effect; merchants and trader groups opposed the change ahead of state elections.",
+    ],
+    body: [
+      "What's going on here?",
+      "For years UPI rides have been free at the checkout, with banks and fintechs absorbing processing cost to win volume. In September 2026 the National Payments Corporation of India floated a framework to let acquirers charge merchants on larger retail payments while protecting low-value and P2P traffic. The plan set 0.4 percent on eligible person-to-merchant transfers above ₹2,000, with a ₹300 cap on very large tickets, and a separate slim rate on certain capital-market payments. Implementation was first pushed past the Diwali shopping peak and traders warned against raising costs before assembly polls. On Thursday 24 December 2026, Minister of State for Finance Pankaj Chaudhary answered a Rajya Sabha question by saying MDR implementation stays deferred and gave no new start date. He noted NPCI informed the government that the UPI and Services Steering Committee had decided applicability and mechanics, but execution is on hold. Listed payment aggregators that had told investors MDR could lift margins fell in early trade, with MobiKwik, Pine Labs and Paytm parent One 97 Communications among the sharper movers.",
+      "What does this mean?",
+      "Payment apps built FY28 models assuming they could retain a slice of merchant fees after paying banks and network partners. Delay keeps checkout economics unchanged for kirana shops and malls, which trader associations wanted, but it also leaves fintechs hunting other monetisation such as credit and devices. Merchants still pay card MDR; only the proposed UPI lane remains in limbo. For consumers, everyday UPI under ₹2,000 stays free under the draft framework, though nothing prevents a future circular from changing thresholds. Election calendars and merchant politics, not technical readiness alone, are pacing the switch.",
+      "Why should I care?",
+      "If you run a store, do not budget for new UPI surcharge lines until a fresh government notification names a date. Investors in payment stocks should rework earnings sheets that baked in MDR from early 2027. Shoppers can keep using UPI on big-ticket purchases without an added merchant pass-through for now. Watch the next NPCI circular, any revised timeline after state elections, and quarterly commentary from Paytm, PhonePe and bank-owned apps on alternative revenue.",
+    ],
+  },
+  {
+    slug: "india-auto-retail-three-crore-cafe-december-2026",
+    title: "Indian dealers sold more than three crore vehicles in 2026 despite tighter fuel rules ahead",
+    summary:
+      "FADA said retail automobile sales crossed 30 million units in calendar 2026 before December was counted, while SIAM data through November showed double-digit growth across cars, two-wheelers and commercial vehicles as CAFE-3 efficiency norms take effect from 1 April 2027.",
+    category: "industry",
+    companyOrSector: "Automobiles / Consumer",
+    publishedAt: "2026-12-24T17:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-auto-retail-three-crore-cafe-december-2026"),
+    keyTakeaways: [
+      "Federation of Automobile Dealers Association president Sai Giridhar said India touched the 30 million retail-unit mark for the first time in a calendar year, with full-year retail likely near 3.3 to 3.35 crore units.",
+      "SIAM reported January-November passenger vehicle wholesales up 19.9 percent and two-wheelers up 17.7 percent; electric two-wheeler registrations topped 20 lakh in the same window.",
+      "Corporate Average Fuel Economy phase-three rules, notified in September 2026, begin 1 April 2027 and push manufacturers toward hybrids, CNG, electrics and cleaner combustion fleets.",
+    ],
+    body: [
+      "What's going on here?",
+      "GST cuts, easier finance and recovering rural demand pulled more Indians into showrooms through 2026. Reporting on 24 December, PTI quoted Federation of Automobile Dealers Association president Sai Giridhar saying retail sales crossed three crore vehicles in a calendar year for the first time even before December numbers landed, with the full year potentially closing at 3.3 to 3.35 crore units and roughly 15 percent growth. Society of Indian Automobile Manufacturers data through November showed passenger vehicle wholesales up 19.9 percent to 49.1 lakh units, two-wheelers up 17.7 percent to 2.2 crore, and commercial vehicles rising about 22 percent in the first nine months of the fiscal year. Electric penetration strengthened, with more than 3.3 lakh electric cars and over 20 lakh electric two-wheelers registered in eleven months. The milestone arrives as the industry prepares for Corporate Average Fuel Economy phase-three standards effective 1 April 2027, which set multi-year efficiency targets and encourage mixed powertrain portfolios.",
+      "What does this mean?",
+      "Affirming consumption shows up as higher unit counts, not only premium SUVs. Entry-level cars and two-wheelers rebounded after GST rationalisation, while electric three-wheelers captured a majority share within their category. CAFE-3 adds compliance cost: executives from Tata Motors Passenger Vehicles, Hyundai Motor India and others told PTI they will lean on CNG, hybrids and battery electrics to meet fleet averages, with industry growth moderating toward 6 to 8 percent in 2027 after the strong 2026 base. Dealers benefit from volume but face working-capital strain if manufacturers preload inventories before rule changes.",
+      "Why should I care?",
+      "If you plan a vehicle purchase in early 2027, compare offers across powertrains because model mixes will shift quickly ahead of April compliance deadlines. Fleet buyers should ask OEMs how CAFE credits and penalties flow into lease quotes. Investors should separate one-time GST stimulus from structural EV adoption trends in SIAM and FADA monthly releases. Watch Bharat Mobility Expo launches in February, monsoon-linked rural two-wheeler data, and any revision to hybrid GST rates that executives flagged as a demand lever.",
+    ],
+  },
+  {
+    slug: "swan-defence-wilson-cargo-ships-december-2026",
+    title: "Swan Defence won a Norwegian order for four methanol-ready cargo ships",
+    summary:
+      "Swan Defence and Heavy Industries Ltd said on 24 December 2026 that Wilson ASA hired it to build four 9,000-tonne dry cargo vessels at Pipavav with hybrid propulsion and methanol-ready engines, in an export contract valued up to about ₹1,500 crore.",
+    category: "industry",
+    companyOrSector: "Shipbuilding / Exports",
+    publishedAt: "2026-12-24T17:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("swan-defence-wilson-cargo-ships-december-2026"),
+    keyTakeaways: [
+      "Each 125-metre vessel will carry about 12,600 cubic metres of cargo, classified to DNV standards with dual-fuel main engines and hybrid operating modes.",
+      "Wilson ASA said the quartet will be the largest ships in its short-sea fleet; first delivery is due within 27 months with subsequent hulls at regular intervals.",
+      "The company described the deal as its fifth export order in twelve months, adding to ammonia dual-fuel bulk carriers and LNG-ready chemical tankers in the order book.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian commercial shipyards are chasing European short-sea orders as owners seek fuel-efficient hulls ahead of tighter emissions rules. Swan Defence and Heavy Industries Ltd, which runs the former Pipavav yard in Gujarat, announced on Thursday 24 December 2026 that Norway's Wilson ASA contracted four 9,000 deadweight tonne dry cargo ships based on a Conoship International design. The deal sits in the exchange disclosure bucket between ₹751 crore and ₹1,500 crore. Vessels will measure roughly 125 metres by 17 metres, with about 12,600 cubic metres of hold capacity, dual-fuel engines that can burn marine gas oil today and provisions for methanol later, plus hybrid power options. Wilson will take the largest ships in its fleet. SDHI said first delivery is slated within 27 months. Management called it the fifth straight export win over the past year.",
+      "What does this mean?",
+      "Export orders give yards predictable workloads beyond domestic defence programmes and spread currency risk across European charterers. Methanol-ready kits cost more upfront but let owners adapt as green fuel supply matures in North Sea ports. For Pipavav, bundling hybrid systems and commercial classification experience helps compete with Vietnamese and Chinese builders on short-sea segments. Steel suppliers, engine importers and Gujarat port logistics firms see knock-on demand during the 27-month build cycle.",
+      "Why should I care?",
+      "If you follow industrial employment in coastal Gujarat, track hiring and subcontract awards as steel cutting begins. Investors comparing shipbuilding names should read progress payments and currency clauses rather than headline order value alone. Logistics analysts watching European short-sea rates may see Wilson add capacity on intra-Nordic routes once ships deliver. Follow SDHI exchange disclosures on milestone billing, any financing guarantees, and Wilson fleet deployment announcements.",
+    ],
+  },
+  {
+    slug: "hindalco-gujarat-copper-value-chain-december-2026",
+    title: "Hindalco signed new Gujarat pacts to expand copper smelting, foil and recycling",
+    summary:
+      "Hindalco Industries Ltd agreed with the Gujarat government on 24 December 2026 to add smelter, refinery, rod, foil and secondary recycling capacity across Dahej, Bharuch and Vadodara sites, targeting commissioning between 2029 and 2032 as electrification lifts copper demand.",
+    category: "industry",
+    companyOrSector: "Metals / Copper",
+    publishedAt: "2026-12-24T16:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("hindalco-gujarat-copper-value-chain-december-2026"),
+    keyTakeaways: [
+      "Memorandums signed at Gandhinagar build on Birla Copper's existing 500,000-tonne smelter complex at Dahej and the continuous cast rod plant acquired at Asoj near Vadodara.",
+      "Planned phases include a new smelter and refinery, copper foil for electronics, rod capacity and phase-two e-waste and secondary copper recycling.",
+      "Reporting tied the move to rising copper use in power grids, renewable equipment, electric vehicles and construction wiring.",
+    ],
+    body: [
+      "What's going on here?",
+      "India still imports significant refined copper even as transmission and EV investments accelerate. Hindalco Industries Ltd, part of the Aditya Birla Group, signed a set of investment agreements with the Gujarat government on Thursday 24 December 2026 covering Dahej, Pakhajan in Bharuch district and Waghodia near Vadodara. The plans span a new smelter and refinery, downstream copper rod and foil manufacturing, and a second phase of e-waste and secondary copper recycling, plus an inner-groove plant expansion mentioned in trade coverage. Commissioning is targeted between 2029 and 2032. The deals extend Birla Copper's Dahej integrated site, among the world's largest single-location smelters, and the Asoj continuous cast rod and wire unit Hindalco bought from Polycab in 2021. Chief Minister Bhupendra Patel witnessed the signings alongside other industrial memorandums in chemicals, semiconductors and defence components.",
+      "What does this mean?",
+      "Vertical integration lets Hindalco capture margin from cathode through foil used in batteries and electronics, not only bulk rod sold to cable makers. Recycling phases reduce dependence on imported concentrate when scrap collection ramps up. Long lead times mean prices visible in 2026 wires reflect current capacity; the payoff arrives late in the decade if execution stays on track. Cable, transformer and EV OEM procurement teams may eventually see more domestic foil supply, easing import logistics risk.",
+      "Why should I care?",
+      "If you procure copper rod or foil for manufacturing, monitor Hindalco's capex disclosures for qualification timelines on new lines. Investors in metal names should model dispersed project spend rather than immediate earnings accretion. Grid and renewable developers betting on domestic copper supply should track environmental clearances and port logistics at Dahej. Watch quarterly investor presentations for phase-wise capital outlay, concentrate sourcing contracts, and Gujarat incentive notifications.",
+    ],
+  },
+  {
+    slug: "bondada-bharatnet-gujarat-phase-three-december-2026",
+    title: "Bondada Engineering won a ₹5,601 crore Gujarat BharatNet fibre contract",
+    summary:
+      "Bondada Engineering Ltd said on 24 December 2026 that Gujarat Fibre Grid Network issued an advance work order worth ₹5,601 crore for BharatNet phase-three rollout, covering survey, build, operations and maintenance across the state on behalf of Digital Bharat Nidhi.",
+    category: "industry",
+    companyOrSector: "Telecom infrastructure / EPC",
+    publishedAt: "2026-12-24T16:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bondada-bharatnet-gujarat-phase-three-december-2026"),
+    keyTakeaways: [
+      "The consortium led by Bondada will implement the amended BharatNet programme phase three in Gujarat, including fibre installation, testing and multi-year maintenance.",
+      "Management called it the largest order in the group's history, surpassing prior telecom and power EPC wins that built its revenue base in Telangana and Andhra Pradesh.",
+      "Digital Bharat Nidhi, under the Department of Telecommunications, backs the programme to extend high-speed connectivity toward village and gram panchayat levels.",
+    ],
+    body: [
+      "What's going on here?",
+      "Rural broadband rollouts swing on whether EPC contractors can survey, lay fibre, power active gear and maintain networks for a decade without cost overruns. Bondada Engineering Ltd said on Thursday 24 December 2026 that Gujarat Fibre Grid Network Ltd, acting for Digital Bharat Nidhi of the Department of Telecommunications, issued an advance work order for the Gujarat amended BharatNet programme phase three. The contract value is ₹5,601 crore. Bondada is executing in consortium with another EPC partner, with scope covering design, supply, installation, testing, commissioning, operations and maintenance statewide. Chairman Bondada Raghavendra Rao called it the largest order in the company's history in an exchange release. The win lands after a string of substation and telecom orders that expanded Bondada beyond its Hyderabad roots.",
+      "What does this mean?",
+      "Mega BharatNet tranches turn revenue visibility into execution risk: ROW permissions, monsoon construction windows and equipment imports can shift margins. A ₹5,601 crore headline will phase into progress billing over several years, so cash flow depends on milestone certification and government fund releases. Incumbent internet service providers and tower firms may gain backhaul once fibre goes live, but retail tariffs still depend on last-mile competition. Maintenance obligations keep engineers on payroll long after construction crews leave.",
+      "Why should I care?",
+      "If you live in Gujarat villages awaiting reliable broadband, track GFGL published timelines and grievance channels rather than exchange headlines alone. Investors in mid-cap EPC names should stress-test working capital needs on large government fibre jobs. Telecom gear vendors should watch tender splits for fibre counts and active electronics. Follow Bondada quarterly progress updates, DoT disbursement schedules, and any consortium partner disclosures on scope division.",
+    ],
+  },
+  {
     slug: "india-aviation-new-carrier-rules-december-2026",
     title: "Delhi may shorten pilot notice periods to help new airlines hire crews",
     summary:
@@ -24312,6 +24432,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "upi-mdr-deferral-december-2026": "policy",
+  "india-auto-retail-three-crore-cafe-december-2026": "markets",
+  "swan-defence-wilson-cargo-ships-december-2026": "companies",
+  "hindalco-gujarat-copper-value-chain-december-2026": "companies",
+  "bondada-bharatnet-gujarat-phase-three-december-2026": "companies",
   "india-aviation-new-carrier-rules-december-2026": "policy",
   "vinati-ptbp-anti-dumping-december-2026": "policy",
   "jubilant-ingrevia-fifteen-year-supply-deal-december-2026": "companies",
