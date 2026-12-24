@@ -26,6 +26,102 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-aviation-new-carrier-rules-december-2026",
+    title: "Delhi may shorten pilot notice periods to help new airlines hire crews",
+    summary:
+      "Reuters reported on 24 December 2026 that Indian officials are weighing shorter captain and first-officer notice periods, relaxed regional route obligations and eased international flying thresholds as part of a sector review meant to lower entry barriers in a market where IndiGo and Air India control most domestic traffic.",
+    category: "industry",
+    companyOrSector: "Aviation / Policy",
+    publishedAt: "2026-12-24T11:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-aviation-new-carrier-rules-december-2026"),
+    keyTakeaways: [
+      "Sources told Reuters the government may cut post-training notice periods to about 60 days after three years of service, versus 12 months for captains and six for first officers today, though pilot unions have challenged existing rules in court.",
+      "Draft ideas would let new carriers skip serving remote routes until they reach 20 aircraft or three years of operations, and may ease the rule that blocks overseas flying until a minimum domestic fleet is deployed.",
+      "Recommendations surfaced in a civil aviation ministry review last month; officials have not published them and it remains unclear which measures will be adopted or when.",
+    ],
+    body: [
+      "What's going on here?",
+      "Starting an airline in India still means buying expensive jets, hiring scarce pilots and accepting route obligations that send new fleets to thin markets before they can chase lucrative trunk sectors. Reuters reported on Wednesday 24 December 2026, citing two people familiar with ministry discussions, that the government is considering a package of rule changes to encourage additional carriers amid worries about a de facto duopoly and past collapses such as Go First. The people said regulators may shorten mandatory notice periods for captains and first officers to 60 days once they have three years of experience, down from 12 months and six months under current Directorate General of Civil Aviation norms, although airlines can already contract shorter exits and pilot associations are litigating the framework. Another proposal would exempt start-ups from flying less attractive regional destinations until they induct 20 aircraft or complete three years of operations. Officials are also looking at relaxing the requirement that airlines deploy at least 20 domestic aircraft before launching international routes, without yet fixing a replacement threshold. The package sits alongside separate reporting on reserving up to 5 per cent of congested airport slots for new entrants. Civil aviation authorities and groups named in the coverage did not comment on the Reuters story.",
+      "What does this mean?",
+      "Pilot notice rules act like non-compete clauses: they slow poaching from incumbents that already employ the bulk of India's rated crew, which matters when Gulf carriers compete for the same captains. Shorter exit windows would raise wage bargaining pressure at IndiGo and Air India group airlines but could accelerate staffing for any entrant that secures an air operator permit. Route and international flying exemptions trade connectivity mandates for faster network build-out on profitable metros, which regulators historically imposed to spread air service beyond Delhi and Mumbai. None of the ideas are law yet; ministry reviews often shrink after airline consultations, court decisions and fiscal cost estimates on fuel tax ideas that Reuters said are also under discussion.",
+      "Why should I care?",
+      "If you work as a commercial pilot, read both employment contracts and any DGCA circular changes before switching carriers during a hiring wave. Corporate travel buyers should not assume a third large network arrives soon; aircraft orders and slots still gate schedules more than draft policy slides. Investors in airport and airline stocks should pair these leaks with exchange filings from incumbents denying participation in promoter side projects. Watch formal civil aviation ministry notifications, high court rulings on notice periods, slot committee decisions at Delhi and Mumbai, and whether fuel is ever brought under GST as the same review contemplates.",
+    ],
+  },
+  {
+    slug: "vinati-ptbp-anti-dumping-december-2026",
+    title: "India imposed a five-year anti-dumping duty on a China-Taiwan chemical",
+    summary:
+      "India slapped anti-dumping duties on imports of para-tertiary butyl phenol from China and Taiwan for five years, Vinati Organics Ltd said on 24 December 2026, a move the specialty chemicals maker expects will shield domestic pricing on a key intermediate it produces.",
+    category: "industry",
+    companyOrSector: "Specialty chemicals / Trade",
+    publishedAt: "2026-12-24T11:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("vinati-ptbp-anti-dumping-december-2026"),
+    keyTakeaways: [
+      "Vinati Organics told the National Stock Exchange it is likely to benefit from the duty on para-tertiary butyl phenol, abbreviated PTBP, which feeds antioxidants and resins used in plastics, tyres and industrial coatings.",
+      "Trading wires the same morning linked the announcement to a roughly 5 per cent rise in Vinati shares, with volume above recent averages.",
+      "Anti-dumping orders typically follow commerce ministry investigations that compare landed import prices with domestic production costs and injury findings for local manufacturers.",
+    ],
+    body: [
+      "What's going on here?",
+      "Specialty chemical margins often hinge on whether low-priced imports undercut plants that serve long-term supply contracts with tyre and plastics makers. On Thursday 24 December 2026 Vinati Organics Ltd said in an exchange filing that the Indian government imposed anti-dumping duties on imports of para-tertiary butyl phenol originating from or exported by China and Taiwan, with the order running for five years. PTBP is an intermediate Vinati manufactures for downstream antioxidant and resin chains. The company stated it is likely to benefit as import competition faces additional landed cost. Business wires the same session noted Vinati shares rising about 5 per cent with turnover above the 30-day average, though equity moves are not themselves proof of sustained margin gains. Anti-dumping actions follow commerce ministry investigations examining price undercutting and injury to domestic producers.",
+      "What does this mean?",
+      "Duties reset the import parity price buyers must pay, which can stabilize realizations for incumbents if global suppliers do not redirect material through third countries outside the order. Tyre, adhesive and coatings formulators may try to pass through higher input costs or seek alternate antioxidants, but switching takes qualification time. For Vinati, the practical test is utilization at its PTBP units and whether customers accept quarterly contracts indexed to domestic quotes rather than East Asian spot benchmarks. Orders can be challenged at trade tribunals or through sunset reviews before five years elapse.",
+      "Why should I care?",
+      "If you procure specialty intermediates for Indian manufacturing, refresh vendor quotes and check certificates of origin on PTBP shipments. Investors in chemical names should read the official customs notification for duty rates and product coverage rather than relying on headline percentages. Competitors such as imports traders and smaller blenders face working-capital strain if inventory bought pre-duty must be repriced. Watch gazette publication details, any appeals by exporters, Vinati's next volume commentary, and whether downstream tyre makers disclose formula cost pressure.",
+    ],
+  },
+  {
+    slug: "jubilant-ingrevia-fifteen-year-supply-deal-december-2026",
+    title: "Jubilant Ingrevia signed a 15-year supply deal worth ₹7,000 crore",
+    summary:
+      "Jubilant Ingrevia Ltd said on 24 December 2026 it agreed to manufacture and supply a high-value specialty molecule for a global personal care customer under a contract expected to generate more than ₹70 billion over 15 years, sending the stock sharply higher in morning trade.",
+    category: "industry",
+    companyOrSector: "Specialty chemicals / CDMO",
+    publishedAt: "2026-12-24T11:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("jubilant-ingrevia-fifteen-year-supply-deal-december-2026"),
+    keyTakeaways: [
+      "Reuters and other wires on 24 December 2026 said the agreement covers a specialty molecule for personal care applications and that revenue recognition will depend on production milestones and offtake schedules.",
+      "The deal is separate from a 22 December filing where Jubilant Specialty Chemicals amended another customer contract for up to USD 58.5 million through 2030.",
+      "Contract manufacturing investors track long-dated molecules because they anchor capacity utilization without Jubilant having to fund entire greenfield plants upfront.",
+    ],
+    body: [
+      "What's going on here?",
+      "Beauty and personal care brands increasingly outsource complex chemistry to Indian contract manufacturers that can run multipurpose units under current good manufacturing practice standards. Jubilant Ingrevia Ltd disclosed on Thursday 24 December 2026 that it entered an agreement to manufacture and supply a high-value specialty molecule for a global personal care customer. Management said the contract should generate more than ₹70 billion across 15 years, subject to volumes and pricing mechanisms typical in such supply deals. Regulatory filings did not name the counterparty or the molecule. Market reporting the same morning linked the announcement to a double-digit rise in Jubilant Ingrevia shares even as broader indices slipped on global rate fears. This transaction follows a different December update in which subsidiary Jubilant Specialty Chemicals amended another customer's agreement for up to USD 58.5 million, showing how the group stacks long-tail cash flows across several sites.",
+      "What does this mean?",
+      "Fifteen-year revenue visibility lets planners schedule catalyst turns, solvent storage and environmental permits without betting on spot exports alone. Jubilant still must invest in process safety, regulatory filings and possibly dedicated equipment blocks before cash matches the headline rupee figure. Personal care customers audit supply continuity carefully, so delivery slips could trigger penalty clauses not visible in the first filing. Competing CDMOs such as Divi's Laboratories and Syngene will watch whether Jubilant discloses capex tied to the molecule in coming quarters. For the customer, dual sourcing may remain even while Jubilant wins primary share.",
+      "Why should I care?",
+      "If you hold Jubilant Ingrevia, model the deal as phased revenue rather than an immediate ₹7,000 crore booking and watch gross margin commentary once production ramps. Procurement teams sourcing surfactants or actives should ask whether capacity allocations tighten for other buyers at the same site. Credit analysts should link the contract to any term loans on the affected unit. Follow investor presentations for capex figures, customer concentration risk in annual reports, and execution milestones over the next four to six quarters.",
+    ],
+  },
+  {
+    slug: "dhl-saf-one-kakinada-offtake-december-2026",
+    title: "DHL Express doubled its India sustainable jet fuel offtake to 500,000 tonnes",
+    summary:
+      "DHL Express and SAF One announced on 24 December 2026 they expanded a ten-year sustainable aviation fuel purchase agreement to 500,000 metric tonnes sourced from a planned HEFA plant at Kakinada in Andhra Pradesh, with Tata Projects named as engineering partner and deliveries targeted from 2029.",
+    category: "industry",
+    companyOrSector: "Logistics / Renewable fuels",
+    publishedAt: "2026-12-24T11:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("dhl-saf-one-kakinada-offtake-december-2026"),
+    keyTakeaways: [
+      "The amended deal calls for 50,000 metric tonnes of unblended SAF annually, doubling a February 2026 commitment that initially covered 25,000 tonnes per year.",
+      "SAF One plans a hydro-processed esters and fatty acids facility using waste oils and fats, with Tata Projects handling engineering, procurement and construction coordination.",
+      "DHL Express said it may take delivery at locations it chooses internationally, positioning Kakinada as an export-oriented production hub rather than only a domestic bunkering site.",
+    ],
+    body: [
+      "What's going on here?",
+      "Cargo airlines face growing shipper pressure to document lower-emission options even when passenger fleets dominate headlines about sustainable aviation fuel. On Wednesday 24 December 2026 DHL Express and SAF One, a Dubai-based sustainable fuel venture, said they amended a long-term offtake contract to 500,000 metric tonnes over ten years, up from an earlier 250,000-tonne framework announced in early 2026. The companies intend to source the entire expanded volume from SAF One's planned plant in Kakinada, Andhra Pradesh, using hydro-processed esters and fatty acids technology on waste oils and fats. Tata Projects Ltd, which has worked on early engineering for more than two years, is named as the engineering, procurement and construction partner for the site on India's east coast. Targets call for first deliveries around 2029. DHL retains flexibility to lift fuel at ports or airports it selects, potentially including European or Asian hubs.",
+      "What does this mean?",
+      "Offtake agreements give lenders and equity partners confidence to sanction capital-heavy biorefineries before airlines commit their own tanks. Doubling volume signals DHL's willingness to pay a green premium across its global network if production scales on time. For India, the project is another datapoint in Andhra Pradesh's push to host export logistics and energy infrastructure, though SAF plants still depend on feedstock collection networks and certification under international aviation fuel standards. Competitors such as Indian Oil's co-processing pilots and global traders will watch whether Kakinada cargoes price competitively against used cooking oil hubs in Singapore and the Netherlands.",
+      "Why should I care?",
+      "If you export time-sensitive goods on DHL's network, ask whether customer dashboards will soon show SAF allocations on specific lanes once fuel is available. Engineering and construction firms serving energy transition projects should monitor Tata Projects' order intake disclosures. Investors in aviation and logistics names should treat 2029 delivery dates as long-dated option value, not near-term margin shifts. Watch ground-breaking timelines at Kakinada, Andhra Pradesh incentive notifications, feedstock supply contracts, and International Air Transport Association-compliant certification milestones.",
+    ],
+  },
+  {
     slug: "sebi-algo-tip-network-impound-december-2026",
     title: "SEBI barred a dozen tip sellers and ordered them to deposit ₹47.6 crore",
     summary:
@@ -24216,6 +24312,10 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-aviation-new-carrier-rules-december-2026": "policy",
+  "vinati-ptbp-anti-dumping-december-2026": "policy",
+  "jubilant-ingrevia-fifteen-year-supply-deal-december-2026": "companies",
+  "dhl-saf-one-kakinada-offtake-december-2026": "policy",
   "sebi-algo-tip-network-impound-december-2026": "policy",
   "scripbox-wealth-ipo-confidential-december-2026": "markets",
   "tamilnad-mercantile-mab-tax-relief-december-2026": "policy",

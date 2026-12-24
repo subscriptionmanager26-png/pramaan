@@ -5881,6 +5881,50 @@ def tamilnad_mercantile_mab_tax_relief_december_2026(d: ImageDraw.ImageDraw) -> 
     d.line([(480, 420), (680, 420)], fill=GOLD, width=4)
 
 
+def india_aviation_new_carrier_rules_december_2026(d: ImageDraw.ImageDraw) -> None:
+  # cockpit ladder lowered + open runway gate for new entrants
+    d.polygon([(120, 560), (280, 240), (440, 560)], fill=BLUE)
+    d.rectangle([200, 360, 360, 560], fill=CREAM)
+    d.line([(260, 400), (260, 520)], fill=RED, width=10)
+    d.polygon([(720, 520), (820, 420), (1040, 400), (1120, 340)], fill=YELLOW)
+    d.ellipse([1080, 300, 1160, 380], fill=RED)
+    d.rectangle([700, 180, 780, 260], fill=GOLD)
+    for i in range(4):
+        d.polygon([(680 + i * 50, 200), (700 + i * 50, 170), (720 + i * 50, 200)], fill=BLUE)
+
+
+def vinati_ptbp_anti_dumping_december_2026(d: ImageDraw.ImageDraw) -> None:
+  # tariff wall shielding domestic beaker vs import barrels
+    d.rectangle([100, 280, 480, 560], fill=YELLOW)
+    d.ellipse([220, 360, 360, 480], fill=CREAM)
+    d.line([(200, 400), (380, 400)], fill=BLUE, width=6)
+    d.rectangle([640, 240, 720, 560], fill=RED)
+    d.rectangle([740, 300, 1180, 520], fill=BLUE)
+    for x in range(760, 1140, 70):
+        d.rectangle([x, 340, x + 40, 480], fill=GOLD if (x // 70) % 2 else CREAM)
+
+
+def jubilant_ingrevia_fifteen_year_supply_deal_december_2026(d: ImageDraw.ImageDraw) -> None:
+  # long pipeline timeline + reactor vessel
+    d.rectangle([120, 300, 420, 560], fill=BLUE)
+    d.ellipse([180, 360, 360, 520], outline=GOLD, width=5)
+    d.line([(640, 520), (1180, 520)], fill=INK, width=3)
+    for i, w in enumerate([700, 860, 1020]):
+        d.rectangle([w, 520 - 60, w + 100, 520], fill=[RED, YELLOW, BLUE][i])
+        d.polygon([(w + 100, 500), (w + 130, 510), (w + 100, 520)], fill=GOLD)
+
+
+def dhl_saf_one_kakinada_offtake_december_2026(d: ImageDraw.ImageDraw) -> None:
+  # coast tank + green fuel droplet on east India port motif
+    d.rectangle([80, 420, 500, 560], fill=BLUE)
+    d.ellipse([160, 300, 420, 440], fill=RED)
+    d.polygon([(700, 560), (760, 480), (900, 460), (1050, 380), (1140, 360)], fill=YELLOW)
+    d.ellipse([160, 520, 220, 580], fill=GOLD)
+    d.rectangle([680, 200, 1160, 280], fill=BLUE)
+    for i in range(3):
+        d.ellipse([720 + i * 120, 220, 780 + i * 120, 260], fill=CREAM)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)

@@ -12,16 +12,20 @@ spec.loader.exec_module(dhb)
 
 PAIRS = [
     (
-        "sebi-algo-tip-network-impound-december-2026",
-        dhb.sebi_algo_tip_network_impound_december_2026,
+        "india-aviation-new-carrier-rules-december-2026",
+        dhb.india_aviation_new_carrier_rules_december_2026,
     ),
     (
-        "scripbox-wealth-ipo-confidential-december-2026",
-        dhb.scripbox_wealth_ipo_confidential_december_2026,
+        "vinati-ptbp-anti-dumping-december-2026",
+        dhb.vinati_ptbp_anti_dumping_december_2026,
     ),
     (
-        "tamilnad-mercantile-mab-tax-relief-december-2026",
-        dhb.tamilnad_mercantile_mab_tax_relief_december_2026,
+        "jubilant-ingrevia-fifteen-year-supply-deal-december-2026",
+        dhb.jubilant_ingrevia_fifteen_year_supply_deal_december_2026,
+    ),
+    (
+        "dhl-saf-one-kakinada-offtake-december-2026",
+        dhb.dhl_saf_one_kakinada_offtake_december_2026,
     ),
 ]
 
