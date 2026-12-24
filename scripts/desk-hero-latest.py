@@ -12,24 +12,16 @@ spec.loader.exec_module(dhb)
 
 PAIRS = [
     (
-        "maharashtra-delivery-bike-taxi-rules-december-2026",
-        dhb.maharashtra_delivery_bike_taxi_rules_december_2026,
+        "sebi-algo-tip-network-impound-december-2026",
+        dhb.sebi_algo_tip_network_impound_december_2026,
     ),
     (
-        "sebi-clearing-corporation-investments-december-2026",
-        dhb.sebi_clearing_corporation_investments_december_2026,
+        "scripbox-wealth-ipo-confidential-december-2026",
+        dhb.scripbox_wealth_ipo_confidential_december_2026,
     ),
     (
-        "bsnl-tarun-chhabra-cmd-december-2026",
-        dhb.bsnl_tarun_chhabra_cmd_december_2026,
-    ),
-    (
-        "cbi-laxmipathi-balaji-sugar-fraud-december-2026",
-        dhb.cbi_laxmipathi_balaji_sugar_fraud_december_2026,
-    ),
-    (
-        "swara-baby-q2-hygiene-revenue-december-2026",
-        dhb.swara_baby_q2_hygiene_revenue_december_2026,
+        "tamilnad-mercantile-mab-tax-relief-december-2026",
+        dhb.tamilnad_mercantile_mab_tax_relief_december_2026,
     ),
 ]
 

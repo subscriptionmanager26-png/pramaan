@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "sebi-algo-tip-network-impound-december-2026",
+    title: "SEBI barred a dozen tip sellers and ordered them to deposit ₹47.6 crore",
+    summary:
+      "The Securities and Exchange Board of India issued an interim order on 23 December 2026 that bars twelve entities linked to Infinity Software Solution, Winwealth Algos and related firms from the securities market, impounds ₹47.59 crore, and orders an immediate halt to unregistered stock tips sold through algorithmic trading software after 55 investor complaints.",
+    category: "industry",
+    companyOrSector: "Market regulation / retail protection",
+    publishedAt: "2026-12-24T00:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sebi-algo-tip-network-impound-december-2026"),
+    keyTakeaways: [
+      "SEBI's 69-page ex-parte interim order on 23 December 2026 names Infinity Software Solution, Infinite Intelligence, Infinite Infotech, Infinix Infotech, Winwealth Algos and connected individuals.",
+      "The regulator directed the noticees to park ₹47.59 crore in interest-bearing fixed deposits within 15 days and barred them from dealing in securities until further notice.",
+      "Investigators said clients who lost money were allegedly asked to raise fresh capital on promises that earlier trading losses would be recovered, with payments moving through shared bank accounts.",
+    ],
+    body: [
+      "What's going on here?",
+      "Paid Telegram channels and glossy algo dashboards still market guaranteed returns to retail traders even after years of Sebi enforcement against unregistered advisers. On Wednesday 23 December 2026 the Securities and Exchange Board of India passed an interim ex-parte order against twelve entities after compiling 55 complaints. The firms named include Infinity Software Solution, Infinite Intelligence, Infinite Infotech, Infinix Infotech, Winwealth Algos and people tied to those businesses. SEBI alleged unauthorised investment advisory and research-analyst activity, including stock recommendations distributed through algorithmic trading software, return guarantees and pitches to recover prior losses for a fee. The order requires collective deposits of ₹47.59 crore in fixed deposits with lien in favour of the regulator within 15 days, prohibits securities transactions, and tells the noticees to stop promotions, refund paths and fresh client payments. SEBI gave 21 days to respond and seek a hearing.",
+      "What does this mean?",
+      "When several companies share bank rails and cross-sell the same software brand, regulators treat the network as one ecosystem rather than isolated influencers. Sebi's impounding step is a way to freeze alleged wrongful gains before final adjudication, similar to other cases where fines stayed unpaid for years. Retail users who paid for signals may still need to prove they are complainants in the ongoing proceedings to see restitution; interim orders are not automatic refunds for everyone who ever subscribed. Brokers may see fewer fresh account openings from certain referral chains, but the practical lesson for investors is unchanged: registration status on Sebi's website matters more than win-rate screenshots.",
+      "Why should I care?",
+      "If you pay for trading tips or rented algo access, verify Sebi registration before sending money and treat loss-recovery offers as a red flag. Wealth advisers serving first-time market participants should document client education on unregistered Telegram groups, because reputational spillover hits the whole industry when enforcement headlines run. Compliance teams at technology vendors should map whether white-label dashboards could be construed as research distribution. Watch whether the entities comply with deposit directions within 15 days, if asset attachment or criminal referrals follow, and whether Sebi extends similar interim orders to other algo-marketing clusters named in past complaints.",
+    ],
+  },
+  {
+    slug: "scripbox-wealth-ipo-confidential-december-2026",
+    title: "Scripbox filed confidentially for an IPO as wealth advice scales",
+    summary:
+      "Reporting on 23 December 2026 said Scripbox Wealth Managers Ltd submitted IPO papers through Sebi's confidential filing route, joining a growing line of digital-first advisers seeking public capital without an immediate public draft prospectus.",
+    category: "industry",
+    companyOrSector: "Wealth management / IPO pipeline",
+    publishedAt: "2026-12-24T00:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("scripbox-wealth-ipo-confidential-december-2026"),
+    keyTakeaways: [
+      "Public filing wires on 23 December 2026 carried headline confirmation that India's Scripbox Wealth Managers filed IPO documents via the confidential route.",
+      "Confidential filings let issuers iterate with Sebi before releasing a public red herring prospectus, a path several consumer and fintech brands have used in 2025 and 2026.",
+      "Scripbox built its brand around goal-based mutual fund advice and expanded into broader wealth services as India's systematic investment plan flows stayed strong.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's mutual fund SIP book has kept growing even when equity markets wobble, and platforms that package advice with execution want balance-sheet capital to fund compliance, technology and customer acquisition. On Tuesday 23 December 2026, exchange-facing news wires reported that Scripbox Wealth Managers Ltd filed for an initial public offering through Sebi's confidential submission process. Under that framework, the company can work privately with regulators on disclosure comments before publishing a full draft prospectus to the public. The headline filing did not, in the initial wire, spell out issue size, promoter selling plans or use of proceeds. Scripbox began as an online mutual fund distributor emphasising goal planning and model portfolios, and over time broadened into tax, insurance and wealth products as competition intensified among apps, banks and full-service brokers.",
+      "What does this mean?",
+      "Confidential IPO routes suit brands that want marketing control until numbers and governance stories are investor-ready. For wealth platforms, public listing pressure eventually shows up in how advice is monetised, how much revenue depends on trail commissions, and whether research costs are bundled into fees rather than hidden behind product kickbacks. Competitors such as banks, Angel One, Groww and HDFC Securities already fight for the same SIP wallets, so a Scripbox listing would test whether independent advice still commands loyalty fees at scale. Nothing in a filing headline guarantees a timetable; Sebi observations, market windows and promoter choices can delay openings by quarters.",
+      "Why should I care?",
+      "If you use Scripbox or similar robo-advice tools, a future prospectus will be the right moment to read fee tables, conflicts and data-privacy clauses rather than relying on app UX alone. Employees holding ESOPs should expect liquidity timelines only after Sebi clears public documents and anchors commit. Rivals should watch whether the issue is primary growth capital or partial promoter exit, which sends different signals about reinvestment appetite. Follow Sebi's public DRHP when released, any anchor investor commentary, and how the firm discloses assets under advice versus transaction revenue.",
+    ],
+  },
+  {
+    slug: "tamilnad-mercantile-mab-tax-relief-december-2026",
+    title: "Tamilnad Mercantile Bank won a court reprieve on a ₹138 crore tax notice",
+    summary:
+      "Tamilnad Mercantile Bank Ltd said on 23 December 2026 that the Madurai Bench of the Madras High Court quashed a ₹137.92 crore service-tax show-cause notice that had treated customer commitments to maintain minimum average balances as taxable consideration for banking services.",
+    category: "industry",
+    companyOrSector: "Banking / indirect tax",
+    publishedAt: "2026-12-24T00:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("tamilnad-mercantile-mab-tax-relief-december-2026"),
+    keyTakeaways: [
+      "The show-cause notice dated 4 April 2019 came from the Directorate General of GST Intelligence, Coimbatore unit, proposing service tax on minimum average balance arrangements.",
+      "In a common order pronounced 22 December 2026, the Madurai Bench held that maintaining or promising to maintain such balances is not consideration for the banking services under challenge.",
+      "The bank told exchanges the ruling removes the proposed demand under that notice, subject to any further appeals by tax authorities.",
+    ],
+    body: [
+      "What's going on here?",
+      "Lenders often waive charges on savings accounts only if customers keep a minimum average balance, and tax investigators have sometimes argued that the foregone fee is a non-monetary payment for services. Tamilnad Mercantile Bank Ltd disclosed on Wednesday 23 December 2026 that the Madurai Bench of the Madras High Court quashed a ₹137.92 crore service-tax show-cause notice issued on 4 April 2019 by the Additional Director General, Directorate General of GST Intelligence, Coimbatore Zonal Unit. The department had alleged that customers' commitment to maintain minimum average balances on savings, current and other accounts amounted to taxable consideration under the Finance Act, 1994 regime that preceded GST. In its order pronounced on 22 December 2026, the court said such balance commitments do not constitute consideration and that no notional value can be attached for levy purposes. The bank's regulatory filing noted the proposed demand under that notice stands removed for now.",
+      "What does this mean?",
+      "The dispute sat in the legacy service-tax world, but the legal reasoning still matters for how indirect-tax teams model fee-free accounts that require balance cushions. A statewide win for a mid-sized private bank does not automatically bind every assessing office, yet it gives other lenders a citation when similar notices resurface during audits. For shareholders, removing a nine-figure contingent liability clears a shadow on capital planning even though the amount was never paid. Customers keeping MAB accounts see no immediate change to fee schedules; the case was always about how the tax department valued the quid pro quo, not whether branches may impose balance rules.",
+      "Why should I care?",
+      "If you run treasury or tax at a bank, archive this judgment for the next DGGI questionnaire on complimentary services tied to balances. Depositors at Tamilnad Mercantile should still read quarterly charge leaflets because unrelated GST or income-tax matters can move independently of this writ. Investors comparing private banks should treat one-off tax wins as balance-sheet clean-up, not recurring earnings. Watch whether revenue authorities appeal to the Supreme Court, if GST-era counterparts issue fresh scrutiny, and how the bank describes contingent liabilities in its next annual report.",
+    ],
+  },
+  {
     slug: "maharashtra-delivery-bike-taxi-rules-december-2026",
     title: "Maharashtra may force food delivery bikes onto yellow commercial plates",
     summary:
@@ -24144,6 +24216,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "sebi-algo-tip-network-impound-december-2026": "policy",
+  "scripbox-wealth-ipo-confidential-december-2026": "markets",
+  "tamilnad-mercantile-mab-tax-relief-december-2026": "policy",
   "maharashtra-delivery-bike-taxi-rules-december-2026": "policy",
   "sebi-clearing-corporation-investments-december-2026": "policy",
   "bsnl-tarun-chhabra-cmd-december-2026": "policy",

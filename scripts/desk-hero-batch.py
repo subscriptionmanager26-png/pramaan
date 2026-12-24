@@ -5852,6 +5852,35 @@ def swara_baby_q2_hygiene_revenue_december_2026(d: ImageDraw.ImageDraw) -> None:
     d.rectangle([760, 420, 1020, 480], fill=YELLOW)
 
 
+def sebi_algo_tip_network_impound_december_2026(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([80, 220, 460, 560], fill=BLUE)
+    d.line([(200, 280), (340, 520)], fill=RED, width=8)
+    d.ellipse([900, 300, 1100, 500], outline=GOLD, width=6)
+    d.rectangle([960, 360, 1040, 440], fill=YELLOW)
+    for i, w in enumerate([820, 900, 980, 1060]):
+        d.rectangle([w, 520 - (i + 1) * 40, w + 50, 520], fill=[RED, BLUE, YELLOW, RED][i])
+
+
+def scripbox_wealth_ipo_confidential_december_2026(d: ImageDraw.ImageDraw) -> None:
+    d.rectangle([100, 260, 480, 560], fill=BLUE)
+    d.rectangle([160, 320, 420, 500], fill=CREAM)
+    for y in range(340, 480, 36):
+        d.rectangle([200, y, 380, y + 16], fill=YELLOW if y % 72 else RED)
+    d.rectangle([640, 280, 1180, 360], fill=RED)
+    d.rectangle([700, 400, 1100, 520], outline=GOLD, width=4)
+    d.polygon([(1120, 440), (1160, 460), (1120, 480)], fill=GOLD)
+
+
+def tamilnad_mercantile_mab_tax_relief_december_2026(d: ImageDraw.ImageDraw) -> None:
+    d.polygon([(140, 560), (300, 220), (460, 560)], fill=BLUE)
+    d.rectangle([220, 380, 380, 560], fill=CREAM)
+    d.rectangle([700, 280, 1120, 560], fill=RED)
+    for i, h in enumerate([200, 140, 80]):
+        x = 760 + i * 100
+        d.rectangle([x, 560 - h, x + 70, 560], fill=[YELLOW, BLUE, GOLD][i])
+    d.line([(480, 420), (680, 420)], fill=GOLD, width=4)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
