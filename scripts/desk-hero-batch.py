@@ -5925,6 +5925,61 @@ def dhl_saf_one_kakinada_offtake_december_2026(d: ImageDraw.ImageDraw) -> None:
         d.ellipse([720 + i * 120, 220, 780 + i * 120, 260], fill=CREAM)
 
 
+def banking_corporate_governance_bill_lok_sabha_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """PSU bank facade + widening ownership gauge."""
+    d.rectangle([100, 180, 480, 560], fill=BLUE)
+    d.rectangle([160, 240, 420, 520], fill=CREAM)
+    for y in range(280, 500, 55):
+        d.rectangle([200, y, 380, y + 30], fill=GOLD)
+    d.polygon([(700, 560), (760, 460), (820, 560)], fill=RED)
+    d.rectangle([860, 360, 920, 560], fill=YELLOW)
+    d.rectangle([940, 300, 1000, 560], fill=RED)
+    d.rectangle([1020, 240, 1080, 560], fill=BLUE)
+    d.line([(680, 560), (1160, 560)], fill=INK, width=2)
+
+
+def mumbai_foreign_airline_slots_restored_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Terminal tower + restored landing path."""
+    d.rectangle([140, 220, 460, 560], fill=BLUE)
+    d.polygon([(300, 180), (340, 220), (260, 220)], fill=GOLD)
+    d.line([(300, 220), (300, 560)], fill=GOLD, width=2)
+    d.polygon([(720, 420), (1120, 360), (1100, 400), (740, 460)], fill=YELLOW)
+    d.ellipse([1040, 330, 1100, 390], fill=RED)
+    d.rectangle([700, 480, 1180, 520], fill=CREAM)
+
+
+def oil_marketing_companies_under_recovery_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Fuel pump silhouette + absorbed cost layers."""
+    d.rounded_rectangle([120, 260, 220, 560], radius=16, fill=RED)
+    d.rectangle([260, 320, 480, 560], fill=BLUE)
+    for i, w in enumerate([440, 400, 360]):
+        d.rectangle([640, 560 - (i + 1) * 80, 640 + w, 560 - i * 80], fill=[YELLOW, RED, GOLD][i])
+    d.ellipse([980, 280, 1140, 440], outline=BLUE, width=6)
+
+
+def sebi_sundaram_clayton_settlement_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Board table + compliance seal."""
+    d.rectangle([100, 320, 520, 380], fill=GOLD)
+    d.rectangle([140, 380, 480, 560], fill=BLUE)
+    d.ellipse([260, 200, 360, 300], outline=RED, width=8)
+    d.line([(310, 230), (310, 270)], fill=RED, width=4)
+    d.rectangle([700, 220, 1100, 540], fill=CREAM)
+    d.rectangle([740, 260, 1060, 300], fill=YELLOW)
+    d.rectangle([740, 340, 1060, 380], fill=RED)
+    d.rectangle([740, 420, 1060, 460], fill=BLUE)
+
+
+def quest_global_ipo_drhp_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Engineering nodes + public listing staircase."""
+    d.polygon([(200, 560), (280, 400), (360, 560)], fill=RED)
+    d.polygon([(380, 560), (460, 320), (540, 560)], fill=BLUE)
+    d.polygon([(560, 560), (640, 240), (720, 560)], fill=YELLOW)
+    d.rectangle([780, 300, 860, 380], fill=GOLD)
+    d.line([(820, 380), (820, 560)], fill=GOLD, width=3)
+    for i, x in enumerate([900, 980, 1060]):
+        d.rectangle([x, 560 - 80 - i * 50, x + 50, 560], fill=[RED, BLUE, YELLOW][i])
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)

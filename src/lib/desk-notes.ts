@@ -26,6 +26,126 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "banking-corporate-governance-bill-lok-sabha-december-2026",
+    title: "Parliament is weighing a bill to lift foreign stakes in state banks to 49%",
+    summary:
+      "Finance Minister Nirmala Sitharaman introduced the Banking Corporate Governance Reforms Bill in the Lok Sabha on 24 December 2026, proposing to let aggregate foreign investment in public sector banks rise from 20% to as much as 49% while reshaping boards and tightening large-shareholding approvals.",
+    category: "industry",
+    companyOrSector: "Banking / Policy",
+    publishedAt: "2026-12-24T23:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("banking-corporate-governance-bill-lok-sabha-december-2026"),
+    keyTakeaways: [
+      "The bill would amend the State Bank of India Act and the 1970 and 1980 bank nationalisation laws to cap foreign holding at up to 49%, with the government notifying the actual ceiling.",
+      "Proposed board models slim membership, add independent directors with IT, fintech, risk or ESG skills, remove workman and officer director seats, and require prior RBI approval before any non-government entity buys 5% or more.",
+      "The legislation lands weeks after wire bullets on a narrower State Bank of India amendment; this version folds nationalised lenders and governance changes into one reform package awaiting committee scrutiny.",
+    ],
+    body: [
+      "What's going on here?",
+      "Public sector banks still answer to separate parliamentary acts that cap overseas ownership and prescribe board composition unlike private peers. On Wednesday 24 December 2026 Union Finance Minister Nirmala Sitharaman tabled the Banking Corporate Governance Reforms Bill, 2026 in the Lok Sabha. The measure would let the Centre raise the aggregate foreign investment limit in State Bank of India and other nationalised lenders to a maximum of 49%, up from 20% today, while keeping majority control with the government. It also sketches leaner boards with more independent professionals, including at least one woman among independents at SBI, drops worker and officer representatives from board tables, and ends SBI local boards. Any entity other than the Union government that wants to buy 5% or more of a lender's shares would need Reserve Bank of India clearance first. Specialists in technology, financial technology, risk and environmental matters could enter director pools under clearer eligibility rules.",
+      "What does this mean?",
+      "Emerging-market fund managers often hit statutory ceilings long before a stock's free float is fully owned by foreigners, which can force passive funds to trim weights when inflows spike. A higher statutory cap does not privatise lenders overnight because New Delhi would still hold voting control, but it widens the room for qualified institutional buyers and strategic partners if the government chooses to use it. Board changes aim to cut overlaps between social representation and commercial decisions while pushing state lenders toward skills common on private bank boards. The 5% approval gate mirrors tools regulators use elsewhere to scrutinise concert party stakes. Bills can shrink in committee or stall across sessions, so deposit products and branch policy stay unchanged until clauses become law.",
+      "Why should I care?",
+      "If you bank with a public sector lender, watch parliamentary progress for governance tweaks rather than everyday fee changes. Investors comparing PSB stocks should read foreign ownership headroom alongside credit cost trends once the bill advances. Policy trackers should line this file up with finance ministry comments on consolidation and digital public infrastructure. Follow Lok Sabha and Rajya Sabha standing committee dates, RBI circulars if foreign limits are notified, and monthly foreign portfolio holding data on State Bank of India and other large PSBs after any enactment.",
+    ],
+  },
+  {
+    slug: "mumbai-foreign-airline-slots-restored-december-2026",
+    title: "Mumbai put West Asian airlines back on their summer 2027 slot list",
+    summary:
+      "Maharashtra Chief Minister Devendra Fadnavis said on 24 December 2026 that Mumbai International Airport Ltd restored cancelled take-off and landing rights for eleven Gulf and West Asian carriers after state intervention, while Terminal 1 redevelopment will proceed in phases rather than a single demolition.",
+    category: "industry",
+    companyOrSector: "Aviation / Infrastructure",
+    publishedAt: "2026-12-24T22:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("mumbai-foreign-airline-slots-restored-december-2026"),
+    keyTakeaways: [
+      "MIAL had stripped twelve foreign airlines of historical Mumbai slots for the summer 2027 season as it planned to shift about five million passengers during Terminal 1 rebuild work, prompting an IATA-led meeting at the civil aviation ministry earlier in the week.",
+      "Fadnavis said on Thursday that no flights will be forced to Navi Mumbai solely because of the row and thanked the airport operator for reinstating timings for eleven West Asian carriers.",
+      "The Adani-run airport company declined to comment to reporters; airlines had argued the cancellations were arbitrary after domestic majors volunteered partial moves to Navi Mumbai.",
+    ],
+    body: [
+      "What's going on here?",
+      "Rebuilding India's busiest single-runway complex without stranding international connections is as much a political negotiation as an engineering schedule. Mumbai International Airport Ltd, operated by the Adani Group, had cancelled summer 2027 slots for twelve foreign airlines while planning to demolish and rebuild Terminal 1, shifting roughly five million annual passengers toward the newer Navi Mumbai field. Gulf and West Asian carriers protested that they were being asked to move without the same concessions domestic incumbents received. A ministry meeting with International Air Transport Association officials earlier in the week failed to settle the dispute. On Thursday 24 December 2026 Maharashtra Chief Minister Devendra Fadnavis told reporters that MIAL restored slots for eleven affected West Asian airlines after his intervention, saying flights need not leave Mumbai because of the fight. He added that Terminal 1 work will run in phases to limit passenger disruption, echoing his earlier opposition to a one-shot demolition plan running April 2027 through March 2028.",
+      "What does this mean?",
+      "Peak-hour slots are scarce assets; losing them pushes premium connecting traffic to Delhi or Gulf hubs. State pressure can override coordinator decisions when connectivity becomes a campaign issue, but phased construction still means gates and check-in halls will be tighter for years. Passengers booking spring 2027 Gulf connections from Mumbai regain historical airport choice for now, though bus links and terminal facilities at Navi Mumbai remain part of the longer capacity story. Airport investors still face capital expenditure timing questions while consultants study phased demolition.",
+      "Why should I care?",
+      "If you plan Mumbai stopovers for April 2027 onward, reconfirm airport codes and terminal assignments before buying non-refundable tickets, even after slot reinstatement. Corporate travel policies should keep backup routings until coordinators publish final summer lists. Investors in airport and airline equities should treat political statements as interim relief, not a finished construction calendar. Watch revised slot publications, ministry filings after consultant reports, and Navi Mumbai road and immigration readiness milestones.",
+    ],
+  },
+  {
+    slug: "oil-marketing-companies-under-recovery-december-2026",
+    title: "State fuel retailers lost ₹88,153 crore selling petrol and diesel this fiscal year",
+    summary:
+      "Minister of State for Petroleum Suresh Gopi told Parliament on 24 December 2026 that Indian Oil, Bharat Petroleum and Hindustan Petroleum absorbed ₹88,153 crore of losses on motor fuel in April-November 2026 while lifting pump prices only about ₹7.50 per litre, and domestic LPG under-recoveries topped ₹74,000 crore.",
+    category: "industry",
+    companyOrSector: "Oil marketing / Consumer",
+    publishedAt: "2026-12-24T22:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("oil-marketing-companies-under-recovery-december-2026"),
+    keyTakeaways: [
+      "The three state-run oil marketing companies partially passed through higher import costs between April and November 2026 but still booked the ₹88,153 crore shortfall on petrol and diesel.",
+      "Domestic LPG under-recoveries crossed ₹74,000 crore by 30 November; the government said it paid ₹30,000 crore of compensation in 2025-26 and 2026-27 to keep cylinder prices affordable.",
+      "Retail petrol and diesel prices are set by the companies while domestic cooking gas remains subject to administrative relief, creating twin balance-sheet pressures when crude spikes.",
+    ],
+    body: [
+      "What's going on here?",
+      "When global crude climbs faster than pump revisions, state fuel marketers swallow the gap to avoid election-season sticker shock. In a written reply on Thursday 24 December 2026 Minister of State for Petroleum and Natural Gas Suresh Gopi told Parliament that Indian Oil Corporation, Bharat Petroleum Corporation and Hindustan Petroleum Corporation together lost ₹88,153 crore on petrol and diesel sales in the eight months from April through November 2026. The firms raised retail prices by roughly ₹7.50 per litre in that window but international input costs moved more. Domestic liquefied petroleum gas added another ₹74,000 crore plus of under-recovery by end-November as subsidised cylinders stayed below import-parity economics. Gopi said the Centre had already paid ₹30,000 crore toward compensating marketers for LPG losses across fiscal 2025-26 and 2026-27.",
+      "What does this mean?",
+      "Under-recovery is a polite term for selling below cost; sustained gaps strain working capital unless budgets recycle compensation or companies borrow. Partial pass-through lets households see some pain at the nozzle while insulating them from full crude volatility. LPG politics keep cylinder prices politically capped even when import bills surge, shifting burden to equity investors and sovereign subsidies. If crude retreats, losses narrow without headline cuts; if it rises again, either pumps move faster or quarterly PSU results show deeper red ink.",
+      "Why should I care?",
+      "Drivers should compare mileage and alternate fuels knowing another ₹7.50 move may not cover the next crude jump. Households on subsidised cylinders benefit from administrative pricing but should watch budget speeches for LPG compensation shifts. Investors holding oil marketing stocks should model under-recovery before dividend expectations. Follow fortnightly retail price changes, union budget lines on LPG subsidy, and monthly gross refining margin disclosures from the three PSUs.",
+    ],
+  },
+  {
+    slug: "sebi-sundaram-clayton-settlement-december-2026",
+    title: "Sebi sent Sundaram Clayton a settlement notice over its company secretary",
+    summary:
+      "The Securities and Exchange Board of India issued a notice of settlement to Sundaram Clayton Ltd on 24 December 2026 alleging corporate governance lapses in how PD Dev Kishan was appointed and paid while still on TVS Motor payroll, and a non-executive director resigned the same day citing board friction.",
+    category: "industry",
+    companyOrSector: "Auto components / Governance",
+    publishedAt: "2026-12-24T22:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sebi-sundaram-clayton-settlement-december-2026"),
+    keyTakeaways: [
+      "Sebi alleges Kishan remained a TVS Motor employee drawing pay there through 29 March 2026 despite being named whole-time company secretary of Sundaram Clayton in August 2023, and that nomination committee process was skipped.",
+      "The regulator gave Sundaram Clayton sixty days to apply for settlement or face proceedings that could include removing Kishan from the compliance role.",
+      "Non-executive director R Anandakrishnan resigned on Thursday, flagging subdued performance and promoter differences, while managing director Lakshmi Venu reportedly sought Kishan's removal after the notice.",
+    ],
+    body: [
+      "What's going on here?",
+      "Listed manufacturers must keep compliance officers independent enough to file exchanges on time without paymasters elsewhere in a promoter group. Reporting on 24 December 2026 said the Securities and Exchange Board of India served Sundaram Clayton Ltd a notice of settlement alleging violations in appointing and employing PD Dev Kishan as company secretary. Regulators contend Kishan stayed on TVS Motor Company's payroll through 29 March 2026 even after taking the Sundaram Clayton role in August 2023, and that nomination processes were not followed when he later became a direct employee. Sebi gave the company sixty days to seek settlement or face potential regulatory proceedings, including removal of Kishan. The same day non-executive director R Anandakrishnan resigned, citing concerns over performance and friction between promoters Venu Srinivasan and Lakshmi Venu. Sources told reporters Lakshmi Venu urged the board to replace Kishan after the notice, reviving a March 2026 dispute when she first asked him to quit.",
+      "What does this mean?",
+      "Shared services across family-owned groups can blur lines regulators treat as bright red when it comes to statutory officers. A settlement route lets companies pay fees and remediate without admitting guilt in court, but headline risk still hits related TVS Motor and TVS Holdings holdings. Compliance lapses rarely change product quality overnight yet they can delay board decisions while promoters fight. Investors already tracking the TVS family litigation should add Sebi timelines to governance checklists.",
+      "Why should I care?",
+      "If you hold auto component names tied to the TVS ecosystem, read exchange filings on board changes and settlement applications rather than trading on gossip. Suppliers dealing with Sundaram Clayton should keep routine commercial terms unless credit insurers flag governance. Watch Sebi's response to any settlement application, fresh appointments for company secretary and independent directors, and whether operational metrics slip in quarterly results while management attention stays on legal files.",
+    ],
+  },
+  {
+    slug: "quest-global-ipo-drhp-december-2026",
+    title: "Quest Global filed for a ₹10,766 crore engineering services IPO",
+    summary:
+      "Quest Global submitted a draft red herring prospectus to Sebi on 24 December 2026 for an offering worth up to ₹10,766 crore, combining a ₹4,800 crore fresh issue with a ₹5,966 crore promoter sell-down across aerospace, energy, semiconductor and transport engineering lines.",
+    category: "industry",
+    companyOrSector: "Engineering / IPO",
+    publishedAt: "2026-12-24T21:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("quest-global-ipo-drhp-december-2026"),
+    keyTakeaways: [
+      "The company cited third-party research calling it the largest independent diversified global pure-play engineering R&D services firm by revenue in fiscal 2026, with ₹10,146.8 crore of operating revenue, up 19.4% year on year.",
+      "Fresh issue proceeds are earmarked for subsidiary debt repayment, acquisitions and general corporate needs; JM Financial, Axis Capital, Citi, Kotak and Morgan Stanley are among book-running lead managers.",
+      "Profit after tax reached ₹897.8 crore in FY26, up 25.5%, signalling that offshore design work for planes, chips and vehicles is scaling ahead of India's broader IPO window.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian engineering shops that once chased IT services multiples are returning to the IPO gate with industrial R&D credentials. On Wednesday 24 December 2026 Quest Global filed its draft red herring prospectus with the Securities and Exchange Board of India for an initial public offering of up to ₹10,766 crore. The structure includes a fresh issue of up to ₹4,800 crore and an offer for sale worth ₹5,966 crore by existing shareholders including promoters Ajit Aravind Prabhu, Aravind Melligeri and affiliated trusts. Quest Global provides outsourced engineering across aerospace and defence, energy, semiconductors, transportation and emerging technology, integrating mechanical, software, hardware and silicon skills. FY26 revenue from operations reached ₹10,146.8 crore, a 19.4% increase, while profit after tax rose 25.5% to ₹897.8 crore. The company plans to use primary proceeds to repay subsidiary borrowings, fund acquisitions and meet corporate requirements.",
+      "What does this mean?",
+      "Large offer-for-sale components tell public investors that founders want partial liquidity while growth capital still enters through the fresh tranche. Pure-play ER&D listings test whether markets will pay for deep vertical expertise rather than generic offshore development. Semiconductor and defence engineering exposures ride on global capex cycles, so order books can be lumpy even when revenue grows. Competitors such as Tata Technologies, Cyient and L&T Technology Services will watch pricing and anchor demand for signals on sector appetite.",
+      "Why should I care?",
+      "Engineering graduates and mid-career hires should expect more ESOP liquidity chatter if the issue prices successfully. Investors building exposure to India's manufacturing upgrade theme can read the DRHP for client concentration, wage inflation and acquisition strategy. Customers outsourcing complex design should monitor whether public listing changes pricing or IP policies. Watch Sebi observation letters, revised prospectus filings, anchor allocation data and the final price band before subscription opens.",
+    ],
+  },
+  {
     slug: "upi-mdr-deferral-december-2026",
     title: "Delhi has still not fixed a start date for UPI fees on large merchant payments",
     summary:
@@ -24432,6 +24552,11 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "banking-corporate-governance-bill-lok-sabha-december-2026": "policy",
+  "mumbai-foreign-airline-slots-restored-december-2026": "policy",
+  "oil-marketing-companies-under-recovery-december-2026": "policy",
+  "sebi-sundaram-clayton-settlement-december-2026": "policy",
+  "quest-global-ipo-drhp-december-2026": "markets",
   "upi-mdr-deferral-december-2026": "policy",
   "india-auto-retail-three-crore-cafe-december-2026": "markets",
   "swan-defence-wilson-cargo-ships-december-2026": "companies",
