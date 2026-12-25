@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "vertis-infrastructure-invIT-public-ipo-december-2026",
+    title: "Vertis Infrastructure Trust filed to list its road InvIT on the public market",
+    summary:
+      "Vertis Infrastructure Trust lodged draft offer papers with Sebi on 25 December 2026 for a public listing via an offer for sale of up to 21.48 crore units by existing holders, after growing from six privately listed road projects in 2022 to 27 assets across nine states with about ₹27,093 crore of assets under management.",
+    category: "industry",
+    companyOrSector: "Infrastructure / Markets",
+    publishedAt: "2026-12-25T23:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("vertis-infrastructure-invIT-public-ipo-december-2026"),
+    keyTakeaways: [
+      "The trust registered in December 2021 and listed units privately on NSE in August 2022; its portfolio now spans 11 toll roads, 15 hybrid annuity projects and one annuity road totalling 8,236 lane kilometres.",
+      "Draft filings put assets under management at roughly ₹27,093 crore as of 30 September 2026, up nearly fivefold since listing, with net asset value at ₹106.43 per unit on a fair-value basis.",
+      "The issue comprises only secondary units from selling unitholders; book-running leads named include Axis Capital, Ambit, Avendus Capital, JM Financial and SBI Capital Markets.",
+    ],
+    body: [
+      "What's going on here?",
+      "Road developers increasingly recycle capital by packaging operational highways into trusts that pay distributions from toll and annuity cash flows. Vertis Infrastructure Trust, managed by Vertis Fund Advisors, filed a draft red herring prospectus with the Securities and Exchange Board of India on Thursday 25 December 2026 for an initial public offering that would move the vehicle from a privately traded InvIT on the National Stock Exchange to a broadly held listed trust. The offer is solely an offer for sale of up to 21.48 crore units by existing unitholders, with no fresh unit issuance in the draft package. When Vertis listed privately in August 2022 it held six road projects; by September 2026 the portfolio had grown to 27 projects across 25 special purpose vehicles in nine states. Assets under management including cash stood near ₹27,093 crore, versus a much smaller base at listing, while net asset value was ₹106.43 per unit on fair valuations. Between October 2025 and September 2026 the trust received 31 annuity payments totalling about ₹1,605 crore, averaging 5.46 days ahead of due dates by amount.",
+      "What does this mean?",
+      "A successful public InvIT IPO gives sponsors liquidity and sets a market price for cash flows that were previously visible only to a thin private counter. Toll and hybrid annuity roads offer long dated, inflation-linked revenues, but investors will still test traffic growth assumptions and maintenance capex on each asset. Competing listed InvITs have trained institutions to compare distribution yields, leverage and sponsor alignment; Vertis must show its expansion did not dilute project-level coverage. Because the draft is offer-for-sale only, listing proceeds do not automatically fund new construction; growth depends on the manager's ability to win future concessions or buy assets from developers.",
+      "Why should I care?",
+      "If you hold listed InvITs or infrastructure mutual funds, read Vertis's final prospectus for leverage, related-party fees and concentration in hybrid annuity states. Transport planners and logistics firms should note which corridors sit inside the portfolio when modelling freight costs. Developers considering their own monetisation should watch anchor demand and the price band once Sebi clears observations. Follow observation letters, merchant banker pricing guidance, unit holder meetings and post-listing distribution announcements.",
+    ],
+  },
+  {
+    slug: "utkarsh-microfinance-arc-portfolio-sale-december-2026",
+    title: "Utkarsh Small Finance Bank will sell stressed micro loans to an ARC",
+    summary:
+      "Utkarsh Small Finance Bank's board approved transferring a portfolio of unsecured stressed microfinance loans with ₹2.46 billion of principal to an asset reconstruction company at a reserve price of ₹332.2 million, a routine cleanup move for lenders still digesting post-pandemic unsecured stress.",
+    category: "industry",
+    companyOrSector: "Banking / Microfinance",
+    publishedAt: "2026-12-25T22:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("utkarsh-microfinance-arc-portfolio-sale-december-2026"),
+    keyTakeaways: [
+      "Exchange disclosures on 25 December 2026 said the board signed off on the sale of unsecured stressed microfinance assets with aggregate principal of ₹2.46 billion.",
+      "The reserve price in the auction process is ₹332.2 million, implying a steep haircut versus face value typical when loans are sold to asset reconstruction companies.",
+      "Small finance banks use ARC transfers to free capital and provisioning headroom while outsourcing collections on loans that failed repayment plans.",
+    ],
+    body: [
+      "What's going on here?",
+      "Micro lenders grew quickly when joint-liability groups looked bulletproof; when rural cash flows tightened, some portfolios needed surgical amputation rather than endless restructuring. Utkarsh Small Finance Bank Ltd told exchanges on 25 December 2026 that its board approved transferring a bundle of unsecured stressed microfinance loans to an asset reconstruction company. The portfolio carries aggregate principal of ₹2.46 billion. The reserve price for the transaction is ₹332.2 million, the figure bidders must beat in the sale process. Selling to an ARC lets the bank book recoveries against provisions already taken and move collection efforts to a specialist buyer comfortable chasing long-tail settlements.",
+      "What does this mean?",
+      "Haircuts on stressed micro loan sales signal how far market prices sit below outstanding principal once repayment cultures weaken. For Utkarsh, the move is balance-sheet hygiene: capital formerly trapped against delinquent files can support fresher secured or granular micro credit if risk committees agree. ARC buyers earn when they recover above their bid through settlements or legal routes. Regulators have pushed smaller lenders toward stronger underwriting after a wave of microfinance stress across several states, so visible portfolio sales remind investors that historic books still need scrubbing even as new originations look cleaner.",
+      "Why should I care?",
+      "If you own small finance bank shares, compare announced ARC sales with gross non-performing asset ratios and contingent provisioning in upcoming results. Micro borrowers rarely feel day-one impact because collection agencies purchased the paper, but community credit access can tighten if lenders shrink unsecured programs. Fixed-income investors in bank bonds should note improved capital efficiency only if recoveries meet assumptions. Watch the final winning bid versus reserve price, any profit and loss line booked in the March 2027 quarter, and RBI commentary on microfinance portfolio norms.",
+    ],
+  },
+  {
+    slug: "vodafone-idea-linkedin-takedown-order-december-2026",
+    title: "Delhi High Court ordered LinkedIn to remove five posts about Vodafone Idea",
+    summary:
+      "The Delhi High Court directed LinkedIn to take down five posts by a former Vodafone Idea employee alleging corruption and financial misuse, and barred republication, while letting him pursue monetary claims elsewhere and giving the platform 36 hours to disable the threads.",
+    category: "industry",
+    companyOrSector: "Telecom / Regulation",
+    publishedAt: "2026-12-25T22:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("vodafone-idea-linkedin-takedown-order-december-2026"),
+    keyTakeaways: [
+      "Justice Swarana Kanta Sharma passed an interim order on 23 December 2026 in a suit by Vodafone Idea against posts published by former employee Dara Singh on LinkedIn.",
+      "Singh must remove the identified posts within 48 hours; LinkedIn must disable access to those posts and discussion threads within 36 hours of receiving the order and URLs.",
+      "The court declined a blanket gag on all critical speech but preserved records including edit histories until the next hearing on 25 February 2027.",
+    ],
+    body: [
+      "What's going on here?",
+      "Social platforms have become the first venue for ex-employees to air grievances, and listed companies increasingly sue when allegations jump from workplace disputes to claims of bribery and misuse of public money. Vodafone Idea Ltd approached the Delhi High Court seeking injunctions against LinkedIn posts and comments by former employee Dara Singh. Justice Swarana Kanta Sharma heard the matter and passed an interim order dated 23 December 2026, reported in business wire on 25 December. The court said the material, at this prima facie stage, went beyond criticising culture or exit terms toward serious corruption claims that were not substantiated on record. It ordered Singh to take down five specified posts within 48 hours and restrained him from republishing the same allegations on public platforms. LinkedIn Corporation must remove those posts and disable associated discussion threads within 36 hours after receiving the order and URLs, and preserve logs and edit histories pending further proceedings. The judge declined to ban all disparaging content about Vodafone Idea, and clarified Singh may still pursue monetary claims before courts or tribunals and share relieving documents with prospective employers.",
+      "What does this mean?",
+      "Indian courts are willing to treat professional networks like broadcast media when interim reputational harm is alleged, even before defamation trials conclude. Telecom operators already battle fragile balance sheets and intense competition; public corruption narratives can spook lenders and tower vendors even if later disproved. Platform compliance timelines measured in hours raise operational burden on global tech firms moderating India-specific orders. Employees retain pathways to litigate employment dues, but viral allegations face quicker takedown gates than traditional letters to editors.",
+      "Why should I care?",
+      "If you manage corporate communications or human resources, document exit settlements and confine internal disputes to prescribed forums before posts go live. Investors in Vodafone Idea should treat the order as litigation noise unless cash-flow guidance changes, but should track whether similar suits multiply across stressed sectors. Creators and journalists should note the limited scope: the court targeted identified posts, not all criticism. Follow the 25 February 2027 hearing, LinkedIn compliance filings if any, and Vodafone Idea exchange updates on the underlying employment dispute.",
+    ],
+  },
+  {
     slug: "india-renewable-reliability-investment-2027-december-2026",
     title: "India's next clean-power hurdle is storage and wires, not more panels alone",
     summary:
@@ -24768,6 +24840,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "vertis-infrastructure-invIT-public-ipo-december-2026": "markets",
+  "utkarsh-microfinance-arc-portfolio-sale-december-2026": "policy",
+  "vodafone-idea-linkedin-takedown-order-december-2026": "policy",
   "india-renewable-reliability-investment-2027-december-2026": "policy",
   "hdfc-bank-board-anshula-kant-december-2026": "companies",
   "tata-power-mundra-section-eleven-extension-december-2026": "policy",

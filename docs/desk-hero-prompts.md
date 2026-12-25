@@ -2346,6 +2346,30 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject left | Disconnected phone and laptop links |
 | Metaphor right | Shield and lock over circuits |
 
+### `vertis-infrastructure-invIT-public-ipo-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Private road trust opens to public unitholders |
+| Subject left | Stylised highway lanes |
+| Metaphor right | Widening investor blocks |
+
+### `utkarsh-microfinance-arc-portfolio-sale-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Stressed micro loans sold to reconstruction buyer |
+| Subject left | Shrinking delinquent loan bars |
+| Metaphor right | Transfer crate to ARC motif |
+
+### `vodafone-idea-linkedin-takedown-order-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Court-ordered removal of social posts |
+| Subject left | Feed cards with strike overlay |
+| Metaphor right | Gavel and platform block |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.

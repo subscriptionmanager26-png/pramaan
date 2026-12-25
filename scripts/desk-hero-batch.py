@@ -6050,6 +6050,43 @@ def tata_power_mundra_section_eleven_extension_december_2026(d: ImageDraw.ImageD
     d.rectangle([640, 240, 1120, 300], fill=RED)
 
 
+def vertis_infrastructure_invIT_public_ipo_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Toll road lanes opening to a wider investor pool."""
+    d.rectangle([120, 420, 500, 560], fill=BLUE)
+    d.line([(160, 420), (200, 340), (240, 420)], fill=YELLOW, width=4)
+    d.line([(280, 420), (320, 340), (360, 420)], fill=YELLOW, width=4)
+    d.line([(400, 420), (440, 340), (480, 420)], fill=YELLOW, width=4)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i in range(4):
+        y = 260 + i * 70
+        d.rectangle([640, y, 1120, y + 40], fill=[RED, BLUE, YELLOW, RED][i])
+    d.polygon([(1080, 220), (1160, 280), (1080, 340)], fill=GOLD)
+
+
+def utkarsh_microfinance_arc_portfolio_sale_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Stressed loan stack transferred to reconstruction buyer."""
+    for i, h in enumerate([320, 260, 200, 140]):
+        x = 140 + i * 70
+        d.rectangle([x, 560 - h, x + 50, 560], fill=[RED, RED, BLUE, BLUE][i])
+    d.polygon([(460, 400), (500, 560), (420, 560)], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rounded_rectangle([640, 280, 1140, 520], radius=24, fill=CREAM)
+    d.rectangle([680, 320, 1080, 380], fill=BLUE)
+    d.rectangle([680, 420, 1000, 480], fill=YELLOW)
+
+
+def vodafone_idea_linkedin_takedown_order_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Network posts blocked by court order motif."""
+    d.rounded_rectangle([100, 220, 480, 560], radius=20, fill=BLUE)
+    for y in range(280, 520, 55):
+        d.rectangle([140, y, 440, y + 28], fill=[CREAM, YELLOW, CREAM][(y // 55) % 3])
+    d.line([(140, 360), (440, 520)], fill=RED, width=6)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.polygon([(700, 300), (780, 260), (860, 300), (860, 480), (700, 480)], fill=RED)
+    d.rectangle([900, 240, 1140, 520], fill=YELLOW)
+    d.rectangle([930, 280, 1110, 340], fill=INK)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)

@@ -12,16 +12,16 @@ spec.loader.exec_module(dhb)
 
 PAIRS = [
     (
-        "india-renewable-reliability-investment-2027-december-2026",
-        dhb.india_renewable_reliability_investment_2027_december_2026,
+        "vertis-infrastructure-invIT-public-ipo-december-2026",
+        dhb.vertis_infrastructure_invIT_public_ipo_december_2026,
     ),
     (
-        "hdfc-bank-board-anshula-kant-december-2026",
-        dhb.hdfc_bank_board_anshula_kant_december_2026,
+        "utkarsh-microfinance-arc-portfolio-sale-december-2026",
+        dhb.utkarsh_microfinance_arc_portfolio_sale_december_2026,
     ),
     (
-        "tata-power-mundra-section-eleven-extension-december-2026",
-        dhb.tata_power_mundra_section_eleven_extension_december_2026,
+        "vodafone-idea-linkedin-takedown-order-december-2026",
+        dhb.vodafone_idea_linkedin_takedown_order_december_2026,
     ),
 ]
 
