@@ -5980,6 +5980,35 @@ def quest_global_ipo_drhp_december_2026(d: ImageDraw.ImageDraw) -> None:
         d.rectangle([x, 560 - 80 - i * 50, x + 50, 560], fill=[RED, BLUE, YELLOW][i])
 
 
+def jakson_powergen_ipo_bse_filing_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Genset block + listing staircase."""
+    d.rectangle([100, 280, 460, 560], fill=BLUE)
+    d.rectangle([160, 340, 400, 460], fill=RED)
+    d.ellipse([220, 200, 340, 300], fill=YELLOW)
+    d.rectangle([180, 480, 380, 520], fill=GOLD)
+    for i, h in enumerate([100, 150, 200, 260]):
+        x = 720 + i * 70
+        d.rectangle([x, 560 - h, x + 50, 560], fill=[RED, BLUE, YELLOW, RED][i])
+    d.line([(680, 560), (1160, 560)], fill=INK, width=2)
+
+
+def ireda_one_lakh_crore_loan_book_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Sun/wind icons + rising loan bars."""
+    d.ellipse([120, 200, 280, 360], fill=YELLOW)
+    for ang in range(0, 360, 45):
+        rad = math.radians(ang)
+        x1 = 200 + 90 * math.cos(rad)
+        y1 = 280 + 90 * math.sin(rad)
+        x2 = 200 + 130 * math.cos(rad)
+        y2 = 280 + 130 * math.sin(rad)
+        d.line([(x1, y1), (x2, y2)], fill=GOLD, width=4)
+    d.polygon([(360, 400), (420, 520), (300, 520)], fill=BLUE)
+    for i, h in enumerate([140, 200, 280, 360, 440]):
+        x = 640 + i * 75
+        d.rectangle([x, 560 - h, x + 55, 560], fill=[RED, BLUE, YELLOW, RED, BLUE][i])
+    d.line([(620, 560), (1180, 560)], fill=INK, width=2)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)

@@ -26,6 +26,54 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "jakson-powergen-ipo-bse-filing-december-2026",
+    title: "Jakson Powergen filed its IPO papers with the stock exchange",
+    summary:
+      "Jakson Powergen Limited, the Jakson Group arm that sells diesel generators and distributed power equipment, lodged a draft offer document with BSE on 23 December 2026 through the confidential filing route, with Nuvama Wealth Management and ICICI Securities named as book-running lead managers.",
+    category: "industry",
+    companyOrSector: "Power equipment / IPO",
+    publishedAt: "2026-12-25T03:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("jakson-powergen-ipo-bse-filing-december-2026"),
+    keyTakeaways: [
+      "BSE's IPO processing list shows Jakson Powergen filed a book-built issue on 23 December 2026, sitting alongside Quest Global's larger engineering-services draft filed a day later.",
+      "The listing push follows a separate Jakson Green renewable IPO track that already cleared Sebi; Powergen addresses backup power and industrial gensets rather than green hydrogen and solar EPC.",
+      "Confidential pre-filing lets companies refine financials before public DRHP release, so investors still await issue size, price band and fresh-issue versus offer-for-sale split.",
+    ],
+    body: [
+      "What's going on here?",
+      "Data centres, hospitals and factories still buy diesel backup even as India adds gigawatts of solar, and one Noida-based equipment group is taking that franchise toward public markets. Jakson Powergen Limited lodged a draft offer document with the Bombay Stock Exchange on 23 December 2026, exchange records show, using the book-building route with Nuvama Wealth Management Limited and ICICI Securities Limited as lead managers. Wire headlines on 24 December pointed to a confidential-route filing with regulators, the same pathway sister company Jakson Green used before its clean-energy IPO cleared Sebi earlier in 2026. Powergen sits in the Jakson stable known for gensets, critical-power modules and integrated energy solutions, distinct from the group's renewables developer. No price band or issue size was published in the initial exchange entry, which is typical while BSE processes clarifications.",
+      "What does this mean?",
+      "Backup power remains a recurring capex line for telecom towers, metro systems and pharma plants, so a listed genset maker could fund capacity and service networks without relying solely on promoter capital. A Powergen IPO would test whether markets separate industrial power equipment multiples from pure-play renewable developers even when brands share a parent. Confidential filing reduces headline risk around draft numbers but also means anchor investors wait for an updated red herring prospectus. Competition includes Cummins India, Kirloskar Oil Engines and unlisted multinationals, so margin and aftermarket parts revenue will matter in bookbuilding.",
+      "Why should I care?",
+      "If you procure critical power for plants or campuses, watch whether listing changes warranty terms or financing tie-ups with banks. Engineers graduating into power systems should note another industrial IPO pipeline alongside engineering R&D listings. Investors building energy exposure should read the eventual DRHP for how much is fresh capital versus promoter sale, and for overlap with Jakson Green once both are public. Follow BSE IPO status updates, Sebi observation letters, revised prospectus filings and any management roadshow dates.",
+    ],
+  },
+  {
+    slug: "ireda-one-lakh-crore-loan-book-december-2026",
+    title: "IREDA's renewable loan book crossed ₹1 lakh crore",
+    summary:
+      "Indian Renewable Energy Development Agency said on 24 December 2026 that outstanding loans crossed ₹1 lakh crore on a provisional basis, a scale marker for the Navratna lender as it finances solar, wind and efficiency projects while September-quarter profit stayed nearly flat year on year.",
+    category: "industry",
+    companyOrSector: "Renewable finance / Policy",
+    publishedAt: "2026-12-25T02:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("ireda-one-lakh-crore-loan-book-december-2026"),
+    keyTakeaways: [
+      "Chairman and managing director Jatin Kumar Nayak said the milestone reflected developer, investor and government confidence; Union renewable energy minister Pralhad Joshi congratulated the lender on supporting India's clean-energy ecosystem.",
+      "IREDA reported net profit of ₹552 crore in the September 2026 quarter, barely above ₹549 crore a year earlier, while operating profit rose 16.5 percent to ₹904 crore and asset quality improved sequentially.",
+      "The company is a central public sector enterprise under the Ministry of New and Renewable Energy, channelling long-tenor debt to projects that private banks sometimes underwrite more cautiously.",
+    ],
+    body: [
+      "What's going on here?",
+      "Solar parks and wind farms need patient lenders because tariffs are fixed for decades while equipment costs swing with commodity cycles. On Thursday 24 December 2026 Indian Renewable Energy Development Agency Ltd said its outstanding loan book crossed ₹1 lakh crore, describing the figure as provisional and subject to audit. Chairman and managing director Jatin Kumar Nayak framed the milestone as validation from renewable developers, investors and the government, pledging continued prudent lending as India scales clean power. Union Minister for New and Renewable Energy Pralhad Joshi congratulated the Navratna central public sector enterprise, tying the number to national decarbonisation goals. The announcement landed after IREDA's September 2026 quarter, when net profit was roughly flat year on year at ₹552 crore even as operating profit rose 16.5 percent to ₹904 crore and sequential asset quality improved.",
+      "What does this mean?",
+      "A six-digit crore loan book shows how much balance-sheet risk the state channel is carrying to keep project pipelines moving when global rates stay elevated. Flat net profit alongside higher operating earnings can mean provisioning, borrowing costs or mix shifts ate into the bottom line despite volume growth. Developers still need IREDA where commercial banks want shorter tenors or stricter covenants on merchant exposure. Crossing ₹1 lakh crore does not by itself lower cost of capital, but it signals that offtake agreements and payment security mechanisms are clearing enough projects for sustained disbursement.",
+      "Why should I care?",
+      "If you bid on utility-scale renewables, line up IREDA alongside bank syndicates early because appraisal timelines affect financial close. Fixed-income investors holding PSU paper should watch how loan growth interacts with IREDA's bond spreads and government capital injections. Households benefit indirectly when cheaper finance speeds solar deployment and storage pilots. Follow quarterly disbursement data, gross non-performing asset ratios, union budget lines for IREDA equity or guarantee schemes, and tariff auctions that dictate new borrower pipelines.",
+    ],
+  },
+  {
     slug: "banking-corporate-governance-bill-lok-sabha-december-2026",
     title: "Parliament is weighing a bill to lift foreign stakes in state banks to 49%",
     summary:
@@ -24552,6 +24600,8 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "jakson-powergen-ipo-bse-filing-december-2026": "markets",
+  "ireda-one-lakh-crore-loan-book-december-2026": "policy",
   "banking-corporate-governance-bill-lok-sabha-december-2026": "policy",
   "mumbai-foreign-airline-slots-restored-december-2026": "policy",
   "oil-marketing-companies-under-recovery-december-2026": "policy",

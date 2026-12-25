@@ -2298,6 +2298,22 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Stylised city bus silhouette |
 | Metaphor left | Pie wedge at one-tenth share |
 
+### `jakson-powergen-ipo-bse-filing-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Backup power equipment arm moves toward a public listing |
+| Subject right | Stylised diesel genset block |
+| Metaphor left | Stepped listing band blocks |
+
+### `ireda-one-lakh-crore-loan-book-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | State renewable lender crosses ₹1 lakh crore in outstanding loans |
+| Subject right | Sun disc and wind turbine motif |
+| Metaphor left | Rising loan disbursement bars |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.
