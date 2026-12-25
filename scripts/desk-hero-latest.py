@@ -12,20 +12,16 @@ spec.loader.exec_module(dhb)
 
 PAIRS = [
     (
-        "india-aviation-new-carrier-rules-december-2026",
-        dhb.india_aviation_new_carrier_rules_december_2026,
+        "india-renewable-reliability-investment-2027-december-2026",
+        dhb.india_renewable_reliability_investment_2027_december_2026,
     ),
     (
-        "vinati-ptbp-anti-dumping-december-2026",
-        dhb.vinati_ptbp_anti_dumping_december_2026,
+        "hdfc-bank-board-anshula-kant-december-2026",
+        dhb.hdfc_bank_board_anshula_kant_december_2026,
     ),
     (
-        "jubilant-ingrevia-fifteen-year-supply-deal-december-2026",
-        dhb.jubilant_ingrevia_fifteen_year_supply_deal_december_2026,
-    ),
-    (
-        "dhl-saf-one-kakinada-offtake-december-2026",
-        dhb.dhl_saf_one_kakinada_offtake_december_2026,
+        "tata-power-mundra-section-eleven-extension-december-2026",
+        dhb.tata_power_mundra_section_eleven_extension_december_2026,
     ),
 ]
 

@@ -6009,6 +6009,47 @@ def ireda_one_lakh_crore_loan_book_december_2026(d: ImageDraw.ImageDraw) -> None
     d.line([(620, 560), (1180, 560)], fill=INK, width=2)
 
 
+def india_renewable_reliability_investment_2027_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Midday solar peak with battery bridge to evening demand."""
+    for i in range(6):
+        x = 100 + i * 65
+        d.polygon([(x, 480), (x + 32, 420), (x + 64, 480)], fill=YELLOW)
+    d.ellipse([180, 180, 340, 340], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i in range(4):
+        y = 280 + i * 65
+        d.rectangle([640, y, 740, y + 50], fill=[RED, BLUE, RED, YELLOW][i])
+    d.polygon([(860, 520), (980, 380), (1100, 520)], fill=BLUE)
+    d.line([(740, 360), (860, 450)], fill=GOLD, width=5)
+    d.rectangle([880, 200, 1160, 260], fill=RED)
+
+
+def hdfc_bank_board_anshula_kant_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Board table seats with central ledger motif."""
+    d.rounded_rectangle([100, 380, 520, 560], radius=20, fill=BLUE)
+    for i in range(5):
+        x = 140 + i * 75
+        d.ellipse([x, 340, x + 50, 390], fill=[YELLOW, RED, CREAM, YELLOW, RED][i])
+    d.line([(520, 240), (520, 560)], fill=GOLD, width=2)
+    d.rectangle([620, 220, 1140, 520], fill=CREAM)
+    d.rectangle([660, 260, 1100, 320], fill=RED)
+    d.rectangle([660, 360, 1000, 420], fill=BLUE)
+    d.rectangle([660, 460, 1050, 500], fill=YELLOW)
+
+
+def tata_power_mundra_section_eleven_extension_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Coastal plant stacks with extended timeline bar."""
+    d.rectangle([140, 280, 220, 560], fill=RED)
+    d.rectangle([260, 240, 340, 560], fill=RED)
+    d.polygon([(140, 280), (180, 200), (220, 280)], fill=BLUE)
+    d.polygon([(260, 240), (300, 160), (340, 240)], fill=BLUE)
+    d.ellipse([180, 420, 300, 520], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rectangle([620, 400, 1140, 460], fill=BLUE)
+    d.polygon([(1100, 380), (1180, 430), (1100, 480)], fill=GOLD)
+    d.rectangle([640, 240, 1120, 300], fill=RED)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)

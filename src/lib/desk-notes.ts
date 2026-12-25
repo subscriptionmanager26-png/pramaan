@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-renewable-reliability-investment-2027-december-2026",
+    title: "India's next clean-power hurdle is storage and wires, not more panels alone",
+    summary:
+      "Union Minister Pralhad Joshi and industry leaders said on 25 December 2026 that meeting India's 2030 non-fossil target now needs roughly ₹2.5 lakh crore of annual investment and at least 50 gigawatts of new renewable capacity each year from 2027, with batteries, transmission and hybrid projects doing more of the work as midday solar surpluses strain the grid.",
+    category: "industry",
+    companyOrSector: "Renewable energy / Policy",
+    publishedAt: "2026-12-25T17:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-renewable-reliability-investment-2027-december-2026"),
+    keyTakeaways: [
+      "Industry commentary bundled with Joshi's year-end briefing put annual clean-power investment needs near ₹2.5 lakh crore and stressed firm, dispatchable renewable energy alongside plain solar and wind additions.",
+      "Operational battery storage reportedly rose from about 0.8 gigawatt-hours in December 2025 to 18.3 gigawatt-hours by November 2026, while one executive cited more than 8 terawatt-hours of solar curtailment between April and June 2026 alone.",
+      "PM Surya Ghar rooftop installations crossed 65 lakh homes in 2026, Arkannect's chief executive said, against roughly eight lakh in the prior decade, shifting attention to how households consume power after panels go up.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian utilities can add solar and wind quickly, but factories and data centres still need electrons when the sun is down. Year-end briefings on 25 December 2026 framed 2027 as the phase where megawatt counts matter less than whether power is available on demand. Union Minister for New and Renewable Energy Pralhad Joshi told reporters that his ministry would accelerate deployment while building transmission, storage, domestic manufacturing and green hydrogen. He cited nearly 52 gigawatts of renewable capacity added between January and November 2026, taking installed renewable capacity to about 310 gigawatts, with overall non-fossil capacity near 318 gigawatts against a 2030 goal of 500 gigawatts. Confederation of Indian Industry energy council chairman Sumant Sinha said the harder question is serving load when solar and wind output dips, not announcing another park. Oyster Renewable's chief operating officer pointed to record solar additions alongside more than 8 terawatt-hours of solar curtailment between April and June 2026 because the grid could not absorb midday surpluses. Separately, rooftop momentum under PM Surya Ghar crossed 65 lakh installations in 2026, per Arkannect, against roughly eight lakh in the previous decade.",
+      "What does this mean?",
+      "When generation runs ahead of wires and batteries, developers lose sales hours even if panels are cheap, which pushes tenders toward hybrids, pumped hydro and battery energy storage bundled with solar. Green Energy Corridor Phase III approvals, including 50 gigawatt-hours of battery storage in government messaging, aim to move power across states and time-shift afternoon peaks. Industry executives argued India needs an integrated plan rather than a race for gigawatt headlines alone, with market signals that pay for flexibility. Domestic manufacturing debates are shifting upstream to wafers and polysilicon as Approved List of Models and Manufacturers rules tighten in 2028. For commercial and industrial buyers, nearly half the open-access solar pipeline is now hybrid or storage-linked, which can smooth bills that would otherwise track volatile spot prices.",
+      "Why should I care?",
+      "If you sign corporate renewable contracts, ask developers how many evening or monsoon hours are backed by storage rather than grid draw. Factory expansion plans should budget for interconnection queues and possible curtailment risk in solar-heavy states. Investors in developers, transmission utilities and storage integrators should compare commissioning data with curtailment commentary in FY27 results. Homeowners with rooftop subsidies should plan inverters and load patterns, not panel count alone. Follow MNRE storage tenders, state hybrid policy notifications, Green Energy Corridor auction awards and quarterly disclosures on battery utilisation from listed developers.",
+    ],
+  },
+  {
+    slug: "hdfc-bank-board-anshula-kant-december-2026",
+    title: "HDFC Bank appointed former World Bank CFO Anshula Kant as an independent director",
+    summary:
+      "HDFC Bank named three independent directors on 24 December 2026, including former World Bank Group managing director and chief financial officer Anshula Kant, former Indian Bank chief Shanti Lal Jain and corporate lawyer Bharat Anand, ahead of two existing independents leaving in January 2027.",
+    category: "industry",
+    companyOrSector: "Banking / Governance",
+    publishedAt: "2026-12-25T17:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("hdfc-bank-board-anshula-kant-december-2026"),
+    keyTakeaways: [
+      "Kant retired from the World Bank Group on 30 November 2026 after overseeing its financial strategy and risk management; she spent 35 years at State Bank of India before that.",
+      "Bharat Anand joined as an additional independent director on 16 December 2026; Kant's term begins 1 January 2027 and Jain's on 20 March 2027, each for four years subject to shareholder approval.",
+      "Sandeep Parekh and M D Ranganath are scheduled to complete their independent director terms on 18 January and 30 January 2027 respectively.",
+    ],
+    body: [
+      "What's going on here?",
+      "Large lenders rotate independent directors on fixed tenures, and HDFC Bank Limited lined up successors before two long-serving board members step down in January 2027. Exchange disclosures dated 24 December 2026 said the board appointed Anshula Kant, Shanti Lal Jain and Bharat Anand as independent directors, each for four-year terms pending shareholder approval. Kant, who retired as managing director and chief financial officer of the World Bank Group on 30 November 2026, previously spent 35 years at State Bank of India in roles spanning treasury, credit and risk. Jain served as managing director and chief executive of Indian Bank until December 2024 and is a member of the Warehousing Development and Regulatory Authority. Anand is a mergers and acquisitions lawyer who held senior posts at Khaitan and Co. Bharat Anand began on 16 December 2026; Kant starts 1 January 2027 and Jain on 20 March 2027. The board thanked outgoing independents Sandeep Parekh and M D Ranganath, whose terms end on 18 January and 30 January 2027.",
+      "What does this mean?",
+      "Adding a former global development bank CFO alongside a retired public-sector bank chief deepens financial oversight on India's largest private lender at a time when credit growth, deposit pricing and technology spending all sit in one risk committee agenda. Independent directors do not run day-to-day banking, but they shape audit, risk and nomination committees that approve capital plans and succession. Staggered start dates let HDFC Bank overlap old and new independents through the March 2027 annual meeting season, reducing gaps when sensitive compensation and related-party items come up for vote. Corporate law expertise from Anand matters as the lender structures large corporate and retail product changes that face tighter disclosure rules.",
+      "Why should I care?",
+      "If you hold HDFC Bank shares or track Indian financials, read proxy materials for shareholder votes on the appointments and watch committee reshuffles in January 2027 exchange filings. Depositors gain indirectly from stronger board oversight of liquidity and cybersecurity, though appointments do not by themselves change savings rates. Rival banks benchmarking governance will note the calibre of independents HDFC secured before two veterans left. Follow annual general meeting notices, RBI fit-and-proper clearances if cited, and any board commentary on technology and risk spending after Kant joins.",
+    ],
+  },
+  {
+    slug: "tata-power-mundra-section-eleven-extension-december-2026",
+    title: "The government extended special tariff rules for Tata Power's Mundra plant until May 2027",
+    summary:
+      "Tata Power Company Ltd said on 25 December 2026 that the government of India extended Section 11 directions for its imported-coal Mundra ultra-mega power project until 31 May 2027, continuing a relief framework linked to fuel cost pass-through disputes that have run for years.",
+    category: "industry",
+    companyOrSector: "Power / Policy",
+    publishedAt: "2026-12-25T16:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("tata-power-mundra-section-eleven-extension-december-2026"),
+    keyTakeaways: [
+      "Section 11 of the Electricity Act lets the centre issue directions on tariff or operational issues; Tata Power's Mundra plant has operated under such orders during prolonged compensation fights over Indonesian coal price swings.",
+      "The latest extension runs through 31 May 2027, per the 25 December 2026 stock exchange filing, without fresh capacity addition.",
+      "Mundra supplies multiple states; tariff directions affect how utilities recover fuel costs from industrial and residential bills.",
+    ],
+    body: [
+      "What's going on here?",
+      "Imported-coal power stations built in the 2000s promised cheap electrons until global coal benchmarks lurched, leaving developers and state buyers arguing over who eats the gap. Tata Power Company Ltd told exchanges on Thursday 25 December 2026 that the government of India extended Section 11 directions for the Mundra ultra-mega power project until 31 May 2027. Section 11 of the Electricity Act, 2003 empowers the centre to issue directions where it deems necessary in the public interest, and Tata Power's Mundra units have operated under such orders during years of litigation over compensatory tariffs after Indonesian coal prices moved away from early contract assumptions. The filing did not alter generation capacity; it continues an administrative relief track separate from daily coal procurement. Mundra's output feeds several state utilities that blend the plant into average power purchase costs.",
+      "What does this mean?",
+      "Extensions signal that policymakers still prefer negotiated administrative fixes over abrupt tariff shocks to discoms or a sudden change in dispatch economics for coastal coal plants. For Tata Power, continued directions support revenue visibility on fuel-linked under-recoveries while legal and regulatory proceedings inch forward. State electricity regulators must still align retail tariffs with pooled purchase costs, so industrial users in Gujarat, Maharashtra and other beneficiary states may see smoother pass-through than if directions lapsed without a replacement formula. The decision sits alongside broader debates on whether older imported-coal assets should retrofit, retire or receive explicit capacity payments as India adds renewables.",
+      "Why should I care?",
+      "If you manage a factory on state-grid supply in western India, track discom fuel surcharge notices tied to Mundra and other coastal coal stations even when rooftop solar covers part of your load. Investors in Tata Power should read quarterly fuel cost reconciliation notes alongside direction expiry dates. Policymakers debating electricity bill affordability should watch whether May 2027 brings a permanent tariff methodology or another extension. Follow Appellate Tribunal for Electricity rulings, any compensatory tariff orders, and central advisories on independent power producer payments in the months before the new deadline.",
+    ],
+  },
+  {
     slug: "fipi-refinery-export-tax-budget-ask-december-2026",
     title: "Refiners asked the finance ministry to scrap the fuel export windfall tax",
     summary:
@@ -24696,6 +24768,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-renewable-reliability-investment-2027-december-2026": "policy",
+  "hdfc-bank-board-anshula-kant-december-2026": "companies",
+  "tata-power-mundra-section-eleven-extension-december-2026": "policy",
   "fipi-refinery-export-tax-budget-ask-december-2026": "policy",
   "straive-ai-services-ipo-december-2026": "markets",
   "dr-reddys-ceo-succession-march-2027-december-2026": "companies",
