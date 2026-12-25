@@ -2314,6 +2314,38 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Sun disc and wind turbine motif |
 | Metaphor left | Rising loan disbursement bars |
 
+### `fipi-refinery-export-tax-budget-ask-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Pre-Budget push to end export windfall tax on refined fuels |
+| Subject right | Refinery distillation silhouette |
+| Metaphor left | Funnel draining margin slice toward treasury motif |
+
+### `straive-ai-services-ipo-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | AI and data services vendor lists via PE sell-down |
+| Subject left | Neural network data flow |
+| Metaphor right | Listing step blocks |
+
+### `dr-reddys-ceo-succession-march-2027-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Scheduled CEO handover at a major drug exporter |
+| Subject right | Lab glassware and molecule motif |
+| Metaphor left | Passing baton doorways |
+
+### `bank-of-india-digital-services-cyber-pause-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Digital channels frozen while cyber probes continue |
+| Subject left | Disconnected phone and laptop links |
+| Metaphor right | Shield and lock over circuits |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.

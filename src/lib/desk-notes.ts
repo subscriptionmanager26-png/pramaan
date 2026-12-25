@@ -26,6 +26,102 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "fipi-refinery-export-tax-budget-ask-december-2026",
+    title: "Refiners asked the finance ministry to scrap the fuel export windfall tax",
+    summary:
+      "The Federation of Indian Petroleum Industry told the finance ministry in a pre-Budget note that fortnightly windfall duties on exported petrol, diesel and aviation fuel erode refinery margins and asked for removal, alongside wider export duty exemptions for state oil marketing companies shipping to nine African countries.",
+    category: "industry",
+    companyOrSector: "Oil refining / Policy",
+    publishedAt: "2026-12-25T11:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("fipi-refinery-export-tax-budget-ask-december-2026"),
+    keyTakeaways: [
+      "FIPI, whose members span Indian Oil, Reliance Industries and other refiners, argued volatile refining spreads should not face a special additional excise duty that is reset every fortnight.",
+      "The lobby also wants Rules 18 and 19 excise exemptions that already cover public-sector fuel exports to Nepal, Bangladesh and nearby island states extended to Kenya, South Africa and seven other African markets.",
+      "New Delhi reimposed export levies in March 2026 after West Asia conflict lifted crude prices; the ministry cut diesel export duty to ₹0.50 a litre on 17 December while zeroing jet fuel exports, but FIPI is pushing for a full Budget repeal.",
+    ],
+    body: [
+      "What's going on here?",
+      "When international diesel and jet cracks spike above what Indian pump economics allow at home, integrated refiners earn fat margins on barrels shipped abroad. Since 2022 New Delhi has skimmed part of that spread through a windfall tax on refined fuel exports, paused in late 2024 and brought back in March 2026 after Middle East supply scares lifted crude. The Federation of Indian Petroleum Industry filed a pre-Union Budget memorandum with the finance ministry, reported Thursday 25 December 2026, asking to abolish the special additional excise duty on exports of petrol, high-speed diesel and aviation turbine fuel entirely. The body, which counts Indian Oil Corporation, Reliance Industries and other public and private refiners, said fortnightly rate changes make investment planning harder and hurt export competitiveness when margins are already volatile. It also sought to extend excise exemptions that let state-owned oil marketing companies export fuel to Nepal, Bangladesh, Sri Lanka and nearby territories so the same relief covers nine additional African destinations including Kenya, Tanzania and South Africa.",
+      "What does this mean?",
+      "A Budget decision to drop export windfall tax would leave private and state refiners with more of the international product price when cracks are wide, separate from the domestic pump formula that governs what you pay at the neighbourhood outlet. Even without repeal, widening geographically eligible export exemptions would help public marketing companies chase African demand without the same duty stack they face on spot cargoes today. FIPI's pitch lands just after the 17 December fortnightly order that slashed diesel export duty to ₹0.50 per litre and removed the jet fuel levy, so officials already showed willingness to ease rates when crude softened. Industry still wants a predictable regime ahead of capacity upgrades and cleaner-fuel transitions that need long-dated capital.",
+      "Why should I care?",
+      "If you work in refining, logistics or export trading, track the February Budget for any windfall tax language and African exemption notifications. Airlines and road transporters should still watch domestic ATF and diesel pool prices more than export tables. Investors in Reliance Industries, Indian Oil or other integrated energy names should compare marketing margin commentary with whatever duty structure survives the Budget. Follow FIPI's Budget submissions, fortnightly windfall notifications, and any finance ministry response on export rule changes for oil marketing companies.",
+    ],
+  },
+  {
+    slug: "straive-ai-services-ipo-december-2026",
+    title: "EQT-backed Straive filed for a ₹3,000 crore India listing",
+    summary:
+      "Singapore-headquartered Straive, which helps financial and healthcare clients embed AI into workflows, lodged draft IPO papers on 25 December 2026 for an offer worth up to ₹30 billion, entirely an EQT-led offer for sale with no fresh issue shares.",
+    category: "industry",
+    companyOrSector: "Technology / IPO",
+    publishedAt: "2026-12-25T11:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("straive-ai-services-ipo-december-2026"),
+    keyTakeaways: [
+      "Straive reported ₹3,483 crore revenue from operations in the year ended 31 March 2026, up from ₹2,894 crore a year earlier, per draft filings cited in market wire on Friday.",
+      "EQT-backed sellers SPI Global Content Holding and Starnmeer BV would offload shares worth up to ₹20.51 billion and ₹9.49 billion respectively; Axis Bank, IIFL Capital, BofA Securities and Goldman Sachs are named book-running lead managers.",
+      "The company positions itself as a data analytics and AI services vendor across financial services, manufacturing and healthcare rather than a product SaaS name.",
+    ],
+    body: [
+      "What's going on here?",
+      "Global enterprises are outsourcing annotation, analytics and AI workflow design to specialist vendors instead of building every model in-house. Straive, a Singapore-based data and AI services firm backed by private equity firm EQT, filed for an initial public offering in India on Friday 25 December 2026, draft papers showed. The issue could raise up to ₹30 billion at the upper size, market wires reported, with the entire amount coming from selling shareholders rather than new equity. Revenue from operations reached ₹34.83 billion in the year ended 31 March 2026 versus ₹28.94 billion a year earlier. SPI Global Content Holding and Starnmeer BV, entities linked to EQT, would sell shares worth up to ₹20.51 billion and ₹9.49 billion respectively. Book-running lead managers include Axis Bank, IIFL Capital Services, BofA Securities and Goldman Sachs.",
+      "What does this mean?",
+      "A pure offer-for-sale IPO lets promoters and buyout funds crystallise gains without diluting operating strategy with fresh capital raises. Straive's scale places it among larger India tech listings chasing the AI services narrative, distinct from domestic IT majors that lead with legacy outsourcing. Investors will scrutinise customer concentration, pricing on data labelling and analytics contracts, and how much revenue ties to project work versus recurring platforms. Private equity sellers often anchor large blocks at IPO, which can set the tone for aftermarket liquidity.",
+      "Why should I care?",
+      "If you follow new issues, read the red herring prospectus for margin trends, client mix and offshore delivery footprint once Sebi clears the draft. Engineers and data specialists should note another listed employer in the AI services supply chain. Competitors and PE owners in the same space will watch Straive's valuation against recent engineering R&D listings. Follow Sebi observation letters, price band announcements, anchor investor allocations and opening-day subscription data.",
+    ],
+  },
+  {
+    slug: "dr-reddys-ceo-succession-march-2027-december-2026",
+    title: "Dr Reddy's CEO Erez Israeli will leave at the end of March 2027",
+    summary:
+      "Dr Reddy's Laboratories said on 24 December 2026 that chief executive Erez Israeli will step down on 31 March 2027 to pursue opportunities outside the company, while co-chairman G V Prasad oversees leadership until a successor is chosen.",
+    category: "industry",
+    companyOrSector: "Pharmaceuticals",
+    publishedAt: "2026-12-25T10:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("dr-reddys-ceo-succession-march-2027-december-2026"),
+    keyTakeaways: [
+      "Israeli joined Dr Reddy's in 2018 and has served as CEO since, reporting to co-chairman and managing director G V Prasad.",
+      "The nomination, governance and compensation committee opened a search for a replacement; Prasad will steer the transition until a new CEO is appointed.",
+      "The disclosure follows a busy regulatory week for the Hyderabad-based company, including US Food and Drug Administration letters tied to a Bachupally biologics site and an Abatacept biosimilar filing.",
+    ],
+    body: [
+      "What's going on here?",
+      "Large Indian drug exporters rely on stable corner-office leadership when US and European inspections can pause high-value launches. Dr Reddy's Laboratories Ltd told stock exchanges on Thursday 24 December 2026 that chief executive Erez Israeli will leave on 31 March 2027 to pursue opportunities outside the organisation. Israeli, who joined in 2018 and has led the company since, will remain in role until the close of business that day and work with management on an orderly handover. Co-chairman and managing director G V Prasad will oversee leadership during the search. The board's nomination, governance and compensation committee has started evaluating successor candidates. The filing was made under Sebi listing rules and records the board's appreciation for Israeli's tenure.",
+      "What does this mean?",
+      "A dated CEO exit gives investors a fifteen-month window to judge pipeline execution and quality remediation without sudden leadership vacuum. Succession searches at Hyderabad majors often weigh internal candidates against global hires with US commercial experience, especially when biosimilars and complex generics dominate the growth story. Prasad's interim oversight signals continuity with founder-family governance even as operational chiefs rotate. Recent US regulatory correspondence on biologics manufacturing sits alongside the succession news, so the next CEO inherits both commercial ambitions and plant-quality milestones.",
+      "Why should I care?",
+      "If you hold Dr Reddy's or peer exporters, watch search updates, executive appointments and whether strategy shifts on biosimilar direct commercialisation. Employees should expect transition committees on reporting lines while Israeli remains in seat through March 2027. Customers and partners should monitor investor-day messaging for any R&D or market prioritisation changes once a successor is named. Follow exchange disclosures on short-listed candidates, annual general meeting dates and quarterly commentary on US filing timelines.",
+    ],
+  },
+  {
+    slug: "bank-of-india-digital-services-cyber-pause-december-2026",
+    title: "Bank of India paused online banking after repeated cyberattacks",
+    summary:
+      "Bank of India temporarily disabled retail and corporate internet banking and QR payments on 24 December 2026 as a precaution amid persistent cyberattack attempts, saying domestic branches and core operations were unaffected while technical teams restore channels.",
+    category: "industry",
+    companyOrSector: "Banking / Cybersecurity",
+    publishedAt: "2026-12-25T10:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bank-of-india-digital-services-cyber-pause-december-2026"),
+    keyTakeaways: [
+      "Omni Retail and Omni Biz internet banking and QR payments were suspended until further notice; Omni Neo mobile users could view accounts but not transact, the lender told customers.",
+      "The lender said preliminary findings showed no material impact on domestic operations, financial performance or business continuity.",
+      "The incident follows separate disclosures across the sector, including a suspected security event at SBI Life, unauthorised transactions at CSB Bank and last week's ₹92 crore online fraud at Bank of Maharashtra.",
+    ],
+    body: [
+      "What's going on here?",
+      "Holiday-week banking traffic still runs through apps and corporate portals even when branches thin out, which makes timely channel shutdowns part of cyber defence. Bank of India said on Thursday 24 December 2026 it temporarily suspended Omni Retail internet banking, Omni Biz corporate internet banking and QR payments after persistent cyberattack attempts against its systems. Customers using the Omni Neo mobile app could only view balances; transaction services stayed off. The public-sector lender did not specify a restart time and said technical teams were working to restore access. In a statement it added that, based on findings so far, domestic operations and financial performance were not materially affected. The move came days after it reported an unauthorised access attempt on its Uganda subsidiary's mobile application hosted on a third-party cloud vendor.",
+      "What does this mean?",
+      "Precautionary outages trade short-term customer inconvenience for containing intrusions before fraudulent payment instructions spread. Retail and SME users must fall back to branches, cheques or alternate accounts while channels reopen, which can cluster foot traffic during year-end settlements. Regulators and peers are watching a string of Indian bank cyber incidents this month, including a large online banking fraud at Bank of Maharashtra and temporary digital suspensions at CSB Bank after unauthorised customer-account transactions. SBI Life also flagged a blocked security event on an internet-facing application with traffic now normal.",
+      "Why should I care?",
+      "If you bank with Bank of India, check the lender's site or app banners before scheduling NEFT, RTGS or salary uploads; keep backup payment routes for rent and vendor dues. Corporate treasury teams should confirm whether positive pay or alternate banks cover urgent disbursements. Policy watchers should track whether the Reserve Bank of India issues sector-wide cyber hygiene reminders after the holiday cluster. Follow Bank of India service restoration notices, any materiality filing updates, and parliamentary or police statements on earlier PSB fraud cases that heighten scrutiny on digital controls.",
+    ],
+  },
+  {
     slug: "jakson-powergen-ipo-bse-filing-december-2026",
     title: "Jakson Powergen filed its IPO papers with the stock exchange",
     summary:
@@ -24600,6 +24696,10 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "fipi-refinery-export-tax-budget-ask-december-2026": "policy",
+  "straive-ai-services-ipo-december-2026": "markets",
+  "dr-reddys-ceo-succession-march-2027-december-2026": "companies",
+  "bank-of-india-digital-services-cyber-pause-december-2026": "policy",
   "jakson-powergen-ipo-bse-filing-december-2026": "markets",
   "ireda-one-lakh-crore-loan-book-december-2026": "policy",
   "banking-corporate-governance-bill-lok-sabha-december-2026": "policy",
