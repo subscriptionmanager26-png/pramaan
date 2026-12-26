@@ -407,6 +407,18 @@
 }
 
 /* REIT/InvIT tracker — restore right-aligned numeric columns. */
+.reit-invit-table th,
+.reit-invit-table td {
+  padding: 10px 8px;
+}
+
+.reit-invit-table th:first-child,
+.reit-invit-table td:first-child {
+  white-space: normal;
+  min-width: 11rem;
+  max-width: 16rem;
+}
+
 .reit-invit-table th.text-right,
 .reit-invit-table td.text-right {
   text-align: right;

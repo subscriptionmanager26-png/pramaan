@@ -15,7 +15,6 @@ export type RollingReturnStats = {
   medianPct: number | null;
   maxPct: number | null;
   sampleCount: number;
-  lookbackDays: number | null;
 };
 
 const MONTHS: Record<string, number> = {
@@ -36,6 +35,9 @@ const MONTHS: Record<string, number> = {
 const DISTRIBUTION_AMOUNT =
   /distribution\s*-?\s*(?:rs\.?|re\.?|inr)?\s*([0-9]+(?:\.[0-9]+)?)/i;
 
+const THREE_YEAR_START_GAP_DAYS = 14;
+const LOOKBACK_GAP_DAYS = 60;
+
 export function parseNseExDate(raw: string): string | null {
   const m = /^(\d{1,2})-([A-Za-z]{3})-(\d{4})$/.exec(String(raw || "").trim());
   if (!m) return null;
@@ -51,7 +53,6 @@ export function parseNseExDate(raw: string): string | null {
 }
 
 export function parseBhavcopyDate(raw: string): string | null {
-  // 24-Dec-2026
   return parseNseExDate(raw);
 }
 
@@ -70,6 +71,14 @@ export function addDaysIso(isoDate: string, days: number): string {
   return dt.toISOString().slice(0, 10);
 }
 
+export function addCalendarYears(isoDate: string, years: number): string {
+  const [y, m, d] = isoDate.split("-").map(Number);
+  const targetYear = y + years;
+  const lastDay = new Date(Date.UTC(targetYear, m, 0)).getUTCDate();
+  const day = Math.min(d, lastDay);
+  return `${targetYear}-${String(m).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+}
+
 export function daysBetween(fromIso: string, toIso: string): number {
   const [fy, fm, fd] = fromIso.split("-").map(Number);
   const [ty, tm, td] = toIso.split("-").map(Number);
@@ -78,32 +87,10 @@ export function daysBetween(fromIso: string, toIso: string): number {
   return Math.round((to - from) / 86_400_000);
 }
 
-export function trailingDistributions(
-  distributions: Distribution[],
-  asOf: string,
-  windowDays = 365,
-): Distribution[] {
-  const start = addDaysIso(asOf, -windowDays);
-  return distributions
-    .filter((row) => row.exDate > start && row.exDate <= asOf)
-    .sort((a, b) => a.exDate.localeCompare(b.exDate));
-}
-
-export function lastYearYieldPct(
-  distributions: Distribution[],
-  price: number | null,
-  asOf: string,
-): { yieldPct: number | null; paidLast12m: number; payoutCount: number } {
-  const rows = trailingDistributions(distributions, asOf, 365);
-  const paidLast12m = rows.reduce((sum, row) => sum + row.amount, 0);
-  if (price == null || !Number.isFinite(price) || price <= 0) {
-    return { yieldPct: null, paidLast12m, payoutCount: rows.length };
-  }
-  return {
-    yieldPct: (paidLast12m / price) * 100,
-    paidLast12m,
-    payoutCount: rows.length,
-  };
+function cleanSeries(series: PricePoint[], asOf: string): PricePoint[] {
+  return series
+    .filter((p) => p.close > 0 && p.date <= asOf)
+    .sort((a, b) => a.date.localeCompare(b.date));
 }
 
 function closeOnOrBefore(series: PricePoint[], target: string): PricePoint | null {
@@ -115,20 +102,57 @@ function closeOnOrBefore(series: PricePoint[], target: string): PricePoint | nul
   return found;
 }
 
+export function hasThreeCalendarYears(series: PricePoint[], asOf: string): boolean {
+  const clean = cleanSeries(series, asOf);
+  if (!clean.length) return false;
+  const start = addCalendarYears(asOf, -3);
+  const startPoint = closeOnOrBefore(clean, start);
+  if (!startPoint) return false;
+  if (daysBetween(startPoint.date, start) > THREE_YEAR_START_GAP_DAYS) return false;
+  const last = clean[clean.length - 1];
+  return daysBetween(last.date, asOf) <= LOOKBACK_GAP_DAYS;
+}
+
+export function trailingDistributions(
+  distributions: Distribution[],
+  asOf: string,
+): Distribution[] {
+  const start = addCalendarYears(asOf, -1);
+  return distributions
+    .filter((row) => row.exDate > start && row.exDate <= asOf)
+    .sort((a, b) => a.exDate.localeCompare(b.exDate));
+}
+
+export function lastYearYieldPct(
+  distributions: Distribution[],
+  price: number | null,
+  asOf: string,
+): { yieldPct: number | null; paidLast12m: number; payoutCount: number } {
+  const rows = trailingDistributions(distributions, asOf);
+  const paidLast12m = rows.reduce((sum, row) => sum + row.amount, 0);
+  if (price == null || !Number.isFinite(price) || price <= 0) {
+    return { yieldPct: null, paidLast12m, payoutCount: rows.length };
+  }
+  return {
+    yieldPct: (paidLast12m / price) * 100,
+    paidLast12m,
+    payoutCount: rows.length,
+  };
+}
+
 export function oneYearPriceReturnPct(
   series: PricePoint[],
   asOf: string,
-  lookbackDays = 365,
-  maxGapDays = 60,
+  maxGapDays = LOOKBACK_GAP_DAYS,
 ): number | null {
   if (!series.length) return null;
   const end = closeOnOrBefore(series, asOf);
   if (!end) return null;
-  const target = addDaysIso(end.date, -lookbackDays);
+  const target = addCalendarYears(end.date, -1);
   const start = closeOnOrBefore(series, target);
   if (!start || start.close <= 0) return null;
   if (Math.abs(daysBetween(start.date, target)) > maxGapDays) return null;
-  return ((end.close / start.close) - 1) * 100;
+  return (end.close / start.close - 1) * 100;
 }
 
 function median(values: number[]): number | null {
@@ -139,42 +163,128 @@ function median(values: number[]): number | null {
   return (sorted[mid - 1] + sorted[mid]) / 2;
 }
 
+const EMPTY_ROLLING: RollingReturnStats = {
+  latestPct: null,
+  minPct: null,
+  medianPct: null,
+  maxPct: null,
+  sampleCount: 0,
+};
+
 /**
- * Rolling 1-year price returns using the last 3 years of closes.
- * Each observation is close(t) / close(t-1y) - 1. The first year of the
- * window is lookback only, so a full 3-year history yields about 2 years
- * of rolling 1-year returns.
+ * Rolling 1-year price returns from the last 3 calendar years of closes.
+ * Each observation is close(t) / close(same calendar date one year earlier) - 1.
+ * Requires a full 3-year price history; otherwise every field is null.
  */
 export function rollingOneYearPriceReturns(
   series: PricePoint[],
   asOf: string,
-  historyDays = 365 * 3,
-  lookbackDays = 365,
 ): RollingReturnStats {
-  const clean = series
-    .filter((p) => p.close > 0 && p.date <= asOf)
-    .sort((a, b) => a.date.localeCompare(b.date));
-  const windowStart = addDaysIso(asOf, -historyDays);
+  const clean = cleanSeries(series, asOf);
+  if (!hasThreeCalendarYears(clean, asOf)) return { ...EMPTY_ROLLING };
+
+  const windowStart = addCalendarYears(asOf, -3);
   const inWindow = clean.filter((p) => p.date >= windowStart);
   const returns: number[] = [];
 
   for (const point of inWindow) {
-    const ret = oneYearPriceReturnPct(clean, point.date, lookbackDays);
+    const ret = oneYearPriceReturnPct(clean, point.date);
     if (ret != null) returns.push(ret);
   }
 
-  const latestPct = oneYearPriceReturnPct(clean, asOf, lookbackDays);
-  const first = inWindow[0]?.date ?? null;
-  const last = inWindow[inWindow.length - 1]?.date ?? null;
+  if (!returns.length) return { ...EMPTY_ROLLING };
 
   return {
-    latestPct,
-    minPct: returns.length ? Math.min(...returns) : null,
+    latestPct: oneYearPriceReturnPct(clean, asOf),
+    minPct: Math.min(...returns),
     medianPct: median(returns),
-    maxPct: returns.length ? Math.max(...returns) : null,
+    maxPct: Math.max(...returns),
     sampleCount: returns.length,
-    lookbackDays: first && last ? daysBetween(first, last) : null,
   };
+}
+
+function monthEndIso(year: number, monthIndex: number): string {
+  const lastDay = new Date(Date.UTC(year, monthIndex + 1, 0)).getUTCDate();
+  return `${year}-${String(monthIndex + 1).padStart(2, "0")}-${String(lastDay).padStart(2, "0")}`;
+}
+
+function monthEndsBetween(startIso: string, endIso: string): string[] {
+  const [sy, sm] = startIso.split("-").map(Number);
+  const [ey, em] = endIso.split("-").map(Number);
+  const out: string[] = [];
+  let year = sy;
+  let month = sm - 1;
+  while (year < ey || (year === ey && month <= em - 1)) {
+    const end = monthEndIso(year, month);
+    if (end >= startIso && end <= endIso) out.push(end);
+    month += 1;
+    if (month > 11) {
+      month = 0;
+      year += 1;
+    }
+  }
+  return out;
+}
+
+/**
+ * Annualised volatility from 1-month price returns over the last 3 calendar years.
+ * Monthly returns use the last close on or before each month-end.
+ * Annualised as sample stdev(monthly returns) * sqrt(12).
+ */
+export function annualisedMonthlyVolatilityPct(
+  series: PricePoint[],
+  asOf: string,
+): number | null {
+  const clean = cleanSeries(series, asOf);
+  if (!hasThreeCalendarYears(clean, asOf)) return null;
+
+  const windowStart = addCalendarYears(asOf, -3);
+  const monthEnds = monthEndsBetween(windowStart, asOf).filter(
+    (date) => date > windowStart && date < asOf,
+  );
+  const ends = [windowStart, ...monthEnds, asOf];
+
+  const closes: number[] = [];
+  for (const date of ends) {
+    const point = closeOnOrBefore(clean, date);
+    if (!point || point.close <= 0) return null;
+    if (Math.abs(daysBetween(point.date, date)) > LOOKBACK_GAP_DAYS) return null;
+    closes.push(point.close);
+  }
+
+  const returns: number[] = [];
+  for (let i = 1; i < closes.length; i += 1) {
+    returns.push(closes[i] / closes[i - 1] - 1);
+  }
+  if (returns.length < 24) return null;
+
+  const mean = returns.reduce((sum, value) => sum + value, 0) / returns.length;
+  const variance =
+    returns.reduce((sum, value) => sum + (value - mean) ** 2, 0) / (returns.length - 1);
+  if (!Number.isFinite(variance) || variance < 0) return null;
+  return Math.sqrt(variance) * Math.sqrt(12) * 100;
+}
+
+/**
+ * Maximum peak-to-trough decline on daily closes over the last 3 calendar years.
+ * Returned as a negative percent, e.g. -18.4.
+ */
+export function maxDrawdownPct(series: PricePoint[], asOf: string): number | null {
+  const clean = cleanSeries(series, asOf);
+  if (!hasThreeCalendarYears(clean, asOf)) return null;
+
+  const windowStart = addCalendarYears(asOf, -3);
+  const inWindow = clean.filter((p) => p.date >= windowStart);
+  if (inWindow.length < 2) return null;
+
+  let peak = inWindow[0].close;
+  let maxDd = 0;
+  for (const point of inWindow) {
+    if (point.close > peak) peak = point.close;
+    const dd = point.close / peak - 1;
+    if (dd < maxDd) maxDd = dd;
+  }
+  return maxDd * 100;
 }
 
 export function formatPct(value: number | null, digits = 2): string {
@@ -188,12 +298,9 @@ export function formatYieldPct(value: number | null, digits = 2): string {
   return `${value.toFixed(digits)}%`;
 }
 
-export function formatInr(value: number | null, digits = 2): string {
+export function formatVolPct(value: number | null, digits = 2): string {
   if (value == null || !Number.isFinite(value)) return "—";
-  return value.toLocaleString("en-IN", {
-    minimumFractionDigits: digits,
-    maximumFractionDigits: digits,
-  });
+  return `${value.toFixed(digits)}%`;
 }
 
 export function returnTone(value: number | null): string {

@@ -40,15 +40,15 @@ export const pocketedgeTools: Guide[] = [
     slug: "reit-invit-tracker",
     title: "REITs & InvITs tracker",
     summary:
-      "Last 1-year distribution yield and rolling 1-year price returns for listed Indian REITs and InvITs, using the last 3 years of NSE closes.",
+      "Last 1-year distribution yield, rolling 1-year returns, volatility, and 3-year max drawdown for listed Indian REITs and InvITs.",
     kind: "tool",
     topic: "Markets data",
     publishedAt: "2026-12-26T10:00:00+05:30",
     image: "/resources/reit-invit-tracker.jpg",
     toolUrl: "/reit-invit-tracker",
     body: [
-      "Compare trailing cash yield with how each trust’s price has moved over rolling one-year windows.",
-      "Useful when ranking listed REITs and InvITs on income versus recent price path. Not investment advice.",
+      "Compare trailing cash yield with rolling one-year price returns, 3-year volatility, and max drawdown.",
+      "Trusts without 3 calendar years of prices show a dash for the 3-year metrics. Not investment advice.",
     ],
   },
   {

@@ -6,12 +6,11 @@ export type ReitInvitRow = {
   name: string;
   kind: TrustKind;
   series: "RR" | "IV";
-  price: number | null;
   asOfDate: string | null;
-  paidLast12m: number;
-  payoutCount: number;
   yieldPct: number | null;
   rolling: RollingReturnStats;
+  volatilityPct: number | null;
+  maxDrawdownPct: number | null;
 };
 
 export type ReitInvitTrackerPayload = {

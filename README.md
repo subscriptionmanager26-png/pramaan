@@ -48,7 +48,7 @@ Practical notes:
 
 ## REIT / InvIT tracker
 
-`/reit-invit-tracker` shows last 1-year distribution yield and rolling 1-year price returns from the last 3 years of NSE closes.
+`/reit-invit-tracker` shows last 1-year distribution yield, rolling 1-year returns, annualised monthly volatility, and max drawdown from the last 3 calendar years of NSE closes. Trusts without 3 years of prices show a dash for the 3-year metrics.
 
 Refresh the saved price history with:
 

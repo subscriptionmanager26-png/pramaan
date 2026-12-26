@@ -1,6 +1,9 @@
 import snapshot from "@/data/reit-invit-snapshot.json";
 import {
+  addCalendarYears,
+  annualisedMonthlyVolatilityPct,
   lastYearYieldPct,
+  maxDrawdownPct,
   rollingOneYearPriceReturns,
   type PricePoint,
 } from "./metrics";
@@ -39,11 +42,6 @@ function mergeHistory(base: PricePoint[], extra: PricePoint | null): PricePoint[
     .sort((a, b) => a.date.localeCompare(b.date));
 }
 
-function addDaysIso(isoDate: string, days: number): string {
-  const [y, m, d] = isoDate.split("-").map(Number);
-  return new Date(Date.UTC(y, m - 1, d + days)).toISOString().slice(0, 10);
-}
-
 export async function loadReitInvitTracker(): Promise<ReitInvitTrackerPayload> {
   const today = istToday();
   let liveTrusts: ListedTrust[] = [];
@@ -79,7 +77,7 @@ export async function loadReitInvitTracker(): Promise<ReitInvitTrackerPayload> {
         asOfDate: row.asOfDate,
       }));
 
-  const fromIso = addDaysIso(asOfDate, -365 * 3 - 14);
+  const fromIso = addCalendarYears(asOfDate, -3);
 
   const items = await mapPool(universe, 6, async (trust) => {
     let name = trust.name;
@@ -116,12 +114,11 @@ export async function loadReitInvitTracker(): Promise<ReitInvitTrackerPayload> {
       name,
       kind: trust.kind,
       series: trust.series,
-      price,
       asOfDate: trust.asOfDate || asOfDate,
-      paidLast12m: yieldStats.paidLast12m,
-      payoutCount: yieldStats.payoutCount,
       yieldPct: yieldStats.yieldPct,
       rolling,
+      volatilityPct: annualisedMonthlyVolatilityPct(history, asOfDate),
+      maxDrawdownPct: maxDrawdownPct(history, asOfDate),
     };
     return row;
   });

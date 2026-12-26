@@ -4,8 +4,8 @@ import { useEffect, useMemo, useState } from "react";
 import { ArrowDownUp, Loader2, Search } from "lucide-react";
 import { ToolsFrame } from "@/components/tools/ToolsFrame";
 import {
-  formatInr,
   formatPct,
+  formatVolPct,
   formatYieldPct,
   returnTone,
 } from "@/lib/market-tools/reitInvit/metrics";
@@ -14,12 +14,13 @@ import type { ReitInvitRow, ReitInvitTrackerPayload } from "@/lib/market-tools/r
 type KindFilter = "all" | "reit" | "invit";
 type SortKey =
   | "symbol"
-  | "price"
   | "yieldPct"
   | "latestPct"
-  | "minPct"
+  | "maxPct"
   | "medianPct"
-  | "maxPct";
+  | "minPct"
+  | "volatilityPct"
+  | "maxDrawdownPct";
 
 function SortHeader({
   label,
@@ -54,12 +55,13 @@ function SortHeader({
 
 function sortValue(row: ReitInvitRow, key: SortKey): string | number | null {
   if (key === "symbol") return row.symbol;
-  if (key === "price") return row.price;
   if (key === "yieldPct") return row.yieldPct;
   if (key === "latestPct") return row.rolling.latestPct;
-  if (key === "minPct") return row.rolling.minPct;
+  if (key === "maxPct") return row.rolling.maxPct;
   if (key === "medianPct") return row.rolling.medianPct;
-  return row.rolling.maxPct;
+  if (key === "minPct") return row.rolling.minPct;
+  if (key === "volatilityPct") return row.volatilityPct;
+  return row.maxDrawdownPct;
 }
 
 export function ReitInvitTracker() {
@@ -145,14 +147,13 @@ export function ReitInvitTracker() {
     <p className="fv-caption">
       NSE closes as of{" "}
       <span className="font-semibold tabular-nums text-[var(--fv-text)]">{payload.asOfDate}</span>
-      {payload.historyWeeks ? ` · ${payload.historyWeeks} NSE sessions in the 3-year window` : null}
     </p>
   ) : null;
 
   return (
     <ToolsFrame
       title="REITs & InvITs tracker"
-      description="Last 1-year distribution yield and rolling 1-year price returns from the last 3 years of NSE closes."
+      description="Last 1-year distribution yield, rolling 1-year returns, volatility, and max drawdown from the last 3 calendar years of NSE closes."
       meta={meta}
     >
       {error ? (
@@ -223,7 +224,7 @@ export function ReitInvitTracker() {
           </div>
 
           <div className="overflow-x-auto rounded-[20px] bg-white shadow-[var(--fv-shadow)]">
-            <table className="mf-screener-table reit-invit-table w-full min-w-[920px]">
+            <table className="mf-screener-table reit-invit-table w-full">
               <thead>
                 <tr>
                   <th>
@@ -232,15 +233,6 @@ export function ReitInvitTracker() {
                       active={sortKey === "symbol"}
                       dir={sortDir}
                       onClick={() => toggleSort("symbol")}
-                    />
-                  </th>
-                  <th className="text-right">
-                    <SortHeader
-                      label="Price"
-                      active={sortKey === "price"}
-                      dir={sortDir}
-                      onClick={() => toggleSort("price")}
-                      align="right"
                     />
                   </th>
                   <th className="text-right">
@@ -254,7 +246,7 @@ export function ReitInvitTracker() {
                   </th>
                   <th className="text-right">
                     <SortHeader
-                      label="1Y price return"
+                      label="Rolling return"
                       active={sortKey === "latestPct"}
                       dir={sortDir}
                       onClick={() => toggleSort("latestPct")}
@@ -263,10 +255,10 @@ export function ReitInvitTracker() {
                   </th>
                   <th className="text-right">
                     <SortHeader
-                      label="Rolling low"
-                      active={sortKey === "minPct"}
+                      label="Rolling high"
+                      active={sortKey === "maxPct"}
                       dir={sortDir}
-                      onClick={() => toggleSort("minPct")}
+                      onClick={() => toggleSort("maxPct")}
                       align="right"
                     />
                   </th>
@@ -281,10 +273,28 @@ export function ReitInvitTracker() {
                   </th>
                   <th className="text-right">
                     <SortHeader
-                      label="Rolling high"
-                      active={sortKey === "maxPct"}
+                      label="Rolling low"
+                      active={sortKey === "minPct"}
                       dir={sortDir}
-                      onClick={() => toggleSort("maxPct")}
+                      onClick={() => toggleSort("minPct")}
+                      align="right"
+                    />
+                  </th>
+                  <th className="text-right">
+                    <SortHeader
+                      label="Volatility"
+                      active={sortKey === "volatilityPct"}
+                      dir={sortDir}
+                      onClick={() => toggleSort("volatilityPct")}
+                      align="right"
+                    />
+                  </th>
+                  <th className="text-right">
+                    <SortHeader
+                      label="Max DD 3Y"
+                      active={sortKey === "maxDrawdownPct"}
+                      dir={sortDir}
+                      onClick={() => toggleSort("maxDrawdownPct")}
                       align="right"
                     />
                   </th>
@@ -293,7 +303,7 @@ export function ReitInvitTracker() {
               <tbody>
                 {loading && !items.length ? (
                   <tr>
-                    <td colSpan={7} className="py-10 text-center text-sm text-[var(--fv-text-muted)]">
+                    <td colSpan={8} className="py-10 text-center text-sm text-[var(--fv-text-muted)]">
                       <span className="inline-flex items-center gap-2">
                         <Loader2 className="h-4 w-4 animate-spin" aria-hidden />
                         Loading…
@@ -312,32 +322,30 @@ export function ReitInvitTracker() {
                         </span>
                       </div>
                     </td>
-                    <td className="text-right tabular-nums">{formatInr(row.price)}</td>
                     <td className="text-right tabular-nums font-semibold">
                       {formatYieldPct(row.yieldPct)}
-                      {row.payoutCount ? (
-                        <div className="text-[11px] font-normal text-[var(--fv-text-muted)]">
-                          ₹{formatInr(row.paidLast12m)} · {row.payoutCount} payouts
-                        </div>
-                      ) : null}
                     </td>
                     <td className={`text-right tabular-nums font-semibold ${returnTone(row.rolling.latestPct)}`}>
                       {formatPct(row.rolling.latestPct)}
                     </td>
-                    <td className={`text-right tabular-nums ${returnTone(row.rolling.minPct)}`}>
-                      {formatPct(row.rolling.minPct)}
+                    <td className={`text-right tabular-nums ${returnTone(row.rolling.maxPct)}`}>
+                      {formatPct(row.rolling.maxPct)}
                     </td>
                     <td className={`text-right tabular-nums ${returnTone(row.rolling.medianPct)}`}>
                       {formatPct(row.rolling.medianPct)}
                     </td>
-                    <td className={`text-right tabular-nums ${returnTone(row.rolling.maxPct)}`}>
-                      {formatPct(row.rolling.maxPct)}
+                    <td className={`text-right tabular-nums ${returnTone(row.rolling.minPct)}`}>
+                      {formatPct(row.rolling.minPct)}
+                    </td>
+                    <td className="text-right tabular-nums">{formatVolPct(row.volatilityPct)}</td>
+                    <td className={`text-right tabular-nums ${returnTone(row.maxDrawdownPct)}`}>
+                      {formatPct(row.maxDrawdownPct)}
                     </td>
                   </tr>
                 ))}
                 {!loading && !filtered.length ? (
                   <tr>
-                    <td colSpan={7} className="py-10 text-center text-sm text-[var(--fv-text-muted)]">
+                    <td colSpan={8} className="py-10 text-center text-sm text-[var(--fv-text-muted)]">
                       No trusts match this filter.
                     </td>
                   </tr>
@@ -347,11 +355,13 @@ export function ReitInvitTracker() {
           </div>
 
           <p className="fv-caption mt-4 leading-relaxed">
-            Last 1Y yield is cash distributions with NSE ex-dates in the past 365 days, divided by
-            the latest price. Rolling 1Y price returns use NSE closes from the last 3 years: each
-            session’s close versus the close about 52 weeks earlier. Low, median, and high summarise
-            that rolling series. Price returns exclude distributions. Trusts listed for less than a
-            year show a dash until a full year of closes exists. This is not investment advice.
+            Last 1Y yield is cash distributions with NSE ex-dates in the past calendar year, divided
+            by the latest price. Rolling return, high, median, and low use 1-year price returns on a
+            calendar-year lookback, measured across the last 3 calendar years of NSE closes.
+            Volatility is the annualised standard deviation of 1-month returns over those 3 years.
+            Max DD is the largest peak-to-trough decline on daily closes in the same window. Trusts
+            without 3 calendar years of prices show a dash for the 3-year metrics. This is not
+            investment advice.
           </p>
         </>
       ) : null}
