@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "jet-airways-nclat-lender-payout-december-2026",
+    title: "NCLAT told SBI to pass ₹323 crore from Jet Airways liquidation to six other banks",
+    summary:
+      "The National Company Law Appellate Tribunal directed State Bank of India on 21 December 2026 to release specific rupee sums to IDBI Bank, Canara Bank, ICICI Bank, Bank of India, Indian Overseas Bank and Punjab National Bank from ₹722 crore SBI received in the liquidated carrier's estate, while employee and provident-fund claims stay unresolved for a January 2027 hearing.",
+    category: "industry",
+    companyOrSector: "Aviation / Insolvency",
+    publishedAt: "2026-12-26T22:49:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("jet-airways-nclat-lender-payout-december-2026"),
+    keyTakeaways: [
+      "NCLAT ordered SBI to transfer about ₹130.85 crore to IDBI Bank, ₹65.69 crore to ICICI Bank, ₹51.67 crore to Bank of India and smaller sums to Canara Bank, Indian Overseas Bank and Punjab National Bank from liquidation proceeds.",
+      "SBI may keep the balance after those transfers but cannot distribute it without further appellate directions; banks must return amounts later found owed to workmen or other creditors.",
+      "The Supreme Court ordered Jet Airways liquidated in November 2024 after the Jalan-Kalrock revival plan stalled; appeals from employees and EPFO remain listed for 12 January 2027.",
+    ],
+    body: [
+      "What's going on here?",
+      "When a listed airline dies in insolvency, secured lenders often fight over who gets the first Rupee from asset sales. Jet Airways India Ltd has been in liquidation since the Supreme Court wound it up on 7 November 2024 after the Jalan-Kalrock Consortium failed to implement an approved resolution plan. In an order dated 21 December 2026, a National Company Law Appellate Tribunal bench headed by Chairperson Justice Rajesh Bindal directed State Bank of India, the airline's largest secured creditor, to release ₹322.65 crore to six peer banks from ₹722.13 crore already received in the proceeding. The liquidator's affidavit broke out amounts due after an earlier stage when only SBI's share had been crystallised. Directed transfers include roughly ₹130.85 crore to IDBI Bank Ltd, ₹31.34 crore to Canara Bank, ₹65.69 crore to ICICI Bank Ltd, ₹51.67 crore to Bank of India, ₹27.47 crore to Indian Overseas Bank and ₹15.63 crore to Punjab National Bank. The tribunal said receiving banks remain liable to return sums if workmen or other creditors are later found entitled to more than their allocations. Employee and Employees' Provident Fund Organisation counsel raised outstanding wage and benefit claims, but the bench deferred final orders and listed connected appeals on 12 January 2027.",
+      "What does this mean?",
+      "Liquidation is not a single payment; it is a sequence of court-supervised waterfalls. Lead banks that collected bulk proceeds must now prove line-by-line parity with fellow financial creditors instead of sitting on cash while smaller lenders provision for total loss. For state-owned banks in the list, any recovery still trims gross non-performing exposure years after the carrier stopped flying, though recoveries rarely cover original exposure plus interest. The order does not reopen passenger refunds or employee provident-fund disputes, which remain contested after the Supreme Court in August 2026 declined to disturb an NCLAT stance on gratuity and PF dues while leaving broader legal questions open. For India's insolvency code, the case shows how long tail cases run when revival fails and asset pools are modest relative to claims.",
+      "Why should I care?",
+      "If you hold shares in listed public-sector banks, Jet-era bad loans are mostly written down, but cash recoveries can still nudge quarterly provision releases when they land. Aviation employees and PF trustees should track the January 2027 hearing rather than assuming lender payouts end the human-cost chapter. Students of bankruptcy law should compare this distribution with faster corporate exits that close under a year. Watch further NCLAT filings on EPFO and staff appeals, any liquidator reports on remaining assets, and whether SBI seeks fresh directions before deploying the balance it is allowed to retain.",
+    ],
+  },
+  {
+    slug: "india-energy-import-diversification-2026-december-2026",
+    title: "India widened crude, gas and LPG import sources after the Hormuz disruption",
+    summary:
+      "A year-end Ministry of Petroleum and Natural Gas review said the February 2026 West Asia conflict strained LPG and crude routes through the Strait of Hormuz, prompting wider supplier lists, new long-term LNG deals, strategic stock management and faster domestic exploration targets while households still received more than 56 crore subsidised cylinders between March and June.",
+    category: "industry",
+    companyOrSector: "Energy policy",
+    publishedAt: "2026-12-26T20:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-energy-import-diversification-2026-december-2026"),
+    keyTakeaways: [
+      "Before the February 2026 conflict India imported about 60% of LPG consumed, with roughly 90% of those cargoes transiting Hormuz; officials said more than 56 crore domestic cylinders were still delivered from March through June including over 12 crore to Ujjwala homes.",
+      "Crude sourcing spread to 41 countries from 27 in 2014, LNG suppliers to 15 from six, and LPG origins to about 15; public refiners booked structured US Gulf LPG for 2026–2027 and renewed a 7.5 MMTPA Qatar LNG pact for 20 years from 2028.",
+      "Bulk LPG sales to industry were eased to 50% of pre-crisis norms and non-domestic packed LPG limits were lifted back toward pre-conflict levels as supply normalised.",
+    ],
+    body: [
+      "What's going on here?",
+      "India imports most of its cooking gas and a large share of transport fuel, so a chokepoint closure shows up first in kitchen budgets and truck fleets, not in equity headlines. Reporting on the Ministry of Petroleum and Natural Gas year-end review said the West Asia crisis that disrupted traffic through the Strait of Hormuz in February 2026 exposed how concentrated those flows had become. Roughly 60% of national LPG consumption was imported before the conflict, and about 90% of those import volumes moved through Hormuz. Officials said the government raised domestic LPG output, prioritised household cylinders, rerouted cargoes and used inter-regional stock transfers during the tightest weeks. More than 56 crore domestic cylinders were delivered between March and June 2026, including over 12 crore to Pradhan Mantri Ujjwala Yojana beneficiaries, according to the ministry summary. Subsequent steps included removing sector caps on non-domestic packed LPG supplies and allowing bulk industrial LPG back to 50% of pre-crisis consumption as markets stabilised. Parallel to crisis management, the review tallied a longer diversification push: crude suppliers rose to 41 countries versus 27 in 2014, LNG origins to 15 versus six, and LPG sources to about 15. Long-term contracts cited include a renewed 7.5 million tonne per annum Qatar LNG deal from 2028, Henry Hub-linked US LNG of about 6.5 MMTPA by public sector firms, UAE term volumes near 3.2 MMTPA, and US Gulf LPG arrangements covering roughly 2.2 million tonnes in 2026 with additional 2.75 million tonnes planned for 2027.",
+      "What does this mean?",
+      "Diversification is not abstract trade policy; it is the difference between rationing cylinder refills and keeping rural kitchens supplied when one sea lane closes. Spreading purchases across more countries and locking multi-year LNG and LPG contracts trades lower spot savings for predictability, which matters when rupee invoices swing with freight and insurance spikes. Public sector oil marketing companies bear the execution risk on those cargoes while political scrutiny stays on household refill timelines. Faster domestic exploration and strategic petroleum reserve expansion mentioned in the review aim to shrink the Hormuz share over years, not weeks. Industrial users of bulk LPG still face partial caps, signalling that policy makers rank household energy security ahead of full commercial normalisation.",
+      "Why should I care?",
+      "If you cook on subsidised or market-priced LPG, note that supply shocks can return whenever Gulf shipping lanes tighten; keeping a spare cylinder ahead of monsoon or festival peaks remains prudent even after 2026's recovery. Fleet operators and factories on bulk LPG should read half-restored industrial quotas as a sign household demand still comes first. Investors in listed OMCs and gas utilities should model freight and insurance premia on import books, not only crude benchmark moves. Watch monthly LPG import data, strategic reserve fill rates, new exploration bid rounds, and whether 2027 US Gulf LPG schedules arrive on time without Gulf reroutes.",
+    ],
+  },
+  {
+    slug: "pg-electroplast-compressor-trial-production-december-2026",
+    title: "PG Electroplast began trial runs on fridge and AC compressors at two new plants",
+    summary:
+      "PG Electroplast Ltd told exchanges on 26 December 2026 that subsidiaries in Sri City, Andhra Pradesh and Supa, Maharashtra started trial production of refrigerator and air-conditioner compressors with combined capacity for two million compressors and 1.2 million refrigerators, backed by ₹1,305 crore and ₹400 crore investment plans.",
+    category: "industry",
+    companyOrSector: "Consumer durables / Manufacturing",
+    publishedAt: "2026-12-26T17:38:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("pg-electroplast-compressor-trial-production-december-2026"),
+    keyTakeaways: [
+      "PG Technoplast Pvt Ltd's Sri City site and step-down unit Next Generation Manufacturers Pvt Ltd's Supa plant both began trial compressor manufacturing on 26 December 2026.",
+      "Planned scale is two million compressors and 1.2 million refrigerators annually once investments of about ₹1,305 crore over five to six years in Andhra Pradesh and ₹400 crore over two to three years in Maharashtra mature.",
+      "Management framed the move as backward integration for its OEM and ODM appliance business and a step to cut import reliance on compressor kits.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian appliance brands have long imported precision compressor blocks even when cabinets and electronics are made locally. PG Electroplast Ltd, an electronics manufacturing services and durables supplier, said on Saturday 26 December 2026 that trial production of refrigerator and air-conditioner compressors started the same day at two greenfield sites. Wholly owned subsidiary PG Technoplast Pvt Ltd runs the Sri City, Andhra Pradesh facility; step-down subsidiary Next Generation Manufacturers Pvt Ltd operates the Supa, Maharashtra plant. Combined nameplate capacity is two million compressors and 1.2 million refrigerators per year once lines ramp. Exchange filings put committed capital at about ₹1,305 crore over five to six years in Andhra Pradesh and ₹400 crore over two to three years in Maharashtra. The company linked the projects to Make in India goals and reducing dependence on imported compressor assemblies for rooms coolers and fridges.",
+      "What does this mean?",
+      "Compressors are the margin and bottleneck in AC and refrigerator bills of materials; owning fabrication can stabilise supply when ocean freight or currency moves hit component imports. Vertical integration lets PG Electroplast pitch full-stack OEM and ODM packages to appliance brands, potentially lifting assembly margins if yields match Korean and Chinese incumbents. Trial runs are not mass shipment: investors should expect qualification cycles with anchor customers before revenue matches capex schedules. Competing durables players and global compressor majors will watch whether Indian units hit efficiency and noise benchmarks. States benefit from employment and GST bases, but electricity tariffs and skilled tooling labour will decide if plants scale as planned.",
+      "Why should I care?",
+      "If you buy mid-market ACs or fridges, a deeper domestic compressor chain could eventually shorten festive-season stockouts when import lanes clog, though retail prices still depend on copper and steel as much as local parts. Appliance retailers should track PG Electroplast customer wins with major brands before assuming nationwide supply shifts. Investors in PG Electroplast and peers such as Amber Enterprises or Dixon Technologies can compare capex intensity against import-parity pricing. Follow commercial production declarations after trial phases, utilisation disclosures in quarterly filings, and whether government PLI or duty structures on compressor imports change in the 2027 budget.",
+    ],
+  },
+  {
     slug: "cred-newtap-rbi-full-ownership-december-2026",
     title: "The RBI cleared CRED to take full control of its lending NBFC Newtap Finance",
     summary:
@@ -24984,6 +25056,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "jet-airways-nclat-lender-payout-december-2026": "policy",
+  "india-energy-import-diversification-2026-december-2026": "policy",
+  "pg-electroplast-compressor-trial-production-december-2026": "companies",
   "cred-newtap-rbi-full-ownership-december-2026": "policy",
   "olectra-bmtc-electric-bus-order-december-2026": "markets",
   "acme-thoothukudi-green-hydrogen-withdrawal-december-2026": "policy",
