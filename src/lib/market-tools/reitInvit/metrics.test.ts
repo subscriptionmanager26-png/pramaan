@@ -97,20 +97,13 @@ describe("three-year gated risk metrics", () => {
 
   it("computes rolling calendar-year returns only with 3 years of history", () => {
     const stats = rollingOneYearPriceReturns(full, asOf);
-    assert.ok(stats.sampleCount > 300);
     assert.ok(stats.latestPct != null && stats.latestPct > 0);
-    assert.ok(stats.minPct != null && stats.maxPct != null);
-    assert.ok(stats.minPct <= (stats.medianPct ?? 0));
-    assert.ok((stats.medianPct ?? 0) <= stats.maxPct);
 
     const short = rollingOneYearPriceReturns(
       dailySeries("2025-08-18", 400, (i) => 100 + i * 0.01),
       asOf,
     );
     assert.equal(short.latestPct, null);
-    assert.equal(short.minPct, null);
-    assert.equal(short.medianPct, null);
-    assert.equal(short.maxPct, null);
   });
 
   it("annualises monthly volatility only with 3 years of history", () => {

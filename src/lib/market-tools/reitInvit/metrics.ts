@@ -11,10 +11,6 @@ export type Distribution = {
 
 export type RollingReturnStats = {
   latestPct: number | null;
-  minPct: number | null;
-  medianPct: number | null;
-  maxPct: number | null;
-  sampleCount: number;
 };
 
 const MONTHS: Record<string, number> = {
@@ -155,26 +151,13 @@ export function oneYearPriceReturnPct(
   return (end.close / start.close - 1) * 100;
 }
 
-function median(values: number[]): number | null {
-  if (!values.length) return null;
-  const sorted = [...values].sort((a, b) => a - b);
-  const mid = Math.floor(sorted.length / 2);
-  if (sorted.length % 2 === 1) return sorted[mid];
-  return (sorted[mid - 1] + sorted[mid]) / 2;
-}
-
 const EMPTY_ROLLING: RollingReturnStats = {
   latestPct: null,
-  minPct: null,
-  medianPct: null,
-  maxPct: null,
-  sampleCount: 0,
 };
 
 /**
- * Rolling 1-year price returns from the last 3 calendar years of closes.
- * Each observation is close(t) / close(same calendar date one year earlier) - 1.
- * Requires a full 3-year price history; otherwise every field is null.
+ * Latest 1-year price return on a calendar-year lookback.
+ * Requires a full 3-year price history; otherwise latestPct is null.
  */
 export function rollingOneYearPriceReturns(
   series: PricePoint[],
@@ -182,25 +165,7 @@ export function rollingOneYearPriceReturns(
 ): RollingReturnStats {
   const clean = cleanSeries(series, asOf);
   if (!hasThreeCalendarYears(clean, asOf)) return { ...EMPTY_ROLLING };
-
-  const windowStart = addCalendarYears(asOf, -3);
-  const inWindow = clean.filter((p) => p.date >= windowStart);
-  const returns: number[] = [];
-
-  for (const point of inWindow) {
-    const ret = oneYearPriceReturnPct(clean, point.date);
-    if (ret != null) returns.push(ret);
-  }
-
-  if (!returns.length) return { ...EMPTY_ROLLING };
-
-  return {
-    latestPct: oneYearPriceReturnPct(clean, asOf),
-    minPct: Math.min(...returns),
-    medianPct: median(returns),
-    maxPct: Math.max(...returns),
-    sampleCount: returns.length,
-  };
+  return { latestPct: oneYearPriceReturnPct(clean, asOf) };
 }
 
 function monthEndIso(year: number, monthIndex: number): string {

@@ -16,9 +16,6 @@ type SortKey =
   | "symbol"
   | "yieldPct"
   | "latestPct"
-  | "maxPct"
-  | "medianPct"
-  | "minPct"
   | "volatilityPct"
   | "maxDrawdownPct";
 
@@ -57,9 +54,6 @@ function sortValue(row: ReitInvitRow, key: SortKey): string | number | null {
   if (key === "symbol") return row.symbol;
   if (key === "yieldPct") return row.yieldPct;
   if (key === "latestPct") return row.rolling.latestPct;
-  if (key === "maxPct") return row.rolling.maxPct;
-  if (key === "medianPct") return row.rolling.medianPct;
-  if (key === "minPct") return row.rolling.minPct;
   if (key === "volatilityPct") return row.volatilityPct;
   return row.maxDrawdownPct;
 }
@@ -255,33 +249,6 @@ export function ReitInvitTracker() {
                   </th>
                   <th className="text-right">
                     <SortHeader
-                      label="Rolling high"
-                      active={sortKey === "maxPct"}
-                      dir={sortDir}
-                      onClick={() => toggleSort("maxPct")}
-                      align="right"
-                    />
-                  </th>
-                  <th className="text-right">
-                    <SortHeader
-                      label="Rolling median"
-                      active={sortKey === "medianPct"}
-                      dir={sortDir}
-                      onClick={() => toggleSort("medianPct")}
-                      align="right"
-                    />
-                  </th>
-                  <th className="text-right">
-                    <SortHeader
-                      label="Rolling low"
-                      active={sortKey === "minPct"}
-                      dir={sortDir}
-                      onClick={() => toggleSort("minPct")}
-                      align="right"
-                    />
-                  </th>
-                  <th className="text-right">
-                    <SortHeader
                       label="Volatility"
                       active={sortKey === "volatilityPct"}
                       dir={sortDir}
@@ -303,7 +270,7 @@ export function ReitInvitTracker() {
               <tbody>
                 {loading && !items.length ? (
                   <tr>
-                    <td colSpan={8} className="py-10 text-center text-sm text-[var(--fv-text-muted)]">
+                    <td colSpan={5} className="py-10 text-center text-sm text-[var(--fv-text-muted)]">
                       <span className="inline-flex items-center gap-2">
                         <Loader2 className="h-4 w-4 animate-spin" aria-hidden />
                         Loading…
@@ -328,15 +295,6 @@ export function ReitInvitTracker() {
                     <td className={`text-right tabular-nums font-semibold ${returnTone(row.rolling.latestPct)}`}>
                       {formatPct(row.rolling.latestPct)}
                     </td>
-                    <td className={`text-right tabular-nums ${returnTone(row.rolling.maxPct)}`}>
-                      {formatPct(row.rolling.maxPct)}
-                    </td>
-                    <td className={`text-right tabular-nums ${returnTone(row.rolling.medianPct)}`}>
-                      {formatPct(row.rolling.medianPct)}
-                    </td>
-                    <td className={`text-right tabular-nums ${returnTone(row.rolling.minPct)}`}>
-                      {formatPct(row.rolling.minPct)}
-                    </td>
                     <td className="text-right tabular-nums">{formatVolPct(row.volatilityPct)}</td>
                     <td className={`text-right tabular-nums ${returnTone(row.maxDrawdownPct)}`}>
                       {formatPct(row.maxDrawdownPct)}
@@ -345,7 +303,7 @@ export function ReitInvitTracker() {
                 ))}
                 {!loading && !filtered.length ? (
                   <tr>
-                    <td colSpan={8} className="py-10 text-center text-sm text-[var(--fv-text-muted)]">
+                    <td colSpan={5} className="py-10 text-center text-sm text-[var(--fv-text-muted)]">
                       No trusts match this filter.
                     </td>
                   </tr>
@@ -356,8 +314,8 @@ export function ReitInvitTracker() {
 
           <p className="fv-caption mt-4 leading-relaxed">
             Last 1Y yield is cash distributions with NSE ex-dates in the past calendar year, divided
-            by the latest price. Rolling return, high, median, and low use 1-year price returns on a
-            calendar-year lookback, measured across the last 3 calendar years of NSE closes.
+            by the latest price. Rolling return is the latest 1-year price return on a
+            calendar-year lookback, shown only when 3 calendar years of NSE closes are available.
             Volatility is the annualised standard deviation of 1-month returns over those 3 years.
             Max DD is the largest peak-to-trough decline on daily closes in the same window. Trusts
             without 3 calendar years of prices show a dash for the 3-year metrics. This is not
