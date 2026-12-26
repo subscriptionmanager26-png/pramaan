@@ -12,6 +12,7 @@ export function isResourcesRoute(pathname: string | null): boolean {
     pathname.startsWith("/advisors/") ||
     pathname.startsWith("/gold-tracker") ||
     pathname.startsWith("/etf-tracker") ||
+    pathname.startsWith("/reit-invit-tracker") ||
     pathname.startsWith("/market-holidays")
   );
 }

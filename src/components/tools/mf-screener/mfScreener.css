@@ -405,3 +405,9 @@
   justify-content: flex-end;
   width: 100%;
 }
+
+/* REIT/InvIT tracker — restore right-aligned numeric columns. */
+.reit-invit-table th.text-right,
+.reit-invit-table td.text-right {
+  text-align: right;
+}

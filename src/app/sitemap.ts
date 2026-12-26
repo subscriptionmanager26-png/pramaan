@@ -31,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/disclosures", undefined, "yearly", 0.3),
     entry("/etf-tracker", undefined, "daily", 0.85),
     entry("/gold-tracker", undefined, "daily", 0.75),
+    entry("/reit-invit-tracker", undefined, "daily", 0.75),
     entry("/market-holidays", undefined, "monthly", 0.6),
     entry("/resources/mf-screener", undefined, "weekly", 0.7),
     entry("/portfolio", undefined, "weekly", 0.5),

@@ -61,6 +61,7 @@ const nextConfig: NextConfig = {
     return [
       { source: "/resources/etf-inav", destination: "/etf-tracker", permanent: true },
       { source: "/resources/sgb", destination: "/gold-tracker", permanent: true },
+      { source: "/resources/reit-invit", destination: "/reit-invit-tracker", permanent: true },
       { source: "/discover", destination: "/research", permanent: true },
       { source: "/creators", destination: "/resources", permanent: true },
       { source: "/creators/:slug", destination: "/resources", permanent: true },

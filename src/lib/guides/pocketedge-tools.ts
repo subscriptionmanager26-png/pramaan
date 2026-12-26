@@ -37,6 +37,21 @@ export const pocketedgeTools: Guide[] = [
     ],
   },
   {
+    slug: "reit-invit-tracker",
+    title: "REITs & InvITs tracker",
+    summary:
+      "Last 1-year distribution yield and rolling 1-year price returns for listed Indian REITs and InvITs, using the last 3 years of NSE closes.",
+    kind: "tool",
+    topic: "Markets data",
+    publishedAt: "2026-12-26T10:00:00+05:30",
+    image: "/resources/reit-invit-tracker.jpg",
+    toolUrl: "/reit-invit-tracker",
+    body: [
+      "Compare trailing cash yield with how each trust’s price has moved over rolling one-year windows.",
+      "Useful when ranking listed REITs and InvITs on income versus recent price path. Not investment advice.",
+    ],
+  },
+  {
     slug: "market-holidays",
     title: "Market holidays",
     summary:

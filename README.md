@@ -45,3 +45,13 @@ Practical notes:
 - **Twitter** — fine for demos via Jina; for reliable continuous monitoring use the **X API** with a secret.
 - **Limits** — Edge has wall-clock timeouts; batch or invoke one creator per run when the registry grows.
 - **Idempotency** — upsert on `(source, url)` so re-runs don’t duplicate.
+
+## REIT / InvIT tracker
+
+`/reit-invit-tracker` shows last 1-year distribution yield and rolling 1-year price returns from the last 3 years of NSE closes.
+
+Refresh the saved price history with:
+
+```bash
+npm run snapshot:reit-invit
+```
