@@ -12,12 +12,20 @@ spec.loader.exec_module(dhb)
 
 PAIRS = [
     (
-        "wework-india-amgen-managed-office-december-2026",
-        dhb.wework_india_amgen_managed_office_december_2026,
+        "cred-newtap-rbi-full-ownership-december-2026",
+        dhb.cred_newtap_rbi_full_ownership_december_2026,
     ),
     (
-        "karur-vysya-mobile-banking-cyber-pause-december-2026",
-        dhb.karur_vysya_mobile_banking_cyber_pause_december_2026,
+        "olectra-bmtc-electric-bus-order-december-2026",
+        dhb.olectra_bmtc_electric_bus_order_december_2026,
+    ),
+    (
+        "acme-thoothukudi-green-hydrogen-withdrawal-december-2026",
+        dhb.acme_thoothukudi_green_hydrogen_withdrawal_december_2026,
+    ),
+    (
+        "strides-sandoz-africa-portfolio-december-2026",
+        dhb.strides_sandoz_africa_portfolio_december_2026,
     ),
 ]
 

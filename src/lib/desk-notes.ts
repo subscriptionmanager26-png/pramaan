@@ -26,6 +26,102 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "cred-newtap-rbi-full-ownership-december-2026",
+    title: "The RBI cleared CRED to take full control of its lending NBFC Newtap Finance",
+    summary:
+      "Dreamplug Technologies, operator of the CRED app, published a joint notice on 26 December 2026 saying the Reserve Bank of India approved it to buy the remaining 74.78% of Newtap Finance and operate the lender as a wholly owned subsidiary after a prior 2023 attempt was blocked.",
+    category: "industry",
+    companyOrSector: "Fintech / Regulation",
+    publishedAt: "2026-12-26T18:38:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("cred-newtap-rbi-full-ownership-december-2026"),
+    keyTakeaways: [
+      "Dreamplug already owned 25.22% of Newtap Finance; RBI approval dated 22 December 2026 covers buying the rest through secondary purchases and a fresh equity subscription.",
+      "The deal revives a plan the RBI had rejected in August 2023 when CRED held about 23.6% and founder Kunal Shah held the balance through Newtap Technologies.",
+      "Completion waits out a 30-day public notice period and other conditions; Newtap reported managed assets of about ₹4,582 crore as of March 2026.",
+    ],
+    body: [
+      "What's going on here?",
+      "Reward apps that started as bill-payment clubs are now hunting regulated balance sheets so they can keep more of the economics on personal loans and credit lines. On Friday 26 December 2026, Dreamplug Technologies Pvt Ltd and Newtap Finance Ltd issued a joint public notice stating that the Reserve Bank of India granted prior approval for Dreamplug to acquire 100% of Newtap's equity on a fully diluted basis. Dreamplug, which runs the CRED mobile application, currently holds 25.22%. It will buy the remaining 74.78% from existing shareholders and subscribe to fresh shares. The RBI letter is dated 22 December 2026. The notice said control of Newtap Finance will change once the transaction closes after a 30-day notice window and fulfilment of agreed conditions. Newtap is an RBI-registered non-banking finance company in the base layer that originates retail credit digitally and through co-lending tie-ups.",
+      "What does this mean?",
+      "When a fintech owns its NBFC outright, it can book more loans on its own books, price credit for high-score app users, and rely less on third-party lenders that take the first loss. It also concentrates credit risk inside the group. The approval ends a three-year regulatory pause: in August 2023 the RBI had not cleared CRED's earlier bid to raise its stake from about 23.6%, leaving Newtap to pitch itself as a standalone lender. Reporting ahead of the notice cited managed assets of roughly ₹4,582 crore as of 31 March 2026, personal loans and loans against mutual funds among the products, and prior capital infusions from CRED into Newtap's equity and subordinated debt. Competing consumer apps with payment-aggregator licences face the same strategic fork between distribution-only models and owning underwriting.",
+      "Why should I care?",
+      "If you borrow through CRED Cash or similar products, watch whether terms, processing fees, or partner banks change once Newtap sits entirely inside the group. Fixed-income investors in Indian fintech debt should read Newtap's next rating updates for leverage and off-balance-sheet guarantees. Rivals such as PhonePe and Paytm will compare how quickly CRED scales balance-sheet lending without asset-quality slippage. Follow expiry of the public notice period in January 2027, shareholder filings on related-party terms, and RBI communications if other NBFC takeovers face similar scrutiny.",
+    ],
+  },
+  {
+    slug: "olectra-bmtc-electric-bus-order-december-2026",
+    title: "Bengaluru's BMTC picked Olectra to supply 700 electric buses in an ₹800 crore deal",
+    summary:
+      "Olectra Greentech Ltd told exchanges on 26 December 2026 that subsidiary Evey Trans Private Ltd won a letter of award from Bengaluru Metropolitan Transport Corporation for 700 intra-city electric buses, with the supply portion worth about ₹800 crore on a 12-year gross-cost contract.",
+    category: "industry",
+    companyOrSector: "Electric mobility / Urban transport",
+    publishedAt: "2026-12-26T16:58:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("olectra-bmtc-electric-bus-order-december-2026"),
+    keyTakeaways: [
+      "Evey Trans, an Olectra group company, will supply, operate and maintain 700 electric buses for BMTC under a gross-cost contract running 12 years.",
+      "The supply element is valued at roughly ₹800 crore; Olectra will build and deliver the buses over 20 months and handle maintenance for the contract term.",
+      "Procurement between Olectra and Evey is a related-party transaction the filing said will be on arm's-length terms.",
+    ],
+    body: [
+      "What's going on here?",
+      "State capital bus corporations are switching procurement from buying diesel chassis outright to long operating contracts that bundle vehicles, charging and upkeep. Olectra Greentech Ltd announced on Saturday 26 December 2026 that Evey Trans Private Ltd received a letter of award from Bengaluru Metropolitan Transport Corporation for 700 electric buses on intra-city routes. The contract covers supply, operation and maintenance under a gross-cost model for 12 years. The supply component is about ₹800 crore. Evey will buy the buses from Olectra Greentech, which is to deliver them across 20 months and maintain the fleet through the agreement. The exchange filing classified purchases between Olectra and Evey as related-party deals to be conducted at arm's length and said promoters had no stake in BMTC.",
+      "What does this mean?",
+      "Large gross-cost awards give manufacturers multi-year revenue visibility but tie profitability to uptime, battery life and electricity costs across a full service life, not a one-time chassis sale. For Bengaluru commuters the order supports a cleaner fleet if charging depots and grid connections keep pace with deliveries spread over 20 months. The structure mirrors tenders other metros have used to shift capital risk toward operators while keeping fares politically sensitive. Olectra's pipeline now mixes Telangana, Maharashtra and Karnataka contracts; investors will watch working-capital needs during build cycles and whether Evey's operating subsidiary can earn on maintenance margins after delivery.",
+      "Why should I care?",
+      "If you ride BMTC buses, expect gradual fleet turnover rather than an overnight swap; route reliability still depends on depot charging and driver training. Auto component suppliers serving electric bus makers should note Karnataka's appetite for large single-city blocks. Investors comparing JBM Auto, Olectra and Tata Motors bus units can use the ₹800 crore supply tag as a scale marker for FY27 order books. Track BMTC board approvals, first bus deliveries through 2027 and monthly ridership data once electric routes expand.",
+    ],
+  },
+  {
+    slug: "acme-thoothukudi-green-hydrogen-withdrawal-december-2026",
+    title: "ACME walked away from its ₹52,474 crore green hydrogen project in Thoothukudi",
+    summary:
+      "Reporting in the week of 23 December 2026 said ACME Green Hydrogen and Chemicals surrendered 220 acres at VO Chidambaranar Port in Thoothukudi after little progress on a green ammonia and hydrogen plan first announced in 2022, while the group pursues a larger green fuels pact in Odisha.",
+    category: "industry",
+    companyOrSector: "Clean energy / Industrial policy",
+    publishedAt: "2026-12-26T12:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("acme-thoothukudi-green-hydrogen-withdrawal-december-2026"),
+    keyTakeaways: [
+      "The proposed Thoothukudi project carried a ₹52,474 crore price tag when Tamil Nadu signed a memorandum of understanding in July 2022.",
+      "Sources cited in business media said ACME returned 220 acres to the port authority in June 2026 after limited site work despite a port lease signed in September 2024.",
+      "ACME has since aligned with an Odisha investment commitment reported at about ₹67,000 crore with Japan's IHI Corporation for green ammonia and related infrastructure.",
+    ],
+    body: [
+      "What's going on here?",
+      "Green hydrogen headlines often arrive as investment-conclave totals long before electrolysers or export contracts are financed. Business reporting around 23 December 2026 said Gurugram-based ACME Green Hydrogen and Chemicals Pvt Ltd withdrew its proposed ₹52,474 crore green ammonia and green hydrogen project at Thoothukudi in Tamil Nadu and surrendered 220 acres leased from the VO Chidambaranar Port Authority. The company had signed a state memorandum of understanding in July 2022 during an investor summit and received land allocations the following year, with a port lease agreement dated September 2024. Sources told reporters that minimal construction activity led ACME to hand the land back in June 2026. The firm did not comment in the articles. Political debate in Tamil Nadu followed as rivals contrasted the exit with ACME's newer commitments in Odisha, including a July 2026 memorandum with Odisha government and IHI Corporation cited at roughly ₹67,000 crore for green ammonia, methanol and port-linked industry.",
+      "What does this mean?",
+      "Hydrogen and green ammonia projects need cheap renewable power, water access, port berths and offtake agreements; missing any element can stall a marquee MOU while capital chases a state offering better terms. Tamil Nadu loses a flagship clean-fuel site near an established port, though the acres can be re-tendered. For India's National Green Hydrogen Mission, the episode shows announced rupee totals diverging from commissioned plants. Developers with multiple state MOUs increasingly concentrate spending where power purchase agreements and export MoUs are firmer, leaving others as paper announcements. Electricity distributors and port trusts should expect longer diligence before land transfers finalise.",
+      "Why should I care?",
+      "If you track state industrial policy, compare land hand-backs with MOU bulletins to see which green hydrogen schemes reach financial close. Engineering and EPC firms should not staff up on port announcements alone. Bond and equity investors in ACME-linked vehicles should read whether capital shifts fully to Odisha execution milestones. Follow Tamil Nadu government responses, any retender of the Thoothukudi parcel, and ACME Odisha regulatory filings on environmental and port clearances through 2027.",
+    ],
+  },
+  {
+    slug: "strides-sandoz-africa-portfolio-december-2026",
+    title: "Strides Pharma closed its $12 million Sandoz branded generics deal in Africa",
+    summary:
+      "Strides Pharma Science Ltd said on 23 December 2026 that Swiss step-down unit Strides Pharma International AG completed the acquisition and in-licensing of Sandoz AG's branded generics portfolio across Sub-Saharan Africa on 22 December after signing definitive agreements in March 2026.",
+    category: "industry",
+    companyOrSector: "Pharmaceuticals / Emerging markets",
+    publishedAt: "2026-12-26T10:29:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("strides-sandoz-africa-portfolio-december-2026"),
+    keyTakeaways: [
+      "Initial consideration for the Sandoz portfolio was $12 million under agreements dated 17 March 2026; closing followed satisfaction of conditions including antitrust clearance.",
+      "Products span anti-infectives, cardiovascular and dermatology therapies across Sub-Saharan Africa.",
+      "Strides said the combined business should rank among the top five drug suppliers in the region by sales.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian generics makers are buying established brands abroad when United States pricing pressure makes diversification attractive. Strides Pharma Science Ltd informed stock exchanges on 23 December 2026 that Strides Pharma International AG, its Switzerland-based step-down subsidiary, completed the acquisition and in-licensing of Sandoz AG's branded generics portfolio in Sub-Saharan Africa on 22 December 2026. Definitive agreements with Sandoz and affiliates were signed on 17 March 2026. The initial price tag was $12 million. Closing arrived after regulatory and contractual conditions were met, including ECOWAS antitrust approval reported earlier in December. The portfolio covers anti-infectives, cardiovascular and dermatology medicines sold across markets such as Nigeria, Ghana and Kenya.",
+      "What does this mean?",
+      "Buying brands instead of bare molecules gives Strides immediate shelf space, local registrations and sales teams in African pharmacies where cold-chain and distribution partnerships matter as much as factory cost. Sandoz sheds non-core geography while Strides adds revenue outside its United States-centric generics book. Integration risk sits in harmonising supply chains, pricing and packaging across dozens of countries with uneven regulatory cadence. Management told investors the enlarged unit should place Strides among the top five pharmaceutical companies in Sub-Saharan Africa by sales, with cross-selling between legacy Strides lines and acquired brands.",
+      "Why should I care?",
+      "If you hold Indian pharma exporters, compare Africa contribution targets in Strides' March 2027 results with peers such as Cipla or Dr Reddy's that already run African subsidiaries. Healthcare distributors on the continent may see refreshed brand ownership on established SKUs. Credit analysts should watch leverage from the $12 million outlay plus working capital to stock newly acquired lines. Follow synergy updates on investor calls, any additional contingent payments disclosed in annual reports, and local regulatory renewals on transferred product licences.",
+    ],
+  },
+  {
     slug: "karur-vysya-mobile-banking-cyber-pause-december-2026",
     title: "Karur Vysya Bank briefly paused its DLite mobile app after suspicious traffic",
     summary:
@@ -24888,6 +24984,10 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "cred-newtap-rbi-full-ownership-december-2026": "policy",
+  "olectra-bmtc-electric-bus-order-december-2026": "markets",
+  "acme-thoothukudi-green-hydrogen-withdrawal-december-2026": "policy",
+  "strides-sandoz-africa-portfolio-december-2026": "companies",
   "karur-vysya-mobile-banking-cyber-pause-december-2026": "policy",
   "wework-india-amgen-managed-office-december-2026": "markets",
   "vertis-infrastructure-invIT-public-ipo-december-2026": "markets",

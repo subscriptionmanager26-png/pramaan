@@ -6112,6 +6112,51 @@ def karur_vysya_mobile_banking_cyber_pause_december_2026(d: ImageDraw.ImageDraw)
     d.line([(720, 520), (1080, 220)], fill=INK, width=5)
 
 
+def cred_newtap_rbi_full_ownership_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """App shell merging into regulated lender vault."""
+    d.rounded_rectangle([100, 240, 480, 560], radius=24, fill=BLUE)
+    d.ellipse([200, 320, 380, 500], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rectangle([640, 220, 1160, 520], outline=RED, width=6)
+    d.rectangle([680, 280, 1120, 360], fill=RED)
+    d.rectangle([680, 400, 1120, 480], fill=BLUE)
+    d.polygon([(900, 160), (980, 200), (900, 240)], fill=GOLD)
+
+
+def olectra_bmtc_electric_bus_order_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """City bus fleet blocks charging overnight."""
+    for i in range(5):
+        x = 90 + i * 76
+        d.rectangle([x, 380, x + 60, 560], fill=[RED, BLUE, YELLOW, BLUE, RED][i])
+        d.rectangle([x + 8, 340, x + 52, 380], fill=INK)
+    d.line([(80, 560), (500, 560)], fill=INK, width=2)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.polygon([(700, 480), (1180, 480), (1180, 520), (700, 520)], fill=YELLOW)
+    d.rectangle([760, 300, 800, 480], fill=BLUE)
+    d.rectangle([900, 280, 940, 480], fill=RED)
+
+
+def acme_thoothukudi_green_hydrogen_withdrawal_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Port acreage returning empty as project arrow reverses."""
+    d.rectangle([100, 400, 500, 560], fill=BLUE)
+    d.line([(100, 400), (300, 280), (500, 400)], fill=RED, width=4)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.polygon([(700, 220), (1100, 220), (1100, 500), (700, 500)], outline=YELLOW, width=5)
+    d.line([(900, 500), (900, 260)], fill=RED, width=8)
+    d.polygon([(860, 300), (900, 240), (940, 300)], fill=GOLD)
+
+
+def strides_sandoz_africa_portfolio_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Medicine packs crossing continents."""
+    d.rectangle([120, 280, 460, 520], fill=RED)
+    for y in range(300, 500, 36):
+        d.rectangle([140, y, 440, y + 18], fill=CREAM)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.arc([640, 260, 1140, 520], 200, 340, fill=BLUE, width=8)
+    d.ellipse([1040, 300, 1120, 380], fill=YELLOW)
+    d.polygon([(660, 400), (720, 360), (780, 400)], fill=BLUE)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
