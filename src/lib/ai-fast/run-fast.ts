@@ -1,36 +1,51 @@
 import type { AgentMessage, UiBlock } from "@/lib/agent/types";
 import type { AgentStreamEvent } from "@/lib/agent/sse";
 import {
-  findMfFastAgentForThread,
+  countRecentRunningMfFastAgents,
+  findMfFastAgentForUser,
+  getUserAgent,
   insertAgent,
-  isAgentStale,
+  isUserAgentRotationDue,
   touchAgent,
+  type UserAgentRow,
 } from "@/lib/ai-direct/agents-store";
 import { isSuccessRunStatus, isTerminalRunStatus } from "@/lib/ai-direct/cursor";
 import {
   finishAssistantMessage,
+  getThreadTitle,
   insertAssistantMessage,
   insertUserMessage,
   upsertThread,
 } from "@/lib/ai-direct/store";
 import type { ToolContext } from "@/lib/agent-v2/types";
 import type { PocketedgeUser } from "@/lib/pocketedge/session";
-import { FAST_MF_GUIDE } from "@/lib/ai-fast/guide";
+import { makeDataToken } from "@/lib/ai-fast/data-token";
+import { buildTurnPrompt } from "@/lib/ai-fast/guide";
 import {
   archiveAgent,
   createFastAgent,
   createFollowupRun,
   getRun,
   streamRun,
+  unarchiveAgent,
   type FastStreamEvent,
 } from "@/lib/ai-fast/cursor-fast";
 import { firstSentence, thinkingPreview, toolLabel } from "@/lib/ai-fast/progress";
-import { mfFastAgentTitle } from "@/lib/ai-fast/thread";
+import { r2Configured } from "@/lib/ai-fast/r2";
+import { MF_HELPER_FAST_AGENT_TITLE, MF_USER_FAST_AGENT_TITLE } from "@/lib/ai-fast/thread";
 
 const TEXT_EMIT_MS = 250;
 const THINKING_EMIT_MS = 700;
 const POLL_MS = 2_000;
 const STREAM_WAIT_MS = 240_000;
+const BUSY_WINDOW_MS = 5 * 60 * 1000;
+const ROTATION_POLL_MS = 2_000;
+const ROTATION_MAX_MS = 60_000;
+const ARCHIVE_WAIT_MS = 45_000;
+const ARCHIVING_WAIT_MS = 60_000;
+
+const ROTATION_SUMMARY_PROMPT =
+  "In at most 10 bullets, summarise what you know about this user (goals, risk appetite, funds they hold or asked about, preferences). No fund figures.";
 
 function sleep(ms: number) {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -40,14 +55,92 @@ function sseFrame(event: AgentStreamEvent): string {
   return `event: ${event.type}\ndata: ${JSON.stringify(event)}\n\n`;
 }
 
-async function retireAgent(ctx: ToolContext, row: { id: string; cursor_agent_id: string }) {
+function fastDataOrigin(): string {
+  const raw = process.env.AI_FAST_DATA_ORIGIN?.trim();
+  return (raw ? raw.replace(/\/$/, "") : null) || "https://www.pocketedge.in";
+}
+
+function buildDataUrl(): string | undefined {
+  if (!r2Configured()) return undefined;
+  return `${fastDataOrigin()}/api/agent-data/${makeDataToken(900)}`;
+}
+
+async function retireAgent(ctx: ToolContext, row: Pick<UserAgentRow, "id" | "cursor_agent_id">) {
   await touchAgent(ctx, row.id, { status: "expired" });
   await archiveAgent(row.cursor_agent_id).catch(() => undefined);
 }
 
+/** Archive and report whether Cursor confirmed it within the wait. */
+async function awaitArchive(agentId: string): Promise<boolean> {
+  const archivePromise = archiveAgent(agentId).then(
+    () => true,
+    () => false,
+  );
+  return Promise.race([archivePromise, sleep(ARCHIVE_WAIT_MS).then(() => false)]);
+}
+
+/**
+ * A previous answer may still be archiving the agent. Wait for it (bounded) so a late archive
+ * call cannot land on top of this question's unarchive + run.
+ */
+async function waitWhileArchiving(ctx: ToolContext, row: UserAgentRow | null): Promise<UserAgentRow | null> {
+  let current = row;
+  while (
+    current &&
+    current.status === "archiving" &&
+    Date.now() - agentLastUsedMs(current) < ARCHIVING_WAIT_MS
+  ) {
+    await sleep(1_000);
+    current = await getUserAgent(ctx, current.id);
+  }
+  return current;
+}
+
+function isAgentBusyError(e: unknown): boolean {
+  return e instanceof Error && /busy/i.test(e.message);
+}
+
+function agentLastUsedMs(row: Pick<UserAgentRow, "last_used_at">): number {
+  const ts = new Date(row.last_used_at).getTime();
+  return Number.isNaN(ts) ? 0 : ts;
+}
+
+function isMainAgentBusy(row: UserAgentRow, now = Date.now()): boolean {
+  return row.status === "running" && now - agentLastUsedMs(row) < BUSY_WINDOW_MS;
+}
+
+async function extractUserSummaryViaCursor(
+  cursorAgentId: string,
+): Promise<string | undefined> {
+  const deadline = Date.now() + ROTATION_MAX_MS;
+  try {
+    await unarchiveAgent(cursorAgentId);
+    const runId = await createFollowupRun(cursorAgentId, ROTATION_SUMMARY_PROMPT);
+    let run = await getRun(cursorAgentId, runId);
+    while (!isTerminalRunStatus(run.status) && Date.now() < deadline) {
+      await sleep(ROTATION_POLL_MS);
+      run = await getRun(cursorAgentId, runId);
+    }
+    if (isSuccessRunStatus(run.status) && run.result?.trim()) {
+      return run.result.trim().slice(0, 2000);
+    }
+  } catch (e) {
+    console.warn("[ai-fast] rotation summary failed", e instanceof Error ? e.message : e);
+  }
+  return undefined;
+}
+
+type AgentPlan = {
+  dbAgentId: string;
+  cursorAgentId: string;
+  runId: string;
+  isHelper: boolean;
+  archiveWhenDone: boolean;
+};
+
 export function runFastMfChat(opts: {
   ctx: ToolContext;
-  user: PocketedgeUser; // reserved for future per-user routing
+  user: PocketedgeUser;
   threadId: string;
   advisorId: string;
   text: string;
@@ -73,6 +166,7 @@ export function runFastMfChat(opts: {
       let currentLabel = "";
       let runningMs: number | null = null;
       let firstAnswerMs: number | null = null;
+      let plan: AgentPlan | null = null;
 
       const pushStep = (label: string) => {
         currentLabel = label;
@@ -80,6 +174,13 @@ export function runFastMfChat(opts: {
       };
 
       try {
+        const runningCount = await countRecentRunningMfFastAgents(opts.ctx);
+        if (runningCount >= 3) {
+          const message = "You have a few questions running already — wait for one to finish.";
+          emit({ type: "error", message });
+          return;
+        }
+
         await upsertThread(opts.ctx, {
           id: opts.threadId,
           advisorId: opts.advisorId,
@@ -92,6 +193,9 @@ export function runFastMfChat(opts: {
           model: "mf-fast",
         });
 
+        const conversationTitle = await getThreadTitle(opts.ctx, opts.threadId);
+        const dataUrl = buildDataUrl();
+
         pushStep("Starting the analyst…");
         emit({
           type: "status",
@@ -100,48 +204,138 @@ export function runFastMfChat(opts: {
           expectedSeconds: 30,
         });
 
-        let existing = await findMfFastAgentForThread(opts.ctx, opts.threadId);
-        if (existing && isAgentStale(existing)) {
-          await retireAgent(opts.ctx, existing);
-          existing = null;
-        } else if (existing?.status === "running") {
-          existing = null;
-        }
+        const mainRow = await waitWhileArchiving(opts.ctx, await findMfFastAgentForUser(opts.ctx));
+        const userSummary = mainRow?.summary?.trim() || undefined;
+        let isNewAgent = !mainRow;
+        let isHelper = false;
 
-        const isFollowup = Boolean(existing);
-        const agentPrompt = isFollowup ? opts.text : `${FAST_MF_GUIDE}\n\n## Question\n${opts.text}`;
+        const promptCommon = {
+          question: opts.text,
+          conversationTitle,
+          dataUrl,
+        };
 
-        let dbAgentId: string;
-        let cursorAgentId: string;
-        let runId: string;
+        const startHelper = async (): Promise<AgentPlan> => {
+          isHelper = true;
+          isNewAgent = true;
+          pushStep("Starting a second analyst (your main one is busy)…");
+          emit({ type: "status", label: currentLabel });
+          const created = await createFastAgent(
+            buildTurnPrompt({ isNewAgent: true, ...promptCommon, userSummary }),
+          );
+          const dbAgentId = await insertAgent(opts.ctx, {
+            kind: "mf_fast",
+            cursorAgentId: created.agentId,
+            title: MF_HELPER_FAST_AGENT_TITLE,
+          });
+          return {
+            dbAgentId,
+            cursorAgentId: created.agentId,
+            runId: created.runId,
+            isHelper: true,
+            archiveWhenDone: true,
+          };
+        };
 
-        if (existing) {
-          dbAgentId = existing.id;
-          cursorAgentId = existing.cursor_agent_id;
+        if (mainRow && isMainAgentBusy(mainRow)) {
+          plan = await startHelper();
+        } else if (mainRow && isUserAgentRotationDue(mainRow, opts.ctx.now)) {
+          pushStep("Refreshing your analyst…");
+          emit({ type: "status", label: currentLabel });
+
+          const freshSummary =
+            (await extractUserSummaryViaCursor(mainRow.cursor_agent_id)) || userSummary;
+          await retireAgent(opts.ctx, mainRow);
+
+          const prompt = buildTurnPrompt({
+            isNewAgent: true,
+            ...promptCommon,
+            userSummary: freshSummary,
+          });
+          const created = await createFastAgent(prompt);
+          const dbAgentId = await insertAgent(opts.ctx, {
+            kind: "mf_fast",
+            cursorAgentId: created.agentId,
+            title: MF_USER_FAST_AGENT_TITLE,
+          });
+          if (freshSummary) {
+            await touchAgent(opts.ctx, dbAgentId, { summary: freshSummary });
+          }
+          plan = {
+            dbAgentId,
+            cursorAgentId: created.agentId,
+            runId: created.runId,
+            isHelper: false,
+            archiveWhenDone: true,
+          };
+        } else if (mainRow) {
+          const followupPrompt = buildTurnPrompt({
+            isNewAgent: false,
+            ...promptCommon,
+          });
           try {
-            runId = await createFollowupRun(cursorAgentId, agentPrompt);
-          } catch {
-            await retireAgent(opts.ctx, existing);
-            const created = await createFastAgent(`${FAST_MF_GUIDE}\n\n## Question\n${opts.text}`);
-            cursorAgentId = created.agentId;
-            runId = created.runId;
-            dbAgentId = await insertAgent(opts.ctx, {
-              kind: "mf_fast",
-              cursorAgentId,
-              title: mfFastAgentTitle(opts.threadId),
+            await unarchiveAgent(mainRow.cursor_agent_id);
+            const runId = await createFollowupRun(mainRow.cursor_agent_id, followupPrompt);
+            plan = {
+              dbAgentId: mainRow.id,
+              cursorAgentId: mainRow.cursor_agent_id,
+              runId,
+              isHelper: false,
+              archiveWhenDone: true,
+            };
+          } catch (e) {
+            if (isAgentBusyError(e)) {
+              plan = await startHelper();
+            }
+          }
+          if (!plan) {
+            await retireAgent(opts.ctx, mainRow);
+            isNewAgent = true;
+            const prompt = buildTurnPrompt({
+              isNewAgent: true,
+              ...promptCommon,
+              userSummary,
             });
+            const created = await createFastAgent(prompt);
+            const dbAgentId = await insertAgent(opts.ctx, {
+              kind: "mf_fast",
+              cursorAgentId: created.agentId,
+              title: MF_USER_FAST_AGENT_TITLE,
+            });
+            if (userSummary) {
+              await touchAgent(opts.ctx, dbAgentId, { summary: userSummary });
+            }
+            plan = {
+              dbAgentId,
+              cursorAgentId: created.agentId,
+              runId: created.runId,
+              isHelper: false,
+              archiveWhenDone: true,
+            };
           }
         } else {
-          const created = await createFastAgent(agentPrompt);
-          cursorAgentId = created.agentId;
-          runId = created.runId;
-          dbAgentId = await insertAgent(opts.ctx, {
-            kind: "mf_fast",
-            cursorAgentId,
-            title: mfFastAgentTitle(opts.threadId),
+          const prompt = buildTurnPrompt({
+            isNewAgent: true,
+            ...promptCommon,
           });
+          const created = await createFastAgent(prompt);
+          const dbAgentId = await insertAgent(opts.ctx, {
+            kind: "mf_fast",
+            cursorAgentId: created.agentId,
+            title: MF_USER_FAST_AGENT_TITLE,
+          });
+          plan = {
+            dbAgentId,
+            cursorAgentId: created.agentId,
+            runId: created.runId,
+            isHelper: false,
+            archiveWhenDone: true,
+          };
         }
 
+        if (!plan) throw new Error("No agent plan");
+
+        const { dbAgentId, cursorAgentId, runId } = plan;
         await touchAgent(opts.ctx, dbAgentId, { status: "running" });
 
         let thinkingBuffer = "";
@@ -251,7 +445,6 @@ export function runFastMfChat(opts: {
         const latencyMs = Date.now() - started;
         const answer =
           (isSuccessRunStatus(run.status) && run.result?.trim()) || answerSoFar.trim() || "";
-        // A client disconnect does not stop the analyst: finish and save, so a reload shows the answer.
         const failed =
           (!isSuccessRunStatus(run.status) && !answer) ||
           (isTerminalRunStatus(run.status) && !isSuccessRunStatus(run.status) && !answer);
@@ -259,7 +452,6 @@ export function runFastMfChat(opts: {
         const blocks: UiBlock[] = answer ? [{ kind: "markdown", text: answer }] : [];
 
         if (failed) {
-          await touchAgent(opts.ctx, dbAgentId, { status: "idle" }).catch(() => undefined);
           const message = "The analyst could not finish this message. Try again in a moment.";
           await finishAssistantMessage(opts.ctx, assistantId, {
             status: "failed",
@@ -269,10 +461,6 @@ export function runFastMfChat(opts: {
           return;
         }
 
-        await touchAgent(opts.ctx, dbAgentId, {
-          status: "idle",
-          summary: answer.slice(0, 200),
-        });
         await finishAssistantMessage(opts.ctx, assistantId, {
           status: "completed",
           blocks,
@@ -302,7 +490,10 @@ export function runFastMfChat(opts: {
           totalMs: latencyMs,
         };
         emit({ type: "done", at: new Date().toISOString(), final, metrics });
-        console.info("[ai-fast]", JSON.stringify({ threadId: opts.threadId, ...metrics }));
+        console.info(
+          "[ai-fast]",
+          JSON.stringify({ threadId: opts.threadId, helper: isHelper, newAgent: isNewAgent, ...metrics }),
+        );
       } catch (e) {
         const aborted = opts.signal.aborted;
         const message = aborted ? "Stopped." : "The analyst could not finish this message.";
@@ -314,6 +505,20 @@ export function runFastMfChat(opts: {
         }
         if (!aborted) emit({ type: "error", message });
       } finally {
+        // After the answer is out: archive so idle agents never count toward the Cursor cap.
+        // Main agent goes running -> archiving -> idle; a new question waits while it is archiving.
+        if (plan?.archiveWhenDone) {
+          const done = plan;
+          if (done.isHelper) {
+            await touchAgent(opts.ctx, done.dbAgentId, { status: "expired" }).catch(() => undefined);
+            await awaitArchive(done.cursorAgentId);
+          } else {
+            await touchAgent(opts.ctx, done.dbAgentId, { status: "archiving" }).catch(() => undefined);
+            const archived = await awaitArchive(done.cursorAgentId);
+            if (!archived) console.warn("[ai-fast] archive not confirmed", done.cursorAgentId);
+            await touchAgent(opts.ctx, done.dbAgentId, { status: "idle" }).catch(() => undefined);
+          }
+        }
         closed = true;
         try {
           controller.close();

@@ -1,6 +1,6 @@
 import { userClient } from "@/lib/agent-v2/supabase";
 import type { ToolContext } from "@/lib/agent-v2/types";
-import { mfFastAgentTitle } from "@/lib/ai-fast/thread";
+import { MF_USER_FAST_AGENT_TITLE, mfFastAgentTitle } from "@/lib/ai-fast/thread";
 
 export type UserAgentRow = {
   id: string;
@@ -19,6 +19,26 @@ export function specialistMaxAgeHours(): number {
   const n = Number(raw);
   if (!Number.isFinite(n) || n <= 0) return 20;
   return n;
+}
+
+export function mfUserAgentMaxAgeDays(): number {
+  const raw = process.env.AI_FAST_AGENT_MAX_AGE_DAYS;
+  if (raw === undefined || raw.trim() === "") return 7;
+  const n = Number(raw);
+  if (!Number.isFinite(n) || n <= 0) return 7;
+  return n;
+}
+
+export function isUserAgentRotationDue(
+  row: Pick<UserAgentRow, "created_at">,
+  now = new Date(),
+): boolean {
+  const created = row.created_at;
+  if (!created) return true;
+  const ts = new Date(created).getTime();
+  if (Number.isNaN(ts)) return true;
+  const maxMs = mfUserAgentMaxAgeDays() * 24 * 60 * 60 * 1000;
+  return now.getTime() - ts >= maxMs;
 }
 
 export function isAgentStale(row: Pick<UserAgentRow, "created_at">, now = new Date()): boolean {
@@ -62,6 +82,40 @@ export async function listUserAgents(ctx: ToolContext, limit = 8): Promise<UserA
     .limit(fetchLimit);
   if (error) throw error;
   return ((data ?? []) as UserAgentRow[]).filter((row) => !isAgentStale(row)).slice(0, limit);
+}
+
+export async function findMfFastAgentForUser(ctx: ToolContext): Promise<UserAgentRow | null> {
+  const db = requireClient(ctx);
+  const { data, error } = await db
+    .from("ai_agents")
+    .select("id, kind, cursor_agent_id, title, summary, status, created_at, last_used_at")
+    .eq("user_id", ctx.userId)
+    .eq("kind", "mf_fast")
+    .eq("title", MF_USER_FAST_AGENT_TITLE)
+    .neq("status", "expired")
+    .order("last_used_at", { ascending: false })
+    .limit(1)
+    .maybeSingle();
+  if (error) throw error;
+  return (data as UserAgentRow | null) ?? null;
+}
+
+export async function countRecentRunningMfFastAgents(
+  ctx: ToolContext,
+  withinMs = 5 * 60 * 1000,
+  now = new Date(),
+): Promise<number> {
+  const db = requireClient(ctx);
+  const since = new Date(now.getTime() - withinMs).toISOString();
+  const { count, error } = await db
+    .from("ai_agents")
+    .select("id", { count: "exact", head: true })
+    .eq("user_id", ctx.userId)
+    .eq("kind", "mf_fast")
+    .eq("status", "running")
+    .gt("last_used_at", since);
+  if (error) throw error;
+  return count ?? 0;
 }
 
 export async function findMfFastAgentForThread(

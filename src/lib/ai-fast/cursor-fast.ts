@@ -106,6 +106,17 @@ export async function archiveAgent(agentId: string): Promise<void> {
   await cursorPost(`/v1/agents/${agentId}/archive`, {});
 }
 
+export async function unarchiveAgent(agentId: string): Promise<void> {
+  const result = await cursorPost<unknown>(`/v1/agents/${agentId}/unarchive`, {});
+  if (result.status !== 200 && !result.ok) {
+    const detail =
+      typeof result.body === "string"
+        ? result.body.slice(0, 300)
+        : JSON.stringify(result.body).slice(0, 300);
+    throw new Error(`Cursor unarchive failed (HTTP ${result.status}): ${detail}`);
+  }
+}
+
 type ToolSeen = { command?: string; pending?: boolean; emitted?: boolean };
 
 function toolKey(callId: string, phase: "running" | "completed"): string {
