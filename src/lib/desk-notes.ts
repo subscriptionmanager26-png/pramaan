@@ -26,6 +26,54 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "karur-vysya-mobile-banking-cyber-pause-december-2026",
+    title: "Karur Vysya Bank briefly paused its DLite mobile app after suspicious traffic",
+    summary:
+      "Karur Vysya Bank told exchanges on 26 December 2026 that it blocked a few suspicious IP addresses touching its DLite mobile banking app, suspended the channel for a short interval as a precaution, and restored service after finding no further unusual activity.",
+    category: "industry",
+    companyOrSector: "Banking / Technology",
+    publishedAt: "2026-12-26T10:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("karur-vysya-mobile-banking-cyber-pause-december-2026"),
+    keyTakeaways: [
+      "The Tamil Nadu-based lender filed on 26 December 2026 that suspicious IPs hit the KVB DLite mobile application; it blocked those addresses immediately.",
+      "Management suspended mobile banking for a limited period as a precaution before bringing the app back to normal operations.",
+      "The bank said it saw no other suspicious activity in its environment and is continuing to monitor channels closely.",
+    ],
+    body: [
+      "What's going on here?",
+      "Retail lenders live on always-on phone apps, so any hint of hostile traffic forces a blunt pause even when branches and ATMs still work. Karur Vysya Bank Ltd said in a 26 December 2026 stock exchange filing that its teams spotted a suspected event in the mobile banking application KVB DLite that originated from a small set of suspicious internet protocol addresses. The bank blocked those IPs at once and, as a further precaution, took the app offline for a short interval. Services were back to normal later the same day and the lender reported no other suspicious activity across its systems while monitoring continued. The episode comes days after larger peers disclosed cyber investigations, but the filing described only KVB's own mobile channel and did not quantify customer impact.",
+      "What does this mean?",
+      "Incident response on mobile banking now follows a familiar script: isolate odd IP ranges, freeze the exposed channel, then reopen once fraud and technology teams clear logs. That protects balances but frustrates users who pay bills only through the app during a festival week. Smaller private and small-finance banks face the same attack surface as giants with smaller war rooms, so boards are pushed to rehearse faster customer communications and OTP fallbacks. Regulators already expect lenders to report material cyber events quickly even when provisional reviews show no theft. For Karur Vysya, a contained pause is less damaging than letting a rogue session linger, yet repeat incidents would test depositor patience in a competitive Tamil Nadu market.",
+      "Why should I care?",
+      "If you bank with Karur Vysya, keep branch or net-banking options handy when any mobile app goes dark, and scrutinise SMS alerts for transfers you did not initiate. Corporate treasurers with files on regional banks should ask relationship managers for written timelines on channel restoration after cyber scares. Investors in mid-sized lenders should compare exchange cyber disclosures across the December cluster and watch whether provisioning or insurance recoveries appear in March results. Follow any RBI or Indian Computer Emergency Response Team advisories that cite the incident pattern, plus KVB's next quarterly note on digital transaction volumes.",
+    ],
+  },
+  {
+    slug: "wework-india-amgen-managed-office-december-2026",
+    title: "WeWork India signed a multi-floor managed office deal with Amgen in Hyderabad",
+    summary:
+      "WeWork India Management Ltd told exchanges on 25 December 2026 that it will design, fit out and run about 313,633 square feet of dedicated managed workspace for Amgen Technology Private Limited at Phoenix Equinox in Hyderabad, handed over in three phases from February 2027 on a 31-month contract.",
+    category: "industry",
+    companyOrSector: "Commercial real estate / Workspace",
+    publishedAt: "2026-12-26T08:47:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("wework-india-amgen-managed-office-december-2026"),
+    keyTakeaways: [
+      "The membership agreement covers roughly 313,633 square feet across two floors in Tower 1 and three floors in Tower 2 at Phoenix Equinox, Hyderabad.",
+      "Commercial use begins on a phased calendar: about 123,231 square feet on 15 February 2027, 53,424 square feet on 22 March 2027, and 136,978 square feet on 1 July 2027.",
+      "Tenure runs 31 months from the first handover; WeWork handles design, fit-out and day-to-day operations under one contract.",
+    ],
+    body: [
+      "What's going on here?",
+      "Technology and life-sciences employers still want turnkey offices even as hybrid work trimmed hot-desking demand for short memberships. WeWork India Management Ltd disclosed on 25 December 2026 a membership agreement with Amgen Technology Private Limited for a managed office, meaning WeWork sources the space, designs the interiors, maintains IT and security, and runs daily operations under a single commercial contract. The site is Phoenix Equinox in Hyderabad, spread across two floors in Tower 1 and three floors in Tower 2, totalling about 313,633 square feet. Handover happens in three phases beginning 15 February 2027 with 123,231 square feet, followed by 53,424 square feet on 22 March 2027 and 136,978 square feet on 1 July 2027. The agreement runs 31 months from the first phase. The filing follows a November 2026 lease at the same campus that expanded WeWork India's operational footprint in the city.",
+      "What does this mean?",
+      "Managed office contracts pay operators predictable fees over several years instead of volatile month-to-month desk rentals, which matters for a listed WeWork India trying to convince investors that Hyderabad and Bengaluru campuses can anchor earnings. Large single-tenant blocks also reduce churn risk versus filling the floors with dozens of start-ups. For Hyderabad's office market, a global biotech-linked tenant signals demand for Grade-A space near pharma clusters even as some IT parks report slower net absorption. Fit-out and phased delivery spread capital spending across 2027, tying WeWork's cash flow to milestone completions rather than a single opening day. Competitors such as Brookfield and local developers will watch whether more life-sciences names copy the managed format instead of self-managed leases.",
+      "Why should I care?",
+      "If you lease office space in Hyderabad, use this deal as a comp for how long landlords now underwrite fit-out contributions on multi-floor life-sciences users. WeWork India shareholders should track exchange updates on occupancy at Phoenix Equinox and whether Amgen's phases trigger the revenue recognition assumed in 2027 guidance. Facility managers in pharma parks should note security and compliance specs that global tenants import into Indian managed offices. Follow handover dates in early 2027, any sub-lease disclosures, and listed office REIT commentary on Hyderabad absorption in the March quarter results season.",
+    ],
+  },
+  {
     slug: "vertis-infrastructure-invIT-public-ipo-december-2026",
     title: "Vertis Infrastructure Trust filed to list its road InvIT on the public market",
     summary:
@@ -24840,6 +24888,8 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "karur-vysya-mobile-banking-cyber-pause-december-2026": "policy",
+  "wework-india-amgen-managed-office-december-2026": "markets",
   "vertis-infrastructure-invIT-public-ipo-december-2026": "markets",
   "utkarsh-microfinance-arc-portfolio-sale-december-2026": "policy",
   "vodafone-idea-linkedin-takedown-order-december-2026": "policy",

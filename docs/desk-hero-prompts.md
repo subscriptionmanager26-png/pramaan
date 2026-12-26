@@ -2370,6 +2370,22 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject left | Feed cards with strike overlay |
 | Metaphor right | Gavel and platform block |
 
+### `wework-india-amgen-managed-office-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Phased managed office handovers for a large tenant |
+| Subject left | Rising floor blocks |
+| Metaphor right | Stacked office slabs on one campus |
+
+### `karur-vysya-mobile-banking-cyber-pause-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Mobile banking channel frozen behind a shield |
+| Subject left | Smartphone banking tile |
+| Metaphor right | Shield over broken access line |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.

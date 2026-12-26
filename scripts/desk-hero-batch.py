@@ -6087,6 +6087,31 @@ def vodafone_idea_linkedin_takedown_order_december_2026(d: ImageDraw.ImageDraw) 
     d.rectangle([930, 280, 1110, 340], fill=INK)
 
 
+def wework_india_amgen_managed_office_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Large managed office floors handed over in phases."""
+    for i, h in enumerate([140, 220, 300, 380, 460]):
+        x = 100 + i * 72
+        d.rectangle([x, 560 - h, x + 52, 560], fill=[BLUE, RED, YELLOW, BLUE, RED][i])
+    d.line([(80, 560), (500, 560)], fill=INK, width=2)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rectangle([640, 180, 1180, 520], outline=BLUE, width=6)
+    d.rectangle([680, 240, 1140, 300], fill=YELLOW)
+    d.rectangle([680, 340, 1140, 400], fill=RED)
+    d.rectangle([680, 440, 1140, 500], fill=BLUE)
+    d.polygon([(1080, 160), (1160, 200), (1080, 240)], fill=GOLD)
+
+
+def karur_vysya_mobile_banking_cyber_pause_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Mobile banking channel paused behind a shield."""
+    d.rounded_rectangle([120, 220, 460, 560], radius=28, fill=BLUE)
+    d.rounded_rectangle([180, 300, 400, 520], radius=18, fill=CREAM)
+    d.rectangle([240, 380, 340, 460], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.polygon([(700, 260), (900, 180), (1100, 260), (1100, 480), (700, 480)], fill=RED)
+    d.ellipse([780, 320, 1020, 420], outline=GOLD, width=6)
+    d.line([(720, 520), (1080, 220)], fill=INK, width=5)
+
+
 if __name__ == "__main__":
     main()
     save("bpcl-andhra-refinery-board-november-2026", bpcl_andhra_refinery_board)
