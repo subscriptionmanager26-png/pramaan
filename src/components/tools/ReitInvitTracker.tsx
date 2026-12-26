@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
-import { ArrowDownUp, Loader2, Search } from "lucide-react";
+import { useMemo, useState } from "react";
+import { ArrowDownUp, Search } from "lucide-react";
 import { ToolsFrame } from "@/components/tools/ToolsFrame";
 import {
   formatPct,
@@ -58,40 +58,18 @@ function sortValue(row: ReitInvitRow, key: SortKey): string | number | null {
   return row.maxDrawdownPct;
 }
 
-export function ReitInvitTracker() {
-  const [payload, setPayload] = useState<ReitInvitTrackerPayload | null>(null);
-  const [error, setError] = useState<string | null>(null);
-  const [loading, setLoading] = useState(true);
+export function ReitInvitTracker({
+  initialPayload,
+}: {
+  initialPayload: ReitInvitTrackerPayload;
+}) {
+  const payload = initialPayload;
   const [query, setQuery] = useState("");
   const [kind, setKind] = useState<KindFilter>("all");
   const [sortKey, setSortKey] = useState<SortKey>("yieldPct");
   const [sortDir, setSortDir] = useState<"asc" | "desc">("desc");
 
-  useEffect(() => {
-    let cancelled = false;
-    (async () => {
-      try {
-        const res = await fetch("/api/reit-invit-tracker", { cache: "no-store" });
-        const body = (await res.json()) as ReitInvitTrackerPayload & { error?: string };
-        if (!res.ok) throw new Error(body.error || "Failed to load REIT/InvIT tracker");
-        if (!cancelled) {
-          setPayload(body);
-          setError(null);
-        }
-      } catch (err) {
-        if (!cancelled) {
-          setError(err instanceof Error ? err.message : "Failed to load REIT/InvIT tracker");
-        }
-      } finally {
-        if (!cancelled) setLoading(false);
-      }
-    })();
-    return () => {
-      cancelled = true;
-    };
-  }, []);
-
-  const items = useMemo(() => payload?.items ?? [], [payload]);
+  const items = useMemo(() => payload.items ?? [], [payload]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -132,12 +110,7 @@ export function ReitInvitTracker() {
     invit: items.filter((row) => row.kind === "invit").length,
   };
 
-  const meta = loading ? (
-    <p className="inline-flex items-center gap-2 fv-caption">
-      <Loader2 className="h-3.5 w-3.5 animate-spin" aria-hidden />
-      Loading NSE prices and distributions…
-    </p>
-  ) : payload?.asOfDate ? (
+  const meta = payload.asOfDate ? (
     <p className="fv-caption">
       NSE closes as of{" "}
       <span className="font-semibold tabular-nums text-[var(--fv-text)]">{payload.asOfDate}</span>
@@ -150,19 +123,13 @@ export function ReitInvitTracker() {
       description="Last 1-year distribution yield, rolling 1-year returns, volatility, and max drawdown from the last 3 calendar years of NSE closes."
       meta={meta}
     >
-      {error ? (
-        <p className="mb-4 rounded-[16px] bg-[var(--fv-negative)]/8 px-4 py-3 text-sm text-[var(--fv-negative)]">
-          {error}
-        </p>
-      ) : null}
-
-      {payload?.note ? (
+      {payload.note ? (
         <p className="mb-4 rounded-[16px] bg-black/[0.04] px-4 py-3 text-sm text-[var(--fv-text-secondary)]">
           {payload.note}
         </p>
       ) : null}
 
-      {!error || items.length ? (
+      {items.length ? (
         <>
           <div className="mb-4 space-y-3">
             <div className="flex items-center gap-3">
@@ -268,16 +235,6 @@ export function ReitInvitTracker() {
                 </tr>
               </thead>
               <tbody>
-                {loading && !items.length ? (
-                  <tr>
-                    <td colSpan={5} className="py-10 text-center text-sm text-[var(--fv-text-muted)]">
-                      <span className="inline-flex items-center gap-2">
-                        <Loader2 className="h-4 w-4 animate-spin" aria-hidden />
-                        Loading…
-                      </span>
-                    </td>
-                  </tr>
-                ) : null}
                 {filtered.map((row) => (
                   <tr key={row.symbol}>
                     <td>
@@ -301,7 +258,7 @@ export function ReitInvitTracker() {
                     </td>
                   </tr>
                 ))}
-                {!loading && !filtered.length ? (
+                {!filtered.length ? (
                   <tr>
                     <td colSpan={5} className="py-10 text-center text-sm text-[var(--fv-text-muted)]">
                       No trusts match this filter.
@@ -322,7 +279,11 @@ export function ReitInvitTracker() {
             investment advice.
           </p>
         </>
-      ) : null}
+      ) : (
+        <p className="rounded-[16px] bg-black/[0.04] px-4 py-3 text-sm text-[var(--fv-text-secondary)]">
+          No saved REIT or InvIT closes are available yet.
+        </p>
+      )}
     </ToolsFrame>
   );
 }

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ReitInvitTracker } from "@/components/tools/ReitInvitTracker";
+import { loadReitInvitTracker } from "@/lib/market-tools/reitInvit/load";
 import { pageMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = pageMetadata({
@@ -10,5 +11,5 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function ReitInvitTrackerPage() {
-  return <ReitInvitTracker />;
+  return <ReitInvitTracker initialPayload={loadReitInvitTracker()} />;
 }

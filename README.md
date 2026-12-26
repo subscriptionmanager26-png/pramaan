@@ -50,8 +50,10 @@ Practical notes:
 
 `/reit-invit-tracker` shows last 1-year distribution yield, rolling 1-year returns, annualised monthly volatility, and max drawdown from the last 3 calendar years of NSE closes. Trusts without 3 years of prices show a dash for the 3-year metrics.
 
-Refresh the saved price history with:
+The page reads a saved snapshot and computes the table on the server. It does not call NSE while a visitor waits. Refresh prices and distributions with:
 
 ```bash
 npm run snapshot:reit-invit
 ```
+
+That command fetches only sessions after the saved as-of date. Use `npm run snapshot:reit-invit -- --full` to rebuild the 3-year price history.

@@ -1,16 +1,38 @@
 #!/usr/bin/env node
 /**
- * Build NSE closes for listed REITs (series RR) and InvITs (series IV).
- * Used by /reit-invit-tracker for rolling 1-year price returns.
+ * Build NSE closes, names, and distributions for listed REITs (series RR)
+ * and InvITs (series IV). /reit-invit-tracker reads this snapshot on each
+ * request and does not call NSE while a visitor waits.
  *
  * Daily files are required: several InvITs trade only a few days a month, so a
  * weekly sample leaves gaps that break the 1-year lookback.
+ *
+ * Default: refresh only sessions after the saved as-of date, then refresh
+ * distributions. Pass --full to rebuild the 3-year price history.
  */
-import { writeFile, mkdir } from "node:fs/promises";
+import { readFile, writeFile, mkdir } from "node:fs/promises";
 import path from "node:path";
 
 const UA =
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+
+const MONTHS = {
+  Jan: "01",
+  Feb: "02",
+  Mar: "03",
+  Apr: "04",
+  May: "05",
+  Jun: "06",
+  Jul: "07",
+  Aug: "08",
+  Sep: "09",
+  Oct: "10",
+  Nov: "11",
+  Dec: "12",
+};
+
+const DISTRIBUTION_AMOUNT =
+  /distribution\s*-?\s*(?:rs\.?|re\.?|inr)?\s*([0-9]+(?:\.[0-9]+)?)/i;
 
 function isoTodayIst() {
   return new Intl.DateTimeFormat("en-CA", {
@@ -26,33 +48,41 @@ function addDaysIso(isoDate, days) {
   return new Date(Date.UTC(y, m - 1, d + days)).toISOString().slice(0, 10);
 }
 
+function addCalendarYears(isoDate, years) {
+  const [y, m, d] = isoDate.split("-").map(Number);
+  const targetYear = y + years;
+  const lastDay = new Date(Date.UTC(targetYear, m, 0)).getUTCDate();
+  const day = Math.min(d, lastDay);
+  return `${targetYear}-${String(m).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+}
+
 function ddmmyyyy(isoDate) {
   const [y, m, d] = isoDate.split("-");
   return `${d}${m}${y}`;
+}
+
+function nseDate(isoDate) {
+  const [y, m, d] = isoDate.split("-");
+  return `${d}-${m}-${y}`;
 }
 
 function parseCsvLine(line) {
   return line.split(",").map((cell) => cell.trim());
 }
 
-function parseBhavcopyDate(raw) {
-  const months = {
-    Jan: "01",
-    Feb: "02",
-    Mar: "03",
-    Apr: "04",
-    May: "05",
-    Jun: "06",
-    Jul: "07",
-    Aug: "08",
-    Sep: "09",
-    Oct: "10",
-    Nov: "11",
-    Dec: "12",
-  };
+function parseNseDate(raw) {
   const m = /^(\d{1,2})-([A-Za-z]{3})-(\d{4})$/.exec(String(raw || "").trim());
-  if (!m || !months[m[2]]) return null;
-  return `${m[3]}-${months[m[2]]}-${m[1].padStart(2, "0")}`;
+  if (!m || !MONTHS[m[2]]) return null;
+  return `${m[3]}-${MONTHS[m[2]]}-${m[1].padStart(2, "0")}`;
+}
+
+function parseDistributionAmount(subject) {
+  const text = String(subject || "");
+  if (!/distribution/i.test(text)) return null;
+  const m = DISTRIBUTION_AMOUNT.exec(text);
+  if (!m) return null;
+  const amount = Number(m[1]);
+  return Number.isFinite(amount) && amount > 0 ? amount : null;
 }
 
 function parseTrusts(csv) {
@@ -74,7 +104,7 @@ function parseTrusts(csv) {
       symbol: (cols[iSymbol] || "").toUpperCase(),
       series,
       close,
-      asOfDate: parseBhavcopyDate(cols[iDate] || ""),
+      asOfDate: parseNseDate(cols[iDate] || ""),
     });
   }
   return out;
@@ -86,6 +116,33 @@ async function fetchBhavcopy(isoDate) {
   if (res.status === 404) return null;
   if (!res.ok) throw new Error(`bhavcopy ${isoDate} ${res.status}`);
   return res.text();
+}
+
+async function fetchDistributions(symbol, fromIso, toIso) {
+  const url =
+    "https://www.nseindia.com/api/corporates-corporateActions" +
+    `?index=equities&symbol=${encodeURIComponent(symbol)}` +
+    `&from_date=${nseDate(fromIso)}&to_date=${nseDate(toIso)}`;
+  const res = await fetch(url, {
+    headers: {
+      "User-Agent": UA,
+      Accept: "application/json, text/plain, */*",
+      Referer: "https://www.nseindia.com/",
+    },
+  });
+  if (!res.ok) throw new Error(`corporate actions ${symbol} ${res.status}`);
+  const rows = await res.json();
+  const distributions = [];
+  let name = null;
+  for (const row of rows || []) {
+    if (!name && row.comp) name = String(row.comp).trim();
+    const amount = parseDistributionAmount(row.subject || "");
+    const exDate = parseNseDate(row.exDate || "");
+    if (amount == null || !exDate) continue;
+    distributions.push({ exDate, amount, subject: row.subject || "" });
+  }
+  distributions.sort((a, b) => a.exDate.localeCompare(b.exDate));
+  return { name, distributions };
 }
 
 async function mapPool(items, limit, worker) {
@@ -102,33 +159,7 @@ async function mapPool(items, limit, worker) {
   return out;
 }
 
-const today = isoTodayIst();
-const start = addDaysIso(today, -365 * 3 - 21);
-const days = [];
-for (let day = today; day >= start; day = addDaysIso(day, -1)) {
-  days.push(day);
-}
-
-console.log(`Fetching ${days.length} NSE bhavcopy days from ${start} to ${today}`);
-const sessions = (
-  await mapPool(days, 10, async (day) => {
-    try {
-      const csv = await fetchBhavcopy(day);
-      if (!csv) return null;
-      const trusts = parseTrusts(csv);
-      if (!trusts.length) return null;
-      return { asOfDate: trusts[0].asOfDate || day, trusts };
-    } catch (err) {
-      console.warn(`skip ${day}: ${err.message}`);
-      return null;
-    }
-  })
-).filter(Boolean);
-
-sessions.sort((a, b) => a.asOfDate.localeCompare(b.asOfDate));
-
-const history = {};
-for (const session of sessions) {
+function mergeSession(history, session) {
   for (const trust of session.trusts) {
     if (!history[trust.symbol]) history[trust.symbol] = [];
     const date = trust.asOfDate || session.asOfDate;
@@ -141,28 +172,107 @@ for (const session of sessions) {
   }
 }
 
-const latest = sessions[sessions.length - 1];
-const universe = (latest?.trusts || [])
-  .map((trust) => ({
-    symbol: trust.symbol,
-    series: trust.series,
-    kind: trust.series === "RR" ? "reit" : "invit",
-    close: trust.close,
-    asOfDate: trust.asOfDate || latest.asOfDate,
-  }))
-  .sort((a, b) => a.symbol.localeCompare(b.symbol));
+async function readExisting(outFile) {
+  try {
+    return JSON.parse(await readFile(outFile, "utf8"));
+  } catch {
+    return null;
+  }
+}
+
+const full = process.argv.includes("--full");
+const today = isoTodayIst();
+const outDir = path.join(process.cwd(), "src/data");
+const outFile = path.join(outDir, "reit-invit-snapshot.json");
+const existing = full ? null : await readExisting(outFile);
+
+const history = existing?.history ? structuredClone(existing.history) : {};
+let sessionsFetched = 0;
+let latestAsOf = existing?.asOfDate || null;
+let latestTrusts = existing?.universe || [];
+
+const start = existing?.asOfDate
+  ? addDaysIso(existing.asOfDate, 1)
+  : addDaysIso(today, -365 * 3 - 21);
+const days = [];
+for (let day = start; day <= today; day = addDaysIso(day, 1)) {
+  days.push(day);
+}
+
+if (days.length) {
+  console.log(
+    existing
+      ? `Refreshing ${days.length} NSE bhavcopy days from ${start} to ${today}`
+      : `Fetching ${days.length} NSE bhavcopy days from ${start} to ${today}`,
+  );
+  const sessions = (
+    await mapPool(days, 10, async (day) => {
+      try {
+        const csv = await fetchBhavcopy(day);
+        if (!csv) return null;
+        const trusts = parseTrusts(csv);
+        if (!trusts.length) return null;
+        return { asOfDate: trusts[0].asOfDate || day, trusts };
+      } catch (err) {
+        console.warn(`skip ${day}: ${err.message}`);
+        return null;
+      }
+    })
+  ).filter(Boolean);
+
+  sessions.sort((a, b) => a.asOfDate.localeCompare(b.asOfDate));
+  for (const session of sessions) mergeSession(history, session);
+  sessionsFetched = sessions.length;
+  const latest = sessions[sessions.length - 1];
+  if (latest) {
+    latestAsOf = latest.asOfDate;
+    latestTrusts = latest.trusts;
+  }
+} else {
+  console.log(`Price history already current through ${latestAsOf}`);
+}
+
+if (!latestAsOf || !latestTrusts.length) {
+  throw new Error("No REIT/InvIT closes available to write");
+}
+
+const previousBySymbol = new Map((existing?.universe || []).map((row) => [row.symbol, row]));
+const fromIso = addCalendarYears(latestAsOf, -3);
+console.log(`Refreshing distributions for ${latestTrusts.length} trusts`);
+
+const universe = (
+  await mapPool(latestTrusts, 6, async (trust) => {
+    const previous = previousBySymbol.get(trust.symbol);
+    let name = previous?.name || trust.symbol;
+    let distributions = previous?.distributions || [];
+    try {
+      const paid = await fetchDistributions(trust.symbol, fromIso, today);
+      if (paid.name) name = paid.name;
+      distributions = paid.distributions;
+    } catch (err) {
+      console.warn(`keep saved distributions for ${trust.symbol}: ${err.message}`);
+    }
+    return {
+      symbol: trust.symbol,
+      series: trust.series,
+      kind: trust.series === "RR" ? "reit" : "invit",
+      name,
+      close: trust.close,
+      asOfDate: trust.asOfDate || latestAsOf,
+      distributions,
+    };
+  })
+).sort((a, b) => a.symbol.localeCompare(b.symbol));
 
 const payload = {
   builtAt: new Date().toISOString(),
-  asOfDate: latest?.asOfDate || today,
-  historyWeeks: sessions.length,
+  asOfDate: latestAsOf,
+  historyWeeks: (existing?.historyWeeks || 0) + sessionsFetched,
   universe,
   history,
 };
 
-const outDir = path.join(process.cwd(), "src/data");
 await mkdir(outDir, { recursive: true });
-const outFile = path.join(outDir, "reit-invit-snapshot.json");
 await writeFile(outFile, `${JSON.stringify(payload)}\n`);
 console.log(
   `Wrote ${outFile} (${payload.universe.length} trusts, ${payload.historyWeeks} sessions, as of ${payload.asOfDate})`,
