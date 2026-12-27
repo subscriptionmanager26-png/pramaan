@@ -2386,6 +2386,22 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject left | Smartphone banking tile |
 | Metaphor right | Shield over broken access line |
 
+### `airtel-africa-nokia-fdd-mimo-zambia-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | More mobile data per MHz of existing spectrum |
+| Subject right | Telecom tower / signal motif (no carrier logo) |
+| Metaphor left | Multiple antenna beams toward clustered user nodes |
+
+### `sebi-primary-market-debt-lead-november-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Debt placements dominate a month when equity IPOs pause |
+| Subject right | Policy / exchange architecture silhouette |
+| Metaphor left | Taller debt bar stack beside shorter equity bar |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.

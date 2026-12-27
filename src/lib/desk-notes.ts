@@ -26,6 +26,54 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "airtel-africa-nokia-fdd-mimo-zambia-december-2026",
+    title: "Airtel Africa switched on a denser antenna trial in Zambia without new spectrum",
+    summary:
+      "Bharti Airtel Ltd affiliate Airtel Africa Plc and Nokia Oyj activated what they call the world's first dual-band FDD massive MIMO radio site on a commercial network in Ndola, Zambia on 21 December 2026, aiming to carry more mobile data traffic on existing frequency licences while field tests continue without disclosed capacity numbers or rollout dates.",
+    category: "industry",
+    companyOrSector: "Telecom / Bharti Airtel",
+    publishedAt: "2026-12-27T09:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("airtel-africa-nokia-fdd-mimo-zambia-december-2026"),
+    keyTakeaways: [
+      "Nokia said the Ndola deployment is a world-first dual-band frequency division duplex massive MIMO activation on a live operator network, using beamforming across multiple antennas to serve more users per sector.",
+      "Airtel Africa's Zambian unit served about 13.66 million customers as of 30 September 2026, up 11.1% year on year, within a 14-country footprint where the group reported 193.9 million customers.",
+      "Chief technology officer Razvan Ungureanu said results will guide use in Zambia and other affiliates; neither company published measured throughput gains, capex per site or a commercial rollout calendar.",
+    ],
+    body: [
+      "What's going on here?",
+      "Mobile networks in Africa and India alike are running out of cheap ways to add capacity because new spectrum auctions are expensive and slow. On 21 December 2026 Nokia Oyj said it had turned on a dual-band frequency division duplex massive MIMO radio cluster on Airtel Africa Plc's commercial network in Ndola, Zambia, describing it as a world first for that specific configuration. Massive MIMO steers energy toward several handsets at once instead of blanketing a cell, which can lift bits carried per hertz when software and backhaul keep up. Airtel Africa is listed in London and counts Bharti Airtel Ltd among its major shareholders; the group's Zambian operating company, Airtel Networks Zambia, remained the country's largest mobile operator by revenue with 13.66 million customers at 30 September 2026. Nokia framed the site as the start of joint field optimisation, not a finished product roll-out. Neither vendor published benchmark speeds, extra megabytes per site or rupee or dollar capex per installation.",
+      "What does this mean?",
+      "When spectrum is scarce, operators push vendors to extract more from MHz they already own rather than wait for regulators to clear fresh bands. Success in Zambia could be copied across Airtel Africa's other markets and inform how Bharti Airtel negotiates 5G and dense urban upgrades in India, where rival Reliance Jio and Vodafone Idea face the same physics on data-heavy tariffs. The trial does not by itself change Indian consumer bills; it is an engineering option in the toolkit. If measured gains disappoint, capital still flows to small cells, fibre backhaul and new spectrum when governments auction it. Equipment makers such as Nokia and Ericsson need live references in emerging markets because Chinese vendor restrictions have reshaped tender lists in several countries.",
+      "Why should I care?",
+      "If you hold Bharti Airtel or track African telecom earnings, watch whether capital expenditure guidance in coming quarters mentions massive MIMO scale-up beyond pilot rhetoric. Smartphone users in data-heavy cities should care indirectly: better spectral efficiency is one lever that can delay sharp tariff hikes when video traffic grows. Policy readers should compare this with India's spectrum trading and refarming rules, which determine how quickly trials can spread once proven. Follow Airtel Africa's next results call for any disclosed Zambia throughput metrics, Nokia press releases on additional African sites, and Trai's consultation pipeline on 6 GHz and other bands that could reduce reliance on antenna tricks alone.",
+    ],
+  },
+  {
+    slug: "sebi-primary-market-debt-lead-november-2026",
+    title: "Debt fundraising beat equity in India's November primary market",
+    summary:
+      "Securities and Exchange Board of India bulletin data for November 2026 showed Rs 1.39 lakh crore raised across equity, debt and trust structures, up 5% month on month, as debt issues brought in Rs 90,107 crore while equity mobilisation fell 19% to Rs 49,103 crore after October's heavy IPO month.",
+    category: "industry",
+    companyOrSector: "Capital markets",
+    publishedAt: "2026-12-27T08:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("sebi-primary-market-debt-lead-november-2026"),
+    keyTakeaways: [
+      "Total primary market mobilisation reached Rs 1.39 lakh crore in November 2026 versus the prior month, with private placements dominating both equity and debt routes according to Sebi's December bulletin.",
+      "Debt issuance rose 27% month on month to Rs 90,107 crore in November, while equity issuance slid 19% to Rs 49,103 crore as public IPO activity cooled after large October listings.",
+      "In the financial year through November 2026, debt and equity primary issues had raised about Rs 5.99 lakh crore and Rs 4.24 lakh crore respectively, for a combined Rs 10.39 lakh crore across instruments.",
+    ],
+    body: [
+      "What's going on here?",
+      "Companies raise money either by selling shares or by borrowing through bonds and private placements, and regulators tally both streams each month. The Securities and Exchange Board of India's December 2026 statistical bulletin showed India's primary market mobilised about Rs 1.39 lakh crore in November 2026, roughly 5% higher than October. The mix shifted toward debt. Debt issues brought in about Rs 90,107 crore, up 27% month on month, while equity issuance slowed 19% to about Rs 49,103 crore after a crowded October calendar of large initial public offerings. For the financial year 2026-27 through November, debt primary fundraising totalled near Rs 5.99 lakh crore against about Rs 4.24 lakh crore from equity routes, lifting combined mobilisation to Rs 10.39 lakh crore across equity, debt and trust structures. Private placements remained the main channel for both asset classes rather than small retail IPO tickets.",
+      "What does this mean?",
+      "When equity windows narrow after a burst of listings, well-rated borrowers often refill the pipeline with bonds because coupon costs may still beat bank spreads and because placements can be sized quickly for refinancings. November's debt-heavy month does not mean IPO appetite died; it can simply reflect lull weeks between prospectus filings while infrastructure, non-bank finance and public-sector issuers tap institutions. Retail investors see less headline noise when the action sits in qualified institutional placements and corporate bond sales. For banks, heavy bond supply can nudge yields on competing fixed-income products, influencing where corporate treasurers park surplus cash. Sebi's totals are a pulse check on risk appetite, not a forecast of next quarter's listing queue.",
+      "Why should I care?",
+      "If you chase new listings, November's equity slowdown is a reminder that calendars cluster and then breathe; plan subscriptions around offer documents rather than assuming every month matches October's pace. Fixed-income savers should compare corporate bond primary yields with public-sector bank deposit rates when debt months swell supply. CFOs refinancing loans should watch whether private placement depth persists into January, when year-end window dressing can distort comparisons. Follow Sebi's December-January bulletins for a rebound in equity schedules, RBI rate decisions that move bond coupons, and DRHP filings from issuers that skipped the November equity window.",
+    ],
+  },
+  {
     slug: "jet-airways-nclat-lender-payout-december-2026",
     title: "NCLAT told SBI to pass ₹323 crore from Jet Airways liquidation to six other banks",
     summary:
@@ -25056,6 +25104,8 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "airtel-africa-nokia-fdd-mimo-zambia-december-2026": "companies",
+  "sebi-primary-market-debt-lead-november-2026": "markets",
   "jet-airways-nclat-lender-payout-december-2026": "policy",
   "india-energy-import-diversification-2026-december-2026": "policy",
   "pg-electroplast-compressor-trial-production-december-2026": "companies",
