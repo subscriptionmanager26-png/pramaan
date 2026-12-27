@@ -2410,6 +2410,22 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject left | Generic bank facade blocks (dual columns) |
 | Metaphor right | Majority ownership dial past halfway + capital flow arrow |
 
+### `us-h1b-fee-indian-it-registrations-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | U.S. visa fee chokes fresh H-1B registrations at Indian outsourcers |
+| Subject left | Generic visa / entry stamp block (no readable text) |
+| Metaphor right | Shrinking bar chart for registration volume |
+
+### `cement-capacity-expansion-margin-squeeze-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | New kiln capacity lands as earnings per tonne fall |
+| Subject left | Twin kiln / plant silhouettes |
+| Metaphor right | Descending margin bars beside rising capacity blocks |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.
