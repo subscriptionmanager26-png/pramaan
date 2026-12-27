@@ -5099,6 +5099,32 @@ def india_farm_level_crop_insurance_pilot_december_2026(d: ImageDraw.ImageDraw) 
         d.rectangle([820 + j * 90, 420 - j * 40, 880 + j * 90, 520], fill=[YELLOW, RED, BLUE][j])
 
 
+def us_h1b_fee_indian_it_registrations_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Visa stamp motif with shrinking registration bars."""
+    d.rounded_rectangle([100, 240, 420, 520], radius=16, fill=BLUE)
+    d.ellipse([220, 320, 300, 400], fill=YELLOW)
+    d.rectangle([160, 180, 360, 240], fill=RED)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, h in enumerate([280, 200, 120, 60]):
+        x = 640 + i * 100
+        d.rectangle([x, 560 - h, x + 70, 560], fill=[RED, BLUE, YELLOW, CREAM][i])
+    d.line([(620, 560), (1180, 560)], fill=INK, width=2)
+    d.polygon([(900, 220), (980, 260), (900, 300)], fill=GOLD)
+
+
+def cement_capacity_expansion_margin_squeeze_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Kiln stack beside falling margin bars."""
+    d.rectangle([100, 280, 480, 540], fill=INK)
+    d.polygon([(140, 280), (220, 200), (300, 280)], fill=RED)
+    d.polygon([(320, 280), (400, 160), (480, 280)], fill=BLUE)
+    d.rectangle([200, 360, 380, 520], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, h in enumerate([240, 180, 130, 90]):
+        x = 660 + i * 110
+        d.rectangle([x, 560 - h, x + 80, 560], fill=[YELLOW, BLUE, RED, CREAM][i])
+    d.line([(640, 560), (1180, 560)], fill=INK, width=2)
+
+
 def smfg_yes_bank_majority_acquisition_december_2026(d: ImageDraw.ImageDraw) -> None:
     """Twin bank facades with majority dial past halfway."""
     d.rectangle([80, 220, 340, 540], fill=BLUE)

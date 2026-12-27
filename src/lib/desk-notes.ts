@@ -26,6 +26,54 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "us-h1b-fee-indian-it-registrations-december-2026",
+    title: "Infosys and TCS cut fresh H-1B registrations by more than ninety per cent",
+    summary:
+      "National Foundation for American Policy analysis of U.S. Citizenship and Immigration Services data shows Infosys Ltd and Tata Consultancy Services Ltd registrations for the fiscal year 2027 H-1B cap fell ninety-one and ninety-five per cent respectively after Washington imposed a USD 100,000 fee in September 2025 on certain new petitions for workers entering from abroad, even as FY26 approval counts for those firms looked higher because delayed processing cleared older filings.",
+    category: "industry",
+    companyOrSector: "IT services / U.S. immigration",
+    publishedAt: "2026-12-27T19:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("us-h1b-fee-indian-it-registrations-december-2026"),
+    keyTakeaways: [
+      "NFAP said Infosys registrations for the FY27 H-1B cap cycle dropped ninety-one per cent and Tata Consultancy Services registrations ninety-five per cent, citing USCIS figures after the Trump administration's USD 100,000 entry fee on selected new petitions for workers abroad.",
+      "Amazon, Google and Infosys still ranked among the largest recipients of FY26 initial H-1B approvals, with Infosys at 2,108 versus 263 in FY25, but NFAP cautioned many Indian-firm approvals reflected petitions filed earlier and processed after delays rather than a comparable hiring surge.",
+      "Overall denial rates for initial H-1B petitions rose to 3.4 per cent in U.S. fiscal year 2026 from 2.8 per cent in FY25; Indian nationals account for roughly seventy per cent of recipients in recent years.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian technology exporters still depend on U.S. work visas to staff client sites, so a fee or rule change in Washington can reshape hiring plans in Bengaluru and Mumbai faster than a quarterly earnings call. Analysis published on 27 December 2026 by the National Foundation for American Policy, using U.S. Citizenship and Immigration Services statistics, showed registrations for the fiscal year 2027 H-1B cap plunged ninety-one per cent at Infosys Ltd and ninety-five per cent at Tata Consultancy Services Ltd. The drop followed the Trump administration's September 2025 introduction of a USD 100,000 charge on certain new H-1B petitions involving workers entering the United States from abroad. The fee does not hit every petition: cases for workers already in the country changing status are treated differently, and a separate proposed USD 103,265 charge on cap-subject filings was announced in August 2025 according to NFAP. At the same time, headline approval tables for U.S. fiscal year 2026, which ended 30 September 2026, still listed Amazon.com Inc first with 6,035 initial approvals, Google second with 2,204 and Infosys third with 2,108. NFAP said those Infosys and TCS approval counts often reflect petitions filed in FY25 that USCIS decided later, because the agency books approvals when it rules, not when employers register.",
+      "What does this mean?",
+      "Registrations are the forward-looking signal; approvals in the rear-view mirror can flatter Indian incumbents while desks quietly stop filing for offshore hires. Large captives and product companies based in the U.S. can keep winning visas because they recruit for roles anchored in America, which is why Amazon and Google rose in the FY26 ranking. Services firms that historically rotated fresh talent from India to client sites face a direct cost step-up on the offshore-entry pathway, pushing more delivery into nearshore centres, subcontracting or remote models. Denial rates ticked up modestly, to 3.4 per cent on initial petitions and 2.7 per cent on continuing employment, so compliance risk sits alongside price. Smaller U.S. employers matter too: NFAP counted 54,005 employers with at least one approval and said half of all initial approvals went to firms with fifteen or fewer visas, meaning the programme is not only a big-tech story.",
+      "Why should I care?",
+      "If you work in Indian IT or hold outsourcing stocks, treat registration collapse as a hiring and margin input, not a one-day headline. Clients may still buy digital projects, but the mix of on-site versus offshore delivery could shift, affecting billing rates and bench utilisation over 2027. Students planning U.S. master's degrees should separate cap-subject lottery odds from fee rules that target specific entry paths. Policy watchers should track whether Congress or courts alter the September 2025 fee and whether FY27 lottery demand from other countries backfills slots Indian firms skip. Follow USCIS registration statistics for FY27, Infosys and TCS quarterly commentary on visa costs, and any company disclosures on nearshore hiring in Canada or Mexico.",
+    ],
+  },
+  {
+    slug: "cement-capacity-expansion-margin-squeeze-december-2026",
+    title: "Cement makers are adding new kilns while profit per tonne is set to fall",
+    summary:
+      "Icra expects India's cement industry to commission thirty to thirty-four million tonnes per annum of new capacity in financial year 2027 even as volume growth moderates to six to seven per cent, November prices partly reversed October hikes, and operating earnings for large producers may drop eight to fourteen per cent to roughly Rs 820-870 per tonne, with UltraTech Cement Ltd approving Rs 13,779 crore to add thirty MTPA in December and Ambuja Cements Ltd winning tribunal approval to merge ACC Ltd and Orient Cement Ltd.",
+    category: "industry",
+    companyOrSector: "Cement / Building materials",
+    publishedAt: "2026-12-27T19:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("cement-capacity-expansion-margin-squeeze-december-2026"),
+    keyTakeaways: [
+      "Icra projects thirty to thirty-four MTPA of new Indian cement capacity in FY27 against volume growth slowing to six to seven per cent from 8.6 per cent in FY26, with November industry volumes estimated flat year on year after rains and labour gaps disrupted construction.",
+      "Operating earnings for Icra's sample of large manufacturers could fall eight to fourteen per cent to Rs 820-870 per tonne in FY27 as petcoke and diesel costs stay elevated and October price increases partly unwound in November.",
+      "UltraTech approved Rs 13,779 crore in December to add thirty MTPA toward a domestic target of 267.5 MTPA; Ambuja added 4.6 MTPA in the September quarter and secured tribunal sanction in December to merge ACC and Orient Cement into Ambuja.",
+    ],
+    body: [
+      "What's going on here?",
+      "Building sites need cement, but producers can still lose money per bag when fuel spikes and rivals open kilns in the same district. Reporting on 27 December 2026, citing Icra estimates, said India's cement industry plans to add thirty to thirty-four million tonnes per annum of capacity in financial year 2027 while demand growth cools to six or seven per cent from 8.6 per cent in FY26. Heavy rainfall and labour shortages had already disrupted construction; industry volumes were estimated flat in November year on year. Manufacturers raised prices in October, yet some increases rolled back the following month. Icra expects operating earnings for its sample of large players to fall eight to fourteen per cent to roughly Rs 820-870 per tonne in FY27 because petcoke and diesel remain expensive. Against that backdrop, UltraTech Cement Ltd, already at 204.7 MTPA of domestic grey capacity, approved Rs 13,779 crore in December to add another thirty MTPA on the path to 267.5 MTPA. Adani Cement, through Ambuja Cements Ltd, added 4.6 MTPA at Dahej, Salai Banwa and Kalamboli in the September quarter for 113.5 MTPA consolidated, targets 119 MTPA by March 2027, and won tribunal approval in December to merge ACC Ltd and Orient Cement Ltd into Ambuja to trim freight and procurement. Shree Cement Ltd grew domestic volumes eighteen per cent in the September quarter, yet consolidated EBITDA per tonne still fell eight per cent to Rs 966 on fuel.",
+      "What does this mean?",
+      "When supply grows faster than sites pour slabs, market share fights show up as discounting, not press-release tonnage. Consolidation via mergers and electric truck trials at sites such as Sanghi are attempts to claw back cost per tonne because headline capacity alone does not guarantee pricing power. Housing, roads and state capex remain the demand backstop into the January-March quarter, but builders will not absorb endless hikes if rival brands undercut. Electric kiln fleets and solar-drying of alternative fuels help at the margin; they do not replace the need to run new lines at high utilisation. Regional pockets where thirty-plus MTPA lands in one year could see sharper competition than markets where additions lag.",
+      "Why should I care?",
+      "If you are pricing a home renovation or a small commercial build, compare quotes across brands in the same month because regional cement can diverge when new plants start up nearby. Investors in UltraTech, Ambuja, Shree or JK Cement should watch quarterly realisations and fuel cost guides more than capacity banners. Infrastructure contractors bidding highways should stress-test cement escalation clauses against a year when producers may chase volume. Follow Icra and peer rating updates on FY27 EBITDA per tonne, January-March dispatch data from companies, tribunal and competition clearance on the Ambuja-ACC-Orient merger, and state budget capex outlays for roads and housing.",
+    ],
+  },
+  {
     slug: "smfg-yes-bank-majority-acquisition-december-2026",
     title: "Japan's SMFG set plans to buy a majority stake in Yes Bank",
     summary:
@@ -25128,6 +25176,8 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "us-h1b-fee-indian-it-registrations-december-2026": "policy",
+  "cement-capacity-expansion-margin-squeeze-december-2026": "companies",
   "smfg-yes-bank-majority-acquisition-december-2026": "policy",
   "airtel-africa-nokia-fdd-mimo-zambia-december-2026": "companies",
   "sebi-primary-market-debt-lead-november-2026": "markets",
