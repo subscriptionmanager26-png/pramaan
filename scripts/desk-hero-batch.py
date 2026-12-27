@@ -5099,6 +5099,17 @@ def india_farm_level_crop_insurance_pilot_december_2026(d: ImageDraw.ImageDraw) 
         d.rectangle([820 + j * 90, 420 - j * 40, 880 + j * 90, 520], fill=[YELLOW, RED, BLUE][j])
 
 
+def smfg_yes_bank_majority_acquisition_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Twin bank facades with majority dial past halfway."""
+    d.rectangle([80, 220, 340, 540], fill=BLUE)
+    d.rectangle([120, 260, 300, 300], fill=CREAM)
+    d.rectangle([380, 240, 620, 540], fill=RED)
+    d.rectangle([120, 360, 300, 500], fill=YELLOW)
+    d.ellipse([820, 280, 1080, 520], outline=GOLD, width=8)
+    d.arc([840, 300, 1060, 500], 210, 30, fill=RED, width=12)
+    d.polygon([(680, 360), (760, 300), (760, 420)], fill=YELLOW)
+
+
 def kotak_rbi_indusind_ujjivan_stakes_december_2026(d: ImageDraw.ImageDraw) -> None:
     """Majority cap dial under bank facades."""
     d.rectangle([100, 240, 360, 540], fill=BLUE)

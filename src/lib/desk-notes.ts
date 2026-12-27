@@ -26,6 +26,30 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "smfg-yes-bank-majority-acquisition-december-2026",
+    title: "Japan's SMFG set plans to buy a majority stake in Yes Bank",
+    summary:
+      "Nikkei reported on 27 December 2026 that Sumitomo Mitsui Financial Group solidified plans to spend more than 1.3 trillion yen, about $8.1 billion including its existing holding, to take majority control of Yes Bank Ltd after SMBC's 24.99% rescue stake, with Reserve Bank of India and open-offer steps still ahead.",
+    category: "industry",
+    companyOrSector: "Banking / Yes Bank",
+    publishedAt: "2026-12-27T17:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("smfg-yes-bank-majority-acquisition-december-2026"),
+    keyTakeaways: [
+      "Nikkei said SMFG would invest more than 1.3 trillion yen in total, including shares it already owns, to cross a majority holding at Yes Bank in what would be the largest overseas bank purchase by a Japanese lender on that measure.",
+      "Sumitomo Mitsui Banking Corporation held 24.99% of Yes Bank after the March 2020 reconstruction; Indian rules cap foreign ownership of private banks at 74% and require government clearance above 49%.",
+      "Earlier reporting described a possible open offer to minorities, fresh capital of up to about ₹40,000 crore and a merger of SMBC's India branches with Yes Bank once a local subsidiary is in place.",
+    ],
+    body: [
+      "What's going on here?",
+      "India's banking ownership rules rarely make headlines until a foreign name chases control of a rescued lender. On 27 December 2026 Nikkei reported that Sumitomo Mitsui Financial Group had solidified plans to purchase Yes Bank Ltd, spending more than 1.3 trillion yen, roughly $8.1 billion, including its existing investment. The story positions the deal as SMFG's push to run a full commercial banking franchise in a fast-growing market. Sumitomo Mitsui Banking Corporation, the group's banking arm, already owns 24.99% of Yes Bank after the March 2020 reconstruction led by State Bank of India. Crossing majority control would imply further share purchases, likely including an open offer to minority investors, plus Reserve Bank of India and Union government sign-offs because foreign ownership in private banks is capped at 74% and stakes above 49% need central approval. Reuters said on Sunday it could not immediately verify Nikkei's account. The Economic Times had reported on 25 December that SMFG was preparing to commit as much as ₹40,000 crore in fresh capital alongside minority payouts and that boards could meet within a week. Neither Yes Bank nor SMBC had confirmed the Sunday Nikkei report when wires moved.",
+      "What does this mean?",
+      "A Japanese parent taking the driver's seat would end the era in which Yes Bank traded as a domestically steered turnaround story with a strategic foreign minority. Capital and compliance would flow from Tokyo as SMBC combines its planned wholly owned India subsidiary with Yes Bank's branch and corporate banking footprint. Depositors care about continuity of service and capital adequacy more than nationality, but employees and rival private banks will watch whether technology and risk systems merge cleanly. For regulators, the file tests how openly foreign strategic investors can scale up after participating in a rescue. Bondholders who fought the 2020 additional tier-1 write-off sit in a separate legal track that a control change does not by itself resolve. If approvals slip, the market still prices speculation: Yes Bank shares had already rallied sharply in the days before the Nikkei story on takeover talk.",
+      "Why should I care?",
+      "If you hold Yes Bank equity or debt, track exchange disclosures on board meetings, open-offer timelines and any RBI comments rather than trading only on unsourced reports. Customers with large deposits should still spread balances across banks, but a well-capitalised foreign parent is structurally different from the pre-2020 ownership sprawl. Investors in other private lenders should note that global banks are willing to pay for Indian deposit franchises when entry rules ease. Watch for formal RBI and government notifications on foreign ownership, Yes Bank and SMBC exchange filings, open-offer documents if launched, and whether SMBC completes its branch-to-subsidiary conversion by the previously cited March 2027 target before integration talk hardens.",
+    ],
+  },
+  {
     slug: "airtel-africa-nokia-fdd-mimo-zambia-december-2026",
     title: "Airtel Africa switched on a denser antenna trial in Zambia without new spectrum",
     summary:
@@ -25104,6 +25128,7 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "smfg-yes-bank-majority-acquisition-december-2026": "policy",
   "airtel-africa-nokia-fdd-mimo-zambia-december-2026": "companies",
   "sebi-primary-market-debt-lead-november-2026": "markets",
   "jet-airways-nclat-lender-payout-december-2026": "policy",

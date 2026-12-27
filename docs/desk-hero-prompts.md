@@ -2402,6 +2402,14 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Policy / exchange architecture silhouette |
 | Metaphor left | Taller debt bar stack beside shorter equity bar |
 
+### `smfg-yes-bank-majority-acquisition-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Foreign bank control crosses majority at a rescued private lender |
+| Subject left | Generic bank facade blocks (dual columns) |
+| Metaphor right | Majority ownership dial past halfway + capital flow arrow |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.
