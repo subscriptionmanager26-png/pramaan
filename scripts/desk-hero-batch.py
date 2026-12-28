@@ -5414,6 +5414,55 @@ def jk_tyre_capacity_capex_december_2026(d: ImageDraw.ImageDraw) -> None:
         d.rectangle([x, 560 - w * 2, x + 90, 560], fill=[RED, BLUE, YELLOW, GOLD][i])
 
 
+def rbi_banking_gnpa_report_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Shrinking red NPA wedge vs growing blue loan stack."""
+    for i, h in enumerate([200, 260, 320, 380]):
+        d.rectangle([120, 560 - h, 480, 560], fill=BLUE if i % 2 == 0 else CREAM)
+    d.polygon([(520, 560), (700, 200), (880, 560)], fill=RED)
+    d.polygon([(620, 560), (700, 320), (780, 560)], fill=YELLOW)
+    for x in range(660, 1160, 100):
+        d.line([(x, 180), (x, 560)], fill=GOLD, width=2)
+
+
+def kirloskar_industries_opposes_kbl_md_reappointment_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Ballot box opposing hand vs industrial pump gear."""
+    d.rounded_rectangle([100, 220, 420, 560], radius=20, fill=BLUE)
+    d.rectangle([160, 300, 360, 500], fill=CREAM)
+    d.line([(220, 340), (300, 460)], fill=RED, width=18)
+    d.line([(300, 340), (220, 460)], fill=RED, width=18)
+    d.ellipse([640, 360, 820, 540], fill=YELLOW)
+    d.rectangle([720, 200, 780, 360], fill=RED)
+    d.polygon([(650, 560), (850, 560), (750, 620)], fill=BLUE)
+    d.rectangle([940, 280, 1160, 520], fill=RED)
+    d.ellipse([1020, 320, 1080, 380], outline=GOLD, width=4)
+
+
+def india_november_iip_festive_slowdown_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Factory blocks with missing calendar slices."""
+    d.rectangle([120, 280, 480, 560], fill=BLUE)
+    d.polygon([(120, 280), (300, 200), (480, 280)], fill=RED)
+    for i in range(5):
+        x = 140 + i * 64
+        if i in (2, 3):
+            d.rectangle([x, 320, x + 48, 520], fill=CREAM)
+        else:
+            d.rectangle([x, 320, x + 48, 520], fill=YELLOW)
+    d.line([(560, 560), (1180, 560)], fill=INK, width=2)
+    for i, h in enumerate([180, 120, 80]):
+        x = 640 + i * 140
+        d.rectangle([x, 560 - h, x + 100, 560], fill=[RED, BLUE, YELLOW][i])
+
+
+def tejas_bharatnet_phase_three_routers_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Rural nodes linked by router hub."""
+    d.ellipse([680, 260, 920, 500], fill=BLUE)
+    d.rectangle([760, 300, 840, 380], fill=YELLOW)
+    for cx, cy in [(200, 320), (200, 480), (1100, 320), (1100, 480)]:
+        d.ellipse([cx - 50, cy - 50, cx + 50, cy + 50], fill=RED)
+        d.line([(cx, cy), (800, 380)], fill=GOLD, width=3)
+    d.polygon([(750, 520), (850, 520), (800, 580)], fill=RED)
+
+
 def india_supplementary_spending_fy27_december_2026(d: ImageDraw.ImageDraw) -> None:
     """Budget ledger stack with fertiliser bag and shield blocks."""
     for i, h in enumerate([80, 120, 160, 200, 240]):

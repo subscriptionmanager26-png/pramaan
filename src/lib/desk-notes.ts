@@ -26,6 +26,102 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "rbi-banking-gnpa-report-december-2026",
+    title: "Indian banks' bad-loan ratio fell to 1.5% in the RBI's September reading",
+    summary:
+      "The Reserve Bank of India's Trend and Progress of Banking in India report released on 28 December 2026 said scheduled commercial banks' gross non-performing assets ratio dropped to 1.5% at end-September 2026 from 1.7% in March 2026, while balance sheets kept expanding and net non-performing assets stood near 0.4%.",
+    category: "industry",
+    companyOrSector: "Banking / RBI",
+    publishedAt: "2026-12-28T17:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("rbi-banking-gnpa-report-december-2026"),
+    keyTakeaways: [
+      "The RBI's Trend and Progress report for 2025-26 said gross NPAs at scheduled commercial banks eased to 1.5% of advances at end-September 2026 from 1.7% at end-March 2026.",
+      "Net NPAs were about 0.4% at end-September 2026, among the lowest readings in the post-asset-quality-review era, even as credit growth stayed strong into December.",
+      "The report frames resilience as balance-sheet expansion alongside cleaner books, not as lenders stepping back from lending after the November 2026 repo rate hike.",
+    ],
+    body: [
+      "What's going on here?",
+      "When a central bank publishes its annual health check on banks, investors look past the day's stock moves and ask whether bad loans are still falling while credit keeps growing. On Monday 28 December 2026 the Reserve Bank of India released its Trend and Progress of Banking in India report, covering developments through September 2026. It said scheduled commercial banks' gross non-performing assets ratio, the share of advances classified as stressed, fell to 1.5% at end-September from 1.7% at end-March 2026. Net NPAs were about 0.4%. Coverage remained high, so provisions still shield reported capital if slippages tick up. The document describes a sector that kept expanding assets while legacy corporate stress from the last decade continued to fade from the totals. That matters because the Monetary Policy Committee had raised the repo rate by 50 basis points to 6.00% on 4 December 2026, and weekly banking statistics published later in the month showed loans outpacing deposit growth, tightening liquidity.",
+      "What does this mean?",
+      "A lower gross NPA ratio does not mean every borrower pays on time; it means fewer large accounts sit in the stressed buckets regulators force banks to mark openly. Public-sector banks carried much of the cleanup after the 2015 asset-quality review, while private lenders kept ratios lower through the cycle. With net NPAs near four tenths of a per cent, the system has room to absorb modest retail slippages, though unsecured personal loans and credit cards are the segments supervisors watch after the 2023 risk-weight increases. The Trend and Progress chapter sits beside tougher questions on funding: credit-to-deposit ratios printed record highs in mid-December and banks leaned on Reserve Bank repo lines. Cleaner books make it easier for boards to defend lending growth, but they do not remove margin pressure when deposits are scarce.",
+      "Why should I care?",
+      "If you are comparing home-loan or business-loan quotes across lenders, a healthier industry-wide NPA trend often means fewer surprise risk-premium hikes on prime files, though tight liquidity can still lift rates on its own. Fixed-deposit savers should read the report as context for why banks still want retail money even when headline NPAs look benign. Equity investors in HDFC Bank Ltd, State Bank of India or ICICI Bank Ltd should pair the NPA data with segment slides on unsecured growth and liquidity costs in the December quarter. Watch the next Financial Stability Report, quarterly earnings disclosures on slippages and restructured books, and whether gross NPAs stay below 2% after festival-season disbursements season through March 2027.",
+    ],
+  },
+  {
+    slug: "kirloskar-industries-opposes-kbl-md-reappointment-december-2026",
+    title: "Kirloskar Industries will vote against another five-year term for Sanjay Kirloskar",
+    summary:
+      "Kirloskar Industries Ltd, holding a 23.91% stake in Kirloskar Brothers Ltd, said on 28 December 2026 its board will oppose shareholder resolutions to reappoint Sanjay C. Kirloskar as managing director for five years from March 2027 and to approve his pay, citing missing succession planning and past governance concerns.",
+    category: "industry",
+    companyOrSector: "Industrial pumps / Governance",
+    publishedAt: "2026-12-28T17:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("kirloskar-industries-opposes-kbl-md-reappointment-december-2026"),
+    keyTakeaways: [
+      "Kirloskar Industries, the largest Kirloskar Brothers shareholder at 23.91%, will vote against a special resolution to reappoint Sanjay C. Kirloskar as managing director for a term starting 22 March 2027.",
+      "Because Kirloskar will be 70 at reappointment, the Companies Act requires a special resolution with at least 75% votes in favour; a large opposing block makes passage harder.",
+      "The shareholder cited absent leadership succession disclosure, prior opposition to past renewals, and spend on legal and professional costs tied to family disputes.",
+    ],
+    body: [
+      "What's going on here?",
+      "Pump and engineering groups still run as listed companies inside family holding structures, so a promoter shareholder's vote against its own flagship can stall leadership continuity for years. On Monday 28 December 2026 Kirloskar Industries Ltd told exchanges its board unanimously decided to vote against resolutions seeking Sanjay C. Kirloskar's reappointment as managing director of Kirloskar Brothers Ltd for another five-year term beginning 22 March 2027, and against the remuneration package tied to that role. Kirloskar Industries holds 23.91% of Kirloskar Brothers, the largest block on the register. The Kirloskar Brothers board had approved the renewal on 9 December 2026. Because Sanjay Kirloskar will turn 70 before the new term starts, the Companies Act requires shareholder approval through a special resolution, meaning at least three quarters of votes cast must favour the motion. Kirloskar Industries argued Kirloskar Brothers has not disclosed a concrete succession plan despite earlier talk of expanded leadership roles, questioned a full five-year extension rather than an interim arrangement, and flagged heavy legal and consultancy spending linked to family litigation, including a May 2024 National Company Law Tribunal order on oppression that remains under appeal.",
+      "What does this mean?",
+      "Governance fights inside promoter families become market events when the dissenting entity is itself listed and owns nearly a quarter of the operating company. Minority investors in Kirloskar Brothers must now model a postal ballot where a 23.91% no vote forces the remaining holders to show near-unanimous support. Sebi's listing rules expect boards to document orderly succession for key managerial personnel; the opposing shareholder is effectively arguing the exchange filings do not meet that bar. Even if the resolution passes, prolonged dispute risk can distract management from order books in water, irrigation and industrial pumps. Competitors such as Grundfos's India operations or domestic engineering names rarely face this exact spotlight, but they may pitch stability to customers reviewing long-term service contracts.",
+      "Why should I care?",
+      "If you hold Kirloskar Brothers or Kirloskar Industries shares, read the postal ballot notice for succession language and related-party disclosures before the voting window closes. Large industrial buyers with multi-year pump maintenance contracts should confirm delivery and service commitments are contractually separate from board composition. Creditors should watch whether governance headlines coincide with working-capital stretches in quarterly filings. Follow exchange updates on the special resolution timetable, any counter-statements from the Kirloskar Brothers board, appellate outcomes on the NCLT order, and whether an alternate chief executive candidate is named before March 2027.",
+    ],
+  },
+  {
+    slug: "india-november-iip-festive-slowdown-december-2026",
+    title: "India's November industrial output grew 2.8% after the festive calendar cut working days",
+    summary:
+      "Government data released on 28 December 2026 showed the Index of Industrial Production rose 2.8% year on year in November, well below October's revised 14.2% and economist forecasts near 5.5%, with the statistics ministry citing fewer effective working days after Diwali and softer consumer durables output.",
+    category: "industry",
+    companyOrSector: "Manufacturing / Macro data",
+    publishedAt: "2026-12-28T17:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-november-iip-festive-slowdown-december-2026"),
+    keyTakeaways: [
+      "The Index of Industrial Production grew 2.8% year on year in November 2026 versus revised 14.2% in October and a Reuters poll median near 5.5%.",
+      "Manufacturing grew 2.8% while mining fell 4.7% and electricity rose 9.8%; consumer durables output slipped 0.9% after a strong October.",
+      "Cumulative industrial output for April-November 2026 was up 7.1% year on year, compared with 4.1% in the same period of 2025.",
+    ],
+    body: [
+      "What's going on here?",
+      "Factory output numbers move with the calendar as much as with demand, so a single weak month after a festive spike needs context before calling a slowdown. On Monday 28 December 2026 the Ministry of Statistics and Programme Implementation released November Index of Industrial Production data showing 2.8% year-on-year growth, sharply below October's revised 14.2% expansion and below economist expectations near 5.5% in a Reuters poll. Officials attributed part of the moderation to Diwali timing, which left fewer working days in November than in the prior month's comparison base. Manufacturing matched the headline at 2.8% growth. Mining contracted 4.7%. Electricity generation remained strong at 9.8% growth, suggesting power demand held up even when assembly lines paused. Consumer durables output, covering items such as cars and appliances, fell 0.9% year on year after jumping in October, while consumer non-durables edged down 0.7%. Capital goods rose 3.4%, softer than October but still positive. For the April-November fiscal year-to-date window, industrial output was up 7.1%, versus 4.1% in the year-earlier period.",
+      "What does this mean?",
+      "Shoppers front-loaded purchases around festivals, so November often looks thin on production even when retailers still count strong quarter sales. The durables slip does not by itself prove households stopped buying cars or phones; it can mean plants scheduled maintenance or ran down inventory built in October. Mining's drop bears watching for steel and cement inputs, but one month rarely resets capex plans. Electricity's strength aligns with other late-2026 readings on air-conditioning loads and industrial connection demand in parts of the country. Policymakers will read the print alongside services PMI and GST collections before inferring whether the Reserve Bank of India's December rate hike is biting into investment. For 2027 forecasts, the year-to-date 7.1% path matters more than November alone.",
+      "Why should I care?",
+      "If you run a consumer durable plant or depend on tier-two suppliers, confirm whether your November schedule included extra downtime before cutting hiring plans for January. Households planning vehicle purchases should treat one IIP print as noise unless retail registration data confirm a demand dip into January. Investors rotating toward manufacturing themes should compare this release with company-specific volume commentary from autos, white goods and capital goods names reporting December-quarter guidance. Watch December IIP for a calendar rebound, advance estimates of fourth-quarter GDP, and January auto wholesales for confirmation that festive demand did not evaporate after the holiday week.",
+    ],
+  },
+  {
+    slug: "tejas-bharatnet-phase-three-routers-december-2026",
+    title: "Tejas Networks will ship more than twenty thousand routers for three BharatNet packages",
+    summary:
+      "Tejas Networks Ltd said on 28 December 2026 that Pratap Technocrats selected it to supply more than 20,000 TJ1400 IP/MPLS routers for BharatNet Phase III packages in Rajasthan, Haryana and Assam, plus element-management integration and ten years of warranty and annual maintenance.",
+    category: "industry",
+    companyOrSector: "Telecom equipment / Rural broadband",
+    publishedAt: "2026-12-28T17:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("tejas-bharatnet-phase-three-routers-december-2026"),
+    keyTakeaways: [
+      "Tejas Networks will supply 20,000-plus TJ1400 routers to Pratap Technocrats for BharatNet Phase III packages covering Rajasthan, Haryana and Assam, with EMS integration at state network operations centres.",
+      "The contract includes ten years of warranty and AMC; Tejas said it has won 11 of 18 packages announced so far in Phase III, part of more than 85,000 routers deployed across states and union territories.",
+      "Pratap Technocrats is executing a roughly Rs 8,025 crore BharatNet Phase III contract for BSNL in those states under the Digital Bharat Nidhi framework.",
+    ],
+    body: [
+      "What's going on here?",
+      "Rural broadband in India depends on middle-mile routers that can survive heat, power swings and sparse technician coverage for a decade, not on consumer Wi-Fi boxes alone. On 28 December 2026 Tejas Networks Ltd, the Tata-group telecom gear maker, said Gurugram-based Pratap Technocrats picked it to supply more than 20,000 TJ1400 IP/MPLS routers for BharatNet Phase III packages two, ten and fourteen covering Rajasthan, Haryana and Assam. Tejas will also deliver its element management system, integrate with national and state network operations software, and provide ten years of warranty and annual maintenance. BharatNet is the government's push to extend fibre-backed connectivity toward gram panchayats and anchor institutions. Tejas said more than 85,000 of its routers are already slated across 13 states and six union territories in Phase III, and that it has won 11 of the 18 packages announced to date. Pratap Technocrats holds a roughly Rs 8,025 crore BSNL contract for passive and active infrastructure in the three states.",
+      "What does this mean?",
+      "Domestic routing wins keep revenue visible for Tejas even when global telecom capital spending cycles wobble, because BharatNet bundles hardware, software and long maintenance into multi-year programmes. A ten-year support clause shifts value toward service margins after the initial shipment wave. Competing vendors such as Sterlite Technologies or international players face long qualification cycles on government projects, which rewards firms already deployed in earlier BharatNet phases. For villagers and small businesses, the practical test is not the router count but whether middle-mile uptime improves enough for banks, schools and health centres to rely on the link. Execution risk sits with Pratap Technocrats' field rollout pace and BSNL's operating discipline, not only with factory output in Bengaluru.",
+      "Why should I care?",
+      "If you supply components, towers or fibre to BharatNet contractors, large router awards signal demand for matching optical and power products in Rajasthan, Haryana and Assam over the next several quarters. Internet service providers in tier-three towns should track whether middle-mile upgrades loosen backhaul bottlenecks before marketing higher-speed retail plans. Investors in Tejas Networks or other listed telecom gear names should read order disclosures for margin mix between hardware and AMC, not headline unit counts alone. Watch BSNL and Digital Bharat Nidhi milestone updates, field acceptance tests in the three states, and any parallel awards in remaining Phase III packages still open for bidding.",
+    ],
+  },
+  {
     slug: "cyient-dlm-guidance-cut-december-2026",
     title: "Cyient DLM cut its growth outlook twice in three months on part shortages",
     summary:
@@ -25248,6 +25344,10 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "rbi-banking-gnpa-report-december-2026": "policy",
+  "kirloskar-industries-opposes-kbl-md-reappointment-december-2026": "companies",
+  "india-november-iip-festive-slowdown-december-2026": "markets",
+  "tejas-bharatnet-phase-three-routers-december-2026": "policy",
   "cyient-dlm-guidance-cut-december-2026": "companies",
   "personal-loans-revival-december-2026": "markets",
   "bank-credit-deposit-ratio-record-december-2026": "policy",
