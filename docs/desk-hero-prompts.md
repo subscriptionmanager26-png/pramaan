@@ -2426,6 +2426,30 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject left | Twin kiln / plant silhouettes |
 | Metaphor right | Descending margin bars beside rising capacity blocks |
 
+### `bank-credit-deposit-ratio-record-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Loans outrun deposits; lenders tap RBI liquidity |
+| Subject right | Bank facade columns |
+| Metaphor left | Shrinking deposit stack vs rising loan bars + liquidity pipe |
+
+### `personal-loans-revival-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Unsecured household credit restarts after RBI risk-weight pause |
+| Subject right | Smartphone / digital loan motif |
+| Metaphor left | Ascending disbursement steps |
+
+### `cyient-dlm-guidance-cut-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Scarce components delay defence EMS shipments |
+| Subject left | Circuit board / aerospace motif |
+| Metaphor right | Broken supply links + descending margin bars |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.

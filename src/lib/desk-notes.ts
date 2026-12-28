@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "cyient-dlm-guidance-cut-december-2026",
+    title: "Cyient DLM cut its growth outlook twice in three months on part shortages",
+    summary:
+      "Cyient DLM Ltd told exchanges over the weekend of 27 December 2026 that it now expects twenty to twenty-five per cent consolidated revenue growth in financial year 2027, down from twenty-five to thirty per cent, and EBITDA margins of seven and a half to eight per cent instead of nine to ten, citing raw material shortages and supply chain delays that also pushed its stock to the lower circuit on Monday.",
+    category: "industry",
+    companyOrSector: "Electronics manufacturing / Defence",
+    publishedAt: "2026-12-28T11:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("cyient-dlm-guidance-cut-december-2026"),
+    keyTakeaways: [
+      "Cyient DLM lowered FY27 revenue growth guidance to 20-25% from 25-30% and EBITDA margins to 7.5-8% from 9-10% in a 27 December 2026 exchange filing, its second margin downgrade in roughly three months.",
+      "Management tied the revision to raw material shortages and supply chain disruptions that delay revenue recognition against a fixed-cost base sized for higher throughput; aerospace and defence made up about 53% of first-half FY27 revenue.",
+      "Order backlog stood near Rs 2,813 crore at the September quarter with a book-to-bill above 1.5, but JPMorgan maintained an Underweight rating, arguing supply pain looked company-specific versus domestic EMS peers.",
+    ],
+    body: [
+      "What's going on here?",
+      "Defence and aerospace electronics need scarce chips, metals and cleared vendors before a factory can bill a customer, so a full order book does not always mean smooth revenue. Cyient DLM Ltd filed with exchanges over the weekend of 27 December 2026 that it now expects consolidated revenue to grow twenty to twenty-five per cent in financial year 2027, pulling the range down from twenty-five to thirty per cent set earlier. The company also cut EBITDA margin guidance to seven and a half to eight per cent from nine to ten per cent, after a similar step-down following the September quarter. Management blamed raw material shortages and supply chain disruptions that stop shipments even when capacity is available. Lower volumes against costs planned for higher production, plus continued spending on strategic growth programs, are squeezing near-term profitability. Aerospace and defence accounted for about fifty-three per cent of revenue in the first half of FY27, far above mixed peers. Backlog remained near Rs 2,813 crore with book-to-bill above 1.5. Shares hit the twenty per cent lower circuit on Monday as traders priced the guidance reset.",
+      "What does this mean?",
+      "When one electronics manufacturing services name warns on parts while rivals sound calmer, investors ask whether its customer mix or vendor map is uniquely exposed. Long-cycle defence programs can bunch revenue recognition around component availability, so a few delayed airworthiness parts can postpone entire box builds. Fixed overhead at plants built for defence volumes hurts margins quickly if lines sit idle. Management targets operational recovery in the March 2027 quarter and stabilisation by the June quarter, but that assumes vendors loosen within a few months. Customers with urgent platform deliveries may qualify alternate suppliers, which helps reliability but can compress pricing. For India's push to localise avionics and radar electronics, Cyient's stumble is a reminder that funding and orders are only half the story.",
+      "Why should I care?",
+      "If you supply precision parts into defence EMS chains, expect stricter buffer-stock requests and longer qualification cycles from customers burned by delays. Investors comparing Cyient DLM with Kaynes Technology India Ltd, Syrma SGS Technology Ltd or Avalon Technologies Ltd should read segment mix before treating one guidance cut as sector-wide. Corporate buyers with aerospace or defence boards should audit sole-source clauses and escalation paths in contracts signed before the shortage. Watch vendor lead-time disclosures in the December quarter, any customer penalties or liquidated damages, and whether backlog converts to revenue faster after leadership changes management cited.",
+    ],
+  },
+  {
+    slug: "personal-loans-revival-december-2026",
+    title: "Indian banks and NBFCs are lending freely on personal loans again",
+    summary:
+      "Coverage on 28 December 2026 recapping the year said unsecured personal loan balances reached about Rs 17.5 lakh crore by September 2026, up 13.8 per cent year on year, after the Reserve Bank of India's November 2023 risk-weight hike cooled the segment and lenders now report improving early delinquencies and festival-season marketing.",
+    category: "industry",
+    companyOrSector: "Consumer credit / Banking",
+    publishedAt: "2026-12-28T11:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("personal-loans-revival-december-2026"),
+    keyTakeaways: [
+      "CRIF High Mark data cited in year-end reporting put outstanding personal loans at Rs 17.5 lakh crore in September 2026, up 13.8% year on year with active loan counts up 6.6%.",
+      "The Reserve Bank of India raised risk weights on unsecured consumer credit and credit card receivables by 25 percentage points in November 2023, slowing disbursements through much of 2024 and 2025 before growth reappeared in 2026.",
+      "Portfolio-at-risk in the 31-90 day bucket eased to 1.3% in September 2026 from 1.5% in the prior quarter while lenders focused on prime borrowers; State Bank of India's retail personal loan book grew 14.5% year on year in Q2 FY27.",
+    ],
+    body: [
+      "What's going on here?",
+      "Households borrow on personal loans and credit cards for weddings, appliances and medical bills, so when regulators tighten capital rules lenders feel it in app approvals long before equity analysts publish notes. Year-end market coverage on 28 December 2026 summarised how India's unsecured lending segment revived in 2026 after nearly two years of caution following the Reserve Bank of India's November 2023 move. The central bank lifted risk weights on unsecured consumer credit and on bank exposures to non-bank lenders, and raised capital charges on credit card receivables, aiming to cool rapid retail growth and links between banks and NBFCs. By September 2026 the outstanding personal loan pool stood at about Rs 17.5 lakh crore, up 13.8 per cent year on year, according to CRIF High Mark figures quoted in the reporting, with active accounts up 6.6 per cent. Early-stage delinquencies improved: portfolio-at-risk between 31 and 90 days eased to 1.3 per cent from 1.5 per cent in the prior quarter, while severe buckets also trended better, giving banks confidence to market festival offers and pre-approved lines again.",
+      "What does this mean?",
+      "Risk weights change how much capital a bank must hold against each rupee lent, so a 25 percentage point step-up makes unsecured tickets less attractive until collections prove stable. Lenders shifted mix toward salaried prime borrowers rather than chasing volume in weaker score bands, which shows up as slower account growth than outstanding balance growth. Large banks restarted momentum: State Bank of India reported its retail personal loan book up 14.5 per cent year on year in the quarter ended September 2026, ICICI Bank Ltd about 16 per cent and Axis Bank Ltd eight per cent, while some mid-sized names such as IndusInd Bank still shrank card and personal books sequentially. Reporting also tied extra system liquidity from foreign-currency deposit schemes to room for deployment into retail credit, though executives cautioned deployment can lag inflows by several months. Affirming consumption shows up here alongside other 2026 data on jewellery, autos and travel, but each product uses different underwriting.",
+      "Why should I care?",
+      "If you are shopping for a personal loan, compare annual percentage rates and processing fees across two lenders even when pre-approved banners appear in your banking app. Borrowers should not assume 2023-era clampdowns still block approvals; lenders may simply price risk higher on thinner files. Savers should remember that faster loan growth can eventually pull deposit rates if funding tightens. Investors in HDFC Bank Ltd, ICICI Bank Ltd or listed NBFCs should read segment slides for unsecured growth and collection efficiency, not only headline net interest margins. Watch the next RBI financial stability report, quarterly CRIF or bureau updates on early delinquencies, and any fresh circulars on consumer credit risk weights.",
+    ],
+  },
+  {
+    slug: "bank-credit-deposit-ratio-record-december-2026",
+    title: "Indian banks held Rs 84 of loans for every Rs 100 of deposits in mid-December",
+    summary:
+      "Reserve Bank of India weekly statistical supplement data published on 25 December 2026 showed scheduled commercial banks' credit-to-deposit ratio reached 83.94 per cent on 15 December, the highest fortnightly reading of 2026, as deposits fell Rs 2.86 trillion in the first half of December while loans kept growing and banks borrowed more from the RBI's repo window.",
+    category: "industry",
+    companyOrSector: "Banking / Liquidity",
+    publishedAt: "2026-12-28T11:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bank-credit-deposit-ratio-record-december-2026"),
+    keyTakeaways: [
+      "Banks held Rs 83.94 of credit for every Rs 100 of deposits on 15 December 2026, up 104 basis points from 82.89 at end-November, per the RBI supplement released 25 December.",
+      "Aggregate deposits fell Rs 2.86 trillion in the first half of December to Rs 280.5 trillion while bank credit rose Rs 551 billion to Rs 235.4 trillion; annual credit growth was 19.5% versus deposit growth of 16.2%.",
+      "Advance tax payments due 15 December drained corporate balances into government accounts at the RBI; the central bank had Rs 4.85 trillion of repo loans outstanding on 24 December even as some auctions drew bids below notified amounts.",
+    ],
+    body: [
+      "What's going on here?",
+      "Banks fund almost every rupee they lend with deposits and wholesale borrowings, so when loans grow faster than savings the system shows stress in ratios long before a headline NPA event. The Reserve Bank of India's weekly statistical supplement published on 25 December 2026 said scheduled commercial banks held Rs 83.94 of credit for every Rs 100 of deposits as of 15 December, the highest fortnightly credit-to-deposit ratio recorded in 2026. Deposits fell Rs 2.86 trillion in the first half of December to Rs 280.5 trillion while bank credit rose Rs 551 billion to Rs 235.4 trillion. Annual credit growth eased slightly to 19.5 per cent from 20.3 per cent at end-November, but deposit growth slowed to 16.2 per cent from 16.8 per cent. Banks' own borrowings climbed to Rs 10.5 trillion, up 24.75 per cent year on year. Part of the December deposit dip is seasonal: companies paid the third advance tax instalment by 15 December, moving cash from corporate accounts into the government's balance at the RBI, outside counted bank deposits. The ratio also spiked on prior advance tax dates this year before partially normalising as government spending returned cash to the system.",
+      "What does this mean?",
+      "A higher credit-to-deposit ratio means lenders rely more on certificates of deposit, infrastructure bonds and central bank repos to plug the gap between loan books and sticky retail savings. That tends to lift marginal funding costs and can cap how much banks cut lending rates even after an RBI policy pause. The Monetary Policy Committee raised the repo rate 50 basis points to 6.00 per cent on 4 December 2026 with a calibrated tightening stance, while markets were already navigating tight liquidity and elevated crude import bills. When repo auctions on 22 December drew bids below notified amounts, traders read it as a sign the acute mid-December cash crunch had eased somewhat, but repo outstanding near Rs 4.85 trillion on 24 December still shows heavy reliance on short central bank money. Bernstein analysts quoted in coverage warned that scarce liquidity combined with strong corporate credit demand may limit margin expansion for even well-capitalised private banks.",
+      "Why should I care?",
+      "If you plan to take a home loan or roll over working capital in January, ask whether your bank is funding you from stable deposits or from short-term market borrowings, because that can affect spread volatility on new loans. Fixed-deposit shoppers may see competitive rates linger if banks need retail money after tax season drains corporate balances. Corporate treasurers should model higher CP and CD spreads when the credit-to-deposit ratio prints above prior peaks. Follow the next fortnightly RBI supplement for a post-tax-season deposit bounce, daily system liquidity deficits, repo auction bid-to-cover ratios, and whether large banks issue fresh long-term bonds to lock in tenure funding.",
+    ],
+  },
+  {
     slug: "us-h1b-fee-indian-it-registrations-december-2026",
     title: "Infosys and TCS cut fresh H-1B registrations by more than ninety per cent",
     summary:
@@ -25176,6 +25248,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "cyient-dlm-guidance-cut-december-2026": "companies",
+  "personal-loans-revival-december-2026": "markets",
+  "bank-credit-deposit-ratio-record-december-2026": "policy",
   "us-h1b-fee-indian-it-registrations-december-2026": "policy",
   "cement-capacity-expansion-margin-squeeze-december-2026": "companies",
   "smfg-yes-bank-majority-acquisition-december-2026": "policy",
