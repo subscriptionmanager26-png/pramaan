@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "fia-spicejet-survival-warning-december-2026",
+    title: "India's airline lobby warned the government that SpiceJet may not survive",
+    summary:
+      "The Federation of Indian Airlines said in a 28 December 2026 letter to Civil Aviation Minister Kinjarapu Ram Mohan Naidu that member carrier SpiceJet Ltd is struggling to survive and that the failure of another Indian airline would have serious implications for the sector, as employees protested unpaid wages and scheduled flights remained grounded.",
+    category: "industry",
+    companyOrSector: "Aviation / Policy",
+    publishedAt: "2026-12-28T23:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("fia-spicejet-survival-warning-december-2026"),
+    keyTakeaways: [
+      "FIA, whose members include IndiGo, Air India and Akasa Air, wrote to the civil aviation minister on 28 December 2026 urging urgent intervention because SpiceJet is struggling to survive.",
+      "SpiceJet remained grounded on scheduled operations after a 3 December pause, with chairman Ajay Singh telling a virtual townhall that fresh funding would prioritise salary arrears while about 100 employees protested outside Gurugram headquarters.",
+      "The board had approved a ₹5,500 crore fundraise on 18 November 2026, but reporting said no new investor had closed by the townhall and regulatory filings cited overdue vendor payments.",
+    ],
+    body: [
+      "What's going on here?",
+      "When competitors speak publicly about a rival's survival, the issue has moved from corporate distress to sector policy. On Monday 28 December 2026 the Federation of Indian Airlines, the industry body representing carriers including IndiGo, Air India and Akasa Air, wrote to Civil Aviation Minister Kinjarapu Ram Mohan Naidu warning that SpiceJet Ltd is struggling to survive and that the failure of another Indian airline would have serious economic implications. The letter landed as SpiceJet kept scheduled flights grounded after pausing operations on 3 December, chairman and managing director Ajay Singh held a virtual townhall promising that any fresh capital would first clear salary dues, and roughly 100 employees gathered outside the Gurugram headquarters demanding months of unpaid wages and provident-fund contributions. Singh said he would step down if that helped secure funding and ruled out voluntary insolvency filings, while the airline continued talks with investors and pending government-backed emergency credit.",
+      "What does this mean?",
+      "Indian aviation has already absorbed the Jet Airways collapse and a long SpiceJet restructuring cycle; a second failure in the same decade would shrink competition on trunk routes, strand refund pipelines, and raise lease and insurance costs for survivors. FIA's intervention asks the ministry to treat SpiceJet as a systemic risk rather than a single-company workout, which can speed policy support such as credit releases or regulatory forbearance but also invites questions on moral hazard for shareholders and lessors. Employee protests tie operational safety to payroll: technicians and pilots under financial stress are harder to retain even when the Directorate General of Civil Aviation keeps auditing the airline. Bombay Stock Exchange trading in SpiceJet shares remains suspended over listing-compliance gaps, so equity markets cannot price a rescue in real time.",
+      "Why should I care?",
+      "If you hold SpiceJet tickets or refund credits, treat schedules as unreliable until cash infusion and a published winter timetable are verified. Frequent flyers should compare backup carriers on the same city pairs before booking non-refundable fares. Aviation employees elsewhere should note how quickly wage arrears can trigger street protests and political attention. Investors in listed rivals may see short-term fare firming if capacity exits, but also higher airport charges if another failure drains escrow accounts. Watch ministry responses to the FIA letter, any Emergency Credit Line Guarantee Scheme releases, exchange updates on SpiceJet's fundraise filings, and whether DGCA allows new bookings after maintenance reviews.",
+    ],
+  },
+  {
+    slug: "itc-fortune-hotels-tier-expansion-december-2026",
+    title: "ITC signed seven Fortune hotels across tier-two cities and hill stations",
+    summary:
+      "ITC Hotels Ltd said on 28 December 2026 it signed seven Fortune-branded properties across Deoghar, Dehradun, Sonipat, Gir, Brahmapur and the Delhi NCR corridor, adding more than 550 rooms through four franchise deals and three management contracts as domestic leisure travel spreads beyond metros.",
+    category: "industry",
+    companyOrSector: "Hotels / Domestic travel",
+    publishedAt: "2026-12-28T23:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("itc-fortune-hotels-tier-expansion-december-2026"),
+    keyTakeaways: [
+      "Fortune Hotels will add seven properties and 550-plus keys in Deoghar, Dehradun, Saraikhet, Sonipat, Brahmapur, Gir and GT Road Delhi under four franchise and three management agreements.",
+      "The brand already operates 59 hotels with about 4,430 rooms; ITC Hotels managing director Anil Chadha cited first-time owners joining its loyalty and distribution stack.",
+      "Signings mix pilgrimage and hill-station leisure with NCR business travel, reflecting continued domestic trip demand after strong 2026 festival and wedding seasons.",
+    ],
+    body: [
+      "What's going on here?",
+      "Hotel chains measure confidence in domestic travel by where they place new signs, not only by metro average room rates. On 28 December 2026 ITC Hotels Ltd said its Fortune mid-market brand signed seven new hotels across seven destinations, adding more than 550 keys through four franchise agreements and three management contracts. The pipeline includes Fortune GT Road Delhi with 115 rooms, Fortune Select Deoghar, Fortune Select Dehradun, Fortune Resort Saraikhet in Uttarakhand, Fortune Park Sonipat, Fortune Park Brahmapur in Odisha and Fortune Park Sasan Gir in Gujarat. Managing director Anil Chadha said the deals bring first-time owners into ITC's loyalty, rewards and distribution system and reflect rising domestic travel, including tier-two and tier-three cities. Fortune already lists 59 operating hotels with about 4,430 rooms after spinning out of ITC Ltd's broader consumer portfolio.",
+      "What does this mean?",
+      "Franchise and management deals let landowners fund bricks and mortar while brands supply reservations, standards and loyalty points, which spreads hotel supply faster than balance-sheet-owned builds. Picking pilgrimage towns such as Deoghar and wildlife gateways like Gir signals faith and nature tourism staying on the post-pandemic growth curve, while NCR highway hotels capture drive-to leisure and weddings. Competitors including Indian Hotels Company's Ginger and Lemon Tree franchises, Wyndham's Ramada clusters and OYO's partner network fight for the same owner capital, so loyalty tie-ins and revenue-management support become the product. For guests, more branded keys in smaller cities can mean cleaner room consistency and point redemption on routes that once relied on independents.",
+      "Why should I care?",
+      "If you plan weddings, religious trips or weekend drives from Delhi, compare Fortune's opening timelines on these routes against home-stay and unbranded tariffs before locking advance payments. Small hotel investors should study ITC's fee structure and minimum standard spend before signing franchise term sheets. Listed hospitality plays such as Indian Hotels, Chalet Hotels Ltd and EIH Ltd compete for the same domestic demand pool, so watch their pipeline disclosures and average daily rate trends in tier-two markets. Follow construction milestones on the seven signings, Fortune loyalty enrolment campaigns, and whether room supply in Uttarakhand and Odisha affects peak-season pricing through 2027.",
+    ],
+  },
+  {
+    slug: "tata-trusts-charity-commissioner-december-2026",
+    title: "Maharashtra's charity regulator gave Tata trustees until mid-January to settle their fight",
+    summary:
+      "Maharashtra's charity commissioner told Sir Ratan Tata Trust and Sir Dorabji Tata Trust trustees to resolve governance disputes by 15 January 2027 or face possible legal action, according to a 28 December 2026 Reuters report, leaving Tata Sons Ltd unable to convene an annual shareholder meeting needed for listing plans and chairman N Chandrasekaran's reappointment.",
+    category: "industry",
+    companyOrSector: "Conglomerate governance",
+    publishedAt: "2026-12-28T23:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("tata-trusts-charity-commissioner-december-2026"),
+    keyTakeaways: [
+      "The charity commissioner urged Tata trust trustees to settle complaints over composition and governance through dialogue by 15 January 2027 or face legal steps permitted under law.",
+      "Sir Ratan Tata Trust is barred from meetings amid those complaints, blocking its authorised representative at Tata Sons shareholder votes.",
+      "Tata Sons faces a 31 December 2026 deadline for its annual shareholder meeting while Reserve Bank of India upper-layer non-bank rules keep listing compliance on the table.",
+    ],
+    body: [
+      "What's going on here?",
+      "A holding company's stock market plans can stall when the charities that own it cannot meet legally. On 28 December 2026 Reuters reported that Maharashtra's charity commissioner emailed trustees of Sir Ratan Tata Trust and Sir Dorabji Tata Trust, which together hold about 51.5% of Tata Sons Ltd, asking them to resolve governance and membership disputes through dialogue by 15 January 2027. The letter warned the office would otherwise take permissible legal action. Complaints from some Sir Ratan Tata Trust trustees had already led the regulator to bar that trust from meetings, which prevents appointing an authorised representative to vote at Tata Sons shareholder gatherings. Tata Sons told the Reserve Bank of India earlier in December that its listing path depends on shareholder approvals, including whether N Chandrasekaran continues as director and chairman. Unlisted companies normally hold annual meetings by end-September, with extensions up to three months, putting pressure on the 31 December 2026 deadline cited in reporting.",
+      "What does this mean?",
+      "Charity law sits above corporate law in this structure because Tata Sons' controlling votes flow from philanthropic trusts overseen by state regulators, not from a conventional promoter block. Deadlock among trustees therefore freezes board-level decisions that listed subsidiaries take for granted, from chairman tenure to how the parent complies with RBI directions for upper-layer non-banking financial companies. Investors in listed Tata companies do not directly vote on the fight, yet delayed clarity at Tata Sons influences capital allocation across Jaguar Land Rover, Tata Steel Ltd, Tata Consultancy Services Ltd and newer bets in semiconductors and aviation. A forced legal escalation could appoint supervisors or restructure trust boards, which would reshape how dividends fund philanthropic spend.",
+      "Why should I care?",
+      "If you work inside the Tata group, governance delays can slow bonus decisions, long-term project approvals and lender conversations even when individual units trade publicly. Creditors to Tata Sons should read covenants for change-of-control or governance-event clauses. Minority shareholders in listed Tata firms should separate operating performance from holding-company noise but watch for related-party disclosures if parent-level transparency stalls. Follow charity commissioner hearings after 15 January 2027, any Tata Sons exchange updates on shareholder meeting dates, RBI comments on NBFC listing compliance, and court challenges tied to Chandrasekaran's September 2026 reappointment.",
+    ],
+  },
+  {
     slug: "rbi-banking-gnpa-report-december-2026",
     title: "Indian banks' bad-loan ratio fell to 1.5% in the RBI's September reading",
     summary:
@@ -25344,6 +25416,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "fia-spicejet-survival-warning-december-2026": "policy",
+  "itc-fortune-hotels-tier-expansion-december-2026": "markets",
+  "tata-trusts-charity-commissioner-december-2026": "policy",
   "rbi-banking-gnpa-report-december-2026": "policy",
   "kirloskar-industries-opposes-kbl-md-reappointment-december-2026": "companies",
   "india-november-iip-festive-slowdown-december-2026": "markets",

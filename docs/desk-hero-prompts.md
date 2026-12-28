@@ -2450,6 +2450,30 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject left | Circuit board / aerospace motif |
 | Metaphor right | Broken supply links + descending margin bars |
 
+### `tata-trusts-charity-commissioner-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Trust regulator can freeze holding-company governance |
+| Subject right | Classical column / trust architecture |
+| Metaphor left | Calendar blocks + paused listing gate |
+
+### `itc-fortune-hotels-tier-expansion-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Branded rooms spread to tier-two leisure routes |
+| Subject right | Mid-rise hotel silhouettes on expressway |
+| Metaphor left | Route chevrons from tier-two pins to key motifs |
+
+### `fia-spicejet-survival-warning-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Industry lobby flags systemic airline failure risk |
+| Subject right | Airport terminal silhouette |
+| Metaphor left | Shrinking fleet chevrons + alarm dial |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.
