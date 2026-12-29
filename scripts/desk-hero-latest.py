@@ -12,12 +12,12 @@ spec.loader.exec_module(dhb)
 
 PAIRS = [
     (
-        "info-edge-jeevansathi-cyber-disclosure-december-2026",
-        dhb.info_edge_jeevansathi_cyber_disclosure_december_2026,
+        "india-november-credit-card-issuance-december-2026",
+        dhb.india_november_credit_card_issuance_december_2026,
     ),
     (
-        "iifl-finance-cash-receipt-penalty-stay-december-2026",
-        dhb.iifl_finance_cash_receipt_penalty_stay_december_2026,
+        "indigo-fare-capacity-strength-december-2026",
+        dhb.indigo_fare_capacity_strength_december_2026,
     ),
 ]
 

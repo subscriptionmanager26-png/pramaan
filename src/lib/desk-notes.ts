@@ -26,6 +26,54 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "india-november-credit-card-issuance-december-2026",
+    title: "Banks issued 15 lakh new credit cards in November as shop swipes outpaced e-commerce",
+    summary:
+      "Reserve Bank of India payment data for November 2026, reported on 29 December, show banks added a net 15.1 lakh credit cards, the strongest monthly issuance in nearly three years, while card spending at physical stores rose 23.5% year on year versus 11.8% growth online.",
+    category: "industry",
+    companyOrSector: "Payments / Consumer credit",
+    publishedAt: "2026-12-29T10:40:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-november-credit-card-issuance-december-2026"),
+    keyTakeaways: [
+      "Outstanding credit cards reached 12.82 crore after November net additions of 15.1 lakh, up 11.5% from a year earlier and nearly 74% above November 2025 issuance.",
+      "Total card spending was about ₹2.20 lakh crore in November, up 16.5% year on year but down 10.2% from October's post-festive peak.",
+      "Point-of-sale spending climbed 23.5% year on year to ₹93,419 crore while e-commerce card payments grew 11.8% to ₹1.26 lakh crore; HDFC Bank added the most cards among large issuers.",
+    ],
+    body: [
+      "What's going on here?",
+      "When shoppers still pull out cards after festivals fade, issuers treat it as proof that short-term credit is spreading to everyday bills, not only flights and gadgets. Business media on Tuesday 29 December 2026 cited Reserve Bank of India card statistics for November showing banks added a net 15.1 lakh credit cards during the month. That took the outstanding base to 12.82 crore cards, 11.5% higher than November 2025 and described in reporting as the biggest monthly net increase in nearly three years. Total spending on those cards reached about ₹2.20 lakh crore, up 16.5% year on year, though down about 10.2% from October's ₹2.45 lakh crore festive surge. Within the mix, spending at point-of-sale terminals rose 23.5% year on year to ₹93,419 crore while online and e-commerce transactions grew 11.8% to ₹1.26 lakh crore. HDFC Bank added roughly 2.30 lakh cards in November, Axis Bank about 2.17 lakh, ICICI Bank 1.86 lakh and State Bank of India 1.57 lakh, according to bank-wise breakdowns of the same data set.",
+      "What does this mean?",
+      "Credit cards compete with buy-now-pay-later apps and UPI by bundling rewards, EMI offers and chargeback protections, so aggressive issuance fights for wallet share before a customer picks a primary bank relationship. Faster growth at physical stores suggests discretionary categories such as electronics, apparel and durables still drew foot traffic even as online value retained a majority share of card rupees. Issuers earn interchange on swipes and interest when balances roll, which makes them push co-branded deals with airlines and retailers during acquisition campaigns. The month-on-month spending dip after October is normal after Diwali-led peaks; the test for 2027 will be whether new cards stay active or sit dormant after signup bonuses.",
+      "Why should I care?",
+      "If you use credit cards for household budgets, compare annual fees and reward earn rates before accepting upgrade offers tied to November-style acquisition pushes. Merchants should note that in-store card volumes grew faster than online, which can inform staffing and POS terminal investments in malls and high streets. Investors in private banks should pair issuance headlines with subsequent delinquency data on unsecured portfolios, especially after the RBI's tighter risk weights on personal loans in 2023. Watch December and January RBI card tables, issuer quarterly slides on spend per active card, and any regulatory notices on persistent debt or minimum payment rules.",
+    ],
+  },
+  {
+    slug: "indigo-fare-capacity-strength-december-2026",
+    title: "IndiGo kept adding planes while rivals cut flights and fares jumped",
+    summary:
+      "Emkay Global upgraded InterGlobe Aviation Ltd to buy on 29 December 2026 with a ₹6,900 target, citing IndiGo operating about 2% more aircraft than a year ago while competitors flew roughly 11% fewer, even as domestic and international fares rose between 35% and 51% in the third quarter.",
+    category: "industry",
+    companyOrSector: "Aviation / Domestic travel",
+    publishedAt: "2026-12-29T10:03:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("indigo-fare-capacity-strength-december-2026"),
+    keyTakeaways: [
+      "Emkay raised its December 2027 price target on IndiGo by 30% to ₹6,900 and expects mid-teens capacity growth from fiscal 2028 as pilot availability improves.",
+      "The brokerage said IndiGo's domestic and international fares rose 35% to 51% year on year in the quarter ended December 2026 while its fleet count still edged up about 2% versus rivals down roughly 11%.",
+      "SpiceJet remains grounded on scheduled operations after a 3 December pause, tightening industry capacity and supporting fare levels on trunk routes despite higher Brent crude near $91 per barrel.",
+    ],
+    body: [
+      "What's going on here?",
+      "Airline economics turn when one carrier still has pilots and planes while others park aircraft and cancel timetables. On Tuesday 29 December 2026 Emkay Global upgraded InterGlobe Aviation Ltd, which runs IndiGo, to buy from add and lifted its December 2027 price target by 30% to ₹6,900, the highest on the Street according to the note. Analysts pointed to operating about 2% more aircraft than a year earlier even as competitors flew roughly 11% fewer, helping IndiGo capture demand on routes where SpiceJet and other peers have pulled capacity. The same note cited domestic and international fares up between 35% and 51% year on year in the third quarter ended December 2026, with Brent crude still elevated after tanker attacks near the Strait of Hormuz pushed oil above $91 a barrel in morning trade. Emkay expects mid-teens capacity growth from fiscal 2028 as pilot pipelines normalise and sees earnings before interest, taxes, depreciation and amortisation per available seat kilometre near ₹1.60 by fiscal 2029 if crude settles closer to $80.",
+      "What does this mean?",
+      "When supply exits, the surviving airline with crew and slots can raise yields without matching every fare war. IndiGo's cost base and airport footprint matter more in that phase than a single-day share-price move on the upgrade. Higher fares pass through fuel and wage inflation to corporate and leisure passengers, while grounded competitors reduce choice on overlapping city pairs. Emkay's model assumes competition from any future Adani-linked venture is years away, echoing Reuters reporting on early talks with IndiGo's co-founder. The Federation of Indian Airlines' 28 December letter on SpiceJet's survival underscores how policy and labour unrest at one carrier reshapes pricing power for everyone else.",
+      "Why should I care?",
+      "If you book domestic flights for January weddings or year-end travel, compare total fares across carriers before assuming pre-pandemic ticket prices still apply on busy routes. Corporate travel desks should budget higher average fares on IndiGo-heavy corridors until SpiceJet or other paused airlines publish reliable schedules. Investors should read Emkay's capacity assumptions against monthly traffic releases and fuel surcharges, not only the price target. Watch Directorate General of Civil Aviation monthly passenger data, IndiGo's January traffic update, any ministry response to the airline lobby's SpiceJet letter, and Brent moves if Hormuz shipping disruptions persist.",
+    ],
+  },
+  {
     slug: "info-edge-jeevansathi-cyber-disclosure-december-2026",
     title: "Info Edge disclosed cyber intrusions at Jeevansathi and a hiring-tech unit",
     summary:
@@ -25464,6 +25512,8 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "india-november-credit-card-issuance-december-2026": "markets",
+  "indigo-fare-capacity-strength-december-2026": "markets",
   "info-edge-jeevansathi-cyber-disclosure-december-2026": "policy",
   "iifl-finance-cash-receipt-penalty-stay-december-2026": "policy",
   "fia-spicejet-survival-warning-december-2026": "policy",

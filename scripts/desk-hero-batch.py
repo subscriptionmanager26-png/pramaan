@@ -5638,6 +5638,30 @@ def rbi_gsec_secondary_rules_december_2026(d: ImageDraw.ImageDraw) -> None:
         d.rectangle([1000, y, 1120, y + 24], fill=CREAM)
 
 
+def india_november_credit_card_issuance_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Plastic cards beside faster-growing shop terminal bars."""
+    for i in range(3):
+        d.rounded_rectangle([120 + i * 90, 260 + i * 20, 260 + i * 90, 360 + i * 20], radius=12, fill=[RED, BLUE, YELLOW][i])
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, h in enumerate([160, 220, 280, 340]):
+        x = 640 + i * 95
+        d.rectangle([x, 560 - h, x + 60, 560], fill=[BLUE, YELLOW, RED, BLUE][i])
+    d.ellipse([1020, 300, 1140, 500], outline=GOLD, width=5)
+    d.line([(1080, 360), (1080, 440)], fill=RED, width=6)
+
+
+def indigo_fare_capacity_strength_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """One ascending flight path versus grounded silhouettes."""
+    d.polygon([(120, 520), (220, 420), (360, 380), (500, 300)], fill=BLUE)
+    d.ellipse([460, 270, 540, 350], fill=YELLOW)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i in range(3):
+        d.polygon([(700 + i * 120, 480), (760 + i * 120, 520), (820 + i * 120, 480)], fill=RED)
+        d.line([(760 + i * 120, 480), (760 + i * 120, 540)], fill=INK, width=4)
+    d.rectangle([980, 220, 1160, 280], fill=YELLOW)
+    d.rectangle([980, 320, 1100, 380], fill=RED)
+
+
 def info_edge_jeevansathi_cyber_disclosure_december_2026(d: ImageDraw.ImageDraw) -> None:
     """Profile cards without wallet data."""
     d.rounded_rectangle([100, 220, 280, 520], radius=18, fill=RED)
