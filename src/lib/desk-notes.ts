@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "solar-industries-defence-export-order-december-2026",
+    title: "Solar Industries booked ₹34,000 crore of defence export orders for five years",
+    summary:
+      "Solar Industries India Ltd said on Tuesday 29 December 2026 that it received export orders worth ₹34,000 crore for defence products to be executed over the next five years, enlarging a multiyear pipeline for the Nagpur-based explosives and ammunition maker.",
+    category: "industry",
+    companyOrSector: "Defence manufacturing / Industrials",
+    publishedAt: "2026-12-29T16:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("solar-industries-defence-export-order-december-2026"),
+    keyTakeaways: [
+      "The exchange filing on 29 December 2026 cited export orders of ₹34,000 crore for defence products with delivery spread across five years.",
+      "Solar Industries supplies ammunition, propellants and related defence materiel from Indian plants and has been among the listed names riding higher defence export and domestic capex budgets.",
+      "Long-dated export contracts back-load revenue visibility but tie working capital and capacity planning to delivery schedules and shipping clearances.",
+    ],
+    body: [
+      "What's going on here?",
+      "Defence exporters win attention when a single filing puts a rupee value on orders that will roll out over several budget cycles, not one quarter. Solar Industries India Ltd told the exchanges on Tuesday 29 December 2026 that it received export orders worth ₹34,000 crore for defence products, to be fulfilled over the next five years. The Nagpur-headquartered company makes industrial explosives, ammunition and allied defence products used by armed forces and authorised export customers. Wire headlines on the same day paired the order news with routine price moves in the stock, but the operational point is the duration: half a decade of contracted work rather than a spot shipment. Management did not, in the initial one-line exchange text reproduced on wires, break out product mix or geography, so investors will look to the next investor presentation for margin and advance-payment terms.",
+      "What does this mean?",
+      "Export-oriented defence manufacturing in India runs on lengthy qualification cycles, bank guarantees and plant utilisation. A ₹34,000 crore export stack, if executed on schedule, can smooth revenue compared with lumpy domestic tender wins, but it also raises execution risk on supply chains for energetic materials and shipping paperwork. Competitors in ammunition and explosives bid on similar Ministry of Defence and foreign government lines, so scale in R&D and testing matters as much as headline order value. For Solar Industries, the order lands while Indian policy keeps pushing local sourcing and while global buyers diversify suppliers. Working capital and hazardous-goods logistics often move in step with order books, so balance-sheet strength influences how fast lines can ramp.",
+      "Why should I care?",
+      "If you hold defence or industrial small caps, compare announced order values with historical execution rates and interest costs on inventory. Procurement officers in allied militaries may watch whether Indian vendors can ship on multi-year tables without quality slips. Employees and communities near Solar’s plants should track capacity expansion and safety disclosures tied to higher throughput. Follow quarterly revenue recognition notes, any breakup of domestic versus export sales, Ministry of Defence export clearance data, and competitor order wins in the same product categories.",
+    ],
+  },
+  {
+    slug: "ugro-clip-lapsed-insurance-revival-december-2026",
+    title: "UGRO Capital will lend overdue premiums so lapsed life policies can restart",
+    summary:
+      "UGRO Capital Ltd and insurtech firm The Policy Exchange launched a digital loan called CLIP on 26 December 2026 that pays overdue life insurance premiums directly to insurers, aiming to restore lapsed or lapsing policies without policyholders finding lump sums upfront.",
+    category: "industry",
+    companyOrSector: "NBFCs / Life insurance",
+    publishedAt: "2026-12-29T16:20:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("ugro-clip-lapsed-insurance-revival-december-2026"),
+    keyTakeaways: [
+      "CLIP went live on 26 December 2026; UGRO acts as lender and The Policy Exchange as lending service provider on a fully digital flow powered by UGRO’s GROx embedded-finance platform.",
+      "The companies cited industry estimates of about 86 lakh individual traditional life policies lapsing in FY2024-25, forfeiting roughly ₹8.7 lakh crore of sum assured, with only about 48% of policies still in force after five years.",
+      "Loans are secured against the revived policy’s expected guaranteed surrender value at maturity and repay in a single instalment; UGRO pays the insurer, which records the lender’s interest until repayment.",
+    ],
+    body: [
+      "What's going on here?",
+      "Millions of Indian households pay life insurance premiums for years, then miss a few instalments and lose cover just when protection matters. UGRO Capital Ltd and The Policy Exchange, a brand of Fairvalue Insuretech Pvt Ltd, said on 29 December 2026 reporting that their joint product CLIP is now live after launching on 26 December 2026. CLIP is a digital loan that pays overdue premiums straight to the insurer so a lapsed or lapsing traditional or unit-linked policy can be revived. UGRO originates the credit; The Policy Exchange hosts the customer journey; UGRO’s GROx platform links partner banks and NBFCs. Policyholders consent to insurer verification of guaranteed surrender value, sign key fact statements digitally, and assign the revived policy to UGRO until the loan is repaid in one bullet payment at maturity. The pitch contrasts with older revival routes that required full arrears in cash or loans against low early-year surrender values.",
+      "What does this mean?",
+      "Lapse rates are a structural headache for life insurers and a wealth leak for policyholders who forfeit decades of sum assured. By sizing credit against future guaranteed surrender value rather than today’s low surrender quote, the product tries to align lender risk with the cover being restored. Embedded finance lets a mid-sized NBFC reach insurance customers at the moment of distress without branch visits. Insurers still underwrite revival rules; lenders still face conduct and fair-practice oversight. If volumes grow, expect incumbents to negotiate partner fees and data sharing, and regulators to watch assignment norms and disclosure of interest costs versus simply surrendering. The Policy Exchange estimated the stock of surrendered and lapsed policies at about ₹1.5 lakh crore and growing near 15% annually, which frames the addressable pool CLIP targets.",
+      "Why should I care?",
+      "If you hold a traditional life policy that missed premiums, compare CLIP’s all-in cost and revival conditions with paying arrears yourself or accepting reduced paid-up status. Insurance agents should understand assignment and customer communication rules before pitching third-party loans. Investors in UGRO or listed life insurers should watch revival counts, credit losses on assigned policies, and whether insurers broaden partnerships through GROx. Families relying on cover for home loans or business continuity should treat revival decisions as balance-sheet choices, not marketing slogans. Follow UGRO exchange updates on CLIP disbursements, IRDAI circulars on policy assignment, and partner insurer lists as more firms join the platform.",
+    ],
+  },
+  {
+    slug: "india-room-ac-summer-volume-outlook-december-2026",
+    title: "Air conditioner makers expect up to 25% more units sold in the March quarter",
+    summary:
+      "Equirus Securities associate director Manoj Gori told reporters on 29 December 2026 that room air conditioner brands could see 20-25% volume growth in the January-March 2027 quarter after a festive season that already delivered 35-40% year-on-year unit gains, with higher realisations as new Bureau of Energy Efficiency ratings hit store shelves.",
+    category: "industry",
+    companyOrSector: "Consumer durables / Appliances",
+    publishedAt: "2026-12-29T16:05:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("india-room-ac-summer-volume-outlook-december-2026"),
+    keyTakeaways: [
+      "Equirus expects room AC volume growth of 20-25% in Q4FY27, building on similar industry volume gains through calendar 2026 despite margin pressure across brands.",
+      "A roughly one-month festive window recently showed 35-40% year-on-year volume growth for room ACs, outperforming other home appliances in the same period.",
+      "Realisation growth of about 10-12% is projected as brands sell refreshed inventory with updated BEE star labels, replacing older machines cleared in the year-ago quarter.",
+    ],
+    body: [
+      "What's going on here?",
+      "When summer appliance buyers show up even after festivals, manufacturers treat it as proof that replacement cycles and first-time purchases are still alive, not frozen by every metals price spike. Manoj Gori, associate director for equities at Equirus Securities, said in a 29 December 2026 conversation reported on business television that room air conditioner makers are positioned for 20-25% volume growth in the January-March 2027 quarter. He noted the sector is already running at similar volume growth through 2026 even though margins stayed strained across brands, with Voltas Ltd called out as a share gainer among the top six names. Gori added that the recent festive month delivered 35-40% year-on-year volume growth for room ACs, stronger than other home appliance categories in the same window. For the March quarter he expects realisation growth of about 10-12% as companies push inventory carrying updated Bureau of Energy Efficiency ratings, replacing older label stock sold in the comparable quarter last year.",
+      "What does this mean?",
+      "Room AC is a working-capital-heavy category: brands stock dealers before heat waves, absorb copper and aluminium swings, then fight for shelf space on star labels and warranties. Volume growth with only modest realisation pickup suggests demand is absorbing earlier price hikes executives flagged for January 2027 on other appliance lines. Festive strength hints that urban upgrades and tier-two installations continued despite mortgage rates staying elevated. Market share among the top half-dozen brands still dominates, so weaker players feel margin pain first. Gori contrasted the AC outlook with caution on wires and cables, where copper corrections triggered destocking and new entrants added competition, a reminder that not every durables line shares the same summer tailwind.",
+      "Why should I care?",
+      "If you plan to buy a room AC before the 2027 heat season, compare star ratings and out-the-door prices across brands; refreshed labels may cost more but can lower electricity bills. Appliance retailers should align inventory with March-quarter arrivals without over-committing on legacy stock. Investors should pair volume commentary with gross margin slides in Voltas, Blue Star Ltd and peers when results arrive, because input costs can erase a upbeat unit story. Landlords and developers outfitting new flats should lock installer slots early in hot cities. Watch monthly industry dispatch data, BEE label transition notices, copper and aluminium trends, and company guidance on inverter AC mix.",
+    ],
+  },
+  {
     slug: "india-november-credit-card-issuance-december-2026",
     title: "Banks issued 15 lakh new credit cards in November as shop swipes outpaced e-commerce",
     summary:
@@ -25512,6 +25584,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "solar-industries-defence-export-order-december-2026": "policy",
+  "ugro-clip-lapsed-insurance-revival-december-2026": "markets",
+  "india-room-ac-summer-volume-outlook-december-2026": "markets",
   "india-november-credit-card-issuance-december-2026": "markets",
   "indigo-fare-capacity-strength-december-2026": "markets",
   "info-edge-jeevansathi-cyber-disclosure-december-2026": "policy",
