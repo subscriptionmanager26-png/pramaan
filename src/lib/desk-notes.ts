@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "pm-surya-ghar-loan-sanctions-december-2026",
+    title: "Banks have sanctioned nearly ₹50,000 crore of rooftop solar loans under PM Surya Ghar",
+    summary:
+      "Government data reported on 29 December 2026 show more than 31.28 lakh loans worth ₹49,863 crore sanctioned under PM Surya Ghar Muft Bijli Yojana, with State Bank of India alone booking over 17 lakh approvals as households raced to finance panels before the March 2027 scheme horizon.",
+    category: "industry",
+    companyOrSector: "Rooftop solar / Retail banking",
+    publishedAt: "2026-12-29T22:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("pm-surya-ghar-loan-sanctions-december-2026"),
+    keyTakeaways: [
+      "PMSG:MBY portal data cited on 29 December 2026 recorded 31,28,892 sanctioned loans aggregating ₹49,863 crore, of which ₹43,917.7 crore was fully disbursed across 24,85,650 accounts.",
+      "State Bank of India led with 17,08,096 sanctioned loans, followed by Bank of Baroda with 2,77,323 and Punjab National Bank with 2,69,740, together covering about 72% of approvals.",
+      "November 2026 alone added 3.40 lakh rooftop installations, taking cumulative installs past 60.88 lakh households and installed capacity to about 20,960 megawatts.",
+    ],
+    body: [
+      "What's going on here?",
+      "Households do not usually install rooftop solar with cash alone; they need credit aligned with vendor quotes, feasibility reports and discom paperwork. Reporting on Tuesday 29 December 2026 cited official PM Surya Ghar Muft Bijli Yojana statistics showing 31,28,892 loans sanctioned nationwide worth ₹49,863.04 crore. Of those, 24,85,650 loans totalling ₹43,917.7 crore had been fully disbursed and another 4,63,865 loans worth ₹5,945.34 crore were partly disbursed. State Bank of India accounted for 17,08,096 sanctioned loans, including ₹24,793.49 crore of full disbursements. Bank of Baroda and Punjab National Bank ranked next with 2,77,323 and 2,69,740 sanctions respectively. The three public-sector lenders together represented roughly 72% of approved credit, reflecting branch reach in tier-two towns where rooftop demand has accelerated. The same data release noted 3.40 lakh installations in November 2026, lifting cumulative rooftop solar homes above 60.88 lakh and installed capacity to about 20,960 megawatts, with Maharashtra, Uttar Pradesh and Kerala leading that month.",
+      "What does this mean?",
+      "Subsidy cheques attract headlines, but loan pipelines decide how fast panels actually go up on terraces. When sanctions outrun disbursements, bottlenecks sit in documentation, vendor empanelment or discom net-metering approvals, not in household intent. SBI executives quoted in the coverage described a digital-assisted workflow linking the PM Surya Ghar and JanSamarth portals to branch systems, geo-tagged installation photos and vendor payments, which is how a single lender can book millions of small tickets. Banks earn spread on these secured retail loans while meeting government targets to deepen clean-energy credit before the scheme's March 2027 planning window. Partial disbursements signal installs still moving through inspection stages rather than abandoned applications.",
+      "Why should I care?",
+      "If you are financing a home system, keep KYC, vendor quotations, feasibility reports and recent power bills ready; lenders flagged extra income proof only above ₹2 lakh ticket sizes. Compare turnaround times across banks in your state because discom coordination still varies. Investors in public-sector banks should watch asset quality on this unsecured-looking but documentation-heavy book separately from broad personal-loan trends. Solar vendors should align with empaneled lenders to avoid losing orders stuck in credit queues. Follow monthly PMSG:MBY installation tables, any ministry nudges on loan TAT, and state discom net-metering backlogs that can delay final disbursement.",
+    ],
+  },
+  {
+    slug: "mnre-almm-rooftop-claims-january-2027-december-2026",
+    title: "Rooftop developers must file ALMM exemption claims by 15 January",
+    summary:
+      "The Ministry of New and Renewable Energy said on 29 December 2026 that net-metering and open-access solar projects seeking time extensions beyond 31 December 2026 must submit ALMM List-II cell exemption requests through the dedicated DCR portal on or before 15 January 2027, after ruling out further blanket delays for domestic cell compliance.",
+    category: "industry",
+    companyOrSector: "Solar policy / Distributed renewables",
+    publishedAt: "2026-12-29T22:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("mnre-almm-rooftop-claims-january-2027-december-2026"),
+    keyTakeaways: [
+      "MNRE's 29 December 2026 advisory set a hard 15 January 2027 deadline for rooftop and open-access developers to file time-extension claims tied to ALMM List-II solar cell rules via the DCR portal with supporting evidence.",
+      "The ministry reaffirmed that the 31 December 2026 implementation date for listed domestic cells on net-metering and open-access projects would not receive another blanket extension, citing investor confidence in local manufacturing.",
+      "As of November 2026 India listed about 235 gigawatts of ALMM module capacity against roughly 49 gigawatts of listed cell capacity, with another 16 gigawatts of cells under review for enlistment.",
+    ],
+    body: [
+      "What's going on here?",
+      "Rooftop installers and open-access developers have been racing two clocks: commissioning deadlines promised to customers and a government list that dictates which domestic solar cells qualify after 2026. On 29 December 2026 the Ministry of New and Renewable Energy issued an advisory that projects falling in exempt categories must file claims for time extensions beyond 31 December 2026 through the dedicated Domestic Content Requirement portal, with full documentation, no later than 15 January 2027. The note followed an earlier office memorandum that ended blanket extensions for ALMM List-II cells on net-metering and open-access builds while still allowing case-by-case relief where developers had already committed capital. MNRE emphasised policy stability to back cell factories receiving billions in incentives, even as it acknowledged projects that placed equipment orders before rule changes. Industry data cited in the same coverage put listed module capacity near 235 gigawatts against only about 49 gigawatts of enlisted cell capacity as of November 2026.",
+      "What does this mean?",
+      "When listed cell supply lags module demand, developers either qualify for grandfathering, absorb higher domestic cell prices, or redesign procurement. A mid-January filing deadline forces legal and engineering teams to assemble evidence now rather than assume another ministry postponement. Net-metering households are indirectly affected because EPC contractors may reprioritise warehouses toward utility-scale jobs with clearer ALMM paperwork. Broker commentary in the window estimated incremental demand for domestic-content modules could add 10-15 gigawatts on top of prior forecasts for fiscal 2028 and 2029, which supports integrated manufacturers but squeezes developers locked into imported cell quotes.",
+      "Why should I care?",
+      "If you signed a rooftop contract tied to 2026 commissioning, ask your installer whether ALMM List-II cells are procured and whether a DCR portal claim is being filed before 15 January. Corporate buyers on open-access contracts should review delay clauses and domestic-content representations in power purchase agreements. Investors in cell and module makers should track enlistment updates and utilization rates as exemptions roll off. Households awaiting commissioning should push vendors for written status on ALMM compliance and discom approvals. Watch MNRE portal notices after the January deadline, quarterly cell capacity additions, and any court or state challenges to the no-extension stance.",
+    ],
+  },
+  {
+    slug: "waaree-solar-glass-jv-december-2026",
+    title: "Waaree Energies will buy solar glass from a new joint venture instead of building its own plant",
+    summary:
+      "Waaree Energies Ltd told exchanges on 29 December 2026 it approved a joint venture with Vishakha Renewables Ltd for a 900-tonne-per-day solar glass plant, taking 26% equity and access to roughly eight gigawatts of annual glass supply, while dropping a previously approved ₹3,900 crore standalone greenfield glass project.",
+    category: "industry",
+    companyOrSector: "Solar manufacturing",
+    publishedAt: "2026-12-29T23:15:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("waaree-solar-glass-jv-december-2026"),
+    keyTakeaways: [
+      "The proposed JV will be 74% owned by Vishakha Renewables and 26% by Waaree, targeting 900 tonnes per day of solar glass equating to about six gigawatts per year for Waaree plus another two gigawatts from Vishakha's existing units.",
+      "Waaree may invest up to about ₹155 crore in the venture beyond an initial ₹6.5 lakh share subscription and will hold one board seat versus three for Vishakha.",
+      "The board separately approved up to ₹460 crore of additional capex for power infrastructure and semiconductor components, and chose not to proceed with the ₹3,900 crore greenfield solar glass project approved in March 2026.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian module makers have spent the past two years backward-integrating into cells and wafers, but tempered glass for panels remains import-heavy and price-volatile. Waaree Energies Ltd, among the largest photovoltaic suppliers, said on Tuesday 29 December 2026 that its board approved a joint venture with Vishakha Renewables Ltd to build a 900-tonne-per-day solar glass facility in India. Waaree will hold 26% and Vishakha 74%, subscribe to ₹6.5 lakh of initial equity for 65,000 shares, and may invest up to about ₹155 crore more as the project ramps. The partners said the plant should secure roughly six gigawatts per year of glass for Waaree's module lines plus two gigawatts from Vishakha's other manufacturing sites. Governance terms include one Waaree director against three from Vishakha, with customary reserved matters and tag-along rights. In the same meeting the company dropped plans for a ₹3,900 crore greenfield solar glass project that had been cleared in March 2026, opting for partnership capital instead of sole ownership.",
+      "What does this mean?",
+      "Glass sits between sand and finished modules; without captive supply, margin swings track container freight and Chinese furnace outages. A JV lets Waaree lock volumes without funding an entire furnace on its balance sheet, while Vishakha gains a strategic offtaker. The decision pairs with other capex disclosed the same day: up to ₹400 crore more for power and infrastructure at a wholly owned data-centre subsidiary and ₹60 crore for diode production at a Gujarat semiconductor step-down unit. Competitors pushing full vertical integration must compare return on equity from shared plants versus control. For India's production-linked incentive ecosystem, assured glass supply reduces one bottleneck as cell and module capacities expand faster than auxiliary materials.",
+      "Why should I care?",
+      "If you procure modules for utility or rooftop projects, ask vendors how they hedge glass and whether integrated supply improves delivery certainty in fiscal 2028. Investors in Waaree should weigh JV execution risk against avoided solo glass capex and watch disclosure on equity calls into Vishakha. Policy watchers should track whether other module leaders copy partnership models instead of greenfield float lines. Employees and communities near the undisclosed plant site should follow environmental clearance filings once the joint venture incorporates. Monitor exchange updates on JV closing conditions, Vishakha capacity ramp timelines, and module price quotes as domestic glass volumes come online.",
+    ],
+  },
+  {
     slug: "solar-industries-defence-export-order-december-2026",
     title: "Solar Industries booked ₹34,000 crore of defence export orders for five years",
     summary:
@@ -25584,6 +25656,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "pm-surya-ghar-loan-sanctions-december-2026": "policy",
+  "mnre-almm-rooftop-claims-january-2027-december-2026": "policy",
+  "waaree-solar-glass-jv-december-2026": "policy",
   "solar-industries-defence-export-order-december-2026": "policy",
   "ugro-clip-lapsed-insurance-revival-december-2026": "markets",
   "india-room-ac-summer-volume-outlook-december-2026": "markets",

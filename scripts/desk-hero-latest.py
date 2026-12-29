@@ -12,12 +12,16 @@ spec.loader.exec_module(dhb)
 
 PAIRS = [
     (
-        "india-november-credit-card-issuance-december-2026",
-        dhb.india_november_credit_card_issuance_december_2026,
+        "pm-surya-ghar-loan-sanctions-december-2026",
+        dhb.pm_surya_ghar_loan_sanctions_december_2026,
     ),
     (
-        "indigo-fare-capacity-strength-december-2026",
-        dhb.indigo_fare_capacity_strength_december_2026,
+        "mnre-almm-rooftop-claims-january-2027-december-2026",
+        dhb.mnre_almm_rooftop_claims_january_2027_december_2026,
+    ),
+    (
+        "waaree-solar-glass-jv-december-2026",
+        dhb.waaree_solar_glass_jv_december_2026,
     ),
 ]
 

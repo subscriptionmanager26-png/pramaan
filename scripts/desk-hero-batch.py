@@ -4986,6 +4986,43 @@ def eneg_mobility_gujarat_ev_plant_december_2026(d: ImageDraw.ImageDraw) -> None
         d.ellipse([x + 70, 500, x + 100, 530], fill=INK)
 
 
+def pm_surya_ghar_loan_sanctions_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Rooftop panel + bank loan pipeline."""
+    d.polygon([(140, 520), (200, 240), (380, 520)], fill=BLUE)
+    d.rectangle([220, 280, 300, 360], fill=YELLOW)
+    for i, h in enumerate([100, 160, 220, 280]):
+        x = 720 + i * 90
+        d.rectangle([x, 560 - h, x + 60, 560], fill=[RED, BLUE, YELLOW, RED][i])
+    d.line([(700, 560), (1160, 560)], fill=INK, width=2)
+    d.ellipse([980, 200, 1120, 340], outline=GOLD, width=5)
+
+
+def mnre_almm_rooftop_claims_january_2027_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Calendar gate + solar cell grid."""
+    d.rectangle([100, 160, 420, 520], fill=RED)
+    d.rectangle([160, 220, 360, 400], fill=CREAM)
+    for row in range(3):
+        for col in range(3):
+            x = 180 + col * 55
+            y = 250 + row * 45
+            d.rectangle([x, y, x + 40, y + 30], fill=BLUE if row == col else GOLD)
+    d.rectangle([620, 200, 1180, 280], fill=YELLOW)
+    d.polygon([(900, 320), (1000, 520), (800, 520)], fill=BLUE)
+    d.line([(640, 360), (1160, 360)], fill=GOLD, width=4)
+
+
+def waaree_solar_glass_jv_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Glass pane + shared furnace stack."""
+    d.rectangle([120, 180, 480, 540], fill=BLUE)
+    d.rectangle([160, 220, 440, 500], fill=CREAM)
+    d.line([(300, 220), (300, 500)], fill=GOLD, width=3)
+    d.line([(160, 360), (440, 360)], fill=GOLD, width=3)
+    d.rectangle([640, 240, 760, 520], fill=RED)
+    d.rectangle([820, 280, 940, 520], fill=YELLOW)
+    d.rectangle([1000, 320, 1120, 520], fill=RED)
+    d.polygon([(700, 200), (1180, 200), (1180, 240), (700, 240)], fill=GOLD)
+
+
 def india_solar_cell_mandate_january_2026(d: ImageDraw.ImageDraw) -> None:
     """Solar cell + domestic supply gate closing."""
     d.rectangle([120, 200, 440, 520], fill=YELLOW)
