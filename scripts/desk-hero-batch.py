@@ -5638,6 +5638,34 @@ def rbi_gsec_secondary_rules_december_2026(d: ImageDraw.ImageDraw) -> None:
         d.rectangle([1000, y, 1120, y + 24], fill=CREAM)
 
 
+def info_edge_jeevansathi_cyber_disclosure_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Profile cards without wallet data."""
+    d.rounded_rectangle([100, 220, 280, 520], radius=18, fill=RED)
+    d.rounded_rectangle([300, 260, 480, 480], radius=18, fill=BLUE)
+    for y in range(300, 460, 50):
+        d.line([(120, y), (260, y)], fill=CREAM, width=4)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    d.rectangle([620, 280, 760, 380], outline=INK, width=4)
+    d.line([(640, 330), (740, 330)], fill=INK, width=3)
+    d.polygon([(720, 300), (800, 340), (720, 380)], fill=YELLOW)
+    d.ellipse([960, 320, 1140, 500], outline=GOLD, width=6)
+    d.line([(1050, 360), (1050, 460)], fill=RED, width=8)
+
+
+def iifl_finance_cash_receipt_penalty_stay_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Small coins stacking into one capped column with pause."""
+    for i in range(5):
+        d.ellipse([140 + i * 40, 420 - i * 30, 220 + i * 40, 460 - i * 30], fill=YELLOW)
+    d.rectangle([320, 180, 480, 560], fill=BLUE)
+    d.rectangle([360, 220, 440, 280], fill=GOLD)
+    d.line([(520, 200), (520, 560)], fill=GOLD, width=2)
+    for i, h in enumerate([100, 180, 260, 340, 420]):
+        x = 680 + i * 70
+        d.rectangle([x, 560 - h, x + 50, 560], fill=[RED, BLUE, YELLOW, RED, BLUE][i])
+    d.rectangle([1080, 260, 1160, 340], fill=RED)
+    d.rectangle([1100, 280, 1140, 320], fill=CREAM)
+
+
 def welspun_group_cyber_incident_december_2026(d: ImageDraw.ImageDraw) -> None:
     """Server block with fragmented data shards."""
     d.rectangle([120, 200, 460, 560], fill=BLUE)

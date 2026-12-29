@@ -2474,6 +2474,22 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 | Subject right | Airport terminal silhouette |
 | Metaphor left | Shrinking fleet chevrons + alarm dial |
 
+### `info-edge-jeevansathi-cyber-disclosure-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Consumer profile data exposed without payment credentials |
+| Subject right | Abstract matchmaking / résumé card stacks |
+| Metaphor left | Locked wallet icon crossed out beside open profile shard |
+
+### `iifl-finance-cash-receipt-penalty-stay-december-2026`
+
+| Field | Value |
+|-------|--------|
+| Core idea | Many small cash repayments versus one legal cap |
+| Subject right | Gold pledge counter silhouette |
+| Metaphor left | Stacked small coins merging into one tall penalty bar with pause badge |
+
 ## File
 
 `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.

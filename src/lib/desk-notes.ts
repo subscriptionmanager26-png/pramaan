@@ -26,6 +26,54 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "info-edge-jeevansathi-cyber-disclosure-december-2026",
+    title: "Info Edge disclosed cyber intrusions at Jeevansathi and a hiring-tech unit",
+    summary:
+      "Info Edge (India) Ltd told exchanges in the early hours of Tuesday 29 December 2026 that Jeevansathi and wholly owned Zwayam Digital Pvt Ltd faced unauthorized access to certain systems, that operations stayed live, that payment credentials were not stored on those platforms, and that CERT-In notifications were underway.",
+    category: "industry",
+    companyOrSector: "Internet platforms / Cyber risk",
+    publishedAt: "2026-12-29T05:12:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("info-edge-jeevansathi-cyber-disclosure-december-2026"),
+    keyTakeaways: [
+      "The filing covered Jeevansathi and Zwayam Digital; management said Naukri and the broader Info Edge portfolio were ring-fenced from the affected stacks.",
+      "Info Edge reported no material financial or operational impact so far and said the platforms do not hold bank account numbers or card details.",
+      "The disclosure arrived as several lenders reported cyber events over the holiday week, but matrimonial and HR software stores different user data than core banking channels.",
+    ],
+    body: [
+      "What's going on here?",
+      "When a listed parent files on two consumer internet brands at once, investors ask whether personal data, not payments, is the exposure. In an exchange disclosure dated early Tuesday 29 December 2026 India time, Info Edge (India) Ltd said both Jeevansathi and its wholly owned subsidiary Zwayam Digital Pvt Ltd, which sells hiring-workflow software, experienced unauthorized access to certain systems and platform-related information. The company said it moved quickly to patch vulnerabilities and tighten controls while assessing what information might have been reached. Jeevansathi and Zwayam stayed online for users, and the filing stressed that neither platform stores payment or banking credentials such as account numbers or card data. Management reported no material impact on financials or operations based on work to date, described the incidents as contained away from flagship recruitment portal Naukri, and said required notifications to the Indian Computer Emergency Response Team were in progress, with further updates promised if something material emerges.",
+      "What does this mean?",
+      "Matrimonial profiles and employer recruiting files carry phone numbers, photographs, résumés and workplace details, so a breach can fuel phishing and impersonation even when no wallet data leaks. Info Edge's response playbook mirrors other Indian tech and finance firms this month: disclose early, ring-fence unaffected brands, and lean on CERT-In reporting rules. Separating Zwayam, an HR-tech sale to enterprises, from Jeevansathi, a consumer matchmaking app, clarifies that two different customer bases may need distinct breach notices. The episode does not by itself change how Naukri charges recruiters, but it adds scrutiny on shared corporate IT and security budgets across the group's verticals.",
+      "Why should I care?",
+      "If you have active Jeevansathi or Zwayam accounts, reset passwords, turn on two-factor authentication where offered, and treat unexpected matchmaking or HR emails as suspicious until the company publishes scope details. Employers using Zwayam should ask their account teams which candidate records sat on the touched servers and whether contract data moved to backup sites. Investors in Indian internet names should compare cyber spend and insurance lines across holdings rather than assuming only banks face holiday-week probes. Follow supplemental exchange filings, any CERT-In advisories citing the incident, and customer help-centre posts on data access logs.",
+    ],
+  },
+  {
+    slug: "iifl-finance-cash-receipt-penalty-stay-december-2026",
+    title: "IIFL Finance said tax officials merged years of small gold-loan cash repayments",
+    summary:
+      "On 28 December 2026 IIFL Finance Ltd told analysts the Income Tax Department's ₹9,292 crore proposed penalty rests on aggregating cash repayments from about 2.55 lakh borrowers across six lakh gold-loan accounts over several days, while the Bombay High Court has stayed penalty hearings until a pending tax appeal concludes.",
+    category: "industry",
+    companyOrSector: "NBFCs / Gold lending",
+    publishedAt: "2026-12-29T04:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("iifl-finance-cash-receipt-penalty-stay-december-2026"),
+    keyTakeaways: [
+      "The December 13, 2026 show-cause notice alleges breaches of Section 269ST, which bars receipt of ₹2 lakh or more in cash from one person in a single day, transaction, or occasion, with penalties up to the cash amount under Section 271DA.",
+      "Management said branch software blocks more than ₹2 lakh from one customer in a day and argued separate instalments should not be clubbed across a ten-day window.",
+      "The Bombay High Court's 22 December 2026 order stays penalty proceedings until the Commissioner's appeal on an earlier ₹475.56 crore assessment order is decided, plus four weeks.",
+    ],
+    body: [
+      "What's going on here?",
+      "Gold-loan branches collect frequent small cash sums from traders and farmers, which puts them in the crosshairs whenever tax officials test India's ₹2 lakh single-day cash receipt cap. IIFL Finance Ltd spent 28 December 2026 explaining to analysts how a proposed ₹9,292 crore penalty figure arose from a December 13 show-cause notice under Section 271DA of the Income-tax Act. The department's case, spanning April 2018 to February 2025, alleges that repayments above the Section 269ST threshold were split across days to dodge limits. Management countered that roughly 2.55 lakh customers across more than six lakh accounts repaid in genuine instalments as cash flow allowed, that every receipt sat in audited books without a charge of unaccounted money, and that investigators aggregated payments made over about ten days to build the headline number. The company said it handed supporting documents for more than 21,000 customers and invited wider verification. Separately, the Bombay High Court on 22 December 2026 stayed penalty proceedings until IIFL's pending appeal against a May 2026 assessment order, which carried a ₹475.56 crore demand now on stay terms, is disposed of, and for four weeks after that.",
+      "What does this mean?",
+      "Section 269ST was meant to curb large cash deals; NBFCs must decide whether multiple branch visits by the same borrower count as one occasion or separate events. If courts accept aggregation across days, any lender with high cash collection could face outsized penalty exposure even when no tax on income is at issue. If instalments are treated as distinct events, the same customer behaviour looks compliant. IIFL's interim court relief prevents immediate collection while the Commissioner hears facts, but rating agencies and bond investors still treat the sum as contingent until merits are settled. The dispute sits alongside Blackstone's capital infusion and Fairfax's broader shuffle of IIFL group stakes, so legal overhang can influence refinancing conversations independent of daily collection performance.",
+      "Why should I care?",
+      "If you repay gold loans in cash at any NBFC, keep dated receipts and avoid patterns that could be read as splitting a single liability across back-to-back days without advice from your lender. Investors in gold-loan names should read peer disclosures on Section 269ST controls, not only asset quality. Tax and compliance teams at other financiers will study whether software caps per day are enough if investigators widen the counting window. Watch the Commissioner's appeal outcome, any further High Court orders, IIFL's exchange updates on documentation shared with authorities, and whether ratings affirm outlooks while the stay holds.",
+    ],
+  },
+  {
     slug: "fia-spicejet-survival-warning-december-2026",
     title: "India's airline lobby warned the government that SpiceJet may not survive",
     summary:
@@ -25416,6 +25464,8 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "info-edge-jeevansathi-cyber-disclosure-december-2026": "policy",
+  "iifl-finance-cash-receipt-penalty-stay-december-2026": "policy",
   "fia-spicejet-survival-warning-december-2026": "policy",
   "itc-fortune-hotels-tier-expansion-december-2026": "markets",
   "tata-trusts-charity-commissioner-december-2026": "policy",
