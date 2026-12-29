@@ -12,20 +12,12 @@ spec.loader.exec_module(dhb)
 
 PAIRS = [
     (
-        "cred-newtap-rbi-full-ownership-december-2026",
-        dhb.cred_newtap_rbi_full_ownership_december_2026,
+        "info-edge-jeevansathi-cyber-disclosure-december-2026",
+        dhb.info_edge_jeevansathi_cyber_disclosure_december_2026,
     ),
     (
-        "olectra-bmtc-electric-bus-order-december-2026",
-        dhb.olectra_bmtc_electric_bus_order_december_2026,
-    ),
-    (
-        "acme-thoothukudi-green-hydrogen-withdrawal-december-2026",
-        dhb.acme_thoothukudi_green_hydrogen_withdrawal_december_2026,
-    ),
-    (
-        "strides-sandoz-africa-portfolio-december-2026",
-        dhb.strides_sandoz_africa_portfolio_december_2026,
+        "iifl-finance-cash-receipt-penalty-stay-december-2026",
+        dhb.iifl_finance_cash_receipt_penalty_stay_december_2026,
     ),
 ]
 
