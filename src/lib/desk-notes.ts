@@ -26,6 +26,78 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "physicswallah-smartschool-acquisition-december-2026",
+    title: "Physicswallah agreed to buy a controlling stake in SmartSchool Education",
+    summary:
+      "Physicswallah Ltd said on 29 December 2026 its board approved a deal to acquire up to 65.85% of Noida-based SmartSchool Education Ltd in tranches, paying no more than ₹43.72 crore for the first 25.85% slice and gaining access to more than 14,570 schools that already run the target's digital classroom stack.",
+    category: "company",
+    companyOrSector: "Education / Ed-tech",
+    publishedAt: "2026-12-30T08:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("physicswallah-smartschool-acquisition-december-2026"),
+    keyTakeaways: [
+      "The definitive agreement covers up to 65.85% of SmartSchool Education in tranches; the first 25.85% tranche is capped at ₹43.72 crore in purchase consideration, Physicswallah said in an exchange filing late on Tuesday 29 December 2026.",
+      "SmartSchool reports a network of more than 14,570 schools and claims access to over 10 lakh students through interactive panels, learning management software and school ERP products.",
+      "SmartSchool posted profit after tax of ₹15.82 crore on ₹151.96 crore of revenue in FY26 with a 10.4% net margin after two years of roughly fourfold top-line growth, per coverage of its financials.",
+    ],
+    body: [
+      "What's going on here?",
+      "Listed coaching brands are buying distribution inside schools rather than relying only on YouTube and mall-front tutoring centres. Physicswallah Ltd told the National Stock Exchange late on Tuesday 29 December 2026 that its board approved entering a definitive agreement to acquire up to 65.85% of SmartSchool Education Ltd, a Noida company that sells classroom technology and K-12 digital content. The purchase will close in tranches and remains subject to signed definitive documents. For the first tranche, covering up to 25.85% equity, Physicswallah capped consideration at ₹43.72 crore. SmartSchool's installed base spans more than 14,570 schools, which the buyer described as a channel to reach over 10 lakh students. Co-founders Mukul Dhall and Saurabh Bhardwaj will keep running the business, with their remaining shares locked in until the final tranche. The move follows Physicswallah's November digital-university notification in Punjab and December stakes in College Vidya and TeamLease EdTech as the group stitches school, degree and test-prep funnels together.",
+      "What does this mean?",
+      "School contracts behave like multi-year infrastructure deals: panels, curriculum libraries and ERP seats create switching costs once a principal standardises timetables on one vendor. Physicswallah can layer its foundation and competitive-exam content onto SmartSchool's hardware footprint instead of negotiating school by school from scratch. SmartSchool's reported profitability and FY26 revenue near ₹152 crore give the target credibility with institutional sellers, while Physicswallah trades on growth expectations after its 2025 listing. Rivals such as Veranda Learning, Allen and traditional publishers with smart-class arms will watch whether the combined pitch wins state and budget-private tenders. Integration risk sits in teacher training, service uptime and reconciling SmartSchool's board-aligned syllabi with Physicswallah's exam-prep branding.",
+      "Why should I care?",
+      "Parents paying for competitive-exam coaching should expect more Physicswallah programmes marketed inside schools their children already attend; compare total fees before assuming the school bundle is cheaper than standalone batches. School administrators evaluating panel vendors should ask how acquisition affects service-level agreements and data hosting. Investors in listed ed-tech names should treat the price cap on tranche one as a signal on how management values profitable B2B distribution against cash-burning consumer apps. Watch Physicswallah exchange filings on each tranche closure, SmartSchool government-tender wins the filing cited, and whether co-founder lock-ins survive regulatory approval on related-party terms.",
+    ],
+  },
+  {
+    slug: "laurus-labs-asm-stage-one-december-2026",
+    title: "Exchanges moved Laurus Labs onto Stage 1 long-term surveillance",
+    summary:
+      "Laurus Labs Ltd shares fell sharply on Wednesday 30 December 2026 after Stage 1 of the exchanges' long-term Additional Surveillance Measure framework took effect, requiring 100% upfront margin on the stock from the T+3 session following a 24 December notice tied to unusual price volatility.",
+    category: "industry",
+    companyOrSector: "Market infrastructure / Pharmaceuticals",
+    publishedAt: "2026-12-30T09:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("laurus-labs-asm-stage-one-december-2026"),
+    keyTakeaways: [
+      "Stock exchanges placed Laurus Labs under Stage 1 of the long-term ASM framework announced on 24 December 2026; the measure is market surveillance, not a regulatory penalty on the company.",
+      "Stage 1 requires clients to post 100% upfront margin before trading the symbol, tightening leverage and intraday buying limits from the T+3 session, which for this notice began on 30 December.",
+      "Laurus Labs had risen about 138% year to date before the session's sell-off; the stock also entered the BSE 100 index basket in the December 2026 reconstitution.",
+    ],
+    body: [
+      "What's going on here?",
+      "When a stock swings far faster than fundamentals, Indian exchanges can flag it under the Additional Surveillance Measure framework so brokers collect full cash upfront before clients trade. Coverage on Wednesday 30 December 2026 said Laurus Labs Ltd fell as much as 8% in the session, its steepest one-day drop since early 2025, after Stage 1 of the long-term ASM programme took effect. The exchanges announced the placement on 24 December 2026. The framework, run jointly by SEBI and bourses, warns investors about elevated volatility and concentrated trading; it is not an adverse finding against the company's financials or disclosure record. Stage 1 is the mildest active tier. From the T+3 session after the notice, buyers must park 100% margin before positions open, which squeezes leveraged punters and shrinks intraday turnover. Laurus had been among the year's strong performers in the CDMO and API space, with reports citing a 138% year-to-date gain before the surveillance day, and the name had recently joined broader BSE index baskets.",
+      "What does this mean?",
+      "Higher upfront margin works like a friction tax: the same share needs more ledger balance, so fast money exits until volatility cools. Long-only holders who already pay delivery margins see little day-one change, but active traders face capital tied up per lot. ASM stages roll forward on scheduled reviews; a stock can graduate out after stability returns. For Laurus, business drivers such as contract research manufacturing orders and active pharmaceutical ingredient exports are separate from the surveillance label, though sentiment can bleed across headlines. Broker risk teams will flag the symbol on watchlists and may trim intraday limits for clients with thin buffers.",
+      "Why should I care?",
+      "If you trade Laurus Labs on margin or sell options on the name, read your broker's ASM bulletin and keep spare cash for the 100% upfront rule until the exchange lifts or eases the stage. Fund investors holding pharmaceutical sleeves should not confuse surveillance with an earnings warning, but should expect wider bid-ask spreads while leveraged flows step out. Compliance officers at brokers should rerun client concentration reports because ASM lists change with each surveillance cycle. Watch exchange circulars for ASM stage reviews, Laurus Labs' next results and order-book commentary, and monthly volume data once the upfront margin rule has been in force for a few sessions.",
+    ],
+  },
+  {
+    slug: "carlsberg-india-shares-debut-december-2026",
+    title: "Carlsberg India listed after a ₹3,673 crore offer for sale at ₹425",
+    summary:
+      "Cyril Amarchand Mangaldas confirmed on 30 December 2026 that Carlsberg India Limited completed a pure offer-for-sale initial public offering at ₹425 per share, raising ₹3,672.80 crore for promoter South Asian Breweries as the Danish group's Indian beer unit joined the BSE and NSE listings.",
+    category: "company",
+    companyOrSector: "Consumer / Alcoholic beverages",
+    publishedAt: "2026-12-30T08:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("carlsberg-india-shares-debut-december-2026"),
+    keyTakeaways: [
+      "The offer comprised 86,418,887 equity shares sold by South Asian Breweries Pte Ltd, the Carlsberg Group promoter, at ₹425 apiece, aggregating ₹3,672.80 crore, with no fresh capital raised by the operating company.",
+      "Book running lead managers included Kotak Mahindra Capital, Citigroup Global Markets India and J.P. Morgan India, per legal advisories issued after listing.",
+      "Carlsberg India reported ₹8,709 crore of revenue for the year ended 31 March 2026 in earlier prospectus disclosures, with roughly a fifth of national beer volume.",
+    ],
+    body: [
+      "What's going on here?",
+      "Multinational parents have spent 2026 taking Indian consumer subsidiaries public through large secondary sales rather than growth capital raises. Legal advisories published on Tuesday 30 December 2026 confirmed that Carlsberg India Limited listed on the BSE and National Stock Exchange after a ₹425-per-share offer for sale. South Asian Breweries Pte Ltd, the Carlsberg Group promoter selling shareholder, divested 86,418,887 shares for ₹3,672.80 crore in aggregate. The structure was entirely secondary: the brewer did not issue new equity for expansion capex. Kotak Mahindra Capital Company, Citigroup Global Markets India and J.P. Morgan India served as book running lead managers. The listing closes a process that began with a confidential filing in July and a red herring in October, following months of desk coverage on the expected valuation band near ₹24,500 crore for the business.",
+      "What does this mean?",
+      "Beer economics in India still depend on state excise calendars, outlet counts and cold-chain reach, but a listed Carlsberg India gives investors a pure-play on premiumisation without owning the global parent. Because proceeds flow to the seller, minority shareholders will watch dividends, working-capital discipline and market-share battles with Anheuser-Busch InBev and United Breweries rather than a reinvestment story funded by fresh IPO cash. Success sets a pricing reference for other multinational-held beverage assets still private. Employees and distributors may see more disclosure on regional mix, though advertising curbs on alcohol remain tight.",
+      "Why should I care?",
+      "If you allocate to consumer funds, the ₹425 listing price anchors how the market values regulated beer volumes after a busy IPO year. Bar and restaurant operators should still negotiate supplier terms on rotation and credit days, not on equity headlines. Investors comparing United Spirits or Radico Khaitan should note spirits and beer margins face different tax ladders. Watch Carlsberg India's first post-listing results, excise notifications in key states, trading liquidity after lock-up periods on large holders, and whether the parent sells further tranches at higher free-float levels.",
+    ],
+  },
+  {
     slug: "jio-allianz-general-insurance-irdai-december-2026",
     title: "IRDAI registered Jio Allianz as India's 30th general insurer",
     summary:
@@ -25752,6 +25824,9 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "physicswallah-smartschool-acquisition-december-2026": "companies",
+  "laurus-labs-asm-stage-one-december-2026": "markets",
+  "carlsberg-india-shares-debut-december-2026": "markets",
   "jio-allianz-general-insurance-irdai-december-2026": "policy",
   "bse-fno-additional-margin-january-2027-december-2026": "policy",
   "premier-explosives-iaf-decoy-flares-december-2026": "policy",

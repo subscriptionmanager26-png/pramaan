@@ -5060,6 +5060,42 @@ def medical_tourism_health_ministry_panel_december_2026(d: ImageDraw.ImageDraw) 
     d.rectangle([820, 180, 940, 220], fill=YELLOW)
 
 
+def physicswallah_smartschool_acquisition_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Classroom panel left + school network nodes right."""
+    d.rectangle([100, 220, 460, 540], fill=BLUE)
+    d.rectangle([160, 280, 400, 480], fill=CREAM)
+    d.line([(180, 340), (380, 340)], fill=YELLOW, width=8)
+    d.line([(180, 400), (320, 400)], fill=RED, width=6)
+    for row in range(3):
+        for col in range(4):
+            x = 720 + col * 90
+            y = 260 + row * 110
+            d.ellipse([x, y, x + 50, y + 50], fill=[RED, BLUE, YELLOW, GOLD][(row + col) % 4])
+            if col < 3:
+                d.line([(x + 50, y + 25), (x + 90, y + 25)], fill=GOLD, width=2)
+
+
+def laurus_labs_asm_stage_one_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Volatility wave capped by full-margin block."""
+    d.arc([120, 320, 480, 560], 200, 340, fill=RED, width=12)
+    d.arc([160, 300, 520, 540], 20, 200, fill=BLUE, width=8)
+    d.rectangle([640, 240, 1180, 380], fill=YELLOW)
+    d.rectangle([700, 280, 1120, 340], fill=CREAM)
+    d.polygon([(900, 420), (980, 520), (820, 520)], fill=RED)
+    d.line([(640, 400), (1180, 400)], fill=INK, width=4)
+
+
+def carlsberg_india_shares_debut_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Bottle silhouette + listing stair on cream."""
+    d.rounded_rectangle([180, 260, 280, 520], radius=20, fill=YELLOW)
+    d.ellipse([170, 220, 290, 300], fill=GOLD)
+    d.rectangle([220, 180, 240, 240], fill=BLUE)
+    for i, h in enumerate([120, 200, 280, 360]):
+        x = 760 + i * 85
+        d.rectangle([x, 560 - h, x + 60, 560], fill=[RED, BLUE, YELLOW, GOLD][i])
+    d.line([(720, 560), (1180, 560)], fill=INK, width=2)
+
+
 def india_solar_cell_mandate_january_2026(d: ImageDraw.ImageDraw) -> None:
     """Solar cell + domestic supply gate closing."""
     d.rectangle([120, 200, 440, 520], fill=YELLOW)
