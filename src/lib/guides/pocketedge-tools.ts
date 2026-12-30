@@ -1,9 +1,6 @@
 import type { Guide } from "./types";
-import { pocketedgeAppOrigin } from "@/lib/product-routes";
 
-const PE = pocketedgeAppOrigin();
-
-/** Live calculators and data tools on the legacy app host (pramaan.pocketedge.in after domain flip). */
+/** Live calculators and data tools on www. */
 export const pocketedgeTools: Guide[] = [
   {
     slug: "etf-inav-tracker",
@@ -79,46 +76,6 @@ export const pocketedgeTools: Guide[] = [
     body: [
       "Shortlist international funds without opening five AMC sites.",
       "Cross-check TER and benchmark before you SIP.",
-    ],
-  },
-  {
-    slug: "markets-overview",
-    title: "Markets overview",
-    summary: "Indices, sectors, and day-level context for Indian markets.",
-    kind: "tool",
-    topic: "Markets data",
-    publishedAt: "2026-09-12T10:00:00+05:30",
-    image: "/resources/markets-overview.jpg",
-    toolUrl: `${PE}/markets`,
-    body: [
-      "Start here for Nifty breadth and sector moves before you read the desk note.",
-    ],
-  },
-  {
-    slug: "business-model-library",
-    title: "Business model library",
-    summary:
-      "Plain-language business model explainers for Indian listed companies.",
-    kind: "tool",
-    topic: "Research",
-    publishedAt: "2026-09-10T10:00:00+05:30",
-    image: "/resources/business-model-library.jpg",
-    toolUrl: `${PE}/business-model`,
-    body: [
-      "Use when a global ETF overlaps with Indian ADRs or sector peers you want to understand first.",
-    ],
-  },
-  {
-    slug: "explore-stocks",
-    title: "Explore stocks",
-    summary: "Screen and discover Indian equities by theme, sector, and fundamentals.",
-    kind: "tool",
-    topic: "Research",
-    publishedAt: "2026-09-08T10:00:00+05:30",
-    image: "/resources/explore-stocks.jpg",
-    toolUrl: `${PE}/explore`,
-    body: [
-      "Complements Pramaan company memos. Start on PocketEdge for breadth, return here for depth on a name.",
     ],
   },
 ];
