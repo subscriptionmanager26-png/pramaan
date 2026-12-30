@@ -2,7 +2,7 @@ import { revalidateTag } from "next/cache";
 import { NextResponse } from "next/server";
 
 import { deskAdminClient, deskRequestAuthorized, deskSupabaseUrl } from "@/lib/desk/admin";
-import { DESK_HERO_BUCKET, DESK_NOTES_TAG, deskHeroImageUrl } from "@/lib/desk/format";
+import { DESK_HERO_BUCKET, DESK_NOTES_TAG, deskHeroImageUrl, deskNoteTag } from "@/lib/desk/format";
 import { deskNoteSchema, toDeskRow } from "@/lib/desk/schema";
 
 export const dynamic = "force-dynamic";
@@ -98,6 +98,8 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: false, error: `upsert failed: ${error.message}` }, { status: 502 });
   }
 
+  // Refresh only the notes sent (a cheap no-op for new ones), plus the list pages.
+  for (const r of rows) revalidateTag(deskNoteTag(r.slug), { expire: 0 });
   if (form.get("revalidate") !== "0") revalidateTag(DESK_NOTES_TAG, { expire: 0 });
   return NextResponse.json({ ok: true, published: rows.map((r) => r.slug) });
 }

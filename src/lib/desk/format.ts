@@ -14,8 +14,16 @@ export type DeskTopic = (typeof DESK_TOPICS)[number];
 
 export const DESK_HERO_BUCKET = "desk-heroes";
 
-/** Cache tag on every desk-notes read; revalidated after a publish. */
+/** Cache tag on desk-note lists (home, /news, sitemap); revalidated after a publish. */
 export const DESK_NOTES_TAG = "desk-notes";
+
+/** Cache tag on every single-note read; only `POST /api/desk/revalidate?all=1` uses it. */
+export const DESK_ALL_NOTES_TAG = "desk-notes-all";
+
+/** Cache tag on one note's page, so a publish refreshes only the notes it changed. */
+export function deskNoteTag(slug: string): string {
+  return `desk-note:${slug}`;
+}
 
 /** Public URL of a hero image in the Supabase `desk-heroes` bucket. */
 export function deskHeroImageUrl(supabaseUrl: string, slug: string): string {

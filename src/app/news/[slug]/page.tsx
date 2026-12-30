@@ -3,12 +3,13 @@ import { notFound } from "next/navigation";
 import { DeskNoteView } from "@/components/news/DeskNoteView";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Page } from "@/components/shell/Page";
-import { getDeskNote, listLatestDeskNews } from "@/lib/desk/notes";
+import { getDeskNote, listDeskSidebarNews } from "@/lib/desk/notes";
 import { newsArticleJsonLd } from "@/lib/seo/json-ld";
 import { pageMetadata } from "@/lib/seo/metadata";
 
 // Build no note pages up front (there are 1,000+ and each deploy re-rendered them all).
-// Each page renders on its first visit, then stays cached until the desk revalidates.
+// Each page renders on its first visit, then stays cached until that note is published again
+// (the "more from the desk" sidebar refreshes weekly).
 export function generateStaticParams() {
   return [];
 }
@@ -43,7 +44,7 @@ export default async function NewsArticlePage({
   const note = await getDeskNote(slug);
   if (!note) notFound();
 
-  const latest = await listLatestDeskNews(5);
+  const latest = await listDeskSidebarNews(5);
   const otherNotes = latest
     .filter((a) => a.slug !== note.slug)
     .slice(0, 4)

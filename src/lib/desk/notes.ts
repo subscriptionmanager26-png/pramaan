@@ -1,18 +1,26 @@
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import { unstable_cache } from "next/cache";
 
-import { DESK_NOTES_TAG, type DeskTopic } from "@/lib/desk/format";
+import { DESK_ALL_NOTES_TAG, DESK_NOTES_TAG, deskNoteTag, type DeskTopic } from "@/lib/desk/format";
 import type { NewsItem, ResearchArticle } from "@/lib/site";
 
 /**
  * Desk notes live in the pocketedge Supabase table `desk_notes` (see
  * supabase/pocketedge-migrations/20261230120000_desk_notes.sql). Reads are cached with the
  * `desk-notes` tag; POST /api/desk/publish (and /api/desk/revalidate) invalidates it.
+ *
+ * Single notes are cached per slug with no time limit: a publish refreshes only the notes it
+ * sent. (With one shared tag and an hourly timer, crawlers re-rendered all 1,000+ note pages
+ * over and over, which used up the Hobby plan's ISR writes and CPU.)
  */
 export { DESK_NOTES_TAG };
 
-/** Safety net if a publish forgets to call the revalidate endpoint. */
+/** Safety net for list pages if a publish forgets to call the revalidate endpoint. */
 const REVALIDATE_SECONDS = 3600;
+
+/** "More from the desk" on note pages: a week-old list is fine there, and it keeps each
+ * note page from re-rendering more than weekly. */
+const SIDEBAR_REVALIDATE_SECONDS = 7 * 24 * 3600;
 
 /** PostgREST caps responses (1000 rows by default), so list queries page through. */
 const PAGE_SIZE = 1000;
@@ -130,19 +138,41 @@ export const listDeskSitemapEntries = unstable_cache(
   { tags: [DESK_NOTES_TAG], revalidate: REVALIDATE_SECONDS },
 );
 
-/** One full desk note, or null when the slug does not exist. */
-export const getDeskNote = unstable_cache(
-  async (slug: string): Promise<ResearchArticle | null> => {
+async function fetchDeskNote(slug: string): Promise<ResearchArticle | null> {
+  const supabase = deskClient();
+  if (!supabase) return null;
+  const { data, error } = await supabase
+    .from("desk_notes")
+    .select(FULL_COLUMNS)
+    .eq("slug", slug)
+    .maybeSingle();
+  if (error) throw new Error(`[desk] get ${slug} failed: ${error.message}`);
+  return data ? toArticle(data as FullRow) : null;
+}
+
+/** One full desk note, or null when the slug does not exist. Cached until that note is
+ * published again (or a full revalidate). */
+export function getDeskNote(slug: string): Promise<ResearchArticle | null> {
+  return unstable_cache(fetchDeskNote, ["desk-note-v2", slug], {
+    tags: [deskNoteTag(slug), DESK_ALL_NOTES_TAG],
+    revalidate: false,
+  })(slug);
+}
+
+/** The few newest notes for the sidebar of a note page. Not tied to publishes on purpose. */
+export const listDeskSidebarNews = unstable_cache(
+  async (limit: number): Promise<NewsItem[]> => {
     const supabase = deskClient();
-    if (!supabase) return null;
+    if (!supabase) return [];
     const { data, error } = await supabase
       .from("desk_notes")
-      .select(FULL_COLUMNS)
-      .eq("slug", slug)
-      .maybeSingle();
-    if (error) throw new Error(`[desk] get ${slug} failed: ${error.message}`);
-    return data ? toArticle(data as FullRow) : null;
+      .select(SUMMARY_COLUMNS)
+      .order("published_at", { ascending: false })
+      .order("slug", { ascending: true })
+      .limit(Math.min(Math.max(limit, 1), 20));
+    if (error) throw new Error(`[desk] sidebar list failed: ${error.message}`);
+    return ((data ?? []) as SummaryRow[]).map(toNewsItem);
   },
-  ["desk-note-v1"],
-  { tags: [DESK_NOTES_TAG], revalidate: REVALIDATE_SECONDS },
+  ["desk-news-sidebar-v1"],
+  { tags: [DESK_ALL_NOTES_TAG], revalidate: SIDEBAR_REVALIDATE_SECONDS },
 );
