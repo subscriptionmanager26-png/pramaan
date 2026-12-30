@@ -40,6 +40,8 @@ Follow [`desk-brief.md`](./desk-brief.md) for quality, shape, tone, and heroes (
 5. **Do not commit or push.** A push to `main` is a full production deploy; content no longer needs one.
 6. If **zero** notes ship: leave a short run summary with 2–3 rejected candidates and why.
 
+**Deploys:** the Vercel project's *Ignored Build Step* skips builds when a commit only touches `docs/`, `.cursor/`, `*.md`, `desk-drafts/`, `public/desk/` or `src/lib/desk-notes.ts`, so a stray desk commit does not trigger a production deploy.
+
 **Publish credential** (Cursor automation secret): `DESK_PUBLISH_SECRET` only, the same value as the Vercel env var. The scripts call `https://www.pocketedge.in/api/desk/publish`; the Supabase service role key stays in Vercel.
 
 Desk notes render at **`/news`** and **`/news/[slug]`** only — not Research.
