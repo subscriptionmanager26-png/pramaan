@@ -39,6 +39,34 @@ test("toolLabel: never leaks api key or URL", () => {
   assert.equal(label, "Looking up Hdfc");
 });
 
+test("toolLabel: R2 mf sqlite download", () => {
+  const cmd = 'mkdir -p /tmp/pe && curl -sfL "$DATA/mf.sqlite.gz" | gunzip > /tmp/pe/mf.sqlite';
+  assert.equal(toolLabel(cmd), "Loading today's fund data");
+});
+
+test("toolLabel: NAV shard download", () => {
+  const cmd = 'curl -sfL "$DATA/nav/12.sqlite.gz" | gunzip > /tmp/pe/nav_12.sqlite';
+  assert.equal(toolLabel(cmd), "Loading NAV history");
+});
+
+test("toolLabel: python scheme lookup", () => {
+  const cmd = `python3 - <<'PY'
+import sqlite3
+c.execute("SELECT * FROM funds WHERE scheme_name LIKE '%parag%flexi%'")
+PY`;
+  assert.equal(toolLabel(cmd), "Looking up Parag Flexi");
+});
+
+test("toolLabel: python meta freshness", () => {
+  const cmd = "python3 - <<'PY'\nSELECT as_of_date FROM meta\nPY";
+  assert.equal(toolLabel(cmd), "Checking how fresh the data is");
+});
+
+test("toolLabel: python nav crunch", () => {
+  const cmd = "python3 - <<'PY'\nSELECT nav_date, nav FROM nav WHERE scheme_code=?\nPY";
+  assert.equal(toolLabel(cmd), "Crunching NAV history");
+});
+
 test("thinkingPreview: last sentence capped", () => {
   const buf =
     "First thought. Second thought still going. Third sentence is the latest complete one.";
