@@ -6,7 +6,6 @@ import { useRouter } from "next/navigation";
 
 import { signInWithGoogleOnPramaan } from "@/lib/pocketedge/client-auth";
 import { usePocketedgeAuth } from "@/lib/pocketedge/use-pocketedge-auth";
-import { pocketedgeAppPath } from "@/lib/product-routes";
 
 export default function AccountPage() {
   const auth = usePocketedgeAuth();
@@ -29,7 +28,7 @@ export default function AccountPage() {
       <div className="mx-auto max-w-md px-4 py-16 text-center">
         <h1 className="text-section text-ink">Your account</h1>
         <p className="mt-3 text-[15px] leading-6 text-ink-2">
-          Sign in with Google to use AI, portfolio reviews, and your Pocketedge profile on www.
+          Sign in with Google to use Ask AI.
         </p>
         <button
           type="button"
@@ -38,10 +37,6 @@ export default function AccountPage() {
         >
           Continue with Google
         </button>
-        <p className="mt-6 text-[13px] text-ink-3">
-          Same account as{" "}
-          <a href={pocketedgeAppPath("/feed")} className="text-accent hover:underline">the main app</a>.
-        </p>
       </div>
     );
   }
@@ -101,13 +96,7 @@ export default function AccountPage() {
 
       <div className="mt-8 flex flex-col gap-3 sm:flex-row">
         <Link href="/ai" className="btn-primary text-center">Open AI assistant</Link>
-        <Link href="/portfolio" className="btn-secondary text-center">Portfolio reviews</Link>
       </div>
-      {handle ? (
-        <a href={pocketedgeAppPath(`/@${handle}`)} className="btn-ghost mt-3 w-full sm:w-auto">
-          View social profile →
-        </a>
-      ) : null}
 
       <button
         type="button"

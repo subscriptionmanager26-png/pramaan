@@ -6,7 +6,6 @@ import { useEffect, useRef, useState } from "react";
 
 import { signInWithGoogleOnPramaan } from "@/lib/pocketedge/client-auth";
 import { usePocketedgeAuth } from "@/lib/pocketedge/use-pocketedge-auth";
-import { pocketedgeAppPath } from "@/lib/product-routes";
 
 function UserAvatar({
   name,
@@ -81,7 +80,6 @@ export function SiteAccountMenu({ onNavigate }: { onNavigate?: () => void }) {
   }
 
   const handle = auth.profile?.username?.trim();
-  const socialProfileUrl = handle ? pocketedgeAppPath(`/@${handle}`) : null;
 
   return (
     <div className="relative" ref={rootRef}>
@@ -121,17 +119,6 @@ export function SiteAccountMenu({ onNavigate }: { onNavigate?: () => void }) {
               Account &amp; profile
             </Link>
             <Link
-              href="/portfolio"
-              role="menuitem"
-              className="block px-4 py-2.5 text-[14px] text-ink-2 hover:bg-highlight/60"
-              onClick={() => {
-                setOpen(false);
-                onNavigate?.();
-              }}
-            >
-              Portfolio reviews
-            </Link>
-            <Link
               href="/ai/connections"
               role="menuitem"
               className="block px-4 py-2.5 text-[14px] text-ink-2 hover:bg-highlight/60"
@@ -153,19 +140,6 @@ export function SiteAccountMenu({ onNavigate }: { onNavigate?: () => void }) {
             >
               Ask AI
             </Link>
-            {socialProfileUrl ? (
-              <a
-                href={socialProfileUrl}
-                role="menuitem"
-                className="block px-4 py-2.5 text-[14px] text-ink-2 hover:bg-highlight/60"
-                onClick={() => {
-                  setOpen(false);
-                  onNavigate?.();
-                }}
-              >
-                Social profile
-              </a>
-            ) : null}
           </div>
           <div className="border-t border-line px-2 py-1">
             <button
