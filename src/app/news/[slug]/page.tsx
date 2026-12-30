@@ -3,12 +3,14 @@ import { notFound } from "next/navigation";
 import { DeskNoteView } from "@/components/news/DeskNoteView";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Page } from "@/components/shell/Page";
-import { deskNotes, getDeskNote } from "@/lib/desk-notes";
+import { getDeskNote, listLatestDeskNews } from "@/lib/desk/notes";
 import { newsArticleJsonLd } from "@/lib/seo/json-ld";
 import { pageMetadata } from "@/lib/seo/metadata";
 
+// Build no note pages up front (there are 1,000+ and each deploy re-rendered them all).
+// Each page renders on its first visit, then stays cached until the desk revalidates.
 export function generateStaticParams() {
-  return deskNotes.map((n) => ({ slug: n.slug }));
+  return [];
 }
 
 export async function generateMetadata({
@@ -17,7 +19,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const note = getDeskNote(slug);
+  const note = await getDeskNote(slug);
   if (!note) return { title: "News" };
   const path = `/news/${slug}`;
   return pageMetadata({
@@ -38,10 +40,19 @@ export default async function NewsArticlePage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const note = getDeskNote(slug);
+  const note = await getDeskNote(slug);
   if (!note) notFound();
 
-  const otherNotes = deskNotes.filter((a) => a.slug !== note.slug).slice(0, 4);
+  const latest = await listLatestDeskNews(5);
+  const otherNotes = latest
+    .filter((a) => a.slug !== note.slug)
+    .slice(0, 4)
+    .map((a) => ({
+      slug: a.slug,
+      title: a.headline,
+      summary: a.summary,
+      companyOrSector: a.companyOrSector ?? "",
+    }));
 
   const path = `/news/${note.slug}`;
 

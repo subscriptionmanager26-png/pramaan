@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 import { listArticles } from "@/lib/articles/catalog";
 import { sebiAdvisors } from "@/lib/advisors";
-import { deskNotes } from "@/lib/desk-notes";
+import { listDeskSitemapEntries } from "@/lib/desk/notes";
 import { guides } from "@/lib/guides";
 import { DISCLOSURE_SECTIONS } from "@/lib/legal/disclosures";
 import { researchArticles } from "@/lib/site";
@@ -22,7 +22,7 @@ function entry(
   };
 }
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPages: MetadataRoute.Sitemap = [
     entry("/", undefined, "daily", 1),
     entry("/news", undefined, "hourly", 0.9),
@@ -37,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/portfolio", undefined, "weekly", 0.5),
   ];
 
-  const news = deskNotes.map((note) =>
+  const news = (await listDeskSitemapEntries()).map((note) =>
     entry(`/news/${note.slug}`, note.publishedAt, "weekly", 0.8),
   );
 

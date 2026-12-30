@@ -24,7 +24,7 @@ These feeds provide **information and inspiration** for what to write. You may u
 - Broker upgrades with no new behaviour or policy fact
 - Commodity tape reprints (gold −1% ahead of Fed minutes)
 - Index echo headlines (“Nifty slips on…”) as the *lead* story
-- Duplicate of a desk note already in `src/lib/desk-notes.ts` for the same event
+- Duplicate of a desk note already published for the same event (check `npm run desk:recent -- 14`)
 
 ## Reason before you write
 
@@ -85,7 +85,7 @@ The `title` is the headline on `/news`. Write it **last**, after you know the on
 
 Mirror [Finimize Newsroom style](https://finimize.com): short, concrete, no jargon fog.
 
-Each note in `src/lib/desk-notes.ts` (+ matching `deskNewsItems` via the mapper):
+Each note is one JSON draft in `desk-drafts/{slug}.json` (fields: `slug`, `title`, `summary`, `category`, `companyOrSector`, `topic`, `publishedAt`, `readMinutes`, `keyTakeaways`, `body`; schema in `src/lib/desk/schema.ts`). `topic` is one of `markets`, `economy`, `companies`, `policy`:
 
 1. **Title** — see **Titles (simple, interesting, true)** above; plain sentence; no “shares crash X%” as the hook
 2. **Summary** — 1–2 sentences
@@ -99,7 +99,7 @@ Each note in `src/lib/desk-notes.ts` (+ matching `deskNewsItems` via the mapper)
    - 1–2 short paragraphs (who is affected + what to watch)
 5. **readMinutes** — usually `2`
 6. **sourceNote** — omit on routine desk notes. Do not cite internal table names, ingest paths, or “Not investment advice” boilerplate on `/news` pieces.
-7. **Hero image** — `public/desk/{slug}.jpg` + `deskHeroImage("{slug}")`. Editorial composite — see [`desk-hero-prompts.md`](./desk-hero-prompts.md). No picsum; no clutter; no headline text in the image.
+7. **Hero image** — `desk-drafts/{slug}.jpg` next to the draft (uploaded to Supabase Storage on publish). Editorial composite — see [`desk-hero-prompts.md`](./desk-hero-prompts.md). No picsum; no clutter; no headline text in the image.
 
 ### Coverage order (non-negotiable)
 
@@ -125,11 +125,10 @@ Write like an editor at a serious business magazine (HBR-style): calm, direct, u
 1. Query Supabase for the window since the last successful run (default last 12 hours): **news wire + Twitter + Substack** (see `news-desk-automation.md`).
 2. Cluster by *event*, not ticker. Score with lenses + gates.
 3. Select 0–5 stories. If unsure, drop.
-4. Append new notes to `src/lib/desk-notes.ts` (newest first). Update `deskTopics`. Do not delete older desk notes unless broken duplicates.
-5. **Hero image** per new slug (`desk-hero-prompts.md`).
-6. Run `npm run build`; fix failures.
-7. **Commit and push to `origin/main`** so Vercel deploys production `/news`.
-8. Do **not** open-only PRs for routine desk runs unless a human asked for review.
+4. Write each new note to `desk-drafts/{slug}.json` (one note per file).
+5. **Hero image** per new slug at `desk-drafts/{slug}.jpg` (`desk-hero-prompts.md`).
+6. Run `npm run desk:publish`. It validates drafts, uploads heroes, writes the notes to Supabase and refreshes `/news` on the live site. Fix any validation error it prints and re-run.
+7. **Do not commit or push** for routine desk runs. Every push to `main` triggers a full Vercel production deploy, which is what made the desk expensive. Commit only when you change code or docs.
 
 ## Done when
 

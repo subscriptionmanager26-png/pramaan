@@ -1,6 +1,6 @@
 # Desk hero prompts (editorial composite)
 
-**Automation:** every new desk note must ship with `public/desk/{slug}.jpg` (see `desk-brief.md` ship path step 5).
+**Automation:** every new desk note must ship with `desk-drafts/{slug}.jpg` (see `desk-brief.md` ship path step 5). `npm run desk:publish` uploads it to Supabase Storage.
 
 Visualize the **economic idea**, not the headline. Use a **visual editorial concept** (composite + metaphor), not a literal scene description.
 
@@ -2492,4 +2492,4 @@ No written text, no clutter, no generic stock-market clichés. 16:9 landscape.
 
 ## File
 
-`public/desk/{slug}.jpg` + `deskHeroImage("{slug}")` in `src/lib/desk-notes.ts`.
+`desk-drafts/{slug}.jpg` next to `desk-drafts/{slug}.json`; `npm run desk:publish` uploads it to the `desk-heroes` bucket.

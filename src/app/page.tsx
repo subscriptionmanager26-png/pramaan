@@ -11,7 +11,7 @@ import { NewsMagazineCard, ResearchList } from "@/components/magazine/MagazineCa
 import { ResearchMemoCard } from "@/components/research/ResearchMemoCard";
 import { listArticles } from "@/lib/articles/catalog";
 import { articleCover } from "@/lib/articles/images";
-import { newsFeed } from "@/lib/site";
+import { listLatestDeskNews } from "@/lib/desk/notes";
 import { formatRelative } from "@/lib/utils";
 
 function HeroCollage({
@@ -66,8 +66,8 @@ function HeroCollage({
   );
 }
 
-export default function HomePage() {
-  const sortedNews = [...newsFeed].sort((a, b) => +new Date(b.publishedAt) - +new Date(a.publishedAt));
+export default async function HomePage() {
+  const sortedNews = await listLatestDeskNews(8);
   const ticker = sortedNews.slice(0, 5);
   const [lead, second, ...restNews] = sortedNews;
   const memos = [...listArticles()].sort(
@@ -124,7 +124,7 @@ export default function HomePage() {
           <HeroCollage
             leadHeadline={lead?.headline ?? "Today on the desk"}
             leadSummary={lead?.summary ?? "Policy, companies, and what changed."}
-            leadImage={lead?.image ?? "/desk/tcs-corporate-tech-demand.jpg"}
+            leadImage={lead?.image ?? "/og-image.jpg"}
             leadHref={lead?.url ?? "/news"}
             memoHref={memos[0] ? `/research/${memos[0].slug}` : "/research"}
             memoImage={memos[0] ? articleCover(memos[0].slug, "thumb") : articleCover("research", "thumb")}

@@ -15,7 +15,7 @@ import {
 import { articleCover } from "@/lib/articles/images";
 import { getDeepResearchForArticle } from "@/lib/research";
 import { formatDate } from "@/lib/utils";
-import { getDeskNote } from "@/lib/desk-notes";
+import { getDeskNote } from "@/lib/desk/notes";
 import { researchArticleJsonLd } from "@/lib/seo/json-ld";
 import { pageMetadata } from "@/lib/seo/metadata";
 import { getResearch, researchArticles } from "@/lib/site";
@@ -181,7 +181,7 @@ export default async function ResearchArticlePage({
     );
   }
 
-  if (getDeskNote(slug)) {
+  if (await getDeskNote(slug)) {
     redirect(`/news/${slug}`);
   }
 

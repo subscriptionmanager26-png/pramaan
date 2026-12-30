@@ -6,7 +6,7 @@ Every **6 hours**, the **News desk** Cursor agent:
 
 1. Reads **inspiration + facts** from three Supabase streams (Twitter, Substack, market news).
 2. Writes **0–5** Finimize-shaped desk notes when stories clear the bar.
-3. Adds hero images and **pushes to `main`** so **Vercel** updates https://pramaan.pocketedge.in/ (`/news`).
+3. Adds hero images and runs **`npm run desk:publish`**, which sends the notes to the site's `/api/desk/publish` endpoint. That writes them to Supabase (`desk_notes` table + `desk-heroes` bucket in the **pocketedge** project) and refreshes `/news` on the live site. **No commit, no push, no deploy.**
 
 **Ingest is separate.** Twitter/Substack collection is handled by the existing advisor-feed automation (`npm run af:ingest` → `af_*` tables). The desk agent **consumes** that data; it does not replace ingest.
 
@@ -33,11 +33,14 @@ Filter advisor content by `published_at` or `first_seen_at` ≥ window start (sa
 
 Follow [`desk-brief.md`](./desk-brief.md) for quality, shape, tone, and heroes ([`desk-hero-prompts.md`](./desk-hero-prompts.md)).
 
-1. Select stories → append to `src/lib/desk-notes.ts` (newest first); keep `deskTopics` in sync.
-2. `public/desk/{slug}.jpg` + `deskHeroImage(slug)` per note.
-3. `npm run build` must pass.
-4. **Commit on `main` and `git push origin main`** (production deploy via Vercel).
-5. If **zero** notes ship: do not push junk; leave a short run summary with 2–3 rejected candidates and why.
+1. Check recent notes for duplicates: `npm run desk:recent -- 14`.
+2. Select stories → write each to `desk-drafts/{slug}.json` (schema in `src/lib/desk/schema.ts`, including `topic`).
+3. `desk-drafts/{slug}.jpg` hero per note.
+4. `npm run desk:publish` (validates, uploads, upserts, revalidates). It must succeed.
+5. **Do not commit or push.** A push to `main` is a full production deploy; content no longer needs one.
+6. If **zero** notes ship: leave a short run summary with 2–3 rejected candidates and why.
+
+**Publish credential** (Cursor automation secret): `DESK_PUBLISH_SECRET` only, the same value as the Vercel env var. The scripts call `https://www.pocketedge.in/api/desk/publish`; the Supabase service role key stays in Vercel.
 
 Desk notes render at **`/news`** and **`/news/[slug]`** only — not Research.
 
@@ -55,14 +58,16 @@ Sources (inspiration + facts, last 6–12h):
 - af_content_items + af_content_bodies (twitter)
 - af_content_items + af_content_bodies (substack)
 
-Pick 0–5 stories. Write desk notes (titles: simple, one true fact — see desk-brief “Titles”). Generate heroes. npm run build.
-Push to main for production (do not leave changes on a branch only).
-If nothing ships, report rejects only — no empty commit.
+Check duplicates with npm run desk:recent -- 14.
+Pick 0–5 stories. Write each as desk-drafts/{slug}.json (titles: simple, one true fact — see desk-brief “Titles”). Generate heroes as desk-drafts/{slug}.jpg.
+Run npm run desk:publish. Do not commit or push: publishing goes straight to Supabase and the live site.
+If nothing ships, report rejects only.
 ```
 
 ## Related commands (humans / other automations)
 
 ```bash
 npm run af:ingest    # Twitter + Substack → Supabase (run on its own schedule)
-npm run build        # verify before push
+npm run desk:publish # publish desk-drafts/*.json to Supabase + refresh /news
+npm run desk:recent  # recently published notes (duplicate check)
 ```

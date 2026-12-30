@@ -1,5 +1,3 @@
-import { deskNewsItems } from "@/lib/desk-notes";
-
 export type NewsItem = {
   slug: string;
   headline: string;
@@ -9,6 +7,8 @@ export type NewsItem = {
   topic: "markets" | "economy" | "companies" | "policy";
   url: string;
   image: string;
+  /** Desk label shown on related-note links. */
+  companyOrSector?: string;
 };
 
 export type ResearchArticle = {
@@ -29,9 +29,6 @@ export type ResearchArticle = {
 
 export type { Guide } from "@/lib/guides/types";
 export { guides, getGuide } from "@/lib/guides";
-
-/** News rail — short desk notes at `/news/[slug]`. */
-export const newsFeed: NewsItem[] = [...deskNewsItems];
 
 /**
  * Thematic desk notes (multi-name / sector pieces).

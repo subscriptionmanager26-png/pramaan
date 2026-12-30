@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { isDeskSectionHeader } from "@/lib/desk-notes";
+import { isDeskSectionHeader } from "@/lib/desk/format";
 import type { ResearchArticle } from "@/lib/site";
 import { formatDate } from "@/lib/utils";
 
@@ -8,7 +8,7 @@ export function DeskNoteView({
   otherNotes,
 }: {
   note: ResearchArticle;
-  otherNotes: ResearchArticle[];
+  otherNotes: Pick<ResearchArticle, "slug" | "title" | "summary" | "companyOrSector">[];
 }) {
   return (
     <>

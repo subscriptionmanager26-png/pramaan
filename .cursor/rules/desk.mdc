@@ -3,8 +3,8 @@ description: Pramaan news desk automation — notes, heroes, voice
 globs:
   - docs/desk-brief.md
   - docs/desk-hero-prompts.md
-  - src/lib/desk-notes.ts
-  - public/desk/**
+  - scripts/desk-*.ts
+  - desk-drafts/**
 ---
 
 # Desk automation
@@ -21,7 +21,7 @@ Twitter/Substack ingest is a **separate** automation (`af:ingest`). Read only; d
 
 ## Ship to production
 
-After `npm run build` passes: **commit and push to `main`** (Vercel → pramaan.pocketedge.in). Routine runs do not stop at an unmerged PR branch.
+Write each note to `desk-drafts/{slug}.json` with its hero at `desk-drafts/{slug}.jpg`, then run **`npm run desk:publish`**. That writes to Supabase and refreshes the live `/news`. **Do not commit or push** on routine runs: a push to `main` is a full Vercel production deploy. Check duplicates first with `npm run desk:recent -- 14`.
 
 ## Hero images (required on every new note)
 
@@ -29,8 +29,8 @@ After `npm run build` passes: **commit and push to `main`** (Vercel → pramaan.
 2. Fill the planning row: topic, core economic idea, primary subject, visual metaphor, left/right composition.
 3. Generate a 16:9 editorial composite (do not illustrate the headline; visualize the idea).
 4. Style: Art Deco layout (symmetry, chevrons, gold lines) plus Bauhaus primaries (red, blue, yellow on cream). Avoid default orange/peach fintech palettes unless the story demands it.
-5. Save as `public/desk/{slug}.jpg`.
-6. Set `image: deskHeroImage("{slug}")` on the note.
+5. Save as `desk-drafts/{slug}.jpg` (next to the JSON draft). `desk:publish` uploads it.
+6. Leave `image` out of the draft; the uploaded hero is used.
 7. Desk notes live at `/news/[slug]` only. Do not add them to `researchArticles`.
 
 ## Reasoning (before drafting)

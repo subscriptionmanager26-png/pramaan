@@ -30,7 +30,8 @@ def base() -> Image.Image:
 def save(slug: str, draw_fn) -> None:
     img, d = base()
     draw_fn(d)
-    out = Path(__file__).resolve().parents[1] / "public" / "desk" / f"{slug}.jpg"
+    out = Path(__file__).resolve().parents[1] / "desk-drafts" / f"{slug}.jpg"
+    out.parent.mkdir(parents=True, exist_ok=True)
     img.save(out, "JPEG", quality=92)
     print("wrote", out)
 
