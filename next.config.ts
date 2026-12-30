@@ -72,6 +72,12 @@ const nextConfig: NextConfig = {
       { source: "/topics/:slug", destination: "/research", permanent: true },
       { source: "/search", destination: "/news", permanent: true },
       { source: "/content/:slug", destination: "/research", permanent: true },
+      // Desk heroes moved from public/desk to Supabase Storage; keep old links and shared previews working.
+      {
+        source: "/desk/:file",
+        destination: "https://zweqxjeuwwfrlpbuuayg.supabase.co/storage/v1/object/public/desk-heroes/:file",
+        permanent: true,
+      },
     ];
   },
 };
