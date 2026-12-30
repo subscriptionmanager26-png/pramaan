@@ -12,16 +12,20 @@ spec.loader.exec_module(dhb)
 
 PAIRS = [
     (
-        "pm-surya-ghar-loan-sanctions-december-2026",
-        dhb.pm_surya_ghar_loan_sanctions_december_2026,
+        "jio-allianz-general-insurance-irdai-december-2026",
+        dhb.jio_allianz_general_insurance_irdai_december_2026,
     ),
     (
-        "mnre-almm-rooftop-claims-january-2027-december-2026",
-        dhb.mnre_almm_rooftop_claims_january_2027_december_2026,
+        "bse-fno-additional-margin-january-2027-december-2026",
+        dhb.bse_fno_additional_margin_january_2027_december_2026,
     ),
     (
-        "waaree-solar-glass-jv-december-2026",
-        dhb.waaree_solar_glass_jv_december_2026,
+        "premier-explosives-iaf-decoy-flares-december-2026",
+        dhb.premier_explosives_iaf_decoy_flares_december_2026,
+    ),
+    (
+        "medical-tourism-health-ministry-panel-december-2026",
+        dhb.medical_tourism_health_ministry_panel_december_2026,
     ),
 ]
 

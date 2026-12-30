@@ -5023,6 +5023,43 @@ def waaree_solar_glass_jv_december_2026(d: ImageDraw.ImageDraw) -> None:
     d.polygon([(700, 200), (1180, 200), (1180, 240), (700, 240)], fill=GOLD)
 
 
+def jio_allianz_general_insurance_irdai_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Insurance seal + digital reach rings."""
+    d.polygon([(200, 520), (200, 300), (320, 200), (440, 300), (440, 520)], fill=BLUE)
+    d.ellipse([260, 340, 380, 460], outline=GOLD, width=6)
+    for r in range(3):
+        d.ellipse([700 - r * 30, 280 - r * 30, 1040 + r * 30, 500 + r * 30], outline=RED, width=3)
+    d.rectangle([760, 180, 980, 240], fill=YELLOW)
+
+
+def bse_fno_additional_margin_january_2027_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Leverage stack capped + extra margin block."""
+    for i, h in enumerate([400, 320, 240, 160]):
+        d.rectangle([140 + i * 70, 560 - h, 190 + i * 70, 560], fill=[RED, BLUE, YELLOW, RED][i])
+    d.rectangle([620, 220, 1180, 320], fill=BLUE)
+    d.polygon([(900, 360), (980, 520), (820, 520)], fill=GOLD)
+    d.line([(620, 380), (1180, 380)], fill=INK, width=4)
+
+
+def premier_explosives_iaf_decoy_flares_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Heat flare trail + aircraft silhouette."""
+    d.polygon([(780, 320), (1080, 280), (1120, 340), (860, 380)], fill=BLUE)
+    d.ellipse([200, 360, 320, 480], fill=RED)
+    for i in range(5):
+        d.ellipse([340 + i * 80, 420 - i * 15, 380 + i * 80, 460 - i * 15], fill=YELLOW)
+    d.polygon([(620, 180), (700, 240), (620, 300)], fill=GOLD)
+
+
+def medical_tourism_health_ministry_panel_december_2026(d: ImageDraw.ImageDraw) -> None:
+    """Hospital cross + passport stamp arc."""
+    d.rectangle([180, 240, 420, 520], fill=RED)
+    d.rectangle([270, 300, 330, 460], fill=CREAM)
+    d.rectangle([220, 360, 380, 400], fill=CREAM)
+    d.ellipse([720, 220, 1040, 540], outline=BLUE, width=8)
+    d.arc([740, 240, 1020, 520], 30, 150, fill=GOLD, width=10)
+    d.rectangle([820, 180, 940, 220], fill=YELLOW)
+
+
 def india_solar_cell_mandate_january_2026(d: ImageDraw.ImageDraw) -> None:
     """Solar cell + domestic supply gate closing."""
     d.rectangle([120, 200, 440, 520], fill=YELLOW)

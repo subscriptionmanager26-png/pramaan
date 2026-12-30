@@ -26,6 +26,102 @@ export function getDeskNote(slug: string) {
  */
 export const deskNotes: ResearchArticle[] = [
   {
+    slug: "jio-allianz-general-insurance-irdai-december-2026",
+    title: "IRDAI registered Jio Allianz as India's 30th general insurer",
+    summary:
+      "The Insurance Regulatory and Development Authority of India granted a certificate of registration to Jio Allianz General Insurance Ltd on 29 December 2026, letting the 50:50 joint venture between Jio Financial Services and Allianz start underwriting in a market that already had 29 general insurers.",
+    category: "industry",
+    companyOrSector: "General insurance / Fintech",
+    publishedAt: "2026-12-30T02:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("jio-allianz-general-insurance-irdai-december-2026"),
+    keyTakeaways: [
+      "IRDAI's 139th authority meeting on 29 December 2026 approved Jio Allianz General Insurance Ltd to carry on general insurance business in India, Jio Financial Services said in an exchange filing the same day.",
+      "Jio Financial Services and Allianz Europe B.V. signed binding joint-venture terms in April 2026 for a 50:50 primary insurance partnership covering general and health lines after announcing the tie-up in July 2025.",
+      "The regulator said 2026 brought five new registrations, including three general insurers, one standalone health insurer and one reinsurer, taking the general-insurance count to 30.",
+    ],
+    body: [
+      "What's going on here?",
+      "New general insurers need a formal licence before they can sell motor, health or commercial policies, and distribution reach matters as much as product sheets. On Tuesday 29 December 2026 the Insurance Regulatory and Development Authority of India told Jio Financial Services Ltd that Jio Allianz General Insurance Ltd received a certificate of registration to commence business. IRDAI disclosed the approval after its 139th authority meeting the same day. The joint venture pairs Jio Financial Services with Germany's Allianz Group through subsidiary Allianz Europe B.V. on equal equity. The partners had signed binding documents in April 2026 to cover general and health insurance after flagging the alliance in July 2025. Jio Financial Services said customers would see the combination of its digital distribution and local market knowledge with Allianz's underwriting experience. With this approval, India now counts 30 general insurers after five fresh registrations in 2026 across general, health and reinsurance categories.",
+      "What does this mean?",
+      "Incumbents already fight on claims service and agent networks; a Jio-backed entrant tests whether app-led customer acquisition can compress distribution cost in mass-market covers. Allianz gains a regulated primary insurer rather than only reinsurance or minority stakes, while Jio Financial Services moves beyond payments and lending into risk pools that require capital and actuarial depth. Motor third-party pools, crop covers and small-shop package policies are areas where digital quote flows can scale quickly if tariffs stay competitive. Rivals will watch persistency, combined ratios and how fast the venture files board-approved products on IRDAI's host-to-host filing system. Reinsurance treaties and solvency capital must be in place before large corporate slips arrive.",
+      "Why should I care?",
+      "If you buy motor or home insurance through Jio's apps, compare renewal quotes once Jio Allianz products go live because new entrants sometimes price aggressively to build data. Corporate risk managers should add the insurer to panel reviews for fire and liability programmes once financial strength ratings appear. Investors in listed general insurers should track market-share tables for any early spike in gross written premium from digital channels. Policyholders should still read exclusions and garage networks, not only premium. Follow IRDAI product approvals, Jio Financial Services disclosures on equity calls into the venture, and combined ratio commentary in the venture's first public financials.",
+    ],
+  },
+  {
+    slug: "bse-fno-additional-margin-january-2027-december-2026",
+    title: "BSE will charge extra margin on 22 derivatives stocks from 1 January",
+    summary:
+      "BSE Clearing said on 29 December 2026 it will collect an additional 15% exposure margin on futures and options in 22 shares from 1 January 2027 when the top ten clients in a contract hold more than a fifth of the market-wide position limit, tightening leverage on names including LIC, Vodafone Idea and Adani Energy Solutions.",
+    category: "industry",
+    companyOrSector: "Market infrastructure / Derivatives",
+    publishedAt: "2026-12-30T01:30:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("bse-fno-additional-margin-january-2027-december-2026"),
+    keyTakeaways: [
+      "The additional 15% margin applies from the January 2027 derivatives series to stocks where the largest ten accounts together exceed 20% of the market-wide position limit, BSE Clearing said on 29 December 2026.",
+      "January's list includes Life Insurance Corporation of India, Vodafone Idea, Adani Energy Solutions, Ambuja Cements, Canara Bank, IDFC First Bank, Power Finance Corporation, NMDC and SAIL, with Anand Rathi Wealth, Biocon and Godrej Properties newly added.",
+      "NSE Clearing issued a parallel notice for similar margin rules from 1 January 2027; where surveillance margins already apply, the higher of the two charges will stand.",
+    ],
+    body: [
+      "What's going on here?",
+      "Indian exchanges watch whether a handful of traders concentrate open interest in single-stock derivatives, because crowded books amplify liquidation risk on expiry weeks. On Tuesday 29 December 2026 BSE Clearing said it will levy an extra 15% exposure margin on futures and options contracts in 22 equities starting 1 January 2027. The charge hits names where the top ten clients together control more than 20% of the market-wide position limit for that underlying. The January roster includes Life Insurance Corporation of India, Vodafone Idea, Adani Energy Solutions, Ambuja Cements, Canara Bank, IDFC First Bank, Power Finance Corporation, NMDC and Steel Authority of India, among others. Anand Rathi Wealth, Biocon and Godrej Properties enter the list for January, while Indus Towers, Inox Wind and Punjab National Bank drop off. BSE Clearing reviews concentration using the prior three months of data and refreshes the basket monthly. National Stock Exchange Clearing Corporation mirrored the framework for contracts on its platform from the same effective date.",
+      "What does this mean?",
+      "Higher initial margin works like a speed bump: the same futures lot needs more cash collateral, so leveraged directional bets shrink unless traders post more funds or move to cash markets. Retail participants running hedges alongside stock holdings may need to shift unused ledger balance earlier in the month. Member brokers face intraday calls if concentrated clients ignore top-up notices before the January series rolls. The rule targets concentration, not a permanent ban, so names can exit the list when client shares fall back below the threshold. When additional surveillance margin already applies on a symbol, the steeper of the two requirements governs, preventing traders from arbitraging lower charges across margin types.",
+      "Why should I care?",
+      "If you trade stock futures or sell options on the affected names, check your broker's January margin sheet before the new series opens and keep spare cash for the 15% add-on. Investors who only hold cash shares are unaffected directly, but sharper derivative deleveraging can add one-day volatility around expiry. Risk officers at prop desks should rerun position concentration against the 20% test weekly because the list changes every month. Watch BSE and NSE circulars on the February basket, open-interest disclosures after the January series, and whether high-concentration names see wider bid-ask spreads when margins rise.",
+    ],
+  },
+  {
+    slug: "premier-explosives-iaf-decoy-flares-december-2026",
+    title: "Premier Explosives won ₹375 crore of IAF decoy flare orders",
+    summary:
+      "Premier Explosives Ltd said on 29 December 2026 it received two Ministry of Defence contracts worth ₹375 crore to supply the Indian Air Force with infrared and next-generation multi-spectral decoy flares within a year, extending its domestic defence pyrotechnics book after a separate export award in November.",
+    category: "industry",
+    companyOrSector: "Defence manufacturing",
+    publishedAt: "2026-12-30T01:00:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("premier-explosives-iaf-decoy-flares-december-2026"),
+    keyTakeaways: [
+      "One contract covers normal infrared flares and next-generation multi-spectral countermeasures while a second order is for infrared countermeasures alone, together worth ₹375 crore with a one-year execution window, Premier Explosives said in its exchange filing on 29 December 2026.",
+      "Multi-spectral flares mimic jet-engine heat signatures more precisely than legacy magnesium-based infrared flares and cost roughly ten times more per unit, with Premier Explosives partnering Israel's Elbit Systems on domestic production.",
+      "The award follows a November 2026 export order worth about ₹311 crore for defence explosives that the company must deliver within twelve months.",
+    ],
+    body: [
+      "What's going on here?",
+      "Fighter pilots rely on decoy flares to break the lock of heat-seeking missiles; the Indian Air Force is upgrading mixes of legacy infrared cartridges and newer multi-spectral types that harder for modern seekers to ignore. Premier Explosives Ltd, based in Telangana, told exchanges on Tuesday 29 December 2026 that the Ministry of Defence placed two contracts totalling ₹375 crore for countermeasure flares to be supplied within one year. One order bundles conventional infrared flares with next-generation multi-spectral units, while the second focuses on infrared countermeasures alone. Company officials cited in the coverage explained that older flares burn in a narrow heat band that later-generation missiles can discriminate, whereas multi-spectral cartridges use propellant chemistry to imitate engine exhaust wavelengths. Premier Explosives has tied up with Israel's Elbit Systems to manufacture multi-spectral sizes domestically. The domestic win lands weeks after a November filing disclosed a roughly ₹311 crore export order for other defence explosives, giving the small-cap supplier parallel domestic and overseas pipelines.",
+      "What does this mean?",
+      "Short execution windows concentrate plant scheduling and hazardous-materials compliance on a single year, so working capital and safety audits move in step with revenue recognition. Multi-spectral flare content raises average selling prices but also import dependence on specialised chemistry until local lines stabilise. For the IAF, assured domestic supply reduces exposure to shipping delays on consumables that are expended in training sorties as well as combat drills. Competitors in explosives and ammunition bid on similar Ministry of Defence lots, so repeat orders depend on on-time deliveries and quality tests. Investors distinguish this contract from commodity mining explosives because defence margins and qualification cycles differ sharply from blasting services sold to coal and limestone miners.",
+      "Why should I care?",
+      "Defence supply-chain investors should compare Premier Explosives' order book against its earlier revenue guidance and watch for milestone billings across the next four quarters. Competitors in pyrotechnics may face tighter specialist labour markets if Telangana plants run nearer capacity. Air force watchers should note the shift toward multi-spectral inventories as a signal of how pilot survivability kits are modernising. If you hold the stock, track exchange updates on Elbit partnership deliverables, hazardous-goods shipment clearances, and whether the ministry places follow-on flare lots after the one-year horizon.",
+    ],
+  },
+  {
+    slug: "medical-tourism-health-ministry-panel-december-2026",
+    title: "A parliamentary panel wants the Health Ministry to lead medical tourism",
+    summary:
+      "The Lok Sabha Committee on Estimates said in a report tabled on 29 December 2026 that medical value travel should be coordinated by the Health Ministry rather than the Tourism Ministry, citing only five meetings of the National Medical and Wellness Tourism Board since 2015 and gaps in insurance products for overseas patients.",
+    category: "industry",
+    companyOrSector: "Healthcare policy",
+    publishedAt: "2026-12-30T01:45:00+05:30",
+    readMinutes: 2,
+    image: deskHeroImage("medical-tourism-health-ministry-panel-december-2026"),
+    keyTakeaways: [
+      "The committee, chaired by Dr Sanjay Jaiswal, recommended shifting the nodal role for curative medical travel to the Health Ministry and wellness travel to the Ayush Ministry, leaving international promotion with Tourism, a change that needs Cabinet or Allocation of Business Rules amendments.",
+      "The National Medical and Wellness Tourism Board has met only five times since 2015, with no structured meetings after Covid, and flagship Heal in India and Heal by India programmes lack dedicated budget lines in any ministry, the report said.",
+      "The panel urged IRDAI and the Department of Financial Services to deliver time-bound insurance products for foreign patients, noting Star Health told the committee it had none, while AIIMS proposed AI-assisted pre-authorisation to cut insurer approvals from several days to under 24 hours.",
+    ],
+    body: [
+      "What's going on here?",
+      "India markets hospitals to foreign patients under multiple ministries, and coordination breaks when clinics, insurers and tourism promoters answer to different desks. On Tuesday 29 December 2026 the Lok Sabha Committee on Estimates tabled its eleventh report recommending that the Health Ministry lead medical value travel covering curative care, the Ayush Ministry steer wellness travel, and the Tourism Ministry handle overseas branding. The shift would need an amendment to the Allocation of Business Rules or a Cabinet decision. Lawmakers noted the National Medical and Wellness Tourism Board, chaired by the tourism minister, met only five times between 2015 and December 2020 and held no structured sessions after the pandemic. They want it reconstituted as a national commission. The report also said Heal in India and Heal by India run without dedicated budget heads. On accreditation, India counts 34 hospitals with Joint Commission International seals against thousands with National Accreditation Board for Hospitals certificates, yet overseas patients still weigh JCI more heavily. Star Health told the panel it offers no product tailored to international patients despite IRDAI enabling frameworks, and AIIMS pitched AI-assisted pre-authorisation to shrink insurer waits from three to seven days to under a day.",
+      "What does this mean?",
+      "When nodal authority moves toward health bureaucrats, hospital licensing, price transparency and clinical establishment rules rise in priority versus pure marketing campaigns. Hospitals reluctant to publish indicative treatment costs, a complaint the Tourism Ministry relayed to the panel, may face harder questions if the Health Ministry owns the file. Insurance gaps keep foreign patients on cash deposits or slow overseas approvals, so a time-bound IRDAI-led product roadmap could unlock middle-income traffic from Africa and the Gulf. The committee also debated AIIMS charging premium tiers for foreigners to ring-fence subsidised public beds, a divisive idea among members worried about equity. Tier-two city hospitals could gain if NABH promotion and insurer tie-ups expand beyond Delhi and Mumbai corridors.",
+      "Why should I care?",
+      "Hospital operators chasing international patients should track whether the Cabinet accepts the ministry reshuffle before signing multi-year marketing MOUs with tourism departments. Corporate health insurers should watch IRDAI consultations on overseas-patient covers because first-mover products could win hospital network deals. Patients abroad comparing India with Thailand or Turkey should still verify surgeon credentials and all-in quotes, not only embassy campaigns. Investors in listed hospital chains should separate domestic elective recovery from policy-driven medical travel incentives. Follow Cabinet notes on Allocation of Business Rules, IRDAI circulars on international health covers, and whether the medical tourism board is reconstituted with a regular meeting calendar.",
+    ],
+  },
+  {
     slug: "pm-surya-ghar-loan-sanctions-december-2026",
     title: "Banks have sanctioned nearly ₹50,000 crore of rooftop solar loans under PM Surya Ghar",
     summary:
@@ -25656,6 +25752,10 @@ export const deskNotes: ResearchArticle[] = [
 ];
 
 const deskTopics: Record<string, NewsItem["topic"]> = {
+  "jio-allianz-general-insurance-irdai-december-2026": "policy",
+  "bse-fno-additional-margin-january-2027-december-2026": "policy",
+  "premier-explosives-iaf-decoy-flares-december-2026": "policy",
+  "medical-tourism-health-ministry-panel-december-2026": "policy",
   "pm-surya-ghar-loan-sanctions-december-2026": "policy",
   "mnre-almm-rooftop-claims-january-2027-december-2026": "policy",
   "waaree-solar-glass-jv-december-2026": "policy",
