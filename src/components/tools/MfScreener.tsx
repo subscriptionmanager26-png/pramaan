@@ -2,7 +2,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from 'react';
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { ArrowLeft, Loader2 } from 'lucide-react';
 import { ToolsFrame } from "@/components/tools/ToolsFrame";
 import { ScreenerFilters } from "@/components/tools/mf-screener/ScreenerFilters";

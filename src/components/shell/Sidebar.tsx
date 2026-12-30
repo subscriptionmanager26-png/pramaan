@@ -1,6 +1,6 @@
 "use client";
 
-import NextLink from "next/link";
+import NextLink from "@/components/ui/Link";
 import { usePathname } from "next/navigation";
 import { Logo } from "@/components/Logo";
 import { isResourcesRoute } from "@/lib/resources-nav";

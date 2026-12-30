@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { topics } from "@/lib/data";
 
 export function TopicChips({ active }: { active?: string }) {

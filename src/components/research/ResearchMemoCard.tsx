@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import type { ArticleSummary, Verdict } from "@/lib/articles/types";
 import { articleCover } from "@/lib/articles/images";
 import { formatRelative } from "@/lib/utils";

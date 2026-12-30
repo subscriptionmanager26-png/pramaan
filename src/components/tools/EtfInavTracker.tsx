@@ -2,7 +2,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { ArrowDownUp, Loader2, Search } from "lucide-react";
 import { ToolsFrame } from "@/components/tools/ToolsFrame";
 import {

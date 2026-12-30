@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { BookOpen, Users, Wrench } from "lucide-react";
 import { AdvisorsExplorer } from "@/components/advisors/AdvisorsExplorer";
 import { Page, PageHeader } from "@/components/shell/Page";

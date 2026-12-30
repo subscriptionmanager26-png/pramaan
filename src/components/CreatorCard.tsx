@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import type { Creator } from "@/lib/types";
 import { countContent } from "@/lib/data";
 import { Avatar } from "./Avatar";

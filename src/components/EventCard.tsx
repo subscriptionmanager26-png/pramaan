@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import type { Creator, EventItem } from "@/lib/types";
 import { formatDay, formatLabel, formatMonth, formatTime, formatWeekday } from "@/lib/utils";
 import { Avatar } from "./Avatar";

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { usePathname, useSearchParams } from "next/navigation";
 import { SourceIcon } from "./SourceIcon";
 import type { SourceKind } from "@/lib/types";

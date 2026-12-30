@@ -2,7 +2,7 @@
 
 import { useChat } from "@ai-sdk/react";
 import { DefaultChatTransport, type UIMessage } from "ai";
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { useCallback, useMemo, useState } from "react";
 
 import { AgentV2Composer } from "@/components/agent-v2/AgentV2Composer";

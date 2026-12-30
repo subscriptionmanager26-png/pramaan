@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import type { SourceKind } from "@/lib/types";
 import { SourceIcon } from "./SourceIcon";
 import { sourceLabel } from "@/lib/utils";

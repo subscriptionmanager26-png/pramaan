@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { isDeskSectionHeader } from "@/lib/desk/format";
 import type { ResearchArticle } from "@/lib/site";
 import { formatDate } from "@/lib/utils";

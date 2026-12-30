@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { Logo } from "@/components/Logo";
 
 export function TopBar({ onMenu }: { onMenu?: () => void }) {

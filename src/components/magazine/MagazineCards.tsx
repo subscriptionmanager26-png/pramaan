@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { formatRelative } from "@/lib/utils";
 import type { NewsItem, ResearchArticle } from "@/lib/site";
 

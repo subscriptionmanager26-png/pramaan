@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { BookOpen, Briefcase, Lock, Newspaper, ScanSearch, Settings } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 
 import { AdvisorAvatar } from "@/components/agent/AdvisorAvatar";
 import { RequestAgentSheet } from "@/components/agent/RequestAgentSheet";

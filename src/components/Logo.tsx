@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 
 export function Logo({ className = "" }: { className?: string }) {
   // Display utilities must live on the wrapper — Logo always uses inline-flex,

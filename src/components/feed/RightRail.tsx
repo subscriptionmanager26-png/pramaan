@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { Avatar } from "@/components/Avatar";
 import { CustomizeFeedButton } from "@/components/feed/CustomizeFeed";
 import { getCreator, upcomingEvents } from "@/lib/data";

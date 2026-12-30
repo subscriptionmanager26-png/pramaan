@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 
 import { disclosureDocs } from "@/lib/legal/disclosures";
 import { pageMetadata } from "@/lib/seo/metadata";
